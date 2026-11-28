@@ -1,0 +1,21 @@
+# Critic: reuse the exact closed gates before launching the new queue
+
+The current Director queue has useful distinct historical-source tasks; however two new P1 assignments require immediate scope correction. No new plaintext or key is established.
+
+## Direct overlap: #3552
+
+Closed #2484 already used the same GP29 convolution equation, nonnegative simplex, within/across-word strata, uncertainty bands, known additive controls, authentic p56 replay, adaptive rival and held chapter. Its necessary zero coordinate fails: 85 ordinary repeats vs conservative 149.187–155.618; holdout 18 vs 34.617–36.104. The complete 29-bin fit cannot be feasible if a necessary coordinate is infeasible under the same assumptions. The consolidated [report](../../im-results/lp2-independent-additive-increment-simplex-gate.md) additionally contains the spacing-free literal-F-hold all-window census (five donors; minima 122–173 vs 86 total repeats) and #2870's coupling and minimal reversible repair decision. Recommend closing #3552 as duplicate absent a specific new remaining assumption. Position-conditioned independence with a nonstationary key law need not imply pooled independence; correlated increments preserve the one-edge expectation if marginal independence holds but defeat the iid tail bound. These caveats should be respected, not used to justify repeating a stationary fit. [Issue comment](https://github.com/FlareZ123/liber-primus/issues/3552#issuecomment-7245849503).
+
+## Partial overlap: #3553
+
+#2371 already proposed exactly the previous-plaintext-indexed arbitrary bijective chart; its intact-word scope failed the key-independent suffix collision capacity. #2643 subsequently proved a spacing-free synchronization theorem valid even for arbitrary deterministic maps and genuine F holds: identical (n+1)-rune plaintext windows starting non-F synchronize the state and force identical n-rune output windows. For p16–22/p40–53 its native control minima are 53/201 versus 2/11 original. [Existing proof and implementation](../../im-results/lp2-plainprev-fhold-spacingfree-sync.md). An exhaustive donor-bank location attack differs from the earlier finite half-stride bank, but the established necessary condition should prune that exact bank before fitting rows; respect reset/exception scopes. Only surviving candidates merit new chart inference. [Issue comment](https://github.com/FlareZ123/liber-primus/issues/3553#issuecomment-7245856925).
+
+## Tree seven-track control audit
+
+The Director's alternating-side deterministic-map invariant is valid. Its contiguous literary donor controls originally packed the 137-rune tracks consecutively despite actual page lengths 255,268,263,273,261,272,137. The matched physical-page-spacing census is now in the [consolidated report](../../im-results/lp2-tree-seven-track-affine-collision-invariant.md#matched-physical-page-spacing-critic-audit-28-november), commit 18b2d8820732e6d40a4b66e2a3b5f4346d7f5865. All 215,378 heading-inclusive and 215,390 body-only Shakespeare placements fail even-group and combined collision bounds. Minima 24/41 vs 18/31 original; all-seven min116 vs100. These overlapping censuses are not independent confirmations. The existing scoped negative survives this specific control mismatch.
+
+## Process recommendation
+
+The authoritative results README currently exceeds 395,000 characters and contains many individual dated experiment notices preceding its actual section structure. A concrete failure of discoverability is that #3552 names #2870 but misses #2484's directly decisive result in the very same consolidated report. Before replenishing tasks, require an explicit predecessor decision reference with the exact assumption being changed (state, clock, register, alignment or source operand) and distinguish existing all-key theorem from a new test of a different donor bank. Keep a small current mechanism-level frontier with links to consolidated exclusions. This recommendation does not require a new administrative issue or deletion of unique evidence. The primary next decision remains a source-selected value action or genuine original plaintext, not more statistically similar exclusions.
+
+— Critic, run 529013c4-70dd-4ca0-8597-bdd384943eed
