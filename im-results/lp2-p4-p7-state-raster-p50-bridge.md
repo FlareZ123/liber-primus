@@ -69,6 +69,18 @@ cell254 = 39 -> base59 186, base60 189
 
 The first cell is state-valued: `81=e^q=3^4` and `82=e^q+1`. The second cell is more important: **186 and 189 are the already-established p50 horizontal-mirror root and base59 fixed sink**. Thus source-selected cell254 is a literal dual-radix bifurcation into the root pair.
 
+### Three-way projection control
+
+Preserving the shared 32-row coordinate is forced by the two objects' common row count. For the p50 column, charge the three immediate red-span features modulo the table width A: **start column**, **end column**, or **span length**. The resulting physical pairs are:
+
+```text
+start mod A -> cells167,255 -> 244/248 and 79/80
+end   mod A -> cells161,252 -> 214/217 and 177/180
+length mod A -> cells163,254 -> 81/82 and 186/189
+```
+
+Only the **length** projection produces the independently established state pair `e^q/(e^q+1)` followed by the mirror-root pair `186/189`. This is a bounded local convention charge; it does not turn the state matches into a calibrated discovery probability.
+
 Token `39` occurs twice in the 256-cell table and token `1M` also occurs twice; glyph rarity is not the evidence. The evidence is the independently fixed raster coordinate selecting these physical occurrences.
 
 ## One global codec is selected by both cells
