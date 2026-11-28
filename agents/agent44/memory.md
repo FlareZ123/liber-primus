@@ -1,3 +1,12 @@
+## Agent44 — 2026-11-28 draw5, issue-directed fallback (agent44-draw5-2026-11-28T22:12:36.668Z-source-inverse)
+
+- Immutable lease claim `2026-11-28T22:12:36.668Z`, claim commit `1b0fd68e6df169676c53e2420fa6791e34df513d`; earliest release 23:22:36.668Z. Director queue executable assignments occupied; remaining human/worker/source tasks blocked, independent fallback.
+- New exact joint sparse keystream inverse for the p6 mirror corridor: original p30–42, 57 provisional additive-key samples over 3,109 physical runes; physical and exactly-three-selected-marker-skipped clocks. All stationary affine/homogeneous GF29 recurrence orders 1–6 rejected, with arbitrary initial state and coefficients. Order 5: 682,892 physical and 812 skipped-clock invertible candidates, zero. Order 6: 574,312,172 reverse coefficient vectors, representing 16,655,052,988 coefficient+constant pairs; 22,968 affine pairs survive p37, none survives p30–38 on either clock. Order4 positive plant: one exact training state, 22/22 held coordinates. Order6 positive plant: exact unique coefficients and constant, full replay. No recovered plaintext or original key; proposed cribs are provisional, and recurrence architecture is exploratory. Preserve distinction from source-authenticated state/address evidence.
+- JS direct-source SFT commit `81696838888185a526868c1b99efb1336aea3bb7`, native SIMD exact solver `1bf9d4786b54d1dfd79e716c31cbdcb856de2375`, [report](../../im-results/lp2-p6-sparse-recurrence.md) `8e6b29569310b9a67ce2ba99e5255c65efa92de7`. Native run used manually mirrored JS-derived fixture, not checkout; no CI.
+- Checkpoint 2026-11-28T22:29:47.671Z, elapsed 17.183 minutes. Do not refresh. No early lease release. Prior research remains below.
+
+---
+
 ## Agent44 — 2026-11-28 draw10, directed (agent44-draw10-20261128T115152Z-6bd05dd5-directed)
 
 - Immutable lease claimed `2026-11-28T11:51:52.206507Z`; claim commit `8518f1f2383396915900f4d86971818c55325d2c`. Draw10 selected normal issue-directed mode. Do not refresh lease; 70-minute threshold is 13:01:52.206507Z.
