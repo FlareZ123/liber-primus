@@ -21,14 +21,26 @@ The full-book punctuation register independently maps count13 to signed word **W
 
     p23 -- red large13 / WAY13 --> p13
 
-P13 is independently established as a WAY/tree receiver and visibly carries the repeated 29-terminal tree motif. The terminal count was audited before this cycle:
+P13 is independently established as a WAY/tree receiver and visibly carries the repeated tree topology. The original p13 scan (30.jpg) reproduces the audited grouping from the repeated chapter motif:
 
-    p13 tree terminals = 29
-    signed word29 = DIRECTION
+    crown terminals            8
+    upper-side terminals       4
+    lower-side terminals       4
+    bottom-root terminals     13
+                              --
+    total terminals           29
 
-Reading the number as direction gives:
+Under the frozen signed register those two nested source counts read:
 
-    p13 -- 29-terminal tree / DIRECTION29 --> p29
+    bottom roots13 = WAY13
+    whole tree29   = DIRECTION29
+
+This supplies a source-visible self-lock before the forward handoff: WAY13 selects p13, and the selected tree's root subsystem itself re-emits WAY13. Counting the complete selected tree then supplies DIRECTION29.
+
+Reading that number as direction gives:
+
+    p13 -- roots13/WAY13 self-lock
+        -- whole-tree29/DIRECTION29 --> p29
 
 P29 already has an independently published source-numbered DIRECTION packet. Its canonical word29 is the two-rune object whose fixed H2 readout is:
 
