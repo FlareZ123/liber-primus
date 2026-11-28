@@ -35,6 +35,8 @@ const signedWords = signed
 
 assert.equal(signedWords[17], "THE");
 assert.equal(signedWords[13], "WAY");
+assert.equal(signedWords[28], "THE");
+assert.equal(signedWords[29], "DIRECTION");
 
 /** @param {[number,number]} left @param {[number,number]} right */
 function multiply(left, right) {
@@ -304,6 +306,10 @@ const output = {
     physical_page: 52,
     physical_offsets: [34, 38],
     p52_first_full_stop: 78,
+    source_pair_ordinal_words: [
+      signedWords[postHits[0].word_pair[0]],
+      signedWords[postHits[0].word_pair[1]],
+    ],
     trace,
   },
   evidence_boundary:
