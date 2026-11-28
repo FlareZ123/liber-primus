@@ -1,0 +1,239 @@
+{
+  "corpus": "resources/liber-primus/lp2-corpus.json",
+  "titleHypotheses": [
+    "DIVINITY WITHIN",
+    "THE DIVINITY"
+  ],
+  "chapterLengths": [
+    729,
+    1680
+  ],
+  "ranks": [
+    {
+      "order": 1,
+      "rank": 1,
+      "consistent": false
+    },
+    {
+      "order": 2,
+      "rank": 2,
+      "consistent": false
+    },
+    {
+      "order": 3,
+      "rank": 3,
+      "consistent": false
+    },
+    {
+      "order": 4,
+      "rank": 4,
+      "consistent": false
+    },
+    {
+      "order": 5,
+      "rank": 5,
+      "consistent": false
+    },
+    {
+      "order": 6,
+      "rank": 6,
+      "consistent": false
+    },
+    {
+      "order": 7,
+      "rank": 7,
+      "consistent": false
+    },
+    {
+      "order": 8,
+      "rank": 7,
+      "consistent": true
+    },
+    {
+      "order": 9,
+      "rank": 5,
+      "consistent": true
+    }
+  ],
+  "lexical": {
+    "widths": [
+      [
+        4,
+        3,
+        3,
+        11
+      ],
+      [
+        2,
+        9,
+        6,
+        3
+      ]
+    ],
+    "dictSizes": [
+      [
+        4,
+        2123
+      ],
+      [
+        3,
+        753
+      ],
+      [
+        11,
+        1450
+      ],
+      [
+        2,
+        189
+      ],
+      [
+        9,
+        3397
+      ],
+      [
+        6,
+        4657
+      ]
+    ],
+    "order8": {
+      "N": 29,
+      "hold": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ordinary": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "order9": {
+      "N": 707281,
+      "hold": [
+        [
+          1935,
+          137,
+          3,
+          0
+        ],
+        [
+          150539,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ordinary": [
+        [
+          2099,
+          66,
+          1,
+          0
+        ],
+        [
+          158949,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "jointSurvivors": 0
+  },
+  "clockOnly": {
+    "order8": {
+      "N": 29,
+      "p0": 0,
+      "p33": 0,
+      "both": 0,
+      "lastDeathOffset": [
+        286,
+        268
+      ],
+      "lastId": [
+        1,
+        1
+      ]
+    },
+    "order9": {
+      "N": 707281,
+      "p0": 156,
+      "p33": 0,
+      "both": 0,
+      "lastDeathP33": 688,
+      "lastIdP33": 76041,
+      "batches": [
+        {
+          "start": 0,
+          "end": 150000,
+          "p0": 33,
+          "p33": 0,
+          "both": 0,
+          "lastDeathP33": 688,
+          "lastIdP33": 76041
+        },
+        {
+          "start": 150000,
+          "end": 300000,
+          "p0": 27,
+          "p33": 0,
+          "both": 0,
+          "lastDeathP33": 596,
+          "lastIdP33": 235281
+        },
+        {
+          "start": 300000,
+          "end": 450000,
+          "p0": 34,
+          "p33": 0,
+          "both": 0,
+          "lastDeathP33": 607,
+          "lastIdP33": 343699
+        },
+        {
+          "start": 450000,
+          "end": 600000,
+          "p0": 34,
+          "p33": 0,
+          "both": 0,
+          "lastDeathP33": 662,
+          "lastIdP33": 550501
+        },
+        {
+          "start": 600000,
+          "end": 707281,
+          "p0": 28,
+          "p33": 0,
+          "both": 0,
+          "lastDeathP33": 622,
+          "lastIdP33": 695473
+        }
+      ]
+    }
+  },
+  "positive": {
+    "nativeWordPlants": "Both chapters, both clock modes, orders 8 and 9; true GP sequence and forward replay accepted.",
+    "wholeChapterPlants": "Repeated actual clear p57 GP tape under same recurrence and separate seeds; both complete, true clock preserved for orders 8 and 9."
+  },
+  "execution": "Executed exact SFT functions in V8; CJS entry points committed, not executed under Windows Node22 in this invocation."
+}
