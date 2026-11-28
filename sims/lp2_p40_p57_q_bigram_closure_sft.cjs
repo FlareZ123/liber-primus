@@ -225,6 +225,24 @@ assert.equal(wordsAreTheMap, "WORDS ARE THE MAP");
 assert.equal(sourceWords.slice(11, 14).join(" "), isTheWay);
 assert.equal(sourceWords.slice(15, 19).join(" "), wordsAreTheMap);
 
+const clauseEndpoints = {
+  isTheWay: [byExponent.get(28).coordinate[0], byExponent.get(18).coordinate[1]],
+  wordsAreTheMap: [byExponent.get(14).coordinate[0], byExponent.get(5).coordinate[1]],
+};
+assert.deepEqual(clauseEndpoints.isTheWay, [11, 13]);
+assert.deepEqual(clauseEndpoints.wordsAreTheMap, [15, 18]);
+assert.equal(
+  sourceWords.slice(clauseEndpoints.isTheWay[0], clauseEndpoints.isTheWay[1] + 1).join(" "),
+  "IS THE WAY",
+);
+assert.equal(
+  sourceWords.slice(clauseEndpoints.wordsAreTheMap[0], clauseEndpoints.wordsAreTheMap[1] + 1).join(" "),
+  "WORDS ARE THE MAP",
+);
+assert.equal(sourceWords[14], "ITS");
+const centralInstructionInterval = sourceWords.slice(11, 19).join(" ");
+assert.equal(centralInstructionInterval, "IS THE WAY ITS WORDS ARE THE MAP");
+
 console.log(JSON.stringify({
   status: "PASS",
   q: Q,
@@ -238,6 +256,16 @@ console.log(JSON.stringify({
   },
   qPowerAdjacentBigramHits: hits,
   reconstructedClauses: [isTheWay, wordsAreTheMap],
+  clauseEndpointClosure: {
+    isTheWay: clauseEndpoints.isTheWay,
+    wordsAreTheMap: clauseEndpoints.wordsAreTheMap,
+    bridgeWord14: sourceWords[14],
+    centralInstructionInterval: {
+      start: 11,
+      endInclusive: 18,
+      text: centralInstructionInterval,
+    },
+  },
   finiteControl: {
     testedExponents: "1..28 inclusive",
     hitCount: hits.length,
