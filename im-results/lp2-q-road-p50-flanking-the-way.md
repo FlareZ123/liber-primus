@@ -98,6 +98,33 @@ so the complete relation is:
 
 This was not used to select the pair and should not be treated as an independent probability. It does, however, connect the two route nouns that the independently selected p13 tree also carries as nested visible counts: **13 roots = WAY13** and **29 total terminals = DIRECTION29**.
 
+## Independent descriptor-state holdout on the selected words
+
+The elementary source descriptor `(printed length, GP0 sum, GP0 product)` is already used elsewhere on source-selected LP2 words. Apply it only **after** the ROAD relation has fixed the p52 pair:
+
+    p52:34 [2,26,20,14]
+      descriptor = (4,4,2) = [q,q,K]
+
+    p52:38 [28,13,25,0,24]
+      descriptor = (5,3,0) = [g,e,F]
+
+where the field labels use the independently authenticated DH23 state `g=5`, `K=2`, `e=3`, `F=0`, and the established local `q=4` label.
+
+Across all **2,896** source-aware complete p0–p55 unknown-rune words, descriptor `(4,4,2)` occurs **once**, at the already selected p52 offset34 word. Descriptor `(5,3,0)` occurs four times (p11:168, p20:39, p40:171, p52:38), but the ordered adjacent descriptor pair `(4,4,2) -> (5,3,0)` occurs only at p52:34→38.
+
+This is an independent cross-lock on the already selected original-cipher receiver: the ROAD operation chooses the words; the pre-existing elementary descriptor grammar then maps them into a compact DH/state packet without searching another body target.
+
+One algebraic after-observation is worth preserving but **not** promoted as an authored opcode. Arranging those descriptors as rows
+
+    [[4,4,2],
+     [5,3,0]]
+
+gives ordered 2×2 minors
+
+    [21,19,23] = [-A,B,p]
+
+for the authenticated DH23 tuple `(A,B,p)=(8,19,23)`. Determinants/minors are familiar elsewhere in the repository, but no original clue currently selects this 2×3 minor operation here. Treat it as a compact compatibility observation, not independent recovery evidence.
+
 
 ## Critic matched destination-shift control
 
