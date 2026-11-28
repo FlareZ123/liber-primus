@@ -17,6 +17,7 @@ on:
           - historical-2014
           - red13dot-base60
           - p50-bitcoin-meanpng
+          - p57-theo-intus
 permissions:
   contents: read
 jobs:
@@ -85,6 +86,13 @@ jobs:
             }
             $sourcePassword = '1Meanpng7jzYW69Cqmto1r2mGeEoynXdoK'
             $out = 'probe-output/original-p50-bitcoin-address-58-maximum'
+          }
+          if ('${{ inputs.key_source }}' -eq 'p57-theo-intus') {
+            $sourcePassword = (& node sims/lp2_liber_xxiv_philosophorum_crib_sft.cjs --password-only).Trim()
+            if ($LASTEXITCODE -ne 0 -or $sourcePassword -ne 'THEOINTUS') {
+              throw 'Liber XXIV proposition/page-title password derivation failed its regression'
+            }
+            $out = 'probe-output/original-p57-theo-intus-58-maximum'
           }
           Write-Host "SOURCE_PASSWORD_MODE ${{ inputs.key_source }} length=$($sourcePassword.Length)"
           $carrierIds = @(17..74)

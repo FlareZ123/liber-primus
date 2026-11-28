@@ -1,7 +1,8 @@
 // Exact source crib and p55 fixed-key gate. Run from repository root with Node.
 const fs=require("node:fs");
+const GP29_NAMES=["F","U","TH","O","R","C","G","W","H","N","I","J","EO","P","X","S","T","B","E","M","L","NG","OE","D","A","AE","Y","IA","EA"];
 function attack(source){
-const alphabet=Array.from("ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ"),names=["F","U","TH","O","R","C","G","W","H","N","I","J","EO","P","X","S","T","B","E","M","L","NG","OE","D","A","AE","Y","IA","EA"],mod=x=>(x%29+29)%29;
+const alphabet=Array.from("ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ"),names=GP29_NAMES,mod=x=>(x%29+29)%29;
 const decode=s=>Array.from(s).map(c=>alphabet.indexOf(c)).filter(x=>x>=0);
 const pages=source.trim().split(/\n%\n/).map(decode),target=pages.slice(0,-2).flat();
 if(pages.length!==57||target.length!==12956||pages[54].length!==76) throw Error("Unexpected source geometry");
@@ -10,7 +11,9 @@ const definitions=[
 ["XVIII Latin quot","Deus est sphaera cuius tot sunt circumferentiae quot puncta"],
 ["XVIII Latin quod","Deus est sphaera cuius tot sunt circumferentiae quod puncta"],
 ["II English literal rendering","God is an infinite sphere whose centre is everywhere and circumference nowhere"],
-["XVIII English literal rendering","God is a sphere with as many circumferences as points"]
+["XVIII English literal rendering","God is a sphere with as many circumferences as points"],
+["III Latin","Deus est totus in quolibet sui"],
+["III English literal rendering","God is entire in his every thing"]
 ];
 function wordVariants(word){
 const s=word.toUpperCase().replace(/QU/g,"CW").replace(/[KQ]/g,"C").replace(/V/g,"U").replace(/Z/g,"S").replace(/ING/g,"NG").replace(/IO/g,"IA");
@@ -34,4 +37,10 @@ function ioc(p){const n=Array(29).fill(0);for(const x of p)n[x]++;return n.reduc
 const keytests=[];for(const [label,plain] of definitions){const vv=variants(plain);let total=0,best=null,candidates=[];for(let v=0;v<vv.length;v++)for(const hold of [true,false])for(const sign of [1,-1]){const k=vv[v];const ctl=pages[56];const c=encode(ctl,k,hold,sign);if(!inverse(c,k,hold,sign).some(p=>p.join()===ctl.join()))throw Error("inverse control");const sols=inverse(pages[54],k,hold,sign);for(const p of sols){if(encode(p,k,hold,sign).join()!==pages[54].join())throw Error("replay");total++;candidates.push({variant:v,hold,sign,plaintext:p.map(x=>names[x]).join(''),runes:p.map(x=>names[x]).join(' ')});const score=ioc(p);if(!best||score>best.ioc)best={ioc:score,variant:v,hold,sign,plaintext:p.map(x=>names[x]).join(" ")};}}keytests.push({label,spellings:vv.length,total,best,candidates});}
 return {definitions,rows,hits,controls,keytests};
 }
-console.log(JSON.stringify(attack(fs.readFileSync("resources/transcriptions/lp2-image-corrected.txt","utf8")),null,2));
+function derivePassword(){
+const propositionNumbers=[2,18,3],propositionRunes=propositionNumbers.map(i=>GP29_NAMES[i]).join(""),pageTitle="INTUS",password=propositionRunes+pageTitle;
+if(propositionRunes!=="THEO"||password!=="THEOINTUS")throw Error("Liber XXIV / INTUS password derivation changed");
+return {propositionNumbers,propositionRunes,pageTitle,password};
+}
+if(process.argv.includes("--password-only"))process.stdout.write(derivePassword().password+"\\n");
+else {const result=attack(fs.readFileSync("resources/transcriptions/lp2-image-corrected.txt","utf8"));result.derivedPassword=derivePassword();console.log(JSON.stringify(result,null,2));}

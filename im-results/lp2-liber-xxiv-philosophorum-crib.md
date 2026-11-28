@@ -9,13 +9,21 @@ Sources:
 - Manuscript and edition context: https://www.bphv.eu/en/content/liber-viginti-quattuor-philosophorum
 - Latin XVIII wording (quot): https://www.mdpi.com/2409-9287/1/2/162 ; alternative quod is reported in the search-indexed Latin quotation at https://repositorio.unb.br/bitstream/10482/45466/1/2022_DanilodeCarvalhoeFrabetti.pdf (not a verified historical edition; included as a spelling sensitivity)
 - A 2012 Vinzent blog listing also surfaced, but access failed; the date of online availability of the Augustana transcription is not established before LP2.
-The two English candidates are our literal renderings, not claims to reproduce a particular pre-2014 English edition. Only II and XVIII were tested; the entire work's commentary is not a tested corpus.
+The two English candidates are our literal renderings, not claims to reproduce a particular pre-2014 English edition. The initial crib pass covered II and XVIII; this extension adds III. The entire work's commentary remains untested.
 
 ## Exact inference and results
 
 Use the corrected image transcription (12956 unsolved rune symbols), ignore printed boundaries, enumerate all supported one/two-letter GP tokenizations within normalized words (QU→CW, V→U, K/Q→C, Z→S, ING→NG, IO→IA), and infer unrestricted unknown periodic additive keys of length 8 or 13 at every possible start. Both all-consuming and plaintext-F-transparent clocks are allowed. At each step the inferred key residue must agree with every previous use of its slot. A negative sign is already included by negating the unrestricted key. Require at least 2q+10 consuming shifts. 19 distinct per-source spelling paths (including two Latin XVIII variants); 20 planted crib controls recover their complete keys exactly. No candidate survives in any family.
 
 A separate direct-key test repeats each literal aphorism, phase zero at the start of the full 76-rune p55, both signs and both F clocks; branch exactly at ambiguous ciphertext F, allow encrypted non-F to become ciphertext F. All survivors re-encrypt exactly. All p57 plaintext encryption/decryption controls passed. There are 42 survivor paths total, including duplicates from equivalent clocks/spellings. None has sustained intelligible text by inspection. Maximum observed IoC is 0.039649; IoC is descriptive and not a proof that no language is present. This rejects this direct key use empirically, not all conceivable transformations of the philosophical text.
+
+## Proposition-number / page-title password hypothesis
+
+The parable's three clauses have a plausible ordered correspondence to definitions II (sphere/centre/circumference), XVIII (plural circumferences), and III (God entire in every thing). Taking their proposition numbers in that order gives `[2,18,3]`; the GP29 symbol names at those indices are `TH,E,O`, i.e. `THEO`. Whole-manuscript page 2 is visibly titled `INTUS` (Latin “within”; source image `resources/liber-primus/02.jpg`). In the parable's phrase order, `THEO` + `INTUS` gives the nine-character candidate password `THEOINTUS`.
+
+This is a constrained password hypothesis, not a recovered key or plaintext. It deliberately combines a source-derived proposition-number mapping with the visible page-2 title. The exact periodic Vigenère use of `[2,18,3]` and the separate `INTUS` key were tested across LP2 pages 0–55, both signs, both F clocks, and page-reset/continuous clocks; neither produced a language-like page. Those negatives do not test the password hypothesis.
+
+The reproducer now adds proposition III to the Latin/English crib families and derives `THEOINTUS` with `--password-only`. The existing native OpenPuff v4.00 original-58 Maximum workflow now has a `p57-theo-intus` source mode. Its positive control and publisher-order 58-carrier chain are retained. Native extraction result: **pending dispatch**.
 
 ## Decision
 
