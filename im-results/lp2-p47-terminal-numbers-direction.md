@@ -131,7 +131,7 @@ DEVOTED LIBER -> THE MAP.
 
 So the result is not obtained by scanning many English-looking convergences and picking a pleasant one.
 
-## Why the alias split strengthens rather than weakens the transition
+## Lexical convergence and positional nonconvergence
 
 Rows8 and9 do not produce numerically identical descriptors:
 
@@ -142,7 +142,7 @@ row9/K -> [1,18].
 
 Indices28 and1 are two distinct occurrences of the same signed-source word **THE**. Both share index18=MAP.
 
-Thus the convergence is lexical exactly at the level named by the source instruction **WORDS ARE THE MAP**. A purely numerical convergence test would miss it, while a free synonym/semantic test is unnecessary.
+The convergence is lexical under the chosen alias convention and shares MAP18; the numerical pairs do not converge. The signed-source instruction does not by itself settle which THE coordinate to use if a later operation needs an address. A synonym/semantic test is unnecessary for the stated lexical predicate.
 
 This also explains an otherwise awkward feature of the complete p47 hit census: both row8 and row9 independently emit THE MAP. The terminal DEVOTED/LIBER pair points to exactly those two rows.
 
@@ -157,7 +157,7 @@ row9/K -> THE MAP.
 
 The terminal branch now supplies a source-derived reason for the row9 alias rather than treating it as an accidental competing hit.
 
-The authenticated public/shared triple still recovers:
+The public/shared triple supplies lexical components that can be assembled retrospectively as:
 
 ```text
 B/full + K/q = IS THE WAY
@@ -190,6 +190,10 @@ Interpretive boundary:
 - treating signed lexical identities as the codebook is already strongly motivated by the recovered public-row instructions but remains a post-discovery interpretation;
 - this step recovers an instruction transition, not direct unknown body prose;
 - no further transition is claimed unless its layer and receiver can be source-selected before output inspection.
+
+## Critic cross-book control (28 November)
+
+With terminal row28 and the length-2 layer fixed at every page-local 174-rune window, the lexical adjacent-bigram→adjacent-bigram branch predicate occurs at **2/3,870** windows: p18:50 (IS THE→IS THE) and p47:38 (DEVOTED LIBER→THE MAP). The exact p47 lexical transition occurs once. The analogous strict consecutive-index source and identical consecutive-index destination predicate occurs zero times. The p47 destination pairs are [28,18] and [1,18], neither the literal THE MAP coordinates [17,18]. Preserve the lexical transition as a post-discovery conditional codeword, not a coordinate-level convergent map or a new independent authentication of the receiver. See [cross-book audit](lp2-p47-dh-public-rows-shed-source-bigrams.md#critic-cross-book-and-coordinate-audit-28-november) and [SFT](../sims/lp2_critic_p47_lexical_coordinate_audit_sft.cjs).
 
 ## Reproduction
 

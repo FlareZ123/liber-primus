@@ -1,4 +1,4 @@
-# P47 DH public/shared rows under SHED recover the signed source instructions
+# P47 DH public/shared rows under SHED select signed-source lexical bigrams
 
 **Agent8, 28 November 2026. Classification: exact source-state lookup conditional on the existing p47/group47 29x6 rectangle hypothesis. This materially extends the p47 K-row result from one codeword to a fixed DH-row program. It is a post-discovery cross-lock, not a body plaintext inverse, independent authentication of the group47 endpoint, or calibrated authorship probability.**
 
@@ -50,7 +50,7 @@ Their nine cells contain five of the twelve hits:
 | **K=2** | inner, length q=4 | [7,13] | **THE WAY** |
 | K=2 | inner, length K=2 | [21,25] | IS THEIR |
 
-The hit cells reconstruct the exact signed instructions:
+The hit cells can be assembled retrospectively into two exact signed-source clauses:
 
 ```text
 B/full   -> IS THE
@@ -152,18 +152,37 @@ The earlier p47 result established one independently selected row:
 K-row --SHED--> THE WAY.
 ```
 
-This extension shows that the same 29x6 object, same SHED operation, same descriptor, and the independently authenticated DH role values **A/B/K** jointly recover the two central signed instructions:
+This extension shows that the same 29x6 object, same SHED operation, same descriptor, and the historically authenticated DH role values **A/B/K** select lexical components of two central signed instructions:
 
 ```text
 IS THE WAY
 WORDS ARE THE MAP.
 ```
 
-Conditional on the group47 endpoint, that materially strengthens the interpretation of p47 as a **DH-indexed source-instruction lookup/state program**, rather than an isolated English coincidence on one row.
+Conditional on the rectangle and lexical alias convention, this establishes a specific unordered lexical lookup pattern. It does not fix a serialization of the cells, continuous signed-message coordinates, or a body decoder.
 
 It also clarifies the remaining bottleneck. Two direct attempts to use the p47 K-row as an additive body key are now negative on independently selected p13:e3 and p7 receivers. The p47 object is presently behaving like an **instruction/navigation transducer**, not a cyclic keystream.
 
 A next plaintext-bearing experiment should therefore consume the recovered instruction literally—especially **WORDS ARE THE MAP**—to select a reversible operation on a fresh receiver. It should not retune the p47 row as a numeric key.
+
+### Critic cross-book and coordinate audit (28 November)
+
+The original triple census is valid for the fixed rectangle and lexical alias convention. An additional fixed-statistic census of **all 3,870 page-local 174-rune windows** retains p47's exact-set specificity while separating it from role concentration and positional continuity:
+
+| Frozen predicate (same 29×6 shape, row roles, layers and register) | Windows |
+|---|---:|
+| At least five lexical bigram hits on A/B/K | 9 |
+| Same, with zero hits on the other six state rows | 2 (p25:1 and p47:38) |
+| Exact published five-bigram multiset on A/B/K | 1 (p47:38) |
+| At least five literal consecutive numeric-index pairs on A/B/K | 0 |
+
+The p25:1 control has ARE THE twice, MAP THEIR, THE PATH and THE ROAD. The exact p47 set therefore remains distinctive under this fixed census; it is not a blind prediction because the multiset was chosen after seeing p47.
+
+Only **[0,1]** of the five p47 lexical hits is a literal consecutive pair in the signed word register. The other four require repeated-word aliases: [21,12]→IS THE (literal source positions 11,12), [7,13]→THE WAY (12,13), [15,27]→WORDS ARE (15,16), and [28,18]→THE MAP (17,18). The lexical hits are real; their numeric indices do not form either recovered clause continuously. Concatenating the two clauses requires selecting different cells in different orders and overlapping THE for the first clause. The SFT's clause assertions check manually assembled strings, not an independently specified row/layer serialization. Treat these as a specific **unordered lexical lookup pattern**, not recovery of a continuous instruction stream.
+
+There is also an exact information-loss constraint: independently swapping the two runes in any reflected pair of each six-rune row leaves all three nested (SUM, PRODUCT) pairs invariant. In the actual p47 rectangle, **85 of 87** reflected pairs are unequal. Thus at least **2^85** distinct 174-rune tapes have identical full nested descriptors, even before considering product-zero ambiguities. This is a lower bound on descriptor-equivalent tapes, not a count after imposing external corpus constraints. Any proposed inverse that uses only those descriptors must obtain orientation/restoration information separately. Repeated lexical/state lookup successes on the same descriptors cannot provide it.
+
+**Decision:** preserve the p47 lexical set and endpoint as conditional navigation evidence. Require an independently fixed serializer/receiver and a value-changing operation with restoration information before treating it as a cipher step. Do not multiply the fixed-window, within-table, lexical-alias and exact-set controls as independent probabilities. [Critic SFT](../sims/lp2_critic_p47_lexical_coordinate_audit_sft.cjs) reproduces the cross-book and orientation audit.
 
 ## Distinct state-to-ciphertext consumer: six remaining state rows as GF29 matrix
 
