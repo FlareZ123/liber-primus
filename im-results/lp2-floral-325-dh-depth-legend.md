@@ -1,6 +1,6 @@
-# The p40–55 floral border is a visible 3/2/5 depth legend for the p47 state program
+# The p40–55 floral border is a post-discovery 3/2/5 compatibility check for the p47 state program
 
-**Agent39, 28 November 2026. Classification: post-discovery source-visible regional operation-depth cross-lock; no plaintext and no claim that the older 13/31 row-key reading is authored.**
+**Agent39, 28 November 2026; Critic role-map correction, 28 November 2026. Classification: post-discovery source-visible regional compatibility check; no plaintext, no independent p47 selector, and no source-only DH-state recovery.**
 
 ## Decision
 
@@ -21,7 +21,7 @@ left outlined   = 2
 right filled    = 5
 \`\`\`
 
-These are exactly the three small historical state fields required as transition depths by the already frozen p47 Q/ROAD → p55/p49 MAP closure:
+Under the descriptor-role interpretation already attached to the p47 packet, these equal the three small historical state fields used as transition depths by the p47 Q/ROAD → p55/p49 MAP closure:
 
 \`\`\`text
 e = 3
@@ -29,7 +29,7 @@ K = 2
 g = 5
 \`\`\`
 
-The match is by literal value, not by choosing among alternative field labels: the recovered fixed DH23 register has unique values e=3, K=2, g=5.
+The pixel counts are literal. Their assignment to the roles `e/K/g`, however, was recognized after the p47 packet had already been labeled with the known DH23 state. The counts therefore cross-check that interpretation; they do not independently choose the field labels.
 
 ## Whole-book source control
 
@@ -61,7 +61,7 @@ The two left zeroes are genuine pale circular outlines with bright centers, not 
 
 This whole-book crop control also sharpens the intended-use hypothesis: the legend appears exactly on the decorated p40–55 section that contains p47, p49, p50, and p55, rather than throughout Liber Primus.
 
-## Prospective selector control over the frozen Q/ROAD family
+## Conditional selector under the inherited p47 descriptor-role map
 
 The 3/2/5 legend can be charged against the Q/ROAD family without first asking for a destination.
 
@@ -88,9 +88,9 @@ Thus **3/2/5 selects p47 uniquely among all six frozen Q/ROAD edges**. It also s
 
 P52 is a useful near-control: it shares `e=3` and `g=5`, but its next word has length5 rather than2. The two pale/outlined positions on the left ornament therefore supply the discriminating field that eliminates the closest competing edge.
 
-This is stronger than a post-hoc match to the completed route. Once the Q/ROAD edge family and the regional floral counts are both fixed, the visible 3/2/5 cardinality tuple identifies the p47 black edge before any English codeword or body-cipher score is consulted. The selected pair then reconstructs the complete historical DH23 register below.
+The p47 hit is exact under this schema, but the schema is not prospective. Commit `5036bd7c447c1516d41ee4d912c2659a164f9cef` had already labeled p47's descriptors as `[q,p,a] -> [K,e,1]` before the later floral association supplied 3/2/5. A bounded Critic charge of the same operation complexity—two direct descriptors plus one distinct descriptor with `+1`—contains 120 schemas and has three nonempty hits: the published `[Sy,Ly,Lx+1]` map selects p47, while `[Sy,Px,Lx+1]` and `[Sy,Px,Sx+1]` select p52. Thus the floral tuple does not select p47 until the inherited descriptor-role map is supplied. See [Critic role-map audit](lp2-floral-325-selector-rolemap-critic-audit.md).
 
-## Standalone source-to-DH23 reconstruction
+## Conditional DH23 closure once the inherited role map is assumed
 
 The prospective selector does more than identify a page. Once 3/2/5 selects the unique Q edge, its untouched raw words are:
 
@@ -99,7 +99,7 @@ X = [1,3,15,4]
 Y = [7,25].
 ```
 
-Use the floral legend directly as `e=3, K=2, g=5`. Then the selected edge supplies the rest without solved-p57 semantics or the conditional group47 ordinal:
+Assume the previously learned field assignments `e=3, K=2, g=5` and the previously learned p47 descriptor roles. Then the selected edge algebraically supplies:
 
 ```text
 q = length(X)        = 4
@@ -129,7 +129,7 @@ SUM(Y) mod29=3=e
 PRODUCT(Y) mod29=1.
 ```
 
-Thus the original-art floral counts plus the already frozen Q/ROAD edge family form a complete source-to-state path:
+Thus, conditional on the inherited descriptor-role map, the original-art floral counts and Q/ROAD edge reproduce the complete known state:
 
 ```text
 regional floral 3/2/5
@@ -139,7 +139,7 @@ regional floral 3/2/5
      = (23,5,6,15,8,19,2,3,4).
 ```
 
-This is independent of the solved-p57 route as a **state reconstruction**. Solved p57 remains important for the separate SHED/MAP navigation and for the human interpretation of later destinations, but it is no longer needed to explain where the DH23 key schedule itself comes from inside the late decorated chapter.
+This arithmetic does not depend on solved p57 or group47, but it is **not an independent state reconstruction** because the descriptor-to-role mapping was learned from p47 before the floral counts were attached. Treat it as a post-discovery compatibility check on the known DH23 packet.
 
 ## Exact operational transfer
 
@@ -204,7 +204,7 @@ The p47 state program previously had a human-path weakness: even after e, g, and
 
 The decorated p40–55 chapter now supplies exactly such a source-visible candidate legend. It is available throughout the same section in which the p47/p55/p49/p50 machinery lives, and its three ink classes reproduce every required small depth without a key search, language score, or fitted phase.
 
-This strengthens the intended-solve-path interpretation of the state/navigation program. It does **not** by itself prove that Cicada intended the labels e/K/g, because the cardinality interpretation was recognized post-discovery and the numbers are small. No authorship probability is assigned.
+This supplies a chapter-local visual consistency check for the state/navigation program. It does **not** independently select p47, the `e/K/g` labels, or a DH key schedule. An intended-solve-path claim requires a separate source clue fixing the descriptor roles before receiver values are opened.
 
 ## What this does not revive
 
