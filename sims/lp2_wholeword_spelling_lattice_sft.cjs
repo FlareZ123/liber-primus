@@ -27,7 +27,8 @@ function analyze(inputs) {
   for(let i=w.length-1;i>=0;i--){let out=new Set();for(let k=1;k<=3&&i+k<=w.length;k++){const g=tokens.get(w.slice(i,i+k));if(g)for(const tail of suffix.get(i+k))out.add(g+tail);}suffix.set(i,[...out]);}
   variants=suffix.get(0);assert(variants.length>0,"unencodable "+w);
   let greedy="";for(let i=0;i<w.length;){let hit=false;for(let k=Math.min(3,w.length-i);k>=1;k--){const g=tokens.get(w.slice(i,i+k));if(g){greedy+=g;i+=k;hit=true;break;}}assert(hit,"greedy "+w);}
-  const obj={word:w,strict:[greedy],broad:variants};cache.set(w,obj);return obj;
+  const typoBroad=w==="WISDOM"?[...new Set([...variants,"WIDSOM".split("").map(c=>tokens.get(c)).join("")])]:variants;
+  const obj={word:w,strict:[greedy],broad:variants,typoBroad};cache.set(w,obj);return obj;
  }
  const ref=inputs[2].split(/### (\d+)\n/),rs=new Map();for(let i=1;i<ref.length;i+=2)rs.set(+ref[i],ref[i+1].replace(/^\[[^\n]*\]$/gm,"").replace(/[’']/g,"").match(/[A-Z]+/g)||[]);
  const native=[rs.get(1),rs.get(3),rs.get(5),rs.get(6).concat(rs.get(9)),[10,11,12,13].flatMap(i=>rs.get(i)),rs.get(14),rs.get(15).concat(rs.get(16)),rs.get(56),rs.get(57)];
@@ -47,23 +48,23 @@ function analyze(inputs) {
  function scan(d,target,mode){const n=target.n,words=d.words;if(words.length<n)return {windows:0};let counts=new Map(),upper=0,maxUpper=0,upperSurvivors=0,exactSurvivors=0,orderedLengthSurvivors=0,first=null,maxExactAmongCandidates=0;
   const change=(w,delta)=>{const old=counts.get(w.word)||0,now=old+delta,cap=w[mode].length;upper+=Math.min(now,cap)-Math.min(old,cap);if(now)counts.set(w.word,now);else counts.delete(w.word);};
   for(let i=0;i<n;i++)change(words[i],1);
-  const fixed=match(words.slice(0,n).map(w=>w[mode])).size;
-  for(let i=0;i+n<=words.length;i++){if(i){change(words[i-1],-1);change(words[i+n-1],1);}maxUpper=Math.max(maxUpper,upper);if(upper<target.D)continue;upperSurvivors++;
+  const fixed=match(words.slice(0,n).map(w=>w[mode])).size;let maximumExact=fixed,bestOffset=0,matchingEvaluations=1;
+  for(let i=0;i+n<=words.length;i++){if(i){change(words[i-1],-1);change(words[i+n-1],1);}maxUpper=Math.max(maxUpper,upper);if(upper>maximumExact){const mm=match(words.slice(i,i+n).map(w=>w[mode])).size;matchingEvaluations++;if(mm>maximumExact){maximumExact=mm;bestOffset=i;}}if(upper<target.D)continue;upperSurvivors++;
    const list=words.slice(i,i+n).map(w=>w[mode]);const m=match(list);maxExactAmongCandidates=Math.max(maxExactAmongCandidates,m.size);if(m.size<target.D)continue;exactSurvivors++;
    if(target.D===n){const lm=match(list.map((vs,j)=>vs.filter(v=>v.length===target.lengths[j])));if(lm.size===n)orderedLengthSurvivors++;if(first===null)first={offset:i,words:words.slice(i,i+n).map(w=>w.word),spelling:m.assignment,orderedLengthMatch:lm.size};}
    else if(first===null)first={offset:i,match:m.size};
   }
-  return {windows:words.length-n+1,firstWindowExactMaximum:fixed,maxUpper,upperSurvivors,exactSurvivors,maxExactAmongCandidates,orderedLengthSurvivors:target.D===n?orderedLengthSurvivors:null,first};
+  return {windows:words.length-n+1,firstWindowExactMaximum:fixed,maximumExact,bestOffset,matchingEvaluations,maxUpper,upperSurvivors,exactSurvivors,maxExactAmongCandidates,orderedLengthSurvivors:target.D===n?orderedLengthSurvivors:null,first};
  }
  // Attested solved spelling is greedy except the excluded WIDSOM typo; the broad graph
  // deliberately allows unattested splits, and therefore is an upper relaxation.
- const nativePlants=native.map((w,i)=>{const forms=w.map(x=>lattice(x).strict[0]);const n=profile(forms);assert(match(w.map(x=>lattice(x).strict)).size===n.D,"authentic greedy plant");return {name:nativeNames[i],D:n.D,n:n.n};});
+ const nativePlants=native.map((w,i)=>{const forms=w.map(x=>lattice(x).strict[0]);const n=profile(forms);assert(match(w.map(x=>lattice(x).strict)).size===n.D,"native normalized greedy plant");return {name:nativeNames[i],D:n.D,n:n.n};});
  // Mixed spelling control is synthetic, because no alternating source segmentation exists.
  const mixedWords=["THING","THING","THE","THE","ROAD","ROAD","CICADA","WISDOM"];const mixed=mixedWords.map(lattice);
  const plant=match(mixed.map(w=>w.broad));assert(plant.size===7,"mixed chart plant count "+plant.size);
  const wrong=match(mixed.map(w=>w.strict));assert(wrong.size===5,"strict negative plant");
- const results=scopes.map(s=>{const p=profile(s.words),t={...p,lengths:s.words.map(x=>x.length)};return {name:s.name,original:p,donors:donors.map(d=>({name:d.name,strict:scan(d,t,"strict"),broad:scan(d,t,"broad")}))};});
- return {source:{groups:groups.length,runes:12956,carries:32},normalization:"QU→CW,V→U,K/Q→C,Z→S; strict longest match including ING/IO; broad all segmentations of normalized Latin spelling, explicitly unattested",toyChecks,nativePlants,mixedControl:{words:mixedWords,broad:plant,strict:wrong},scopes:results};
+ const results=scopes.map(s=>{const p=profile(s.words),t={...p,lengths:s.words.map(x=>x.length)};return {name:s.name,original:p,donors:donors.map(d=>({name:d.name,strict:scan(d,t,"strict"),broad:scan(d,t,"broad"),typoBroad:scan(d,t,"typoBroad")}))};});
+ return {source:{groups:groups.length,runes:12956,carries:32},normalization:"QU→CW,V→U,K/Q→C,Z→S; strict longest match including ING/IO; broad all segmentations of normalized Latin spelling, explicitly unattested; typoBroad adds the one observed WIDSOM form to WISDOM as sensitivity, not a general typo law",toyChecks,nativePlants,mixedControl:{words:mixedWords,broad:plant,strict:wrong},scopes:results};
 }
 module.exports={analyze,paths};
 if(require.main===module){const fs=require("node:fs"),path=require("node:path");console.log(JSON.stringify(analyze(paths.map(p=>fs.readFileSync(path.resolve(__dirname,"..",p),"utf8"))),null,2));}
