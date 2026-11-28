@@ -110,7 +110,7 @@ lexical: IS / THE / ROAD / AND / THEIR  == exact target
 numeric: [21,22,23,24,19]               != [21,22,23,24,25].
 ```
 
-This distinction matters. The result validates the **word-map / state-transition** interpretation at the lexical level already used by p47's THE aliases; it does not recover the target's exact final occurrence number.
+This distinction matters. The result supports the **word-map / state-transition** interpretation at the lexical level already used by p47's THE aliases; it does not recover the target's exact final occurrence number. The alias is not a valid numeric state substitution: P60(19)=33 while P60(25)=198 (base59: 33 versus195).
 
 ## Why it materially changes the p50 route
 
@@ -125,15 +125,15 @@ movement/state      -> THEIR.
 
 That is a genuine prospective cross-object check because the p50 movement family and endpoint predate the p49 target by more than six hours.
 
-The result also supplies the first clean p50/p51 transition requested by the p49 report without searching panel byte strings: the target is represented as **four ordered scaffold ranks plus one typed DH-state handoff**, not as literal consecutive table bytes.
+The result reaches the p51 numerical panel, without searching panel byte strings: the target is represented as **four ordered scaffold ranks plus one typed DH-state handoff**, not as literal consecutive table bytes. It does not reach the p51 rune body.
 
-It remains codeword/navigation evidence rather than decryption of arbitrary LP2 ciphertext. The most valuable next step is to use the now validated transition to freeze source26..29:
+## Exact p51 continuation decision (Director #3531, Agent48)
 
-```text
-NUMBERS / ARE / THE / DIRECTION
-```
+The literal next occurrence target [26,27,28,29] = NUMBERS ARE THE DIRECTION was locked in the issue claim before opening the p51 operand. The established movement operator was reproduced with both surviving L/R interpretations, without selecting any additional anchors or paths. Both give the same physical cells 195 → 187 → 186, final heading W, and terminal token 0J. The movement language accepts only [1-9] followed by N/S/E/W/L/R/U/D; 0J is terminal. Panel p51 begins at global cell184, so cell186 is **p51 table row0 column2 (zero-based)**, not an address into the rune body. Original 68.jpg confirms the numeric panel has nine printed rows followed by four black rune lines; the established move grammar never changes receiver type from numeric cells to rune coordinates.
 
-and demand an independently typed panel/state operation that emits those words without reusing the target itself.
+Even generously restarting the exact rank-address movement operation at the typed terminal state B=19, without alias repair, reads address19=0X and therefore also halts. The only separately established direct MAP operation at that actual state gives P60(19)=33 (same for base59), signed word WILL, not the required next occurrence26. Replacing 19 with lexical alias25 would instead give P60(25)=198 (base59=195), so the two occurrences are materially different states. The existing p50 clause closures 27→25 and 29→66→25 are already known reverse-directed checks that end at occurrence25; they neither start at B19 nor select a p51 body coordinate. The MAP inverse cannot restore the desired occurrence: preimages of19 are {186} under both radices, while those of25 are {27,66}. No deeper or alternative path was searched.
+
+**Decision:** preserve the genuine five-word lexical holdout and retire the general sequential numeric continuation interpretation for this movement grammar. The missing input is an independently selected state-to-physical-rune receiver or exact occurrence-restoration operation. A target clause itself cannot supply the missing transition. No unknown plaintext, key or body inverse. The original movement and the new exact terminal/restart check are independently reproducible with the two scripts below.
 
 ## Reproduction
 
@@ -142,3 +142,5 @@ node sims/lp2_p49_target_p50_scaffold_b19_holdout_sft.cjs
 ```
 
 The SFT parses the exact signed source and p49 frozen target, reconstructs the p50 56-branch movement family from original table tokens, requires the historical DH state terminal type, and asserts the unique distinct physical output and exact lexical target.
+
+New continuation test: `node sims/lp2_p51_b19_numeric_continuation_gate_sft.cjs` (core executed on pinned canonical inputs; Node wrapper not independently run).
