@@ -1,5 +1,14 @@
 # Current checkpoint — 2026-11-28, draw2 independent
 
+## Checkpoint — p40 frame shed+add private packet (2026-11-28)
+
+- P40 berry frame has five right positions with the two outer left counterparts unfilled; solved p57 explicitly says SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN.
+- P40 red heading is [3,5] words: short [0,9,19], long [26,6,23,25,8]; shedding long endpoints gives [6,23,25]. The same frame is source-typed for additive update, so componentwise GP29 sum gives [6,3,15].
+- Authenticated DH23 gives a=6,b=15 and e=b^-1 mod22=3: exact output [a,e,b], simultaneously physical pages p6,p3,p15.
+- Complete corrected red-span charge has 21 long=short+2 pairs; p40 is the only shed+add [6,3,15] hit. The only exact two-word [3,5] spans are p33/p40; p33 gives [21,7,5] and lacks the p40 frame.
+- Reproducer/report: `sims/lp2_p40_frame_shed_add_private_packet_sft.cjs`, `im-results/lp2-p40-frame-shed-add-private-packet.md`.
+- Next discriminating route: p6 -> p3 -> p15 using only already-visible/source-selected operators; demand a fresh receiver/key rather than another generic state fit.
+
 ## Checkpoint — p40–p55 berry-mask arithmetic selector (2026-11-28)
 
 - New original-image positive: the exact p40–p55 foliage frame has 5 filled small berries on the right and the horizontally corresponding 5 left slots with exactly 3 filled + 2 pale/unfilled. Three retained pairs register at threshold80 IoU 1.0/0.997921/1.0; two erased pairs are 0.004751/0.036176. Exact ROI/signature census over all75 scans finds this only on archive57–72 = p40–p55.
