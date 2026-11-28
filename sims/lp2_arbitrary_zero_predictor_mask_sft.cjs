@@ -64,14 +64,39 @@ function run(raw){
   if(type==="shared")return [{offset:0,s:scope(pp,lag)}];
   let offset=0;return pp.map(p=>{const x={offset,s:scope([p],lag)};offset+=p.c.length;return x});
  }
- const results=[], controls=[];
+ const results=[], controls=[], witnesses=[];
  for(const lag of [1,6]){
   let start=0;const chapters=ends.map(end=>{const pp=pages.filter(p=>p.page>=start&&p.page<=end);const id=`p${start}-${end}`;start=end+1;return {id,pp}});
   for(const {id,pp} of [{id:"all",pp:pages},...chapters]){
    const s=scope(pp,lag);
    for(const type of ["shared","private"]){
     const tab=tables(pp,lag,type);
-    results.push({lag,id,type,length:s.length,positives:s.yes.length,negatives:s.no.length,refs:refs.map(P=>scan(P,s.length,tab))});
+    const rows=refs.map(P=>scan(P,s.length,tab));
+    results.push({lag,id,type,length:s.length,positives:s.yes.length,negatives:s.no.length,refs:rows});
+    if(type==="shared"&&(id==="p0-2"||id==="p54-55")){
+     for(let j=0;j<refs.length;j++){
+      const off=rows[j].first;if(off===null)continue;
+      const P=refs[j].slice(off,off+s.length), C=pp.flatMap(p=>p.c);
+      if(fit(P,0,s))throw Error("witness mask");
+      const f=Array.from(forced,(x,i)=>{if(x>=0)return x;for(let y=0;y<29;y++)if(!(denied[i]&(1<<y)))return y;throw Error("missing row")});
+      const k=Array(s.length).fill(null), replay=[], decoded=[];
+      let offset=0;
+      for(const p of pp){
+       for(let i=0;i<p.c.length;i++){
+        const z=offset+i;
+        if(i<lag){replay.push(C[z]);decoded.push(P[z]);continue}
+        const d=mod(P[z]-f[P[z-lag]]), D=mod(C[z]-C[z-1]);
+        let key=1;while(key<=28&&mod(key*d)!==D)key++;
+        if(key>28)throw Error("no multiplier");k[z]=key;
+        replay.push(mod(replay[z-1]+key*d));
+        let v=1;while(mod(key*v)!==1)v++;
+        decoded.push(mod(f[decoded[z-lag]]+v*(C[z]-C[z-1])));
+        if(replay[z]!==C[z]||decoded[z]!==P[z])throw Error("original witness");
+       }offset+=p.c.length;
+      }
+      witnesses.push({lag,id,source:j,offset:off,predictor:f,multipliers:k,plaintext:Array.from(P),ciphertextReplayed:replay.length,plaintextRecovered:decoded.length});
+     }
+    }
    }
   }
   // Construct independently keyed page-private predictors and multipliers.
@@ -95,6 +120,6 @@ function run(raw){
   const tab=tables(plant,lag,"private");if(tab.some(({offset,s})=>fit(P,offset,s)))throw Error("positive mask");
   controls.push({lag,exactRecovered:o,positiveMask:true});
  }
- return {referenceLengths:refs.map(p=>p.length),results,controls};
+ return {referenceLengths:refs.map(p=>p.length),results,controls,witnesses};
 }
 console.log(JSON.stringify(run(raw),null,2));
