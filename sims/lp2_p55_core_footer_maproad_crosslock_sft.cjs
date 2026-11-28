@@ -167,7 +167,7 @@ assert.equal(start59, 131);
 const eligible = [];
 for (let page = 0; page <= 55; page += 1) {
   const sig = signature(completeWords.get(page) || []);
-  if (sig.coreGp0 >= 256) continue;
+  if (!sig.cores.length || sig.coreGp0 >= 256) continue;
 
   const startBase60 = grid.bytes[sig.coreGp0];
   const startBase59 = bytes59[sig.coreGp0];
@@ -187,7 +187,7 @@ for (let page = 0; page <= 55; page += 1) {
   });
 }
 
-assert.equal(eligible.length, 12);
+assert.equal(eligible.length, 11);
 assert.deepEqual(
   eligible.filter((row) => row.base60.K === 46 && row.base60.q === 47).map((row) => row.page),
   [55],
@@ -404,12 +404,40 @@ assert.deepEqual(
   [["raw_sum", "base60", 52]],
 );
 
-// Among all addressable physical p0-p57 page-core objects, p49/p57 are the
+// Held-out unknown-page test: under the now-frozen p57 rule, ask whether a
+// page's depth2 endpoint equals the GP-prime value of any solved p57 word.
+// P49 is the sole base60 hit; base59 has none.
+const p57PrimeWords = new Map();
+for (const word of p57SolvedWords) {
+  const prime = gpPrime(word);
+  if (!p57PrimeWords.has(prime)) p57PrimeWords.set(prime, []);
+  p57PrimeWords.get(prime).push(word);
+}
+const heldOut60 = eligible
+  .filter((row) => p57PrimeWords.has(row.base60.K))
+  .map((row) => ({
+    page: row.page,
+    endpoint: row.base60.K,
+    words: p57PrimeWords.get(row.base60.K),
+  }));
+const heldOut59 = eligible
+  .filter((row) => p57PrimeWords.has(row.base59.K))
+  .map((row) => ({
+    page: row.page,
+    endpoint: row.base59.K,
+    words: p57PrimeWords.get(row.base59.K),
+  }));
+assert.deepEqual(heldOut60, [
+  { page: 49, endpoint: 115, words: ["WITHIN"] },
+]);
+assert.deepEqual(heldOut59, []);
+
+// Among all addressable physical p0-p57 rune-bearing page-core objects, p49/p57 are the
 // only duplicated base60 (K,q) endpoint pair. Base59 has no duplicate pair.
 const extendedRows = [];
 for (let page = 0; page <= 57; page += 1) {
   const sig = signature(completeWords.get(page) || []);
-  if (sig.coreGp0 >= 256) continue;
+  if (!sig.cores.length || sig.coreGp0 >= 256) continue;
   const s60 = grid.bytes[sig.coreGp0];
   const s59 = bytes59[sig.coreGp0];
   extendedRows.push({
@@ -418,7 +446,7 @@ for (let page = 0; page <= 57; page += 1) {
     pair59: [advance(bytes59, s59, K), advance(bytes59, s59, q)],
   });
 }
-assert.equal(extendedRows.length, 14);
+assert.equal(extendedRows.length, 13);
 
 /** @param {"pair60"|"pair59"} key */
 function duplicateEndpointPairs(key) {
@@ -492,7 +520,7 @@ console.log(JSON.stringify({
     base60MapEndpoints: map60,
   },
   census: {
-    eligibleCoreSumPages: eligible.length,
+    eligibleRunePageCoreSums: eligible.length,
     exactBase60KqPages: [55],
     exactBase59KqPages: [],
     fiveCorePages: [49, 55],
@@ -509,6 +537,9 @@ console.log(JSON.stringify({
       uniqueSelfCheckingOddWord: "WITHIN",
       receiverToken: tokens[115],
       descriptorRadixSelfCheck: ["raw_sum", "base60", 52],
+      heldOutUnknownBase60WordHit: heldOut60,
+      heldOutUnknownBase59WordHits: heldOut59,
+      runeBearingExtendedPageCount: extendedRows.length,
     },
     broadStateDepthHits: broadHits,
   },
