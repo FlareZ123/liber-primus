@@ -39,9 +39,23 @@ It already has three unsupported anchors. A later length-11 check removes two re
 
 The source-conditioned p2/p7/p13 cycle pages have 142 complete black groups entirely within the selected page set under this filter; the chart supports 141/142. The missing one is included in the length≥13 anchor group set. The result must be calibrated against matched nulls and constrained by an independently specified or withheld predictive clock before interpreting it as authored. Do not promote numerical state-expression labels for the chosen parameters retrospectively. The broad relation may admit many candidate words even when support is near universal.
 
-## Decision / next experiment
+## Deterministic-action closure (same Agent7 invocation)
 
-Preserve the M chart as a conditional support finalist only. A new experiment should measure full lexical ambiguity and compare matched wrong-chart/random-table controls, then attempt a **shared deterministic cell/feedback clock** using training and withheld original groups. A fixed schedule, not per-rune lexical selection, is required for an executable original inverse. If no such clock or independent selector survives, retire the candidate as a high-flexibility lexical fit. No unknown LP2 plaintext, authored key, or general mechanism has been recovered; no change to the authoritative results frontier.
+Freeze the mixed chart (12,2,16,14), before evaluating shared action constraints. Use **ordered** six raw cells followed by six recursive SHED SUM/PRODUCT cells. The 24 possible actions are one of these twelve columns with either preceding ciphertext or preceding plaintext as row input. Each action defines a deterministic reversible sequential sender when its selector and initial state are known.
+
+The 44 length11/12 black non-p47 groups (17+27) each have a nonempty unconstrained lexical domain. Counts range 1..15; the singletons are conditional dictionary matches, not authenticated plaintext. For each supported candidate plaintext word, construct its exact per-transition 24-bit action mask (first rune still untested). Three models impose a common action vector: period12 with independent unobserved starting phase on every word (therefore also periods dividing12); arbitrary action indexed by preceding C; arbitrary action indexed by preceding P. For a candidate word, intersect all masks that use the same action-vector coordinate; retain the conjunction only if every intersection is nonempty. For two word constraints, compatibility is exact: some tuple from each must intersect at **every** action-vector coordinate. A clique of k pairwise incompatible nonempty word constraints forces at least k−1 unsupported words, in addition to intrinsically empty constraints. No linguistic score, clock tuning, guessed plaintext, or beam is involved.
+
+| Shared deterministic selector | Intrinsically empty word constraints | Incompatible pairs among nonempty constraints | Exact maximum incompatibility clique | Lower bound on misses of44 |
+|---|---:|---:|---:|---:|
+| Period12, independent word phases | 0 | **946/946** | 44 | **43** |
+| Preceding C, arbitrary 29-action table | 27 | 131/136 | 13 | **39** |
+| Preceding P, arbitrary 29-action table | 35 | 35/36 | 8 | **42** |
+
+These bounds exceed the permissive three-miss budget without additional search. The full clique witnesses and per-word tuple counts are preserved in [shared-clock output](lp2-p47-feedback-shared-clock-output.json). In particular **no two distinct target words can share any period12 action vector**, despite granting independent starts and all 24 possible phase actions. Three blind matched dictionary plants (44 words each, fixed deterministic action vectors hidden, first rune unconstrained) have 0/946 pair conflicts and the exact CSP finds valid shared action vectors in 4,4,11 nodes. Actual inverse with true action and initial state recovers every planted rune. The recovered feasible vectors need not be unique (period phase gauge; unused or equivalent actions), and these are dictionary, not contiguous literary, plants.
+
+**Disposition:** retire the frozen mixed finalist as a deterministic receiver for all three tested shared-clock architectures. Its exceptionally broad lexical support does not supply a common clock. This result leaves only different, more complex selectors or a different source-selected mechanism; do not use the apparent singleton dictionary matches as cribs. No original plaintext/key recovered.
+
+The original source/lexicon and finite scope are identical to the preceding gate. Run `node sims/lp2_p47_feedback_shared_clock_sft.cjs`. Exact core executed in V8; standalone Node wrapper not separately run.
 
 ## Reproduction
 

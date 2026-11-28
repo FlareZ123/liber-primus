@@ -1,0 +1,1427 @@
+{
+  "key": {
+    "a": 12,
+    "b": 2,
+    "l": 16,
+    "beta": 14
+  },
+  "targets": [
+    {
+      "i": 5,
+      "length": 11,
+      "pages": [
+        0
+      ],
+      "words": 4
+    },
+    {
+      "i": 13,
+      "length": 11,
+      "pages": [
+        0
+      ],
+      "words": 8
+    },
+    {
+      "i": 167,
+      "length": 12,
+      "pages": [
+        3
+      ],
+      "words": 3
+    },
+    {
+      "i": 189,
+      "length": 11,
+      "pages": [
+        3
+      ],
+      "words": 4
+    },
+    {
+      "i": 376,
+      "length": 12,
+      "pages": [
+        7
+      ],
+      "words": 1
+    },
+    {
+      "i": 406,
+      "length": 12,
+      "pages": [
+        7
+      ],
+      "words": 11
+    },
+    {
+      "i": 444,
+      "length": 12,
+      "pages": [
+        8
+      ],
+      "words": 1
+    },
+    {
+      "i": 473,
+      "length": 11,
+      "pages": [
+        9
+      ],
+      "words": 2
+    },
+    {
+      "i": 506,
+      "length": 11,
+      "pages": [
+        9
+      ],
+      "words": 6
+    },
+    {
+      "i": 512,
+      "length": 12,
+      "pages": [
+        9
+      ],
+      "words": 2
+    },
+    {
+      "i": 519,
+      "length": 11,
+      "pages": [
+        9,
+        10
+      ],
+      "words": 5
+    },
+    {
+      "i": 578,
+      "length": 11,
+      "pages": [
+        10
+      ],
+      "words": 5
+    },
+    {
+      "i": 605,
+      "length": 11,
+      "pages": [
+        11
+      ],
+      "words": 3
+    },
+    {
+      "i": 626,
+      "length": 11,
+      "pages": [
+        11
+      ],
+      "words": 4
+    },
+    {
+      "i": 630,
+      "length": 11,
+      "pages": [
+        11
+      ],
+      "words": 6
+    },
+    {
+      "i": 637,
+      "length": 12,
+      "pages": [
+        11
+      ],
+      "words": 2
+    },
+    {
+      "i": 871,
+      "length": 12,
+      "pages": [
+        16
+      ],
+      "words": 1
+    },
+    {
+      "i": 874,
+      "length": 12,
+      "pages": [
+        16
+      ],
+      "words": 1
+    },
+    {
+      "i": 1157,
+      "length": 11,
+      "pages": [
+        21
+      ],
+      "words": 15
+    },
+    {
+      "i": 1166,
+      "length": 11,
+      "pages": [
+        21
+      ],
+      "words": 4
+    },
+    {
+      "i": 1167,
+      "length": 11,
+      "pages": [
+        21
+      ],
+      "words": 3
+    },
+    {
+      "i": 1215,
+      "length": 12,
+      "pages": [
+        22
+      ],
+      "words": 1
+    },
+    {
+      "i": 1217,
+      "length": 11,
+      "pages": [
+        22
+      ],
+      "words": 12
+    },
+    {
+      "i": 1220,
+      "length": 12,
+      "pages": [
+        22
+      ],
+      "words": 3
+    },
+    {
+      "i": 1476,
+      "length": 12,
+      "pages": [
+        27
+      ],
+      "words": 1
+    },
+    {
+      "i": 1498,
+      "length": 12,
+      "pages": [
+        27
+      ],
+      "words": 1
+    },
+    {
+      "i": 1554,
+      "length": 11,
+      "pages": [
+        28
+      ],
+      "words": 9
+    },
+    {
+      "i": 1580,
+      "length": 11,
+      "pages": [
+        29
+      ],
+      "words": 3
+    },
+    {
+      "i": 1689,
+      "length": 11,
+      "pages": [
+        30
+      ],
+      "words": 4
+    },
+    {
+      "i": 1764,
+      "length": 11,
+      "pages": [
+        32
+      ],
+      "words": 8
+    },
+    {
+      "i": 1768,
+      "length": 11,
+      "pages": [
+        32
+      ],
+      "words": 5
+    },
+    {
+      "i": 1891,
+      "length": 12,
+      "pages": [
+        34
+      ],
+      "words": 1
+    },
+    {
+      "i": 1916,
+      "length": 11,
+      "pages": [
+        35
+      ],
+      "words": 3
+    },
+    {
+      "i": 1997,
+      "length": 11,
+      "pages": [
+        36
+      ],
+      "words": 3
+    },
+    {
+      "i": 2067,
+      "length": 11,
+      "pages": [
+        38
+      ],
+      "words": 3
+    },
+    {
+      "i": 2089,
+      "length": 12,
+      "pages": [
+        38
+      ],
+      "words": 2
+    },
+    {
+      "i": 2169,
+      "length": 12,
+      "pages": [
+        40
+      ],
+      "words": 2
+    },
+    {
+      "i": 2333,
+      "length": 11,
+      "pages": [
+        42,
+        43
+      ],
+      "words": 5
+    },
+    {
+      "i": 2357,
+      "length": 11,
+      "pages": [
+        43
+      ],
+      "words": 2
+    },
+    {
+      "i": 2388,
+      "length": 11,
+      "pages": [
+        43
+      ],
+      "words": 5
+    },
+    {
+      "i": 2394,
+      "length": 11,
+      "pages": [
+        44
+      ],
+      "words": 4
+    },
+    {
+      "i": 2534,
+      "length": 12,
+      "pages": [
+        46
+      ],
+      "words": 1
+    },
+    {
+      "i": 2781,
+      "length": 12,
+      "pages": [
+        52
+      ],
+      "words": 3
+    },
+    {
+      "i": 2879,
+      "length": 11,
+      "pages": [
+        54,
+        55
+      ],
+      "words": 4
+    }
+  ],
+  "results": [
+    {
+      "kind": "period12",
+      "domains": [
+        {
+          "i": 5,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 13,
+          "nativeWords": 8,
+          "tuples": 96
+        },
+        {
+          "i": 167,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 189,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 376,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 406,
+          "nativeWords": 11,
+          "tuples": 132
+        },
+        {
+          "i": 444,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 473,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 506,
+          "nativeWords": 6,
+          "tuples": 72
+        },
+        {
+          "i": 512,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 519,
+          "nativeWords": 5,
+          "tuples": 60
+        },
+        {
+          "i": 578,
+          "nativeWords": 5,
+          "tuples": 60
+        },
+        {
+          "i": 605,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 626,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 630,
+          "nativeWords": 6,
+          "tuples": 72
+        },
+        {
+          "i": 637,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 871,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 874,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 1157,
+          "nativeWords": 15,
+          "tuples": 180
+        },
+        {
+          "i": 1166,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 1167,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 1215,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 1217,
+          "nativeWords": 12,
+          "tuples": 144
+        },
+        {
+          "i": 1220,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 1476,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 1498,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 1554,
+          "nativeWords": 9,
+          "tuples": 108
+        },
+        {
+          "i": 1580,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 1689,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 1764,
+          "nativeWords": 8,
+          "tuples": 96
+        },
+        {
+          "i": 1768,
+          "nativeWords": 5,
+          "tuples": 60
+        },
+        {
+          "i": 1891,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 1916,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 1997,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 2067,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 2089,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 2169,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 2333,
+          "nativeWords": 5,
+          "tuples": 60
+        },
+        {
+          "i": 2357,
+          "nativeWords": 2,
+          "tuples": 24
+        },
+        {
+          "i": 2388,
+          "nativeWords": 5,
+          "tuples": 60
+        },
+        {
+          "i": 2394,
+          "nativeWords": 4,
+          "tuples": 48
+        },
+        {
+          "i": 2534,
+          "nativeWords": 1,
+          "tuples": 12
+        },
+        {
+          "i": 2781,
+          "nativeWords": 3,
+          "tuples": 36
+        },
+        {
+          "i": 2879,
+          "nativeWords": 4,
+          "tuples": 48
+        }
+      ],
+      "cert": {
+        "empty": [],
+        "edgeCount": 946,
+        "nonempty": 44,
+        "maxClique": [
+          2879,
+          2781,
+          2534,
+          2394,
+          2388,
+          2357,
+          2333,
+          2169,
+          2089,
+          2067,
+          1997,
+          1916,
+          1891,
+          1768,
+          1764,
+          1689,
+          1580,
+          1554,
+          1498,
+          1476,
+          1220,
+          1217,
+          1215,
+          1167,
+          1166,
+          1157,
+          874,
+          871,
+          637,
+          630,
+          626,
+          605,
+          578,
+          519,
+          512,
+          506,
+          473,
+          444,
+          406,
+          376,
+          189,
+          167,
+          13,
+          5
+        ],
+        "nodes": 44,
+        "complete": true,
+        "mandatoryMissLowerBound": 43
+      },
+      "exact": {
+        "skipped": "explicit clique certificate excludes <=3 misses"
+      }
+    },
+    {
+      "kind": "stateC",
+      "domains": [
+        {
+          "i": 5,
+          "nativeWords": 4,
+          "tuples": 4
+        },
+        {
+          "i": 13,
+          "nativeWords": 8,
+          "tuples": 0
+        },
+        {
+          "i": 167,
+          "nativeWords": 3,
+          "tuples": 1
+        },
+        {
+          "i": 189,
+          "nativeWords": 4,
+          "tuples": 0
+        },
+        {
+          "i": 376,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 406,
+          "nativeWords": 11,
+          "tuples": 1
+        },
+        {
+          "i": 444,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 473,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 506,
+          "nativeWords": 6,
+          "tuples": 0
+        },
+        {
+          "i": 512,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 519,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 578,
+          "nativeWords": 5,
+          "tuples": 1
+        },
+        {
+          "i": 605,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 626,
+          "nativeWords": 4,
+          "tuples": 2
+        },
+        {
+          "i": 630,
+          "nativeWords": 6,
+          "tuples": 6
+        },
+        {
+          "i": 637,
+          "nativeWords": 2,
+          "tuples": 2
+        },
+        {
+          "i": 871,
+          "nativeWords": 1,
+          "tuples": 1
+        },
+        {
+          "i": 874,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1157,
+          "nativeWords": 15,
+          "tuples": 0
+        },
+        {
+          "i": 1166,
+          "nativeWords": 4,
+          "tuples": 4
+        },
+        {
+          "i": 1167,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1215,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1217,
+          "nativeWords": 12,
+          "tuples": 12
+        },
+        {
+          "i": 1220,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1476,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1498,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1554,
+          "nativeWords": 9,
+          "tuples": 3
+        },
+        {
+          "i": 1580,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1689,
+          "nativeWords": 4,
+          "tuples": 1
+        },
+        {
+          "i": 1764,
+          "nativeWords": 8,
+          "tuples": 0
+        },
+        {
+          "i": 1768,
+          "nativeWords": 5,
+          "tuples": 5
+        },
+        {
+          "i": 1891,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1916,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1997,
+          "nativeWords": 3,
+          "tuples": 3
+        },
+        {
+          "i": 2067,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 2089,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 2169,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 2333,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 2357,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 2388,
+          "nativeWords": 5,
+          "tuples": 1
+        },
+        {
+          "i": 2394,
+          "nativeWords": 4,
+          "tuples": 4
+        },
+        {
+          "i": 2534,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 2781,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 2879,
+          "nativeWords": 4,
+          "tuples": 1
+        }
+      ],
+      "cert": {
+        "empty": [
+          13,
+          189,
+          376,
+          444,
+          473,
+          506,
+          512,
+          519,
+          605,
+          874,
+          1157,
+          1167,
+          1215,
+          1220,
+          1476,
+          1498,
+          1580,
+          1764,
+          1891,
+          1916,
+          2067,
+          2089,
+          2169,
+          2333,
+          2357,
+          2534,
+          2781
+        ],
+        "edgeCount": 131,
+        "nonempty": 17,
+        "maxClique": [
+          2394,
+          1997,
+          1689,
+          2388,
+          1768,
+          871,
+          637,
+          1166,
+          626,
+          578,
+          406,
+          167,
+          2879
+        ],
+        "nodes": 13,
+        "complete": true,
+        "mandatoryMissLowerBound": 39
+      },
+      "exact": {
+        "skipped": "explicit clique certificate excludes <=3 misses"
+      }
+    },
+    {
+      "kind": "stateP",
+      "domains": [
+        {
+          "i": 5,
+          "nativeWords": 4,
+          "tuples": 1
+        },
+        {
+          "i": 13,
+          "nativeWords": 8,
+          "tuples": 3
+        },
+        {
+          "i": 167,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 189,
+          "nativeWords": 4,
+          "tuples": 2
+        },
+        {
+          "i": 376,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 406,
+          "nativeWords": 11,
+          "tuples": 0
+        },
+        {
+          "i": 444,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 473,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 506,
+          "nativeWords": 6,
+          "tuples": 0
+        },
+        {
+          "i": 512,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 519,
+          "nativeWords": 5,
+          "tuples": 1
+        },
+        {
+          "i": 578,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 605,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 626,
+          "nativeWords": 4,
+          "tuples": 0
+        },
+        {
+          "i": 630,
+          "nativeWords": 6,
+          "tuples": 0
+        },
+        {
+          "i": 637,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 871,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 874,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1157,
+          "nativeWords": 15,
+          "tuples": 2
+        },
+        {
+          "i": 1166,
+          "nativeWords": 4,
+          "tuples": 0
+        },
+        {
+          "i": 1167,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1215,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1217,
+          "nativeWords": 12,
+          "tuples": 0
+        },
+        {
+          "i": 1220,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1476,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1498,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1554,
+          "nativeWords": 9,
+          "tuples": 2
+        },
+        {
+          "i": 1580,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1689,
+          "nativeWords": 4,
+          "tuples": 0
+        },
+        {
+          "i": 1764,
+          "nativeWords": 8,
+          "tuples": 0
+        },
+        {
+          "i": 1768,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 1891,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 1916,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 1997,
+          "nativeWords": 3,
+          "tuples": 2
+        },
+        {
+          "i": 2067,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 2089,
+          "nativeWords": 2,
+          "tuples": 1
+        },
+        {
+          "i": 2169,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 2333,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 2357,
+          "nativeWords": 2,
+          "tuples": 0
+        },
+        {
+          "i": 2388,
+          "nativeWords": 5,
+          "tuples": 0
+        },
+        {
+          "i": 2394,
+          "nativeWords": 4,
+          "tuples": 0
+        },
+        {
+          "i": 2534,
+          "nativeWords": 1,
+          "tuples": 0
+        },
+        {
+          "i": 2781,
+          "nativeWords": 3,
+          "tuples": 0
+        },
+        {
+          "i": 2879,
+          "nativeWords": 4,
+          "tuples": 1
+        }
+      ],
+      "cert": {
+        "empty": [
+          167,
+          376,
+          406,
+          444,
+          473,
+          506,
+          512,
+          578,
+          605,
+          626,
+          630,
+          637,
+          871,
+          874,
+          1166,
+          1167,
+          1215,
+          1217,
+          1220,
+          1476,
+          1498,
+          1580,
+          1689,
+          1764,
+          1768,
+          1891,
+          1916,
+          2067,
+          2169,
+          2333,
+          2357,
+          2388,
+          2394,
+          2534,
+          2781
+        ],
+        "edgeCount": 35,
+        "nonempty": 9,
+        "maxClique": [
+          2879,
+          2089,
+          1997,
+          1157,
+          519,
+          189,
+          1554,
+          5
+        ],
+        "nodes": 8,
+        "complete": true,
+        "mandatoryMissLowerBound": 42
+      },
+      "exact": {
+        "skipped": "explicit clique certificate excludes <=3 misses"
+      }
+    }
+  ],
+  "plants": [
+    {
+      "kind": "period12",
+      "seed": 3929451253,
+      "action": [
+        8,
+        7,
+        10,
+        17,
+        4,
+        3,
+        14,
+        21,
+        8,
+        15,
+        2,
+        17
+      ],
+      "cert": {
+        "empty": [],
+        "edgeCount": 0,
+        "nonempty": 44,
+        "maxClique": [
+          2879
+        ],
+        "nodes": 1,
+        "complete": true,
+        "mandatoryMissLowerBound": 0
+      },
+      "result": {
+        "budget": 0,
+        "found": true,
+        "complete": true,
+        "nodes": 4,
+        "first": [
+          2,
+          17,
+          8,
+          7,
+          10,
+          17,
+          4,
+          3,
+          14,
+          21,
+          8,
+          15
+        ]
+      }
+    },
+    {
+      "kind": "stateC",
+      "seed": 1634420397,
+      "action": [
+        13,
+        8,
+        15,
+        10,
+        1,
+        4,
+        3,
+        22,
+        21,
+        0,
+        15,
+        2,
+        17,
+        12,
+        19,
+        22,
+        13,
+        16,
+        15,
+        18,
+        9,
+        4,
+        11,
+        6,
+        5,
+        8,
+        7,
+        10,
+        17
+      ],
+      "cert": {
+        "empty": [],
+        "edgeCount": 0,
+        "nonempty": 44,
+        "maxClique": [
+          2879
+        ],
+        "nodes": 1,
+        "complete": true,
+        "mandatoryMissLowerBound": 0
+      },
+      "result": {
+        "budget": 0,
+        "found": true,
+        "complete": true,
+        "nodes": 4,
+        "first": [
+          13,
+          1,
+          15,
+          10,
+          1,
+          4,
+          3,
+          22,
+          21,
+          0,
+          15,
+          2,
+          17,
+          12,
+          19,
+          22,
+          13,
+          16,
+          15,
+          18,
+          9,
+          4,
+          11,
+          6,
+          5,
+          8,
+          7,
+          10,
+          17
+        ]
+      }
+    },
+    {
+      "kind": "stateP",
+      "seed": 2988467514,
+      "action": [
+        18,
+        9,
+        4,
+        3,
+        14,
+        5,
+        0,
+        23,
+        2,
+        9,
+        12,
+        19,
+        22,
+        5,
+        0,
+        15,
+        10,
+        9,
+        20,
+        19,
+        22,
+        21,
+        0,
+        7,
+        18,
+        1,
+        4,
+        19,
+        6
+      ],
+      "cert": {
+        "empty": [],
+        "edgeCount": 0,
+        "nonempty": 44,
+        "maxClique": [
+          2879
+        ],
+        "nodes": 1,
+        "complete": true,
+        "mandatoryMissLowerBound": 0
+      },
+      "result": {
+        "budget": 0,
+        "found": true,
+        "complete": true,
+        "nodes": 11,
+        "first": [
+          15,
+          9,
+          4,
+          3,
+          14,
+          5,
+          0,
+          23,
+          2,
+          9,
+          12,
+          0,
+          0,
+          5,
+          0,
+          15,
+          10,
+          9,
+          20,
+          14,
+          22,
+          12,
+          0,
+          7,
+          18,
+          0,
+          4,
+          16,
+          6
+        ]
+      }
+    }
+  ]
+}
