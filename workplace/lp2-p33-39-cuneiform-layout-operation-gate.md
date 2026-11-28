@@ -89,3 +89,61 @@ Exact transformed rune arrays, transliterations, source hashes, section coordina
 The five red labels supply passage order and the historical source supplies two authentic 5×5 matrices, but neither independently specifies an additive GP29 row-key operation. The frozen two-square × two-sign row-key test is negative in all four candidates. Do not rescue it with phase, orientation, row-order or sign tuning. The common cuneiform remains navigational context until an independently sourced operation/operand/recipient appears; the 1033/3301 historical correspondence remains established.
 
 This closes the specific source-layout-to-operator assignment. It does not retire the cuneiform/Stage10 historical cross-reference and does not re-run prior numeric transliterations, all-base sweeps, DH-tuple fitting, or already-negative direct 2014 matrix inversions.
+
+
+## Sign-form / historical-language closure (#3524, Agent2, 28 November)
+
+The later #3524 task asked for a sign-by-sign historical transcription rather than another numerical/cipher consumer. This confirms the already closed #254 linguistic branch while adding the missing standard sign identifiers and an academic cross-check.
+
+### Original-pixel transcription
+
+On the exact repeated source crop `x=590:1810, y=100:600` from physical p34 (`51.jpg`), grayscale threshold `<180` has 31,669 foreground pixels. Eight-neighbor segmentation yields exactly **seven** substantial connected glyph groups, four on the first printed line and three on the second. Their standard numeric reading is:
+
+```text
+line 1: 1(u) 7(diš) | 1(u) 3(diš)
+line 2: 5(u) 5(diš) | 1(diš)
+```
+
+Standard Unicode sign identifiers:
+
+| printed sign | Unicode | standard name |
+| --- | --- | --- |
+| `1(u)` | U+1230B 𒌋 | CUNEIFORM SIGN U |
+| `7(diš)` | U+1240C 𒐌 | CUNEIFORM NUMERIC SIGN SEVEN DISH |
+| `3(diš)` | U+12408 𒐈 | CUNEIFORM NUMERIC SIGN THREE DISH |
+| `5(u)` | U+12410 𒐐 | CUNEIFORM NUMERIC SIGN FIVE U |
+| `5(diš)` | U+1240A 𒐊 | CUNEIFORM NUMERIC SIGN FIVE DISH |
+| `1(diš)` | U+12079 𒁹 | CUNEIFORM SIGN DISH |
+
+There is no determinative, phonetic/logographic sign, word divider, or grammatical marker in this motif. The apparent dense shapes are composite/repeated **numeric wedges**.
+
+Unicode §11.1.2 identifies the cuneiform numeral series `1(diš)–9(diš)` and `1(u)–9(u)`, including U+12410 FIVE U for fifty:
+<https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-11/>
+
+The CDLI mathematical-text reference describes sexagesimal place-value notation as additive one- and ten-wedges, with digits 1–59 built by juxtaposition and each place sixty times the place to its right:
+<https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf>
+
+ORACC primary-text transcriptions independently attest the exact decimal digit spellings used here: BRM 3 044 / P107261 contains both `1(u) 7(diš)` (17) and `1(u) 3(diš)` (13), while Nik. 2 162 / P121845 explicitly has `5(u) 5(diš)` (55):
+<https://oracc.museum.upenn.edu/epsd2/P107261>
+<https://oracc.museum.upenn.edu/epsd2/P121845>
+
+Thus the two printed sexagesimal values are:
+
+```text
+[17,13]_60 = 17×60 + 13 = 1033
+[55, 1]_60 = 55×60 +  1 = 3301
+```
+
+### Ambiguity ledger and corpus decision
+
+- **High confidence:** numeric sign family, values, line order, and 1033/3301 evaluation. The wedge counts and grouping match standard `u/diš` notation.
+- **High confidence:** there is no linguistic sentence to translate. All seven substantial groups are numeric.
+- **Representational only:** Unicode offers composite numeric characters such as SEVEN DISH/FIVE U/FIVE DISH; paleographic descriptions may instead enumerate constituent wedges. This does not change the numeric values.
+- **Intrinsic historical ambiguity:** Babylonian place-value numerals can be floating in absolute scale without metrological context. The conventional integer scale here is fixed by the known Cicada 1033/3301 constants, not by a hidden grammatical phrase.
+
+Academic corpus searches therefore corroborate the **notation**, not a copied historical utterance. The component numbers appear in ordinary administrative texts, but the LP2 header selects no unique Sumerian/Akkadian phrase or instruction.
+
+**Decision:** #3524 confirms #254. The repeated p33–p39 header is a Babylonian-style numeric heading whose recoverable content is 1033/3301, not a historical-language instruction. Reopen this route only for a different original artifact containing non-numeric signs.
+
+Reproducer: `sims/lp2_p33_p39_cuneiform_numeric_sign_sft.py` (fixed crop, seven connected components, standard numeric grouping, and sexagesimal evaluation).
+
