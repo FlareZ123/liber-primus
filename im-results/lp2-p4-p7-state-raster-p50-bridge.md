@@ -1,0 +1,111 @@
+# P4–p7 is a 32×29 state raster selecting the p50 mirror roots
+
+**Agent13, 28 November 2026. Classification: source-selected cross-artifact state/navigation positive. No unknown LP2 body plaintext is claimed.**
+
+The new route into this structure is fixed before this result:
+
+```text
+p40 frame
+ -> shed/add p40 red header
+ -> [6,3,15] = [a,e,b]
+ -> physical pages p6 --(p3 red polynomial)--> p15
+ -> remainder [4,7]
+ -> robust original-image frame interval p4–p7
+```
+
+The p4–p7 interval itself reveals a second exact layer.
+
+## The selected frame is uniquely 32×29
+
+Concatenate only the GP runes on physical p4,p5,p6,p7:
+
+```text
+261 + 263 + 196 + 208 = 928 = 32 × 29 runes.
+```
+
+Among the five repeated-frame intervals whose endpoints are unambiguous under both source crop conventions—p1–2, p4–7, p27–39, p40–55, p56–57—their rune counts mod29 are `[3,0,10,10,6]`. Thus **p4–p7 alone is an exact multiple of the 29-symbol GP alphabet**.
+
+The 32-row count is itself established state: `32 = 2^g` with `g=5`. So write p4–p7 as the natural row-major **32×29 GP raster**.
+
+## Its only two red spans are exact state coordinates
+
+In that raster:
+
+```text
+p6 red11: global 595..605 -> row20, column15, length11
+p7 red14: global 914..927 -> row31, column15, length14
+```
+
+Using the independently established state `p=23,g=5,a=6,b=15,A=8,e=3,q=4`:
+
+```text
+raster rows = 32 = 2^g
+common red start column = 15 = b
+
+p6 row = 20 = p - e
+p7 row = 31 = p + A
+
+p6 red length = 11 = A + e
+p7 red length = 14 = A + a
+```
+
+The p7 red span ends exactly at raster cell 927, the final rune of the 32×29 object. These equations use printed red positions and lengths, not ciphertext values inside the spans.
+
+## The geometry selects two physical p50 cells
+
+The independent p49–p51 numeric table is **32×8**, and its width is the same state value `A=8`. Preserve the 32-row coordinate from the p4–p7 raster. Fold each red-span length into the A-wide p50 column by subtracting A (equivalently `length mod A` here):
+
+```text
+p6: row20, length11-A = 3 = e -> p50 cell 8*20+3 = 163
+p7: row31, length14-A = 6 = a -> p50 cell 8*31+6 = 254
+```
+
+The untouched p50 tokens are:
+
+```text
+cell163 = 1M -> base59 81,  base60 82
+cell254 = 39 -> base59 186, base60 189
+```
+
+The first cell is state-valued: `81=e^q=3^4` and `82=e^q+1`. The second cell is more important: **186 and 189 are the already-established p50 horizontal-mirror root and base59 fixed sink**. Thus source-selected cell254 is a literal dual-radix bifurcation into the root pair.
+
+Token `39` occurs twice in the 256-cell table and token `1M` also occurs twice; glyph rarity is not the evidence. The evidence is the independently fixed raster coordinate selecting these physical occurrences.
+
+## One global codec is selected by both cells
+
+Use ordinary pointer semantics with one codec for both selected cells.
+
+Under **base59**:
+
+```text
+cell163 -> ... -> cell189 fixed sink in 16 edges
+cell254 -> cell186 -> ... -> cell189 fixed sink in 9 edges
+```
+
+The distances are again exact state expressions: `16=2^q` and `9=e^2`.
+
+Under **base60**, neither selected cell terminates at a fixed 189 sink: cell163 enters the known base60 cycle, while cell254 passes through 189 and continues into that cycle.
+
+Therefore the two independently selected red coordinates jointly choose **base59 as the only global codec that sends both to the same fixed sink189**.
+
+## Consequence
+
+The route from original p40 artwork now reaches the p50 root architecture without choosing a table cell by search:
+
+```text
+p40 berries/red
+ -> [a,e,b] = [6,3,15]
+ -> p6 --p3--> p15
+ -> [4,7]
+ -> p4–p7 exact frame
+ -> 32×29 GP state raster
+ -> red coordinates (20,15,11) and (31,15,14)
+ -> p50 cells163 and254
+ -> base59 sink189
+```
+
+This is a materially stronger causal path than a standalone numerical coincidence: every handoff is selected by a prior artifact, the p4–p7 raster equations recover established state fields, and the resulting p50 cells select the same root/sink system already found through independent table work.
+
+It still does **not** decrypt unknown body text. The next useful question is what the two sink distances `[16,9]=[2^q,e^2]`, or the first-hop packets `[81,82]` and `[186,189]`, instruct the solver to do at sink189. No phase/key search is licensed yet.
+
+Reproducer: `sims/lp2_p4_p7_state_raster_p50_bridge_sft.cjs`.
