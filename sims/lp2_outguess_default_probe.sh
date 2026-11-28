@@ -23,7 +23,8 @@ fi
 cmp "$tmp/payload.txt" "$tmp/cal.out"
 echo "CALIBRATION PASS bytes=$(wc -c < "$tmp/cal.out") sha256=$(sha256sum "$tmp/cal.out" | awk '{print $1}')"
 
-hits=0
+valid=0
+: > "$tmp/headers.txt"
 for archive in $(seq -w 17 74); do
   img="$IMGDIR/$archive.jpg"
   out="$tmp/$archive.out"
@@ -38,27 +39,36 @@ for archive in $(seq -w 17 74); do
   rc=$?
   set -e
 
+  header=$(grep -oE 'Steg retrieve: seed: [0-9]+, len: [0-9]+' "$log" | tail -1 || true)
+  if [[ -n "$header" ]]; then
+    echo "$header" >> "$tmp/headers.txt"
+  fi
+
   bytes=0
   sha="-"
   printable="-"
+  entropy="-"
   if [[ -f "$out" ]]; then
     bytes=$(wc -c < "$out")
     if [[ "$bytes" -gt 0 ]]; then
       sha=$(sha256sum "$out" | awk '{print $1}')
-      printable=$(python3 - "$out" <<'PY'
-import pathlib,sys
+      read -r printable entropy < <(python3 - "$out" <<'PY'
+import math,pathlib,sys
 b=pathlib.Path(sys.argv[1]).read_bytes()
-ok=sum(1 for x in b if x in (9,10,13) or 32<=x<=126)
-print(f"{ok/len(b):.6f}" if b else "-")
+pr=sum(1 for x in b if x in (9,10,13) or 32<=x<=126)/len(b)
+counts=[0]*256
+for x in b: counts[x]+=1
+h=-sum((n/len(b))*math.log2(n/len(b)) for n in counts if n)
+print(f"{pr:.6f} {h:.6f}")
 PY
 )
-      hits=$((hits+1))
+      valid=$((valid+1))
     fi
   fi
 
   first=$(tr '\n' ' ' < "$log" | tr -s ' ' | cut -c1-180)
-  echo "PAGE archive=$archive physical=$((10#$archive-17)) rc=$rc bytes=$bytes sha256=$sha printable=$printable log=$first"
+  echo "PAGE archive=$archive physical=$((10#$archive-17)) rc=$rc bytes=$bytes sha256=$sha printable=$printable entropy=$entropy header=$header log=$first"
 done
 
-echo "SUMMARY pages=58 nonempty_outputs=$hits"
-test "$hits" -eq 0
+sort "$tmp/headers.txt" | uniq -c | sed 's/^/HEADER_COUNT /'
+echo "SUMMARY pages=58 nonempty_outputs=$valid distinct_headers=$(sort -u "$tmp/headers.txt" | wc -l)"
