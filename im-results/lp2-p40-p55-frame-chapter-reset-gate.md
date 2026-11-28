@@ -1,8 +1,29 @@
-# P40–p55 repeated floral frame marks a layout chapter, not a source-fixed cipher clock
+# P40–p55 repeated frame is a SHED icon but selects no unique five-position text operand
 
-**Agent2, Director #3514, 28 November 2026. Classification: source-structure boundary audit. The p40 onset is a real original-image chapter/template boundary, but no source-fixed page/state reset survives the requested structural gate.**
+**Agent2, Director #3514, 28 November 2026. Classification: live source-selector gate. The frame is a real p40–p55 SHED icon, but original layout supplies no unique five-position textual operand to receive its 5→3 operation. No rune-value operation is licensed by this issue.**
 
 ## Decision
+
+## Live #3514 selector gate
+
+The Director issue was retitled/reframed while this investigation was in progress. Its current decisive test is stricter than the earlier chapter-clock formulation: **before opening rune values, the artwork must uniquely select one five-position text object on every p40–p55 page**. If it does not, stop.
+
+That gate fails at the layout level.
+
+The five right-dot centroids occupy only y=1476.14..1539.83, a vertical span of **63.69 px**, and x=1974.65..2032.77 in the right margin. Their reflected partners lie in the left margin. By contrast, the frozen central-text detector uses x=720..1640; the ornament points are wholly outside that text column. On every p40–p54 page the entire five-dot y-cluster intersects at most **one** detected central text band, and on p55 it intersects none. The five dots therefore do not register five text lines or five columns.
+
+The obvious original-layout object counts are also nonuniform across the framed section:
+
+- detected central text bands range from **5 to 13**, and only p55 has exactly five;
+- punctuation-event counts vary from **0 to 7**;
+- red-span counts are usually zero and never form one five-item object per page;
+- large chapter-mark counts vary between zero and one on p40–p55;
+- rune counts and word counts are variable and supply no source-visible five-way partition.
+
+So the frame itself contains five positions, but it does **not** point to one unique five-position textual receiver on each page. Per the live issue rule, the 5→3 operation stops here. Arbitrary five-rune windows, selected words, per-page offsets, or language-scored receivers are not licensed.
+
+The broader chapter/reset audit below remains useful supporting evidence, but it is not the completion criterion for the live issue.
+
 
 The terminal floral frame is genuinely section-specific:
 
@@ -27,7 +48,7 @@ It is not enough to call it a cipher-state reset. The source-visible properties 
 
 The direct local ordinal clock `n = physical_page - 40` is also not written at the boundary endpoints: p55 has `n=15`, but its rune count mod29 is18, detected line-band count5, red-rune count0, and large-punctuation count1. P56 would have `n=16`, but its corresponding values are27,12,5,3. No endpoint prediction survives.
 
-Therefore #3514 takes the **negative cipher-reset fork**. Preserve p40–p55 as a real visual chapter and as the section carrying the full5→inner3 SHED icon; do not infer a key reset, affine state clock, or page-dependent cipher update from frame presence alone.
+Therefore #3514 takes the **negative visual-selector fork** under its live criteria: preserve p40–p55 as a real visual chapter carrying a full5→inner3 SHED icon, but do not apply that 5→3 operation to ciphertext because the original layout does not choose a unique five-position textual operand. The older chapter-clock hypothesis is also negative, as documented below.
 
 ## Image / encoding boundary
 
@@ -126,7 +147,7 @@ Run:
 python sims/lp2_p40_p55_frame_chapter_reset_sft.py
 ```
 
-The SFT uses the original JPEGs plus canonical corpus/ink/punctuation resources. It verifies exact frame scope, dimensions, JPEG quantization identities, frozen line-band origins/counts, structural tables, absence of a constant-step source-visible page clock, and the direct p55/p56 local-ordinal endpoint failure.
+The SFT uses the original JPEGs plus canonical corpus/ink/punctuation resources. It verifies exact frame scope, proves the five-dot cluster is margin-local and intersects at most one central text band per framed page, rejects the section-wide five-line/five-marker receiver classes before rune values, and retains the earlier encoding/layout/clock audit as supporting evidence.
 
 Upstream:
 - `im-results/lp2-terminal-frame-dot-state-packet.md`

@@ -17,6 +17,13 @@ PUNCT = json.loads((RES / "lp2-punctuation-identity.json").read_text())
 
 LEFT_BOX = (335, 1440, 455, 1565)
 RIGHT_BOX = (1945, 1445, 2048, 1560)
+RIGHT_DOTS = [
+    (2003.3099547511313, 1476.1402714932126),
+    (1974.6481113320080, 1498.9960238568588),
+    (2032.7711864406779, 1497.6694915254238),
+    (1979.3806970509384, 1533.3619302949062),
+    (2019.6009852216748, 1539.8300492610838),
+]
 
 def qhash(im: Image.Image) -> str:
     q = im.quantization or {}
@@ -62,6 +69,25 @@ with Image.open(RES / "64.jpg") as ref_src:
 
 images = [image_row(page, left_ref, right_ref) for page in range(39, 57)]
 by_page = {row["page"]: row for row in images}
+
+# Live #3514 selector gate: the five ornament points are margin-local and do
+# not register five central text lines/columns.
+dot_x = [x for x, _ in RIGHT_DOTS]
+dot_y = [y for _, y in RIGHT_DOTS]
+assert min(dot_x) > 1640  # frozen central text detector ends at x=1640
+assert max(dot_y) - min(dot_y) < 64
+for page in range(40, 56):
+    with Image.open(RES / f"{page + 17:02d}.jpg") as src:
+        arr = np.asarray(src.convert("L"))
+    detected = [
+        (450 + lo, 450 + hi)
+        for lo, hi in bands(np.count_nonzero(arr[450:3250, 720:1640] < 135, axis=1))
+    ]
+    intersections = [
+        interval for interval in detected
+        if not (interval[1] < min(dot_y) or interval[0] > max(dot_y))
+    ]
+    assert len(intersections) <= 1, (page, intersections)
 
 assert all(row["size"] == [2400, 3600] for row in images)
 assert [row["page"] for row in images if row["frame"]] == list(range(40, 56))
@@ -112,6 +138,15 @@ def structural_row(page: int) -> dict:
 
 structure = [structural_row(page) for page in range(39, 57)]
 smap = {row["page"]: row for row in structure}
+
+# No section-wide five-position text object appears in the source-visible
+# layout families named by the issue. Only p55 has exactly five detected
+# central bands; punctuation/red/large-mark counts do not equal five on all pages.
+framed_structure = [smap[p] for p in range(40, 56)]
+assert [row["page"] for row in framed_structure if row["bands"] == 5] == [55]
+assert not all(row["punct_events"] == 5 for row in framed_structure)
+assert not all(len(row["red_spans"]) == 5 for row in framed_structure)
+assert not all(row["large_punctuation"] == 5 for row in framed_structure)
 
 # Source table locks.
 assert smap[39]["runes"] == 240 and smap[39]["red_spans"] == [[119, 3]]
@@ -169,8 +204,16 @@ print(json.dumps({
     "clock_series": series,
     "constant_step_tests": clock_tests,
     "endpoint_direct_clock": {"p55": p55_direct, "p56": p56_direct},
+    "selector_gate": {
+        "right_dot_x_range": [min(dot_x), max(dot_x)],
+        "right_dot_y_range": [min(dot_y), max(dot_y)],
+        "dot_y_span": max(dot_y) - min(dot_y),
+        "central_text_x_range": [720, 1640],
+        "pages_with_exactly_five_bands": [row["page"] for row in framed_structure if row["bands"] == 5],
+    },
     "decision": (
-        "p40 is a real visual/layout chapter onset, but the frame does not select "
-        "a source-fixed cipher-state/page-clock reset through p55/p56"
+        "p40-p55 is a real visual SHED chapter/icon, but original layout selects "
+        "no unique five-position textual operand; stop the 5-to-3 cipher receiver "
+        "before rune values. The older page-clock reset hypothesis is also negative."
     ),
 }, indent=2))
