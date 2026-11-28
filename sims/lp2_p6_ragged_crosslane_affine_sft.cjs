@@ -73,4 +73,4 @@ function experiment(rows){
  return {hist,survivors,rankHist,plant:{key,recovered:plant.x,rank:plant.rank}};
 }
 module.exports={experiment,solve,H,Hi};
-if(require.main===module){const fs=require("node:fs"),{inputs}=require("./lp2_p6_corridor_reversible_program_mitm_sft.cjs");console.log(JSON.stringify(experiment(inputs().rows),null,2))}
+if(require.main===module){const fs=require("node:fs"),{inputs}=require("./lp2_p6_corridor_reversible_program_mitm_sft.cjs");console.log(JSON.stringify(experiment(inputs(JSON.parse(fs.readFileSync("resources/liber-primus/lp2-corpus.json","utf8")),fs.readFileSync("resources/historical/cicada2016-4gq25-outguess.asc","utf8"),JSON.parse(fs.readFileSync("resources/liber-primus/lp2-grid-256.json","utf8"))).rows),null,2))}
