@@ -35,4 +35,15 @@ function red(w){if(w.first.page!==w.last.page)return false;const ip=ink.pages.fi
 const rf=five.filter(red);assert.equal(rf.length,9);
 const rh=rf.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
 assert.deepEqual(rh.map(w=>[w.first.page,w.first.local,w.h]),[[53,165,[1,11,10,19,12]]]);
-console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. H does not emit the interior in clause order, so this is interval-set completion, not a full plaintext decode.'},null,2));
+// Stronger target-free control: among all nine red five-rune H shells, p53:165
+// is the only one containing *any* ordinary consecutive source-index triple;
+// that sole triple is exactly the endpoint-predicted {10,11,12}.
+const consecutiveRed=rf.map(w=>({...w,h:H(w.values)})).map(w=>({
+  ...w,
+  triples:Array.from({length:27},(_,x)=>[x,x+1,x+2]).filter(t=>t.every(v=>w.h.includes(v))),
+})).filter(w=>w.triples.length);
+assert.deepEqual(
+  consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),
+  [[53,165,[[10,11,12]]]],
+);
+console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
