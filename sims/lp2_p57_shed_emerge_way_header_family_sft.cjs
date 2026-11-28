@@ -8,6 +8,7 @@ const ROOT = path.resolve(__dirname, '..');
 const corpus = JSON.parse(fs.readFileSync(path.join(ROOT, 'resources/liber-primus/lp2-corpus.json'), 'utf8'));
 const annotations = JSON.parse(fs.readFileSync(path.join(ROOT, 'resources/liber-primus/lp2-ink-annotations.json'), 'utf8'));
 const signed2016 = fs.readFileSync(path.join(ROOT, 'resources/historical/cicada2016-4gq25-outguess.asc'), 'utf8');
+const transcription = fs.readFileSync(path.join(ROOT, 'resources/liber-primus/lp2-transcription.txt'), 'utf8').replace(/\r/g, '');
 
 const page = (n) => corpus.pages.find((entry) => entry.page === n);
 const ann = (n) => annotations.pages.find((entry) => entry.page === n);
@@ -21,6 +22,31 @@ const allWords = signedPrefix.match(/[A-Za-z]+/g).map((word) => word.toUpperCase
 const helloIndex = allWords.indexOf('HELLO');
 assert.ok(helloIndex >= 0);
 const sourceWords = allWords.slice(helloIndex);
+const sourceBigrams = new Set(sourceWords.slice(0,-1).map((word,i)=>word+' '+sourceWords[i+1]));
+const runeIndex = new Map(corpus.runes.map((rune,index)=>[rune,index]));
+const parts = transcription.split(/^\s*%\s*$/m).slice(0,55);
+function pageWords(pageNumber){
+  const source=page(pageNumber).indices;
+  const segment=parts[pageNumber>=51?pageNumber-1:pageNumber];
+  const out=[]; let offset=0,start=0,current=[];
+  const flush=()=>{if(current.length){out.push({start,end:offset,values:current.slice()});current=[];}};
+  for(const ch of segment){
+    const value=runeIndex.get(ch);
+    if(value!==undefined){
+      if(!current.length) start=offset;
+      assert.equal(source[offset],value);
+      current.push(value);
+      offset+=1;
+    } else if(ch==='/'||/\s/u.test(ch)) {
+      continue;
+    } else {
+      flush();
+    }
+  }
+  flush();
+  assert.equal(offset,source.length);
+  return out;
+}
 
 assert.equal(sourceWords[1], 'THE');
 assert.equal(sourceWords[2], 'PATH');
@@ -79,9 +105,29 @@ assert.equal(hasRed13Mark(39, page(39).runic_count), true);
 assert.equal(hasRed13Mark(26, page(26).runic_count), true);
 assert.equal(hasRed13Mark(53, page(53).runic_count), true);
 
+const terminalRed13Pages=corpus.pages
+  .filter((entry)=>entry.page<=55&&hasRed13Mark(entry.page,entry.runic_count))
+  .map((entry)=>entry.page);
+assert.deepEqual(terminalRed13Pages,[2,7,14,22,26,32,39,53,55]);
+
+const terminalHeaderCandidates=[];
+for(const pageNumber of terminalRed13Pages){
+  for(const word of pageWords(pageNumber)){
+    if(word.values.length<2||word.values[0]!==13||word.values.filter((value)=>value===13).length!==1) continue;
+    const emerged=shedWithinEmerge(word.values);
+    const words=emerged.map((value)=>sourceWords[value]);
+    const allSourceBigrams=words.slice(0,-1).every((wordValue,i)=>sourceBigrams.has(wordValue+' '+words[i+1]));
+    terminalHeaderCandidates.push({page:pageNumber,start:word.start,raw:word.values,emerged,words,allSourceBigrams});
+  }
+}
+assert.equal(terminalHeaderCandidates.length,9);
+const sourceBigramHits=terminalHeaderCandidates.filter((entry)=>entry.allSourceBigrams);
+assert.deepEqual(sourceBigramHits.map((entry)=>[entry.page,entry.start,entry.words]),[[39,110,['SEEKS','THE','WAY']]]);
+
 console.log(JSON.stringify({
   sourceOperation:'SHED endpoint circumference; preserve WITHIN; EMERGE other endpoint then marker-matched 13',
   permutation:'[x0,x1,...,xn] -> [x1,...,xn,x0]',
   outputs,
+  terminalRed13Control:{pages:terminalRed13Pages,candidateCount:terminalHeaderCandidates.length,sourceBigramHits},
   decision:'One reversible p57 SHED/WITHIN/EMERGE presentation reproduces the five independently selected WAY-header codewords. This sources the presentation operator; it does not make arbitrary LP2 words a 2016-index codebook or recover native body plaintext.'
 }, null, 2));
