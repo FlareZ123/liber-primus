@@ -106,6 +106,33 @@ function graphForWindow(values, M) {
   };
 }
 
+function layeredForWindow(values, M) {
+  assert.equal(values.length, 174);
+  const rows = Array.from({ length: 29 }, (_, i) => values.slice(6 * i, 6 * i + 6));
+  const desc = { a: [], q: [], K: [] };
+  for (const row of rows) {
+    const transformed = [];
+    // H-style outside-in pairs: (0,5), (1,4), (2,3).
+    for (let i = 0; i < 3; i++) transformed.push(...matVec(M, [row[i], row[5 - i]]));
+    for (const [layer, values] of [["a", transformed], ["q", transformed.slice(2, 6)], ["K", transformed.slice(4, 6)]]) {
+      desc[layer].push([
+        mod(values.reduce((sum, x) => sum + x, 0)),
+        values.reduce((product, x) => mod(product * x), 1),
+      ]);
+    }
+  }
+  const roots = {};
+  for (const layer of ["a", "q", "K"]) {
+    const indegree = Array(29).fill(0);
+    for (const [x, y] of desc[layer]) {
+      indegree[x]++;
+      indegree[y]++;
+    }
+    roots[layer] = indegree.map((n, i) => n === 0 ? i : null).filter((x) => x !== null);
+  }
+  return { rows, desc, roots };
+}
+
 const p6Span = spanFor(6);
 const p23Span = spanFor(23);
 assert.deepEqual([p6Span.start, p6Span.length], [71, 11]);
@@ -191,6 +218,8 @@ const mapStart = 38;
 const mapValues = corpus.pages[47].indices.slice(mapStart, mapStart + 174);
 assert.equal(mapValues.length, 174);
 const selected = graphForWindow(mapValues, M);
+const selectedLayers = layeredForWindow(mapValues, M);
+assert.deepEqual(selectedLayers.desc.K, selected.desc);
 assert.deepEqual(selected.rows[6], [15, 6, 13, 24, 18, 3]);
 assert.deepEqual(selected.rows[28], p47Terminal);
 assert.deepEqual(selected.rows[6].slice(2, 4), [13, 24]);
@@ -200,6 +229,17 @@ assert.deepEqual(selected.desc[6], [28, 18]);
 assert.deepEqual(selected.desc[28], [28, 17]);
 assert.deepEqual(selected.zero, [2, 3, 4, 15, 19]);
 assert.deepEqual(selected.zero.map((i) => sourceWords[i]), ["PATH", "LIES", "EMPTY", "WORDS", "THEIR"]);
+assert.deepEqual(selectedLayers.desc.a[6], [1, 7]);
+assert.deepEqual(selectedLayers.desc.q[6], [25, 23]);
+assert.deepEqual(selectedLayers.desc.K[6], [28, 18]);
+assert.deepEqual(selectedLayers.desc.a[28], [2, 0]);
+assert.deepEqual(selectedLayers.desc.q[28], [12, 18]);
+assert.deepEqual(selectedLayers.desc.K[28], [28, 17]);
+assert.deepEqual(selectedLayers.roots, {
+  a: [15, 16, 28],
+  q: [2, 3, 9, 11],
+  K: [2, 3, 4, 15, 19],
+});
 const rowsWithTheMap = selected.desc.map((d, i) => d[0] === 28 && d[1] === 18 ? i : null).filter((x) => x !== null);
 assert.deepEqual(rowsWithTheMap, [6]);
 
@@ -228,7 +268,38 @@ assert.equal(row6TargetCount, 11);
 assert.equal(zeroSetCount, 4);
 assert.deepEqual(conjunctions, [{ page: 47, start: 38 }]);
 
-// Exhaust all symmetric matrices with det=q across the same full-book windows.
+// Three nested a/q/K layers after the same outside-in pair transform.
+const layerWindowCounts = { a: 0, q: 0, K: 0, row6Triple: 0, row6AndTerminalTriple: 0 };
+const layerConjunctions = [];
+for (let page = 0; page < 56; page++) {
+  if (page === 50) continue;
+  const values = corpus.pages[page].indices;
+  for (let start = 0; start + 174 <= values.length; start++) {
+    const result = layeredForWindow(values.slice(start, start + 174), M);
+    const tests = {
+      a: result.desc.a[6][0] === 1 && result.desc.a[6][1] === 7,
+      q: result.desc.q[6][0] === 25 && result.desc.q[6][1] === 23,
+      K: result.desc.K[6][0] === 28 && result.desc.K[6][1] === 18,
+    };
+    for (const layer of ["a", "q", "K"]) if (tests[layer]) layerWindowCounts[layer]++;
+    const row6Triple = tests.a && tests.q && tests.K;
+    const terminalTriple =
+      result.desc.a[28][0] === 2 && result.desc.a[28][1] === 0 &&
+      result.desc.q[28][0] === 12 && result.desc.q[28][1] === 18 &&
+      result.desc.K[28][0] === 28 && result.desc.K[28][1] === 17;
+    if (row6Triple) {
+      layerWindowCounts.row6Triple++;
+      if (terminalTriple) {
+        layerWindowCounts.row6AndTerminalTriple++;
+        layerConjunctions.push({ page, start });
+      }
+    }
+  }
+}
+assert.deepEqual(layerWindowCounts, { a: 7, q: 5, K: 11, row6Triple: 1, row6AndTerminalTriple: 1 });
+assert.deepEqual(layerConjunctions, [{ page: 47, start: 38 }]);
+
+// Exhaust all symmetric-circulant matrices with det=q across the same full-book windows.
 // This tests whether the source-derived matrix is selected by the map signature.
 const detQMatrices = [];
 for (let x = 0; x < 29; x++) {
@@ -254,9 +325,34 @@ for (const [x, y] of detQMatrices) {
 }
 assert.deepEqual(detQMatches, [{ page: 47, start: 38, matrix: M }]);
 
+// Exhaust the same determinant-q matrix family against the complete a/q/K
+// row-6 and terminal-row signature across all page-local windows.
+const detQLayerMatches = [];
+for (const [x, y] of detQMatrices) {
+  const candidate = [[x, y], [y, x]];
+  for (let page = 0; page < 56; page++) {
+    if (page === 50) continue;
+    const values = corpus.pages[page].indices;
+    for (let start = 0; start + 174 <= values.length; start++) {
+      const result = layeredForWindow(values.slice(start, start + 174), candidate);
+      const row6Triple =
+        result.desc.a[6][0] === 1 && result.desc.a[6][1] === 7 &&
+        result.desc.q[6][0] === 25 && result.desc.q[6][1] === 23 &&
+        result.desc.K[6][0] === 28 && result.desc.K[6][1] === 18;
+      const terminalTriple =
+        result.desc.a[28][0] === 2 && result.desc.a[28][1] === 0 &&
+        result.desc.q[28][0] === 12 && result.desc.q[28][1] === 18 &&
+        result.desc.K[28][0] === 28 && result.desc.K[28][1] === 17;
+      if (row6Triple && terminalTriple) detQLayerMatches.push({ page, start, matrix: candidate });
+    }
+  }
+}
+assert.deepEqual(detQLayerMatches, [{ page: 47, start: 38, matrix: M }]);
+
 // On the already selected p47 window, only two of 784 invertible symmetric
-// matrices reproduce row6 THE/MAP, the root set, and the terminal-row alias.
+// matrices reproduce the full row-6 and terminal-row a/q/K signatures.
 const selectedMatrixMatches = [];
+const selectedLayerMatrixMatches = [];
 let invertibleSymmetricCount = 0;
 for (let x = 0; x < 29; x++) {
   for (let y = 0; y < 29; y++) {
@@ -272,10 +368,26 @@ for (let x = 0; x < 29; x++) {
     if (row6Target && row28Target && zeroTarget) {
       selectedMatrixMatches.push({ a: x, b: y, determinant: d });
     }
+    const layers = layeredForWindow(mapValues, candidate);
+    const row6Triple =
+      layers.desc.a[6][0] === 1 && layers.desc.a[6][1] === 7 &&
+      layers.desc.q[6][0] === 25 && layers.desc.q[6][1] === 23 &&
+      layers.desc.K[6][0] === 28 && layers.desc.K[6][1] === 18;
+    const terminalTriple =
+      layers.desc.a[28][0] === 2 && layers.desc.a[28][1] === 0 &&
+      layers.desc.q[28][0] === 12 && layers.desc.q[28][1] === 18 &&
+      layers.desc.K[28][0] === 28 && layers.desc.K[28][1] === 17;
+    if (row6Triple && terminalTriple) {
+      selectedLayerMatrixMatches.push({ a: x, b: y, determinant: d });
+    }
   }
 }
 assert.equal(invertibleSymmetricCount, 784);
 assert.deepEqual(selectedMatrixMatches, [
+  { a: 22, b: 25, determinant: 4 },
+  { a: 25, b: 22, determinant: 25 },
+]);
+assert.deepEqual(selectedLayerMatrixMatches, [
   { a: 22, b: 25, determinant: 4 },
   { a: 25, b: 22, determinant: 25 },
 ]);
@@ -414,6 +526,29 @@ const output = {
     zeroIndegree: selected.zero,
     zeroIndegreeWords: selected.zero.map((i) => sourceWords[i]),
     allRowAddresses: selected.desc,
+    layers: {
+      row6: {
+        a: selectedLayers.desc.a[6],
+        q: selectedLayers.desc.q[6],
+        K: selectedLayers.desc.K[6],
+        words: {
+          a: selectedLayers.desc.a[6].map((i) => sourceWords[i]),
+          q: selectedLayers.desc.q[6].map((i) => sourceWords[i]),
+          K: selectedLayers.desc.K[6].map((i) => sourceWords[i]),
+        },
+      },
+      terminalRow28: {
+        a: selectedLayers.desc.a[28],
+        q: selectedLayers.desc.q[28],
+        K: selectedLayers.desc.K[28],
+        words: {
+          a: selectedLayers.desc.a[28].map((i) => sourceWords[i]),
+          q: selectedLayers.desc.q[28].map((i) => sourceWords[i]),
+          K: selectedLayers.desc.K[28].map((i) => sourceWords[i]),
+        },
+      },
+      zeroIndegreeByLayer: selectedLayers.roots,
+    },
   },
   fullBookControl: {
     windows: windowCount,
@@ -421,11 +556,18 @@ const output = {
     exactRootSetHits: zeroSetCount,
     conjunctions,
   },
+  fullBookLayerControl: {
+    row6LayerHits: layerWindowCounts,
+    conjunctions: layerConjunctions,
+    determinantQLayerMatches: detQLayerMatches,
+  },
   symmetricMatrixControls: {
     determinantQMatrixCount: detQMatrices.length,
     determinantQMatches: detQMatches,
+    determinantQLayerMatches: detQLayerMatches,
     invertibleSymmetricCount,
     selectedWindowMatches: selectedMatrixMatches,
+    selectedLayerWindowMatches: selectedLayerMatrixMatches,
   },
   controls,
   traversalDiagnostics: {
