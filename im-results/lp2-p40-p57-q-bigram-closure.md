@@ -62,6 +62,27 @@ The complete hit-exponent set is therefore exactly
 
 No other `Q^n` for `1<=n<=28` produces any ordered adjacent lexical bigram from the signed source.
 
+### All-field-element control
+
+Keep the same origin-0 29-word register and the same lexical-bigram predicate, but replace Q by every one of the **840 nonzero elements** of GF(29²). For each element `R`, charge all powers `R^1..R^28`.
+
+Exactly **one** field element has hits at all four source-selected exponents `{5,14,18,28}`:
+
+```text
+R = [17,24] = Q,
+hit set = {5,14,18,28}.
+```
+
+No rival nonzero field element contains all four selected hits even with additional hits. This is a finite family control around the independently fixed Q; it is not a prior probability over cipher mechanisms.
+
+### Source-register-origin control
+
+Keep Q fixed and slide a contiguous 29-word coordinate register over every possible window of the exact 43-word signed message. There are **15** windows, origins0 through14.
+
+Only **origin0** — the established greeting-inclusive zero-origin register — contains all four selected hit exponents, and it contains exactly those four. Every other contiguous 29-word window loses at least one selected hit and produces a different hit set.
+
+This matters because the repository has previously treated signed-message register origin as a real evidence boundary. The new closure does not survive a generic 29-word re-windowing of the same source.
+
 ## Exact clause reconstruction
 
 The four hits are not four unrelated common-word fragments. They assemble into two exact clauses in the authenticated message:
