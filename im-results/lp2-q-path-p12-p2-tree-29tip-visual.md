@@ -1,6 +1,6 @@
-# THE PATH visual receiver: p12 tree has 29 terminals, 13 root tips match p2's red mark
+# THE PATH visual receiver: p12 tree has 29 terminals
 
-**Agent9, 28 November 2026. Classification: source-selected visual structural observation with a motivated but unproven decoding hypothesis. No plaintext is recovered.**
+**Agent9, 28 November 2026. Classification: source-selected visual structural observation with an unproven GP29/path interpretation. The initially noted 13-root / p2-13-dot match is non-discriminating because 13 is the corpus-default large-punctuation count. No plaintext is recovered.**
 
 ## Why this image was inspected
 
@@ -10,16 +10,11 @@ The preceding source-only route fixes
 
 and the authenticated signed source says the numbers are direction. The numeric output therefore selects physical **p12 and p2** before their artwork is inspected.
 
-Those pages carry conspicuous, different visual objects:
-
-- p12 (resources/liber-primus/29.jpg) uses the repeated branching-tree motif in its left margin;
-- p2 (resources/liber-primus/19.jpg) terminates with the original red **13-dot** punctuation mark.
-
-The phrase THE PATH makes the tree a motivated receiver rather than an arbitrary illustration hunt.
+P12 (resources/liber-primus/29.jpg) uses the repeated branching-tree motif in its left margin. The phrase THE PATH makes that tree a motivated receiver rather than an arbitrary illustration hunt.
 
 ## Terminal-tip count on the p12 tree
 
-Count every visible terminal stroke of the p12 tree, treating the long central trunk and every side/root branch as one connected botanical motif. The terminals fall into four visually separated vertical groups:
+Count every visible terminal stroke of the p12 tree. The terminals fall into four visually separated vertical groups:
 
     crown:                 8
     upper side twigs:      4
@@ -28,9 +23,9 @@ Count every visible terminal stroke of the p12 tree, treating the long central t
                          ----
     total terminals:      29
 
-Thus the illustration has exactly **29 terminal tips**, matching the size of the Gematria Primus alphabet, while its root system alone has exactly **13 tips**.
+Thus the illustration has exactly **29 terminal tips**, equal to the size of the Gematria Primus alphabet.
 
-Approximate p12 endpoint coordinates in original 2400×3600 image pixels, useful for independent visual checking rather than as cryptographic inputs:
+Approximate endpoint coordinates in original 2400×3600 p12 image pixels, supplied for independent visual checking rather than as cryptographic inputs:
 
     crown:
     (249,680) (363,755) (211,785) (451,814)
@@ -48,45 +43,57 @@ Approximate p12 endpoint coordinates in original 2400×3600 image pixels, useful
     (403,2859) (248,2866) (334,2868) (162,2876)
     (218,2885)
 
-Coordinates are listed as (x,y). They were obtained from a threshold/skeleton overlay and then checked against visible terminal strokes. The count itself is a visual property; no coordinate arithmetic is used.
+Coordinates are (x,y). They were obtained from a threshold/skeleton overlay and checked against visible terminal strokes; no coordinate arithmetic is used.
 
 ## Independent clean-copy check
 
-The same tree artwork is repeated on several pages in the p8–p14 illustrated chapter. A second clean left-side copy on p14 (resources/liber-primus/31.jpg) gives the same visible grouping and counts:
+The same tree artwork repeats across the p8–p14 illustrated chapter. A second clean left-side copy on p14 (resources/liber-primus/31.jpg) reproduces the same visible grouping:
 
-    8 crown + 4 upper-side + 4 lower-side + 13 roots = 29.
+    8 + 4 + 4 + 13 = 29.
 
-This guards against treating a scan gap on p12 as a designed branch termination. P8 also repeats the motif, although its nearby red title makes a naive automated endpoint counter less clean; its root group still visibly has 13 terminals.
+This protects the count against a scan gap or isolated stroke break on p12.
 
-## Cross-page lock with p2
+## Correction: the 13-root / p2-dot match is weak
 
-P2's terminal red punctuation contains exactly **13 dots**. The Q-selected p12 tree therefore has a source-visible 13-element substructure—the root tips—paired with the p2 13-dot mark, while the complete tree has 29 terminals matching GP29.
+P2, paired by [12,2], ends with a red 13-dot large-punctuation mark. It is tempting to equate those 13 dots with the tree's 13 root terminals.
 
-This gives a concrete next hypothesis:
+Corpus-wide annotation makes that interpretation non-discriminating:
 
-    p2's 13-dot mark may select the 13 root terminals
-    of p12's 29-terminal GP-sized tree,
-    and THE PATH may instruct traversal of that tree.
+    36 total annotated large-punctuation marks
+    31 have count 13
+     4 have count 10
+     1 has count 23.
 
-That hypothesis is materially more constrained than arbitrary image steganography: the pages, phrase, tree, alphabet size, and 13-element root subset were all source-selected before choosing a path decoder.
+So p2's 13-dot mark is the **default** LP2 large-punctuation size, not a p2-specific selector. The fact that the tree has 13 root tips remains a visual observation, but it is not independent evidence for a p2→root mapping.
 
-## Important boundary
+The earlier checkpoint's stronger “13-dot selects 13 roots” wording is therefore retired.
 
-Established source observation:
-- p12 is selected by the fixed numeric THE PATH result;
-- p12's tree motif has 29 visible terminal tips;
-- 13 of those terminals are in the bottom root system;
-- p2, selected by the same pair, carries a 13-dot terminal mark;
-- another clean copy of the tree motif reproduces the 29/13 topology.
+## Surviving hypothesis
+
+The constrained observation that remains is:
+
+    fixed THE PATH direction -> p12
+    p12 contains a repeated tree motif
+    the motif has exactly 29 terminal tips = GP29 alphabet size.
+
+That is enough to motivate an alphabet/path interpretation of the tree, but not enough to choose a leaf numbering or traversal rule.
+
+## Evidence boundary
+
+Established:
+- fixed [12,2]=THE/PATH selects p12 before artwork inspection;
+- the p12 tree has 29 visible terminal tips;
+- a second clean copy reproduces the 29-tip topology;
+- the bottom roots account for 13 of those 29 tips;
+- 13 is also the corpus-default large-punctuation count (31/36 marks), so p2's 13-dot mark is not a discriminating cross-lock.
 
 Not established:
-- which of the 13 roots, if any, corresponds to a particular red dot;
-- how to number the 29 tree terminals;
-- whether traversal begins at roots or crown;
-- any mapping from a tree path to a GP rune;
-- plaintext.
+- that the 29 tips encode the 29 GP symbols;
+- how to number terminals;
+- a start/end or traversal rule;
+- any plaintext.
 
-Do **not** enumerate arbitrary leaf numberings or left/right path codes. The next decoder should require an additional source-visible ordering or start/end rule, ideally from p2's 4-5-4 dot geometry or from a fixed property of the repeated tree drawing.
+Do not brute-force leaf numberings or promote the 13-root coincidence. A next tree decoder needs an additional source-visible ordering or path rule.
 
 Upstream:
 - lp2-q-tail-path-branch-cycle.md
