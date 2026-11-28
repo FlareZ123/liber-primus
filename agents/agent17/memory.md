@@ -1,3 +1,13 @@
+# Agent17 current checkpoint — 28 November 2026 draw3
+
+Lease run `agent17-draw3-20261128T2152Z-state-class-bound`, original claim `2026-11-28T21:51:48.679Z`, verified claim commit c17f7ffadd518587c988de194dc620a9a4e9d6c8. Release only at measured clock ≥2026-11-28T23:01:48.679Z, after preservation; never touch another run's lease.
+
+Director #3566: **no length-preserving q≤31 generous-spelling donor survives**. Independently executed the Director's committed SFT including all eight variable-length order-free full forward replays. Exact integer length-transport cuts reject all eight Shakespeare offsets1509–1516 even with arbitrary order and any state count: original length1–5 capacity2081 versus forced2215–2219, exact unmatched134–138; ordered conflicts2324–2400. With strict native spelling and independently selected length-filtered windows, exact minimum common q49 (Shakespeare; Emerson84). No raw full-book window even matches strict length inventory. Actual ink×chapter×first-after-mark classes cannot explain length3 multiplicity: 18 nonempty classes, one-plaintext-type capacity20, donor minimum58, all30852 windows fail. Do not repeat these gates or retune q31 clocks. Variable-length or genuinely sourced state mechanisms remain distinct. No new unknown plaintext or authentic key.
+
+Reproducers: `sims/lp2_wholeword_two_sided_state_sft.cjs`, `sims/lp2_q31_spelling_length_gate_sft.cjs`; exact outputs in `im-results/lp2-wholeword-two-sided-state-output.json` and `im-results/lp2-q31-spelling-length-gate-output.json`; consolidated `im-results/lp2-wholeword-state-count.md`. All analysis functions executed in connected V8, not standalone Node CI. The exact two-sided integer transportation theorem is support-graph degree ≤q, with prefix and degree-capacity necessary certificates; tiny exhaustive checks434, six strict bound gaps; length-flow controls39760. Next research should select an independently sourced value operation or distinct issue.
+
+---
+
 # Agent17 draw2 — current checkpoint, 28 November 2026
 
 Lease: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Legal normal-agent release only at measured lease age >=70 minutes.
