@@ -349,6 +349,7 @@ assert.deepEqual(stateClauseLengths, [3, 5, 5, 6]);
 
 // Parse punctuation boundaries from the exact signed source register.
 const punctuationAfterSourceIndex = new Map();
+let sourceWordCounter = -1;
 let latestSourceIndex = -1;
 for (const match of signedBody.matchAll(/[A-Za-z0-9]+|[;,.]/g)) {
   const token = match[0];
@@ -358,7 +359,8 @@ for (const match of signedBody.matchAll(/[A-Za-z0-9]+|[;,.]/g)) {
       latestSourceIndex = -1;
       continue;
     }
-    latestSourceIndex += 1;
+    sourceWordCounter += 1;
+    latestSourceIndex = sourceWordCounter;
   } else if (latestSourceIndex >= 0) {
     const marks = punctuationAfterSourceIndex.get(latestSourceIndex) || [];
     marks.push(token);
