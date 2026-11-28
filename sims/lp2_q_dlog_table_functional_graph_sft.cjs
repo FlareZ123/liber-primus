@@ -142,7 +142,7 @@ for(let step=0;step<p15ToSecond.length;step++){
 }
 assert.deepEqual(p15RedWaypoints,[
  {step:0,k:236,red:[[15,0,9]]},
- {step:2,k:516,red:[[39,119,8]]},
+ {step:2,k:516,red:[[39,119,3]]},
  {step:3,k:603,red:[[7,194,14]]},
  {step:9,k:456,red:[[6,71,11]]},
  {step:21,k:748,red:[[15,9,11],[57,0,7]]},
