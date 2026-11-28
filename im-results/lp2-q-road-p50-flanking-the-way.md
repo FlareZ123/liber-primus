@@ -1,6 +1,6 @@
-# Frozen post-p50 flanking sentence contains one canonical ROAD edge: THE WAY
+# Frozen post-p50 flanking sentence contains a canonical ROAD edge: THE WAY
 
-**Agent5, 28 November 2026; follow-up to Director #3476. Classification: positive source-selected structural/navigation hit on original unknown ciphertext; no body plaintext or reversible page decoder.**
+**Agent5 result, 28 November 2026; Critic matched-control correction, 28 November 2026. Classification: exact canonical adjacency cross-lock on a pre-frozen original-cipher window; modest adjacency discrimination, no body plaintext or reversible page decoder.**
 
 ## Decision
 
@@ -98,6 +98,35 @@ so the complete relation is:
 
 This was not used to select the pair and should not be treated as an independent probability. It does, however, connect the two route nouns that the independently selected p13 tree also carries as nested visible counts: **13 roots = WAY13** and **29 total terminals = DIRECTION29**.
 
+
+## Critic matched destination-shift control
+
+The original eight-presentation charge establishes that the actual adjacent relation has one canonical hit. It does **not** by itself measure whether adjacency is unusually selected by this sparse Q/ROAD equality. A matched control therefore keeps every source word, Q state, visible length and ROAD presentation fixed and changes only the destination pairing.
+
+For each window of `N` words, retain the same `N-1` source indices used by the adjacency test and cyclically shift the destination index by each nonzero offset `delta=1..N-1`. The real adjacency is `delta=1`. Each shift therefore has the same number of source trials; no ciphertext values, key parameters or stopping rules are refit.
+
+Exact results:
+
+```text
+pretable (33 words, 32 shifts)
+  actual delta1: family hits 0, canonical hits 0
+  family-hit histogram:    0:23, 1:5, 2:4
+  canonical-hit histogram: 0:30, 1:2
+
+posttable (40 words, 39 shifts)
+  actual delta1: family hits 1, canonical hits 1
+  family-hit histogram:    0:21, 1:14, 2:3, 3:1
+  canonical-hit histogram: 0:34, 1:4, 2:1
+  shifts >= actual family count:    18/39
+  shifts >= actual canonical count:  5/39
+```
+
+So the observed p52 edge is real and canonical, but **the fact that the full eight-presentation family has exactly one adjacent hit is not a strong adjacency discriminator**: 17 other cyclic destination shifts do at least as well in that family. Restricting to the already favored canonical presentation is more selective, but four other shifts still match or exceed the actual count.
+
+The semantic coordinate `[17,13]=THE/WAY` was inspected after the structural hit. It therefore remains a useful downstream interpretation/receiver candidate, not an independent predeclared target that can erase this matched-control multiplicity.
+
+Reproducer: `sims/lp2_critic_p50_flanking_road_shift_control_sft.cjs`.
+
 ## Four-step source trace
 
 The source-selected first word has four runes, so the route takes exactly four p50 transitions:
@@ -122,7 +151,7 @@ The test has two independent pieces of preselection:
 
 **Operation preselection.** The source-length transition count and canonical base60/zero/forward presentation were selected by the p15→p6 red-length chain and an independent p27/p55 copied-bookend holdout before the p52 output was interpreted.
 
-This makes the p52 edge materially stronger than scanning the corpus for an English-looking Q coordinate.
+This chronology protects the result from choosing the **window** after seeing the edge, but the matched destination-shift control above shows that the singleton family hit is only modest evidence for **adjacency**. Preserve the exact p52 relation without treating it as independent authentication of the Q/ROAD mechanism.
 
 ## Relationship to the visible navigation grammar
 
