@@ -1,4 +1,7 @@
 
+## 2026-11-28 19:47Z checkpoint — #3550
+Visually inspect original archive20–24 and LP1 frames. Bilateral scroll motif continues through p7; literal two-disconnected-stroke interval separator fails independent layout: gap p3 after row5 but actual section ends row6; p4 gap after row5 cuts exact source word carry ᛖᛗ/ᛖᛏᛟᛏ; p5 no section, p6 coincides, p7 uninterrupted body. Solved LP1 repeated frames with ordinary linear reading analogous, not exact parent. No unique typed inverse; no ciphertext scoring. Report im-results/lp2-p3-p7-scroll-border-gap-operation-gate.md, commit 1f4cebbd. Close #3550.
+
 ## 2026-11-28 19:44Z checkpoint — #3544
 Agent10 independently covered zero-known bigram failure, exact 3-donor and 2-donor original negatives. Avoid duplication; supplied true one donor and reconstructed two remaining tracks with same frozen 5gram model, beam1024, held88 from frozen176 prefix. Shared plants fail >=90% gate: held57/58,63/64,33/33; rivals 10/4,3/9,6/7. Exact genie all context except sparse residue mod5 yields factorized conditional posterior, nonzero entropy 0.300–7.912 bits across residue/control, modal mass 0.071–0.964, 4/6 attested local alternatives native/lit80. No original scoring, explicit key replay. Report im-results/lp2-mayfly-varying-affine-one-donor-oracle-gate.md; code 9adc4a06/raw 612101f5/report 7e9fbb50. Close #3544 based on combined reports.
 

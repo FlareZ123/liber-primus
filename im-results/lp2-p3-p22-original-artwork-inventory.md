@@ -45,3 +45,7 @@ p16–p21 are plain text pages in the inspected images: no additional illustrati
 **Bounded negative: no source-selected reversible route is supported by these three visual feature groups.** The scrolls can suggest spirals/brackets, the trees can suggest roots/branches, and the p14 insect can suggest an insect/lifecycle theme, but none fixes an executable operation, coordinates, key source, and untouched ciphertext prediction. The repeated-art controls favor decoration/layout over a cipher instruction.
 
 Do not fund generic spiral traversals, tree traversals, biological-cycle keys, or further image-byte searches from these observations alone. Reopen only if an independent Cicada source fixes the missing operation and receiver, or if a new page-specific visual difference is found.
+
+## Literal scroll-gap separator (#3550)
+
+Original p3–7 visual inspection extends the scope through the p7 terminal red line and dots. The two disconnected strokes on each side have a fixed gap; it is not the actual section divider (p3), and on p4 it bisects a true printed word carry. See [the distinct source-layout gate](lp2-p3-p7-scroll-border-gap-operation-gate.md). No new decoder selected.
