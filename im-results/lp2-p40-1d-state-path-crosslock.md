@@ -115,7 +115,30 @@ p50[112] = p50[43] = 1D
 
 This joins the p40 DIRECTION/SEEK route to the p4–p7/p50 state-path work at a source-independent table identity.
 
-## Paired external-cell cross-lock: p49 and p40 land on consecutive K→e nodes
+## Three external cells lock consecutive root-path nodes 1→K→e
+
+A third independently fixed external p50 cell precedes the p49/p40 pair. The established p3/Q route gives physical p40's opening red span exponent **153** before this token comparison. The untouched table gives:
+
+```text
+p50[153] = 0X
+0X occurs at [19,153,191]
+base59(0X) = 33.
+```
+
+Exactly one `0X` occurrence lies on the reflected root path: **cell19**, the first node after root186. That node points to **cell33**, the K=2 node.
+
+This token class is independently unusual across all 161 p50 token classes:
+
+```text
+multiplicity(0X) = 3 = e
+depth(base59(0X)=33 -> sink189) = 6 = a
+
+classes with multiplicity e=3 : 14
+classes with target depth a=6 : 4
+classes satisfying both       : 1  (0X)
+```
+
+The same Q mechanism supplies a useful disjoint control: solved p56 has independently fixed exponent **121**, but `p50[121]=3v` occurs only at cells5/121 and has **no** copy on the reflected root path.
 
 The preceding p4–p7 merge result independently fixed another external p50 cell before this comparison: p49's recursive SHED core sum is **cell76**. Its original token is `1s`, and that token occurs exactly twice:
 
@@ -127,7 +150,7 @@ occurrence class = [33,76].
 
 Cell33 is already the reflected path's **K=2 node**. Therefore the p49-selected cell76 has exactly one same-token partner on the fixed root path, and it lands at depth K.
 
-The p40-selected cell43 gives the parallel relation:
+The p40-selected support-intersection cell43 gives the third relation:
 
 ```text
 p50[43]  = 1D
@@ -136,21 +159,33 @@ occurrence class = [43,69,112,226]
 only root-path occurrence = 112.
 ```
 
-Cell112 is the immediately following **e=3 node**. Hence two independently selected off-path cells map by exact original-token identity onto consecutive state nodes:
+Cell112 is the immediately following **e=3 node**. Hence three independently fixed off-path cells map by exact original-token identity onto the first three non-root path nodes:
 
 ```text
-p49 core-sum cell76 --same token 1s--> cell33 @ depth K=2
-                                           |
-                                           | base59 pointer
-                                           v
-p40 selected cell43 --same token 1D--> cell112 @ depth e=3
+p40 Q-state cell153 --same token 0X--> cell19  @ depth1
+                                             |
+                                             v
+p49 core-sum cell76 --same token 1s--> cell33  @ depthK=2
+                                             |
+                                             v
+p40 support cell43 --same token 1D--> cell112 @ depthe=3
+                                             |
+                                             v
+                                          cell72 @ depthq=4
 ```
 
-The arrow between path nodes is literal: `base59(p50[33])=base59(1s)=112`.
+The arrows between path nodes are literal base59 pointers:
+`0X→33`, `1s→112`, and `1D→72`.
 
-No duplicate partner was chosen by language or receiver output. The external cells are fixed by different upstream mechanisms (p49 recursive core sum and p40 red/support geometry), and each token class has exactly one occurrence on the root path. Their path hits are consecutive and state-typed as K→e.
+The `1s` class's generic state signature is **not unique**: `3o` also has multiplicity2 and target-to-sink depth5. Its evidence is therefore specifically the independently fixed p49 cell76 plus its sole root-path duplicate at33, not a uniqueness claim about multiplicity/depth.
 
-This does not by itself establish “jump to the other equal token” as a puzzle opcode. It is an exact cross-artifact constraint on the state architecture.
+No duplicate partner was chosen by language or receiver output. The three external cells come from two different upstream selection mechanisms (p40 Q state; p49 recursive core sum; p40 red/support geometry), and each token class has exactly one occurrence on the fixed root path. Their path hits are consecutive and state-typed as `1→K→e`.
+
+This still does not establish “jump to the other equal token” as an authored opcode. It is an exact cross-artifact constraint on the state architecture.
+
+## Earlier paired formulation
+
+The earlier two-anchor observation is subsumed by the three-anchor result above: p49 cell76 and p40 cell43 still land on the consecutive K→e nodes33→112 exactly as first reported.
 
 A further occurrence, cell69, is the already reported EPIPHANY/SEEKS rival in the signed-word geometry charge; that fact is not required for the present uniqueness result and is not counted as an independent validation.
 
