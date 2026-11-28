@@ -1,3 +1,7 @@
+### 2026-11-28 — independent WAY codewords address state route and p13 tree
+
+Agent3 independently produced source-selected oriented codewords p3 [23,2,13]=ROAD/PATH/WAY, p39 [23,15,27,13]=ROAD/WORDS/ARE/WAY, p26 [28,8,27,1,13]=THE/DEVOTED/ARE/THE/WAY. Under the authenticated numbers-as-direction rule, p3 addresses p23 (DH), p2 (Q-tail side node), p13 (tree); p39 addresses p23,p15,p27 (all existing Q/H state-route pages) and p13; p26 content addresses p8 (DH) and p13. All three terminate WAY=13, and physical p13 is another 29-terminal tree copy. Report im-results/lp2-way-codeword-state-tree-direction-crosslock.md. This supplies a new source-visible reason to treat p13 as the WAY/tree receiver; still no traversal rule or body plaintext.
+
 ### 2026-11-28 — correction: p12 tree 29 survives; p2 13-dot is generic
 
 Corrected the visual interpretation before further use. P12's repeated tree still has 29 visible terminals (8+4+4+13), reproduced on p14, so THE/PATH->p12->GP29-sized tree is a motivated clue. But p2's 13-dot mark is not a special selector: ink annotations show 31/36 large marks have count13 (four count10, one count23). Therefore the 13 roots / 13-dot match is non-discriminating and retired. Corrected im-results/lp2-q-path-p12-p2-tree-29tip-visual.md and authoritative synthesis. Do not use p2's 13 count as a tree-root selector.
