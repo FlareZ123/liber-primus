@@ -44,3 +44,57 @@ assert.equal(out.period6.ordinaryRotationClasses,1140);
 assert.equal(out.period6.optionalFRotationClasses,1382);
 assert(out.period6.examplePhases.every(x=>x.length));
 console.log(JSON.stringify(out,null,2));
+
+function naturalClocks(rec) {
+ const M=x=>((x%29)+29)%29, inv=x=>{for(let i=1;i<29;i++)if(M(x*i)===1)return i;throw Error("zero inverse")};
+ const modes=["word-restart","word-slot-offset","word-constant","block-continuous","corridor-continuous"];
+ function matrix(mode,d,hold){
+  let corridor=0,block=0;
+  return rec.map((r,i)=>{
+   if(i===4)block=0;
+   const slot=i%4,n=r.length-(hold?r.C.filter(x=>x===0).length:0),row=Array(d).fill(0);
+   for(let j=0;j<n;j++){
+    const index=mode==="word-restart"?j:mode==="word-slot-offset"?slot+j:mode==="word-constant"?slot:mode==="block-continuous"?block:corridor;
+    row[index%d]++;block++;corridor++;
+   }
+   return row.concat(r.sigma);
+  });
+ }
+ function solve(A,d){
+  const B=A.map(r=>r.slice());let rank=0;const pivot=[];
+  for(let c=0;c<d;c++){
+   const ix=B.findIndex((r,i)=>i>=rank&&M(r[c])!==0);if(ix<0)continue;
+   [B[rank],B[ix]]=[B[ix],B[rank]];const k=inv(M(B[rank][c]));B[rank]=B[rank].map(v=>M(v*k));
+   for(let i=0;i<B.length;i++)if(i!==rank){const f=B[i][c];B[i]=B[i].map((v,j)=>M(v-f*B[rank][j]))}
+   pivot.push(c);rank++;
+  }
+  if(B.some(r=>r[d]!==0&&r.slice(0,d).every(x=>x===0)))return null;
+  const example=Array(d).fill(0);pivot.forEach((c,i)=>example[c]=B[i][d]);
+  if(!A.every(r=>M(r.slice(0,d).reduce((s,x,i)=>s+x*example[i],0))===r[d]))throw Error("Invalid inverse");
+  return {rank,count:(29n**BigInt(d-rank)).toString(),example};
+ }
+ const result=[];
+ for(const mode of modes)for(const hold of [false,true]){
+  const all=[];for(let d=1;d<=33;d++){const x=solve(matrix(mode,d,hold),d);if(x)all.push({d,...x})}
+  result.push({mode,hold,first:all[0]??null});
+ }
+ // Explicit unwrapped left-null certificates prove all-period reset rejection.
+ const certs=[
+  ["word-restart",false,[0,0,0,0,1,0,0,-1]],
+  ["word-restart",true,[0,0,0,0,1,0,0,-1]],
+  ["word-slot-offset",false,[1,0,1,0,-1,0,-1,1]],
+  ["word-slot-offset",true,[-1,0,-1,0,1,0,0,0]],
+  ["word-constant",false,[0,5,-2,0,0,0,0,0]], // replaced below with same-slot relation
+  ["word-constant",true,[0,5,-2,0,0,0,0,0]]
+ ];
+ certs[4][2]=[0,0,5,0,0,0,-2,0];certs[5][2]=certs[4][2].slice();
+ const witnesses=certs.map(([mode,hold,w])=>{
+  const A=matrix(mode,33,hold),comb=Array.from({length:34},(_,j)=>M(A.reduce((s,r,i)=>s+w[i]*r[j],0)));
+  if(comb.slice(0,33).some(Boolean)||!comb[33])throw Error("Invalid all-period certificate");
+  return {mode,hold,w,rhs:comb[33]};
+ });
+ return {result,witnesses};
+}
+const natural=naturalClocks(out.rec);
+assert.deepEqual(natural.result.map(x=>x.first?.d??null),[null,null,null,null,null,null,12,10,13,12]);
+console.log(JSON.stringify(natural,null,2));

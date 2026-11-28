@@ -280,6 +280,18 @@ Across both blocks, p35:25 length5 checksum25 and p39:132 length5 checksum28 are
 
 **Research decision:** do not search another four-state cyclic scalar clock, even with private phases or q-block-specific keys. A shared periodic additive receiver requires at least six fields, or a genuinely value-/receiver-dependent state update. The latter is still missing its source-selected opcode. This is conditional on the candidate q-block checksums, not an exclusion of periodic ciphers for LP2 generally. The exhaustive period1–3 controls and exact length6 enumeration were executed on the pinned corpus in the connected JS runtime; the independent Python enumeration reproduced both length6 counts. Standalone Node wrapper: [SFT](../sims/lp2_p6_qblock_allkey_period_cutoff_sft.cjs).
 
+The same exact cutoff can be strengthened using the five already specified clock rules (without freely selecting each word phase). Solve the eight linear checksum equations over GF(29), for every period 1–33; a global clock phase is absorbed into arbitrary cyclic key rotation. For the three restart/constant rules, an unwrapped row-dependence certificate has zero left side and nonzero right side. Because reduction of slot indices modulo any period preserves that dependency, these three rules fail **at every period**, even infinite nonperiodic slot tapes. The certificates survive the optional F0 interruption (the only visible F0 in these receivers is the first rune of p32).
+
+| Clock | Ordinary first feasible period | Optional F0 omitted first feasible period |
+|---|---:|---:|
+| Word restart | None, all periods | None, all periods |
+| Word slot offset | None, all periods | None, all periods |
+| Word constant | None, all periods | None, all periods |
+| Block continuous | 12 (29^5 keys) | 10 (29^2 keys) |
+| Corridor continuous | 13 (29^6 keys) | 12 (29^4 keys) |
+
+These are counts of labeled checksum-compatible tapes at the first feasible period, not plaintexts. In particular **no shared period6 key survives any of the five fixed clocks**, despite the 1,140 arbitrary-phase survivors. The minimum feasible continuous periods require substantially longer tapes than the four-field source state, and even then admit large affine solution spaces. The exact linear solver, null certificates, and one verified particular solution per feasible minimum are included in the same SFT. Both the connected JS runtime (original corpus) and an independent Python implementation of the linear system produced the stated cutoffs. This makes another direct scalar clock search unjustified absent an independent source-selected longer key and clock.
+
 ## K-column static-register prediction gate
 
 Director #3444 asks whether the three exact K-column state hits form a predictive static register rather than a retrospective coincidence. All other K-column values were withheld while the frozen pairs
