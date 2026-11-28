@@ -106,6 +106,37 @@ LIBER PRIMUS IS THE WAY.
 ITS WORDS ARE THE MAP, ...
 ```
 
+### Clause-endpoint closure resolves the repeated-THE aliases
+
+The lexical bigram test deliberately works by word identity, so repeated `THE` tokens are an evidence boundary. The four hits nevertheless contain a stronger numeric consequence that does not require pretending the selected THE coordinate is the source occurrence inside each clause.
+
+Take the **outer lexical endpoints** of the two reconstructed clauses from their corresponding Q powers:
+
+```text
+Q^28 supplies IS at coordinate11
+Q^18 supplies WAY at coordinate13
+=> signed interval 11..13 = IS THE WAY
+
+Q^14 supplies WORDS at coordinate15
+Q^5  supplies MAP at coordinate18
+=> signed interval 15..18 = WORDS ARE THE MAP
+```
+
+These are the true source positions of the clause endpoints. The single word between the intervals is
+
+```text
+14 = ITS.
+```
+
+Therefore their joint numeric envelope is exactly
+
+```text
+signed indices 11..18
+= IS THE WAY ITS WORDS ARE THE MAP.
+```
+
+This is a useful structural upgrade: the repeated-THE aliases are needed to identify the four lexical bigram hits, but the resulting clause reconstruction is independently coherent in the source's **actual contiguous coordinates**. It also gives the numbers-as-direction reading a literal interval interpretation rather than only four semantic labels.
+
 Thus the existing route now closes as
 
 ```text
