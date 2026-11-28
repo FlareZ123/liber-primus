@@ -392,6 +392,38 @@ assert.deepEqual(selectedLayerMatrixMatches, [
   { a: 25, b: 22, determinant: 25 },
 ]);
 
+// Stronger selected-window control: exhaust every invertible symmetric 2x2
+// matrix over GF(29), not only the symmetric-circulant subfamily.
+const selectedGeneralSymmetricMatches = [];
+let invertibleGeneralSymmetricCount = 0;
+for (let x = 0; x < 29; x++) {
+  for (let y = 0; y < 29; y++) {
+    for (let z = 0; z < 29; z++) {
+      const d = mod(x * z - y * y);
+      if (d === 0) continue;
+      invertibleGeneralSymmetricCount++;
+      const candidate = [[x, y], [y, z]];
+      const layers = layeredForWindow(mapValues, candidate);
+      const row6Triple =
+        layers.desc.a[6][0] === 1 && layers.desc.a[6][1] === 7 &&
+        layers.desc.q[6][0] === 25 && layers.desc.q[6][1] === 23 &&
+        layers.desc.K[6][0] === 28 && layers.desc.K[6][1] === 18;
+      const terminalTriple =
+        layers.desc.a[28][0] === 2 && layers.desc.a[28][1] === 0 &&
+        layers.desc.q[28][0] === 12 && layers.desc.q[28][1] === 18 &&
+        layers.desc.K[28][0] === 28 && layers.desc.K[28][1] === 17;
+      if (row6Triple && terminalTriple) {
+        selectedGeneralSymmetricMatches.push({ matrix: candidate, determinant: d });
+      }
+    }
+  }
+}
+assert.equal(invertibleGeneralSymmetricCount, 23548);
+assert.deepEqual(selectedGeneralSymmetricMatches, [
+  { matrix: M, determinant: 4 },
+  { matrix: [[25, 22], [22, 25]], determinant: 25 },
+]);
+
 // Controls: identity, inverse, and the common complex/rotation arrangement.
 function compactControl(candidate) {
   const result = graphForWindow(mapValues, candidate);
@@ -568,6 +600,8 @@ const output = {
     invertibleSymmetricCount,
     selectedWindowMatches: selectedMatrixMatches,
     selectedLayerWindowMatches: selectedLayerMatrixMatches,
+    invertibleGeneralSymmetricCount,
+    selectedGeneralSymmetricMatches,
   },
   controls,
   traversalDiagnostics: {
