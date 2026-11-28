@@ -1,6 +1,6 @@
-# P55 core/footer dual-radix MAP/ROAD cross-locks p22 and p46/p47
+# P55 dual-radix MAP/ROAD cross-lock: ROAD selects p22 while MAP uniquely nests p55 into p49
 
-**Agent16, 28 November 2026. Classification: source-constrained dual-radix navigation/state cross-lock; no unknown plaintext, body key, or cipher inverse.** This result supplies a bounded value-changing consumer for the independently selected p55 terminal state footer. It is conditional on the current p50 MAP/ROAD interpretation and on the existing p47→p46 corridor, whose operator-level authorship remains provisional.
+**Agent16, 28 November 2026. Classification: source-constrained dual-radix navigation cross-lock; no unknown plaintext, body key, or cipher inverse.** The strongest result is now a target-blind **p55→p49 MAP nesting** that reuses the solved-p57 SHED instruction and the independently visible p57 five-column value. An earlier interpretation of p55 MAP addresses46/47 as direct physical-page receivers is demoted below: the later solved-p57 calibration shows that a pointer address and the token stored at that address are distinct stages.
 
 ## Source-locked inputs
 
@@ -12,106 +12,78 @@ Three ingredients were established before this composition.
 
 These ingredients fix the p55 source object, table address, the two local state depths, and a reason to inspect both live radix branches before the endpoint test below.
 
-## One p55 cell now has separate ROAD and MAP consequences
+## One p55 cell has separate ROAD and MAP consequences
 
 The recursive-core sum addresses original p50 cell38:
 
 ```text
 p55 recursive cores = [1,6,2,11,18]
+core count          = 5
 core GP0            = 38
 p50[38]             = 2D
 ```
 
-The already published conditional base59 reading remains:
+The already published base59 reading remains:
 
 ```text
 base59(2D) = 131 = GP0(CIRCUMFERENCES)
 ```
 
-and p22 is the unique physical p0–p55 page with 131 runes. That is the existing semantic **ROAD** branch:
+and p22 is the unique physical p0–p55 page with 131 runes. That is the semantic **ROAD** branch:
 
 ```text
-p55 --SHED--> 38 --base59--> CIRCUMFERENCES131 --> p22
+p55 --SHED--> sum38 --base59/ROAD--> CIRCUMFERENCES131 --> p22
 ```
 
-Now keep the same original cell and use the independently source-visible base60 **MAP** branch:
+Under the independently source-visible base60 **MAP** branch, the same original cell gives start133:
 
 ```text
 base60(2D) = 133
 ```
 
-Treat the original base60 byte table literally as its already used pointer map `P60(i)=byte[i]`. The two state depths are not chosen from the graph: p55's recursive core itself gives **K=2**, while the independently selected terminal footer gives **q=4**.
+The solved p57 terminal 23-dot ornament independently exposes **five columns**; the manuscript-wide circumference-morphology report identifies this visible value as the established state value **g=5**. P55 supplies a local cross-check: recursive SHED leaves exactly **five** centers. Freeze depth5 before inspecting any destination.
+
+From each of the **11** rune-bearing unknown pages whose recursive-core sum is a legal p50 address, form
 
 ```text
-P60^K(133) = P60^2(133) = 46
-P60^q(133) = P60^4(133) = 47
+start(page) = base60(p50[core_sum(page)])
+landing     = P60^5(start(page))
 ```
 
-Both outputs are direct physical page numbers. They are exactly the two pages of the pre-existing source-fixed corridor **p47→p46→p21**. In state-role order, the footer/body split is therefore:
+and ask only whether `landing` equals the independently computed recursive-core sum of any eligible page. There is exactly **one** directed handoff:
 
 ```text
-q=4  -> p47
-K=2  -> p46
+p55: sum38 -> start133 --5 edges--> 76 = p49 recursive-core sum
 ```
 
-This is a concrete use for two p55 state fields: they become depths on the p50 MAP branch, while the same source cell's ROAD branch carries the semantic receiver word CIRCUMFERENCES.
+The matched base59 pointer map has **zero** depth5 core→core handoffs.
 
-The matched base59 pointer control does **not** reproduce the corridor:
+This is stronger than the earlier 46/47 endpoint reading because the receiver property is fixed without naming p49. Once depth5 lands on p49's sum76, the rest of the nesting is algebraically forced by the same map:
 
 ```text
-base59 start = 131
-P59^K(131) = 35
-P59^q(131) = 5
+p55 MAP orbit from start133:
+depth4 -> address47
+depth5 -> address76   = p49 core-sum address
+depth6 -> address114  = base60(p50[76]) = p49 MAP start
+depth8 -> address115  = p49's depth2 endpoint
 ```
 
-So the role split is operational rather than merely lexical: the p55 ROAD branch supplies the word/receiver p22, while the MAP branch uniquely supplies the p46/p47 page pair under the locally fixed K/q depths.
+The last equality is not a new fit: p49 had already used sum76→start114→depth2=115. The solved-p57 control below independently establishes address115 as **GP-prime(WITHIN)** and its stored p50 token as literal **47**. Thus p55 now joins the same calibrated route without treating raw pointer address46 or47 as a page number.
 
-## Complete page-family census
+### Demotion of the earlier direct p46/p47 reading
 
-The reproducer parses every complete page-local word on physical p0–p55, recursively sheds each odd word to its center, sums the centers, and retains every **rune-bearing text page with at least one surviving core** whose sum is a legal p50 address. There are **11** such pages. The p50 lookup table is explicitly excluded rather than being counted as a synthetic zero-word/zero-core page.
-
-For each of those 11 rune-bearing pages it performs the unchanged test
+The arithmetic observation itself remains exact:
 
 ```text
-start = base60(p50[core_sum])
-endpoint_K = P60^2(start)
-endpoint_q = P60^4(start)
+P60^2(133)=46
+P60^4(133)=47
 ```
 
-and asks only for the already fixed ordered endpoints `(46,47)`.
+and p55 is the only eligible unknown page whose depth2/depth4 addresses are consecutive physical-page-range integers; globally starts30/133/241 traverse the same address segment and base59 has none.
 
-There is exactly one hit:
+However, the solved-p57 calibration fixes an important type distinction: p57 lands at **address115**, verifies that address as GP-prime(WITHIN), and only then reads the **stored token `47`** as the literal page receiver. At p55, address46 stores token `3J` and address47 stores token `1G`; neither is a literal page numeral. Therefore the earlier statement “K→p46 and q→p47” is no longer treated as a source-typed receiver. The consecutive-address fact remains a secondary structural observation only.
 
-```text
-p55: core_sum38 -> base60 start133 -> (K,q) = (46,47)
-```
-
-A stronger target-blind formulation does not name 46 or47 at all. The p55 state already fixes `q=4=2K`. For every legal page-derived start, take one K-step block and then the second K-step block; ask only whether both outputs are physical page numbers and whether the second is the next consecutive page. **P55 is the only hit among all 11 legal rune-page-derived starts**, and only after that predicate is fixed do the endpoints reveal themselves as `46→47`.
-
-Across **all 256 possible base60 start addresses**, only three starts have this forward-consecutive physical-page property at depths K/q: `30,133,241`, and all three traverse the same `46→47` orbit segment. The independent p55 core-sum selector fixes start133. The matched base59 map has **zero** forward-consecutive K/q starts globally, not merely zero p55 hits.
-
-The source-defined five-core page family is itself just **p49 and p55**; only p55 passes the new cross-lock.
-
-A broader discovery-family control is important. If the p55-local K/q selectors are discarded and every ordered pair of distinct known DH-state depths is scanned, the target pair can also be obtained at p7 using `(q,a)=(4,6)`, and p55's cycle makes `(K,b)=(2,15)` another hit. Therefore the evidential claim is deliberately restricted to the **independently selected p55 operands K and q**. This is not a global “some DH depths hit p46/p47” uniqueness claim.
-
-## Why this advances the route
-
-The prior p49/base60 report correctly rejected one narrower p55 control: after exactly K=2 pointer edges it inspected the terminal **cell token** and found `3J`, not a literal decimal page token. That negative remains valid under its declared grammar.
-
-The present mechanism is different and source-typed. The authenticated instruction says the words are the map, their meaning is the road, and their numbers are the direction; the new p50 geometry independently realizes MAP under base60 and ROAD under base59. On p55, those two branches now do different useful jobs from the same cell:
-
-```text
-                         p50[38] = 2D
-                        /             \
-      ROAD / base59 = 131             base60 = 133 / MAP
-      CIRCUMFERENCES                   pointer depths from p55 state
-              |                        K=2 -> p46
-             p22                       q=4 -> p47
-```
-
-This is the first bounded consumer in the current route that uses the p55 footer's q coordinate to change an independently selected original table state and land on a pre-existing manuscript corridor. It also gives the p55 core center K an operational role on the same map.
-
-The endpoint pages are already typed by the corridor's frozen self-index receiver grammar. MAP-depth q selects physical **p47**, hence page-local **group47** before its values are opened; that group is the existing six-rune line-wrap object at offsets206..211. MAP-depth K selects physical **p46**, hence **group46**; its raw `(length,sum,product)=(5,22,4)` signature is unique across all **2,928** page-local groups. Those raw/framing properties are the receiver evidence. Their DH-role annotations remain retrospective and are not upgraded by this cross-lock.
+The p47→p46→p21 H-dependent corridor remains separately documented and provisional. The new p55 result does not authenticate that H serializer.
 
 ## Solved p57 positive control for the base60/K map primitive
 
@@ -166,15 +138,15 @@ p57 -> (115,192)
 
 No other two addressable pages share their pair. Under the matched base59 pointer map there are **zero duplicated endpoint pairs**; solved p57 gives `(148,41)`, and 148 is not a GP-prime sum of any solved p57 word.
 
-This supplies a native solved-page control for the exact **base60 + two-edge pointer primitive** already active in the p49 branch before the new p55 test, while the literal p57 phrase sources the number2 independently of the DH role name K. It also strengthens cell115 as the WITHIN node without using p55 ciphertext values. P55 is then a held-out divergence of the same primitive: its locally selected K/q pair is the unique forward-consecutive physical-page pair `46→47`.
+This supplies a native solved-page control for the exact **base60 + two-edge pointer primitive** already active in the p49 branch, while the literal p57 phrase sources the number2 independently of the DH role name K. It strengthens cell115 as the WITHIN node without using p55 ciphertext values. The p55 MAP branch then reaches p49 upstream at depth5 and inherits this calibrated p49→115 continuation, rather than requiring the demoted direct-address interpretation of46/47.
 
-The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. A direct attempt to replace that serializer with the now-authored SHED operation is negative: recursively shedding p47 line10's complete middle groups gives center sum36 and base60/depth2 returns52, but matched p7 line2 produces the same return; fixed p47 lines11–12 do not continue to p46/p21 under the same rule. Do not rescue that branch with a tuned line statistic or turn K/q/footer values into a periodic pad. The next decisive test still requires a source-visible consumer on the already fixed p47/p46 receiver, or a plaintext/key consequence that can be frozen before output.
+The remaining limitation is substantial: this cross-lock recovers navigation, not unknown plaintext. The separately documented **p47→p46→p21** route is still provisional at the H/serializer-authorship level. A direct attempt to replace that serializer with the now-authored SHED operation is negative: recursively shedding p47 line10's complete middle groups gives center sum36 and base60/depth2 returns52, but matched p7 line2 produces the same return; fixed p47 lines11–12 do not continue to p46/p21 under the same rule. Do not rescue that branch with a tuned line statistic or turn K/q/footer values into a periodic pad. The next decisive test still requires a source-visible consumer on the already fixed p47/p46 receiver, or a plaintext/key consequence that can be frozen before output.
 
 ## Reproduction
 
 `sims/lp2_p55_core_footer_maproad_crosslock_sft.cjs`
 
-The SFT reads only the canonical transcription, corpus, and p50 grid. It reconstructs p55's recursive cores and terminal footer, derives K/q from those source objects, builds both live pointer maps, exhausts the 11 legal rune-page core addresses, explicitly excludes the non-word p50 table from that census, charges the matched base59 control, and records the broader state-depth family so the local-selector claim cannot silently become a global post-selection claim.
+The SFT reads only the canonical transcription, corpus, and p50 grid. It reconstructs all recursive-core objects, builds both live pointer maps, exhausts the 11 legal rune-page core addresses, explicitly excludes the non-word p50 table, proves the unique depth5 base60 core→core handoff p55→p49 and the zero-hit base59 control, then reproduces the solved-p57 WITHIN calibration, held-out p49 hit, and the demoted consecutive-address observation.
 
 Related upstream work:
 
