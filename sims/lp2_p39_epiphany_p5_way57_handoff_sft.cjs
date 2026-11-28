@@ -14,7 +14,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const { parseSharedCorpus } = require("./lp2_word_pages.cjs");
+const { parseSharedCorpus, physicalLP2Page } = require("./lp2_word_pages.cjs");
 
 const ROOT = path.resolve(__dirname, "..");
 const read = (relative) => fs.readFileSync(path.join(ROOT, relative), "utf8");
@@ -392,6 +392,38 @@ assert.deepEqual(
   [[5, 5, "ᚳᛠᚪ", [5, 28, 24]]],
 );
 
+
+// Manuscript-wide null for the ROAD/MAP + PATH2 coordinate equation.
+// Six of 1,868 prime-addressable ciphertext words satisfy it; p5 is one.
+// This relation is therefore sparse but not globally unique in ciphertext.
+const manuscriptPath2Hits = shared.words
+  .map((word, index) => ({ index, word, values: wordValues(word.runes) }))
+  .map((entry) => ({
+    ...entry,
+    gp0: ordinal(entry.values),
+    gpPrime: prime(entry.values),
+  }))
+  .filter((entry) => entry.gpPrime < grid.bytes.length)
+  .filter((entry) => {
+    const token = gridTokens[entry.gpPrime];
+    return grid.bytes[entry.gpPrime] - 2 === entry.gp0
+      && base59Value(token) - 2 === entry.gp0;
+  });
+const manuscriptPrimeAddressableCount = shared.words
+  .map((word) => wordValues(word.runes))
+  .filter((values) => prime(values) < grid.bytes.length)
+  .length;
+assert.equal(manuscriptPrimeAddressableCount, 1868);
+assert.equal(manuscriptPath2Hits.length, 6);
+assert.deepEqual(
+  manuscriptPath2Hits
+    .filter((entry) =>
+      physicalLP2Page(entry.word.startPage) === 5
+      && entry.values.length === 3)
+    .map((entry) => [entry.values, entry.gp0, entry.gpPrime]),
+  [[[5, 28, 24], 57, 219]],
+);
+
 // P5 is odd-length and its exact center-containing word is the same dual-WAY
 // twin. It uniquely begins with its own physical page number among all
 // odd-length unsolved rune pages.
@@ -462,6 +494,30 @@ assert.deepEqual(
   ],
 );
 
+
+const centerPath2Hits = oddPageCenterWords
+  .map((entry) => ({
+    ...entry,
+    gp0: ordinal(entry.values),
+    gpPrime: prime(entry.values),
+  }))
+  .filter((entry) => entry.gpPrime < grid.bytes.length)
+  .filter((entry) => {
+    const token = gridTokens[entry.gpPrime];
+    return grid.bytes[entry.gpPrime] - 2 === entry.gp0
+      && base59Value(token) - 2 === entry.gp0;
+  });
+assert.deepEqual(
+  centerPath2Hits.map((entry) => [
+    entry.page,
+    entry.start,
+    entry.values,
+    entry.gp0,
+    entry.gpPrime,
+  ]),
+  [[5, 130, [5, 28, 24], 57, 219]],
+);
+
 // The literal "numbers are the direction" instruction now has a source-exact
 // consumer: the p5 centered WAY-twin's canonical GP0 total is 57, selecting
 // physical solved p57 under the same zero-based manuscript page numbering.
@@ -528,7 +584,12 @@ console.log(JSON.stringify({
     sourceWordChargeHits: primeMapPathCharge
       .filter((entry) => entry.delta60 === 2 && entry.delta59 === 2),
     p3RouteCoordinateBridgeCharge: coordinateBridgeCharge,
+    manuscriptPath2Null: {
+      primeAddressableWords: manuscriptPrimeAddressableCount,
+      hits: manuscriptPath2Hits.length,
+    },
     center57Control: center57,
+    centerPath2Hits,
     physicalTarget: 57,
     targetStatus: page(57).status,
     targetOperatorWords: ["SHED", "CIRCUMFERENCES", "WITHIN", "EMERGE"],
