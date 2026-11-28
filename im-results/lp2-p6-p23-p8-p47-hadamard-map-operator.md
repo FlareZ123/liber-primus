@@ -141,6 +141,15 @@ The innermost K-layer graph is not a simple plaintext when read row-major or pro
 
 The SFT emits these diagnostics so future work can test a source-derived branch rule rather than selecting one by language fit.
 
+One alias-state observation is more discriminating than the general connectivity:
+
+- Row 6 (SEEKS) has six outgoing addresses [1,7,25,23,28,18]. Among these, only node 28 (the later THE occurrence) has a direct edge to PATH (source index 2).
+- The row-28 a-layer output is [2,0] = PATH/HELLO.
+- The alternative THE occurrence at index 1 reaches HELLO but not PATH; the THE at index 7 reaches neither PATH nor HELLO.
+- Therefore the unique two-step route from row 6 to PATH among its six immediate targets is SEEKS(6) → THE(28) → PATH(2). This gives a graph-based reason to prefer THE occurrence 28 over 1 or 7, rather than choosing it by lexical fit.
+
+This is a candidate alias-state rule, conditional on the group47 endpoint and zero-origin source register. It is not proof that the puzzle intends this traversal, and the strongly connected graph admits many longer paths.
+
 ## Interpretation and limits
 
 The simplest interpretation is that the conditional p47 29×6 window is a directed word-address map with three nested a/q/K layers. The p6/p23/p8 state supplies M; each row's outside-in pairs are transformed, then sum/product gives word addresses in the signed-source register. Row 6 (SEEKS) yields THE MAP and THEIR ROAD in its inner layers. The terminal row returns to PATH/HELLO and preserves distinct THE aliases.
