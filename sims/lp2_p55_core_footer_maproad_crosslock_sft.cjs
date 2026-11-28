@@ -32,7 +32,7 @@ const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
 
 const runeIndex = new Map(corpus.runes.map((rune, index) => [rune, index]));
 const runePattern = /[\u16A0-\u16FF]/u;
-const segments = raw.split("%").slice(0, 55);
+const segments = raw.split("%");
 
 let words = [];
 let current = [];
@@ -252,6 +252,101 @@ assert.deepEqual(
   [49, 55],
 );
 
+// Solved-page positive control. Canonical p57 has the same recursive centers
+// as its solved plaintext word segmentation.
+const p57 = signature(completeWords.get(57) || []);
+assert.deepEqual(p57.cores, [24, 9, 0, 1, 7, 2, 9]);
+assert.equal(p57.coreGp0, 52);
+const p57Start60 = grid.bytes[p57.coreGp0];
+const p57Start59 = bytes59[p57.coreGp0];
+assert.equal(p57Start60, 86);
+assert.deepEqual(
+  { K: advance(grid.bytes, p57Start60, K), q: advance(grid.bytes, p57Start60, q) },
+  { K: 115, q: 192 },
+);
+assert.deepEqual(
+  { K: advance(bytes59, p57Start59, K), q: advance(bytes59, p57Start59, q) },
+  { K: 148, q: 41 },
+);
+
+const gpTokens = corpus.translit
+  .map((symbol, value) => ({ symbol, value }))
+  .sort((a, b) => b.symbol.length - a.symbol.length);
+
+/** @param {string} word */
+function gpValues(word) {
+  const normalized = word.toUpperCase()
+    .replace(/QU/g, "CW")
+    .replace(/[KQ]/g, "C")
+    .replace(/V/g, "U")
+    .replace(/Z/g, "S")
+    .replace(/[^A-Z]/g, "");
+  const values = [];
+  for (let offset = 0; offset < normalized.length;) {
+    if (normalized.startsWith("ING", offset)) {
+      values.push(21);
+      offset += 3;
+      continue;
+    }
+    if (normalized.startsWith("IO", offset)) {
+      values.push(27);
+      offset += 2;
+      continue;
+    }
+    const token = gpTokens.find((candidate) =>
+      normalized.startsWith(candidate.symbol, offset));
+    assert.ok(token, `unmapped GP token in ${word} at ${offset}`);
+    values.push(token.value);
+    offset += token.symbol.length;
+  }
+  return values;
+}
+
+/** @param {string} word */
+function gpPrime(word) {
+  return gpValues(word).reduce((sum, value) => sum + corpus.prime[value], 0);
+}
+
+const p57SolvedWords =
+  "PARABLE LIKE THE INSTAR TUNNELING TO THE SURFACE WE MUST SHED OUR OWN CIRCUMFERENCES FIND THE DIVINITY WITHIN AND EMERGE"
+    .split(/\s+/);
+assert.equal(gpPrime("WITHIN"), 115);
+assert.deepEqual(p57SolvedWords.filter((word) => gpPrime(word) === 115), ["WITHIN"]);
+assert.deepEqual(p57SolvedWords.filter((word) => gpPrime(word) === 148), []);
+
+// Among all addressable physical p0-p57 page-core objects, p49/p57 are the
+// only duplicated base60 (K,q) endpoint pair. Base59 has no duplicate pair.
+const extendedRows = [];
+for (let page = 0; page <= 57; page += 1) {
+  const sig = signature(completeWords.get(page) || []);
+  if (sig.coreGp0 >= 256) continue;
+  const s60 = grid.bytes[sig.coreGp0];
+  const s59 = bytes59[sig.coreGp0];
+  extendedRows.push({
+    page,
+    pair60: [advance(grid.bytes, s60, K), advance(grid.bytes, s60, q)],
+    pair59: [advance(bytes59, s59, K), advance(bytes59, s59, q)],
+  });
+}
+assert.equal(extendedRows.length, 14);
+
+/** @param {"pair60"|"pair59"} key */
+function duplicateEndpointPairs(key) {
+  const buckets = new Map();
+  for (const row of extendedRows) {
+    const signatureKey = row[key].join(",");
+    if (!buckets.has(signatureKey)) buckets.set(signatureKey, []);
+    buckets.get(signatureKey).push(row.page);
+  }
+  return [...buckets.entries()]
+    .filter(([, pages]) => pages.length > 1)
+    .map(([pair, pages]) => ({ pair, pages }));
+}
+assert.deepEqual(duplicateEndpointPairs("pair60"), [
+  { pair: "115,192", pages: [49, 57] },
+]);
+assert.deepEqual(duplicateEndpointPairs("pair59"), []);
+
 // Broader role-family audit. This explicitly records the extra hits that
 // appear if the p55-local K/q selectors are discarded and arbitrary known
 // DH-state depths are scanned.
@@ -314,6 +409,13 @@ console.log(JSON.stringify({
     targetBlindConsecutivePageHits: consecutivePageHits,
     globalConsecutiveStarts60,
     globalConsecutiveStarts59,
+    solvedP57Control: {
+      coreGp0: p57.coreGp0,
+      base60Endpoints: [115, 192],
+      base59Endpoints: [148, 41],
+      gpPrimeWithin: gpPrime("WITHIN"),
+      duplicateBase60PairPages: [49, 57],
+    },
     broadStateDepthHits: broadHits,
   },
 }, null, 2));
