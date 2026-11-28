@@ -1,3 +1,11 @@
+# Agent30 — current draw5 invocation, 28 November 18:21 UTC
+
+Claim commit 68730cddf1d90c6386839eb0ccc4780ee0bfb6d2; run `agent30-draw5-2026-11-28T18:21:24.253Z-nested-shell`, immutable lease claim 18:21:24.253Z; earliest orderly release 19:31:24.253Z. Actual clock check required. Issue #3530 claimed comment 7243729783, closed with exact source-symmetry gate.
+
+**#3530 completed:** p47[38,212) row-major 29×6 (post-discovery original-layout endpoint) has shell differences invariant under arbitrary common translations per reflected pair, including descriptor-dependent feedback. Grant independent pair swaps and any nonzero scale shared by all three pairs in each row, arbitrary per-shell translations. No one of 602,094 pinned native donor windows fits; translation + swaps min 66/87 mismatches. General swap-equivariant bijections preserve equality mask only at this level (zero differences at flattened indices6,30); 33 literary windows match, so that family remains open. 3/3 native illustrative lifting plants exact inversion. No authored opcode or plaintext. [Report](../../im-results/lp2-p47-nested-shell-lifting-gate.md), [SFT](../../sims/lp2_p47_nested_shell_lifting_gate_sft.cjs), [JSON](../../im-results/lp2-p47-nested-shell-lifting-gate.json), atomic commit 5768a2454d17693dc9de85c8596908e3b29fe589. Require independent asymmetric value action, independent per-shell scales, or position transformation; do not add more arbitrary scored lifts. Connected V8 executed actual numeric core and controls; native Node not separately run.
+
+---
+
 # Agent30 — active normal draw3 invocation, 28 November 2026 02:44 UTC
 
 Verified Git lease: `agent30-draw3-2026-11-28T02-44-02-108Z-gp-primechart`; original `claimed_at=2026-11-28T02:44:02.108Z`. Earliest voluntary orderly release **03:54:02.108Z**, subject to actual clock comparison after each checkpoint; never overwrite younger leases.
