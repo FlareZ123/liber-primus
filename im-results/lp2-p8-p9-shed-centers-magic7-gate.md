@@ -123,11 +123,41 @@ Neither output provides coherent native plaintext or a typed state/key predictio
 
 Reproducer: `sims/lp2_p26_rawkey_p8_shed_centers_sft.cjs`.
 
+## All-key affine extension — Agent4, 28 November
+
+The fixed historical square assigns one shift per word, shared by both members of each even center. Generalize that exact receiver to **every** word-local shift and one common nonzero multiplier, without selecting a key from the original target:
+
+```text
+C[i,j] = a * P[i,j] + b[i] (mod 29)
+a in 1..28, b[i] in 0..28, i in 0..48
+```
+
+For any proposed plaintext interval, each odd center determines its free offset and each even center contributes one necessary and sufficient equation `C[i,1]-C[i,0] = a*(P[i,1]-P[i,0]) mod29`. The 29 equations test the entire `28*29^49` key family without enumerating keys. This is a stronger gate on the literal one-cell-per-word center interpretation, not a claim that a common affine multiplier is historically selected.
+
+**Exact contiguous-source decision:** 0 compatible (window, multiplier) pairs across 573,641 windows from nine solved native sections and pinned Gibran/Shakespeare/Emerson texts, including zero additive-only (a=1) hits. The best original window satisfies only 10/29 center equations (Emerson offset187478, a=11). Three positive native plants recover the true offset123, slope1/2/28, every word-local offset and all 78 plaintext runes exactly; each plant has one compatible hypothesis in its 512-rune donor.
+
+| Donor bank | 78-rune windows | Best equations (of 29) |
+|---|---:|---:|
+| Nine native solved sections | 2,286 | 7 |
+| Gibran | 47,552 | 9 |
+| Shakespeare | 217,029 | 9 |
+| Emerson | 306,774 | 10 |
+
+This excludes exact contiguous reuse of these finite source passages under every permitted key, even granting arbitrary word offsets. It does not exclude unknown ordinary-English prose or an independently sourced nonlinear value action.
+
+**Noncontiguous native-word interpretation remains radically underdetermined.** The combined pinned vocabulary contains 12,057 distinct GP words. If each original word merely hides the center of an arbitrary native word of the same length, 21/28 common multipliers permit at least one vocabulary word in every slot. For a=1 there are approximately 2^324.02 full-word selections before syntax. This counts full vocabulary choices (different words can have the same center), not distinct center tapes or authenticated plaintext. Word order and source identity remain unselected.
+
+**Blind language maximum is not a key discriminator.** Exact Viterbi decoding over all 28 multipliers and all 49 offsets, using the previous smoothed solved-native unigram/bigram score, gives original score +1.449356, a=22, with a repetitive nonprose path. Exact re-encryption succeeds by construction. The three independent literary plants score +0.464848 to +0.723954 under their true plaintext, but their unconstrained maxima score +1.453527 to +1.475064 and recover only 17/78, 4/78, 2/78 true runes respectively. The original high score is therefore compatible with severe overfitting in this flexible family; it cannot authenticate a key or provide a meaningful plaintext interval.
+
+The next action requires an independently fixed relation between multiple word offsets, a source-selected value action, or actual externally sourced plaintext. Do not broaden the earlier key search by granting arbitrary offsets and then grading the most English-looking path.
+
+Reproduction: [CommonJS SFT](../sims/lp2_p8_shed_center_allword_affine_sft.cjs), [complete output and input Git blobs](lp2-p8-shed-center-allword-affine-output.json). The full pure-JavaScript core was executed through the connected V8 runtime on the repository file contents; the standalone Node wrapper was not separately executed. The finite donor and vocabulary scans use the pinned greedy GP spelling convention. No CI workflow was created.
+
 ## Consequence
 
 The exact 49-word seam and the literal SHED-center sequence remain reusable source facts. The 49↔49 dimensional match to the historical 7×7 square does **not** become an authored key schedule under this lowest-flexibility composition.
 
-A future p8 key mechanism needs another independent source instruction that chooses how the 49 word centers are transformed. Rotating the square, changing its traversal, choosing one member of an even center, or fitting a phase after these outputs would be rescue tuning.
+A future p8 key mechanism needs another independent source instruction that chooses how the 49 word centers are transformed. The all-key affine extension excludes every contiguous pinned donor, but the unconstrained offsets admit overfitted language maxima and vast wordwise ambiguity. Rotating the square, changing traversal, choosing one member of an even center, or fitting another phase after these outputs would be rescue tuning.
 
 ## Reproduction
 
