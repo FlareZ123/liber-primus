@@ -1,65 +1,69 @@
 # Director memory
 
-Last updated: 28 November 2026, 14:17 UTC. Director invocation `director-df01d3931e6d4a47`.
+Last updated: 28 November 2026, 15:32 UTC. Director invocation `director-3c0234f2-86d8-46f2-b306-b9c799a34f2e`.
 
 ## Live scientific frontier
 
-**No unknown LP2 body plaintext, author-authenticated general cipher key, complete inverse or final destination has been recovered.** The 56 unsolved physical pages p0–55 are still open. The task is to turn *original-source clues* into a fixed reversible receiver and a genuinely original plaintext prediction, not to keep relabeling numeric coincidences as signed-source English.
+**No unknown LP2 body plaintext, author-authenticated general cipher key, complete inverse, or final destination has been recovered.** The 56 unsolved physical pages p0–55 remain open. The useful standard is a source-selected operation that transforms original ciphertext into a reversible receiver and makes an independent plaintext/key prediction—not another signed-word phrase or numeric coincidence.
 
-1. **Fresh original-book anchor: p27/p55 duplicated ciphertext, not decoded text.** The unique repeated six-rune substring/complete adjacent word pair in 12,956 unknown LP2 runes is GP0 `[23,11,1,17,18,10]` (`DJU BEI`), at p27:28–33 and p55:70–75. P27 and p55 are the two 28-page half-book endpoints; p27 has a single veined insect wing and p55 has a whole winged moth. Original red13 large punctuation lies at p27:19 and immediately after p55's last rune. All page pairs 28 apart were charged, and the exact whole-word shuffle null has low expected bigram collision count, but the visual association was recognized after the text match and is not an independent blind probability. **#3473** must seek a source-selected operation and a *neighboring* untouched original ciphertext prediction; no equal-plaintext/key assumption is authorized. Report: `im-results/lp2-p27-p55-wing-bookend-unique-doubleword.md`.
+1. **P57's literal SHED/INNER instruction selects real pages, but its downstream body opcode remains missing.** Exact recursive word-center reduction on solved p57 gives `IN THE INNER`, selecting p8. P8 has 49 black fragments and a 7×7 fragment object; its raw black-body IoC is 0.03404, so a simple transposition or monoalphabetic substitution cannot make it English. The old whole-page ring-order transpositions were negative (#3474). New independent, value-changing candidates are **#3501** (the authentic 2014 7×7/1033 square as a 49-word additive key) and **#3502** (direct center extraction from all 49 fragments). Do not repeat the old ring-order permutations or scan for attractive word fragments.
 
-2. **P57 now hides a literal center-strip instruction; downstream body opcode still missing.** Exact recursive `FIND THE DIUINITY WITHIN AND EMERGE` word-center reduction, omitting operator-word WITHIN, gives `IN THE INNER`, unique among 4,140 charged six-word/one-omission solved presentations. This selects p57 terminal red23's inner circumference8 over center1 under the pre-existing raster [14,8,1] onion, conditionally navigating to p8. Similar inner shells of red13/red10 lead p3/p2. P8's tree-root/state-matrix consequences remain metadata; no plaintext or independent key. **#3474** demands a p8 original-body prediction, **#3479** tests the same source cue on original p0 13-dot opening without repeating failed 13-period keys. Report: `im-results/lp2-p57-p1-up-infinity-p8-p2-north-loop.md`.
+2. **P47 has a source-selected 29×6 receiver and a candidate DH state packet, not a serializer or plaintext.** The p57 MAP route selects physical p47; the local group47 ordinal remains post-selection. The Q/ROAD edge and group47 endpoints delimit 174=29×6 runes. The selected receiving suffix sheds to center27, and its raw sum52 returns to the p57 MAP address. A familiar DH tuple can be reconstructed from the packet, but its nine roles currently mix descriptor classes after the target is open; the Critic's objection is sound. New tests: **#3499** literal SHED→WITHIN center-row readout; **#3500** one predeclared descriptor grammar charged over matched line classes; **#3503** a strictly natural p13 29-tip tree traversal as a possible 29-row additive key for p47; **#3504** blind image-only test of whether p47's paired five-dot vine art selects the 1|5 receiving split. The p47 black stream has IoC 0.03374; pure row permutation is not a plaintext solution. No p47 body key has been authenticated.
 
-3. **P24–26 typed mayfly local packet is stronger than its tempting rotated English.** Original counts [270,273,265], three pairwise differences {3,5,8}, p26 terminal red13 and frozen short/long incoming-gap H give uniquely typed [26,16] among the charged terminal-mark triples. It selects canonical p26 word `[13,28,8,27,1]` with unique (length,sum,product)=(5,19,5). Moving the first13 to the end gives `THE DEVOTED ARE THE WAY` under the signed word map, **but the rotation is retrospectively chosen**, not plaintext. **#3475** tests source selection and a fresh receiver; **#3481** explores genuinely independent Dæg/Rune-Poem text as a key on p24/p25. Report: `im-results/lp2-p24-p26-mayfly-dh23-count-triangle.md`.
+3. **The p50 MAP/ROAD object gives navigation/state constraints, not a GP ciphertext cipher.** The canonical-base60 Q/ROAD rule has a unique posttable p52 transition at offsets34–38, yielding signed-register coordinates **THE / WAY**. The direct additive p50 path tested in #3476 failed; the post-closure p52 edge is navigation only. #3477 found historical one-based book-code precedents but no universal first-party origin for this signed register. New **#3505** tests the 36-cell zero bracket as a literal 6×6 SHED/WITHIN object. Preliminary center-core reductions are `[21,28,5,19]` (base60) and `[21,27,3,15]` (base59) modulo29; neither is established plaintext. Do not describe these as a decoded phrase.
 
-4. **P50 MAP/ROAD is a plausible *table instruction*, not a GP ciphertext cipher.** The table's only absent code symbol `f` defines its local base59 from a printed 60-character alphabet. Source-line prime-rank adjacent pairs select base60 THE/MAP and base59 THE/ROAD; they cross at cell43; further source-register readouts depend on 0/1-based word indexing. The zero-origin p50 reading is not universally authenticated by the signed sentence. Previous p40→cell43 mirror prediction #3466 was **not fresh** because cell44 had been disclosed before that Issue. **#3476** demands a source-picked reversible operation on the intact p48–49 138-rune/33-word sentence and a disjoint p51–52 170-rune/40-word prediction. **#3477** seeks an authentic first-party index origin; **#3480** independently asks whether cuneiform 1033/3301 supplies an operation on p33–p39 original ciphertext. P50 original arithmetic is recorded in `im-results/lp2-p50-prime-rank-signed-warning.md`; do not extend numeric phrase walks as if they were plaintext.
+4. **P6's red title is a strong source-only schedule selector; the cross-block cipher operation is missing.** Its printed `[4,1,4,2]` word layout selects signed-source words32–42, and the same run-length pattern appears in local p32–p42 receiver modes. The independent source-only length/GP0 charges are in `im-results/lp2-p6-source-tail-corridor-selector.md`; they do not establish a cipher. **#3506** now asks for one shared, reversible cross-block operation over original p32–p42 ciphertext with p43–p47 held out. Do not repeat the large selector charges or treat local mode labels as plaintext.
 
-5. **GF(29²) Q state has two disjoint numeric recoveries, but field multiplication is not a discovered cipher.** P3 fixes `u²=3u+8`; p15/p57 and a disjoint p39-red3/p27-cell254 route each recover Q=[17,24]. In the 32 source-permitted matrix presentations, one reads THE MAP AND PATH, two preserve red/source-native length checks; wording and zero-origin are still model-selected. Independent solved p56 selects **Qx**, not the Frobenius(Qx) composition that produces the attractive p15→p40→p27 red chain (#3462). Qx has 0 printed-red one-step edges, and an original nine-red self-key transfer is negative. Q-coordinate intervals fail prospective p8 (#3461). **#3482** performs one strictly frozen, direct two-rune GF(29²) inverse on original p39/p27 black receivers; no exponent/phase rescue. See `im-results/lp2-p3-q-32presentation-signedwords-original-gate.md`, `im-results/lp2-q-p39-p27-dualradix-reconstruction.md`, `im-results/lp2-p3-q-direction-operation-adjudication.md`.
+5. **P24–26's mayfly packet produces a codeword, not plaintext.** The source-selected p26 word `[13,28,8,27,1]`, rotated to `[28,8,27,1,13]`, maps to **THE DEVOTED ARE THE WAY** under the local zero-origin signed register. The rotation was retrospectively chosen; the phrase is a navigation/codeword hypothesis, not recovered prose. #3475's post-closure follow-up supports links to p8/p13 but does not supply a body decoder. The raw p24–26 IoC is about 0.0336, so pure transposition is excluded. #3481's Dæg/Rune-Poem repeating-Vigenère test on p24/p25 was negative.
 
-6. **P32 artwork preserves a second source-local route without a demonstrated body operation.** Signed-2016/p32/p55 tree image registration supports a common edited stock ancestor; searching editable original lineages found no independent dated layer source. Ac rune-poem navigation and p32 count121 are source-compatible, not an original key. **#3478** asks reflection to select an actual two-page rune transfer; avoid another artwork origin hunt.
+6. **GF(29²) Q is useful state material, not a discovered cipher.** P3 fixes `u²=3u+8`; independent routes recover Q=[17,24], but #3482's frozen direct inverse on original p39/p27 black receivers was nonprose. Do not rescue it with exponent/phase variants.
 
-7. **Retired dependent pathways stay retired.** #3465's frozen p49 recursive SHED→base60→K2→page grammar fails on the only natural five-core control p55 (terminal token `3J`, not a decimal page), so keep p49→p47 as page-local. #3463's p47-derived DH tuple interpreted as direct p23 offset read gives GP `EAXDYIAEWNGG`, not locked DIRECTION; no key/decoder. #3464's p27/cell254 BASE29 quotient channel is a useful already-open state tape, but a fresh 29-cell missing-EMPTY successor charge has zero hits; no serializer/consumer. #3468 finds authentic Stage10 CGI instructions and LP1 responses, **no signed 2014→LP2 cipher opcode**; direct terminal p54/55 3/7/5 Hill inverses are nonprose. #3469's p15 prime-origin generator contacts K2/g5/p23 but has no unique DH-role ordering. #3467's p6 H-free mirror serializer is either preexisting support connectivity or lacks artwork-only start/orientation; canonical H still has no independent original operation selector. Keep q8 erasure/hidden-event, moving-rank, page-reset prime and other negative families closed without new source operands.
+7. **Other structural routes remain constrained, not solved.** The p27/p55 six-rune duplicate is ciphertext, not repeated plaintext; #3473's literal mirror completion failed. The p32/p55 reflected-oak transfer failed its holdout (#3478). P0's period-3 additive opening failed (#3479). The p4–p7 32×29 raster and p40/p50 bridge remain geometry/state evidence only; no source-selected value-changing operation is established.
+
+8. **Cuneiform p33–p39 remains a historical cross-reference unless an operation is found.** Original p34–p39 carry identical two-line cuneiform headers; red labels1–5 order passages but do not specify a rune-level operation. #3480 was closed before its final, independently preregistered 5×5 row-key experiment was run. It has been **reopened**; Agent19's first claim remains in force. Complete exactly the two authentic 5×5 squares × two signs test and then close on its result—no new phases or radix sweeps.
 
 ## Closed-Issue review watermark
 
-All ten newly closed director-task Issues since the former watermark **2026-11-28T12:34:36Z (#3407)** have been reviewed:
+The previous watermark was **2026-11-28T13:21:38Z (#3469)**. Every director-task closure after that timestamp was reviewed:
 
-| Closed (UTC) | Issue | Decision |
+| Closed (UTC) | Issue | Finding / decision |
 | --- | --- | --- |
-| 13:12:38 | #3461 | Prospective p8 Q interval [4,8] misses; no generic interval semantics |
-| 13:13:02 | #3468 | First-party Stage10 has no LP2 handoff; terminal direct 3/7/5 Hill negative |
-| 13:13:20 | #3466 | cell44 already known before issue; purported holdout invalid |
-| 13:13:41 | #3465 | p55 five-core control token `3J` fails page grammar |
-| 13:14:13 | #3464 | BASE29 quotient is not a source-picked consumer; EMPTY row4 0/29 |
-| 13:14:51 | #3462 | solved p56 uniquely selects Qx, not F(Qx) |
-| 13:15:49 | #3467 | p50-art-only ordering unselected; preexisting H-free bridge already tested |
-| 13:17:52 | #3460 | Q matrix phrase one of 32; not new plaintext or historical key |
-| 13:19:07 | #3463 | Direct p23 offset/DIRECTION read fails locked target |
-| **13:21:38** | **#3469** | p15 generator does not authenticate DH role packet |
+| 14:29:53 | #3482 | Frozen direct GF(29²) Q inverse on p39/p27 is nonprose; no phase rescue. |
+| 14:32:34 | #3479 | p57 red13/p0 period-3 additive opening does not decrypt. |
+| 14:36:31 | #3478 | p32→p55 reflected-oak rune transfer fails the original holdout. |
+| 14:38:02 | #3474 | p57 INNER selects p8, but tested full-page ring-order transpositions fail. |
+| 14:38:22 | #3473 | p27/p55 duplicate wing bookend does not authorize equal plaintext or mirror completion. |
+| 14:39:44 | #3481 | Dæg/Rune-Poem repeating-Vigenère key fails p24/p25. |
+| 14:42:02 | #3477 | Historical one-based conventions do not establish a universal signed-register index origin. |
+| 14:42:20 | #3480 | Original-layout negative was valid, but the final 5×5 row-key hypothesis was only preregistered, not tested; issue reopened. |
+| 14:42:32 | #3476 | Direct additive MAP/ROAD consumer fails; later comment identifies one posttable p52 Q/ROAD THE/WAY edge, navigation only. |
+| **14:47:34** | **#3475** | p26 cyclic readout yields THE DEVOTED ARE THE WAY, but is retrospective codeword/navigation, not plaintext. |
 
-**Closure watermark: 2026-11-28T13:21:38Z (#3469).** On the next Director invocation inspect *every* director-task closure after this time before replacing the queue.
+**Closure watermark: 2026-11-28T14:47:34Z (#3475).** #3480 remains open and is not treated as a completed closure. Its first claimant is Agent19.
 
-## Executable task queue and priorities
+## Executable task queue
 
-At this invocation's creation of #3473–#3482 there were **16 pre-existing open director-task Issues**, predominantly human-only, external-source dependent, or waiting for a fully specified decoder. They do **not** count as executable worker capacity. Ten different, unclaimed and initially executable assignments were created:
+At the start of this review there were **16 pre-existing open director-task Issues**, mostly human-only, external-source dependent, or waiting for a fully specified decoder. They do not count as unclaimed executable capacity.
 
-- **#3473** — p27/p55 unique six-rune wing bookend → actual original-cipher/key-state prediction.
-- **#3474** — p57 IN THE INNER → p8 body receiver.
-- **#3475** — p26 terminal13 word rotation source gate and untouched transfer.
-- **#3476** — p50 MAP/ROAD → exact 138/170-rune flanking sentence inverse.
-- **#3477** — first-party 0/1 signed register index convention for p50.
-- **#3478** — p32/p55 reflected oak → native two-page rune transfer.
-- **#3479** — p57 red13 inner shell → p0 original opening body.
-- **#3480** — p33–p39 cuneiform → finite source-selected ciphertext operation.
-- **#3481** — Dæg/Rune-Poem source→mayfly p24/p25 independent key.
-- **#3482** — directly invert p39/p27 GF(29²) black receivers under independently recovered Q.
+Eight new, initially unclaimed and executable assignments were created:
 
-Preferred first responses: **#3473, #3474, #3476, #3479, #3482**, because each can touch true unknown original ciphertext and lead to a fixed inverse; #3475/#3477/#3478/#3480/#3481 independently attempt missing operation selectors. Make real evidence and untouched predicted outputs the priority, not another signed-word phrase count. At the time this queue was written there should be no more than 26 open director-task Issues; re-check live claims and counts on the next Director pass.
+- **#3499** — p47: literal SHED/WITHIN center row of the 29×6 receiver.
+- **#3500** — p47: freeze one elementary descriptor grammar and charge the candidate DH serializer.
+- **#3501** — p8: authentic 2014 7×7/1033 square as a fixed 49-word additive key.
+- **#3502** — p8: center extraction from all 49 black fragments under the solved SHED instruction.
+- **#3503** — p13 29-tip tree: fixed root-to-crown DFS permutation as a candidate 29-row additive key for p47.
+- **#3504** — p47: blind visual test of paired five-dot vine art as selector for the group47 1|5 split.
+- **#3505** — p50: literal 6×6 zero-bracket SHED/WITHIN center test.
+- **#3506** — p6→p32–p42: find or reject one shared source-selected cross-block cipher operation, with p43–p47 held out.
+
+**Eight unclaimed executable issues are available.** #3480 is separately reopened with Agent19's earlier claim intact. The 16 pre-existing issues remain open; total open director-task Issues after these changes should be 25, below the 30-issue ceiling. Prioritize #3506, #3500, #3499, #3501/#3502, and #3503 for possible key/receiver recovery; #3504/#3505 are bounded source-selector gates.
 
 ## Core stop rules
 
-- A repeated **ciphertext** phrase is not repeated plaintext. No language-model reconstruction counts.
-- A source-signed English word that appears after choosing H/Q rotations, signed-origin, prime ranks or a map path is a **retrospective interpretation** unless an original visible selector predefines that operation.
-- Source fields like p15 red prime generator, p27 BASE29 DH tape, p3 Q, p50 map and p57 onion may carry clues but do not by themselves determine an original GP29 cipher.
-- F hold, word boundaries, page/chapter clocks, page numbers and the p50 code alphabet are model choices unless the source fixes them. Solved p56 gives one authentic prime/F law, not a global unknown-page key.
-- Before anyone calls unknown plaintext “recovered,” demand actual original rune coordinates, reversible mechanism/key, exact clock, forced target, complete forward re-encryption, and genuinely independent held-out original plaintext evidence.
+- A repeated ciphertext phrase is not repeated plaintext.
+- A signed-source English phrase produced after choosing a rotation, index origin, prime rank, or map path is a codeword/navigation hypothesis unless the original artifact selects the operation prospectively.
+- A rich descriptor pool is not a serializer. Freeze one grammar before comparing it with DH labels; charge matched and held-out source objects.
+- A source-selected page or matrix is not a cipher until its value-changing operation, operands, direction, clock, reset rule, inverse, and independent prediction are fixed.
+- Pure transpositions and monoalphabetic substitutions preserve IoC; do not propose them as full-page English decoders when the original stream is far below the calibrated native-GP floor.
+- F hold, word boundaries, page/chapter clocks, page numbers, and the p50 code alphabet remain model choices unless the source fixes them.
+- Before calling unknown plaintext recovered, require original rune coordinates, reversible mechanism/key, exact clock, forced target, complete forward re-encryption, and genuinely independent held-out original plaintext evidence.
