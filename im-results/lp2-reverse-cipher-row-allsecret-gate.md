@@ -41,7 +41,7 @@ The forward-emission result on the same p49 page has 74 matches (Gibran 6, Shake
 
 ## Positive control: the reverse implementation is genuinely invertible
 
-A seeded positive cryptogram was generated from a contiguous 12,956-rune Gibran passage at offset 18,000, using 55 independent page charts and the exact reverse recurrence above. In each row, plaintext NG was mapped to the row's context value to create repeated-neighbour ciphertext events. The resulting plant has 100 equal-neighbour outputs. The inverse permutation tables recover **12,956/12,956** plaintext runes, and the blind source locator finds the true donor offset independently on **all 55 pages**. The test therefore accepts a real, low-repeat reverse-emission cipher; the original failure is not a broken reverse implementation.
+A seeded positive cryptogram was generated from a contiguous 12,956-rune Gibran passage at offset 18,000, using 55 independent page charts and the exact reverse recurrence above. In each row, plaintext NG was mapped to the row's context value to create repeated-neighbour ciphertext events. The resulting plant has 100 equal-neighbour outputs. The inverse permutation tables recover **12,956/12,956** plaintext runes. The blind source locator then searches the entire **62,492-rune Gibran reference** independently for every planted page: it finds the true donor offset on **all 55 pages**, with 65 compatible windows total (exactly one on 54 pages; 11 on p55, including 10 false alternatives). The test therefore accepts a real, low-repeat reverse-emission cipher and recovers its true source offsets; the original failure is not a broken reverse implementation.
 
 ## Was reverse reading independently selected?
 
