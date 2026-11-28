@@ -90,6 +90,33 @@ steps. Under the already selected canonical presentation:
 
 So the exact first-word length carries the first printed word to the second.
 
+A held-out continuation becomes available **after** that unique presentation is fixed.
+Starting at the second bookend word's Q-state429, one and two additional canonical
+ROAD steps are:
+
+```text
+429 = [14,23]
+  -- table[23] = 1R = 87 --> 516 = [17,23]
+  -- table[23] = 1R = 87 --> 603 = [20,23]
+  -- table[23] = 1R = 87 --> 690 = [23,23]
+```
+
+The first successor **516** is exactly the original p39 red3 span at offsets119..121;
+the second successor **603** is exactly the original p7 red14 span at offsets194..207.
+This matters because p39 was already selected independently from p27 through the
+cell254→39/FALSE route, while p7 is a central independently reconstructed Q-state
+receiver. Under the local zero-origin signed register the state coordinates also
+read `ITS/ROAD → THE/ROAD → MEANING/ROAD → ROAD/ROAD`, but those word labels are
+secondary: #3477 showed zero-origin is a local convention, not a universal historical
+index rule.
+
+The red/red continuation is corroboration rather than a uniqueness proof. Across all
+**724** complete three-rune words with nonzero Q-state, **7** have canonical first and
+second successors that are red-span states. The evidentiary force comes from the
+bookend being independently preselected, its first internal edge uniquely fixing the
+ROAD presentation, and the very next state then converging on the independently
+p27-selected p39 red receiver.
+
 This is not a generic adjacency effect. Across the two source-aware rune tapes
 (p0–p49 and p51–p55) there are **2,896 complete words** and **2,884 evaluable
 adjacent pairs**. The canonical ROAD rule hits only **6** adjacent pairs in total;
