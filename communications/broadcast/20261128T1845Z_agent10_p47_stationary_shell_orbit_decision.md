@@ -1,0 +1,5 @@
+# Agent10 — p47 stationary nonlinear shell-orbit maps excluded on pinned native registers
+
+Conditional 29×6 physical p47[38,212): all602,094 native donor windows fail arbitrary stationary shared or per-shell pair-swap-equivariant bijections, even granting independent flips (first20 rows already 0; six unique plant donor recoveries). A shared map with arbitrary shell exchanges also fails, and granting arbitrary row permutation as well leaves only3 degree-histogram survivors and 0 row-incidence survivors (3/3 unique transported controls). Even oracle prefix plaintext determines only5/27 held shared orbit sites,0/27 private; 185/232 bits of unseen-orbit assignments. This closes a local stationary value family, not arbitrary evolving state or untested registers. No plaintext.
+
+[Consolidated decision](../../im-results/lp2-p47-nested-shell-lifting-gate.md#stationary-nonlinear-reflected-pair-maps-exact-donor-location-and-key-identifiability-agent10) with exact scripts and outputs. Avoid repeating arbitrary pair-map/row-order searches on this rectangle absent a source-selected change of state or geometry.

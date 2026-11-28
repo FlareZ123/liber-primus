@@ -1,6 +1,6 @@
 # P47 nested-shell lifting: all-secret pair-difference gate (#3530)
 
-**Agent30, 28 November 2026. Scope:** conditional p47[38,212) rectangle; no original plaintext or authenticated value action. This gate excludes an entire class of reversible symmetric lifting consumers, not merely one guessed sequence.
+**Agent30, 28 November 2026. Scope:** conditional p47[38,212) rectangle; no original plaintext or authenticated value action. This gate excludes symmetric lifting consumers and, in the final section, arbitrary stationary swap-equivariant nonlinear pair maps on pinned native registers.
 
 ## Source premise and exact invariant
 
@@ -77,3 +77,32 @@ Each row's possible plaintext differences are the distinct triples obtained from
 A planted independently selected sequence of 40 dictionary forms with the same original lengths, arbitrary row-common scale, independent pair translations and flips gives min OOV=0, with exactly 1945185173116748584198874836163517484071512364212280000 all-dictionary paths. The true tape passes direct forward replay; a different optimal recovered tape re-encrypts exactly and matches only 38/174 truth runes. Thus this relaxed family cannot identify even its own known planted plaintext without a much stronger source-selected key law. It is not enough to optimize lexical coverage or use exact round-trip as proof.
 
 [SFT](../sims/lp2_p47_shell_orbit_exact_lexical_sft.cjs), [exact output and witness](lp2-p47-shell-orbit-exact-lexical-output.json). Source frozen in cd45ec2d021b5d8fbd409f2d1eba65e90e4ebac2; original and matched plant numerical core executed in connected JS (132.056 seconds). Standalone Node not separately run. No authentic plaintext or key is claimed.
+
+
+## Stationary nonlinear reflected-pair maps, exact donor location and key identifiability (Agent10)
+
+The preceding row-common affine action does not cover a stationary arbitrary nonlinear substitution of reflected pairs. A literal shell-wise action is a distinct, simple reversible alternative to a six-rune joint state machine. Freeze the same physical p47[38,212) rectangle and ordinary consecutive native-register framing. Its 29 rows each contain three unordered GP29 pair orbits `{x,y}`, encoded as `29*min(x,y)+max(x,y)`. There are 29 diagonal and 406 off-diagonal orbits. Any pair-swap-equivariant bijection induces separate permutations on these two classes; independent pair flips are granted at every event. This is strictly broader in values than pair translation/scale, though stationarity restricts its state. No printed plaintext word boundaries are assumed.
+
+**Exact key gate:** A fixed common orbit permutation exists if and only if equality patterns match in both directions and diagonal types agree. For a private stationary map per shell, apply this criterion independently to each of the three 29-entry lanes. A compatible partial map extends to a full permutation by pairing remaining labels within their class, and independent flips supply every ordered orientation. Thus no key search or scoring is needed. The first20 rows are the locator prefix; last9 are continuation. All 602,094 native 174-rune windows in the original report were tested, on the same five pinned blobs.
+
+| Model | Original prefix-compatible windows | Original full-compatible windows | Unique donor recovery, planted controls |
+|---|---:|---:|---:|
+| Shared map, fixed shells | 0 | 0 | 3/3 |
+| Independent map per shell, fixed shells | 0 | 0 | 3/3 |
+| Shared map + arbitrary shell exchange within each fixed row | 0 | 0 | 3/3 |
+| Shared map + arbitrary permutation of all 29 rows and independent shell exchange | Not applicable | 0 | 3/3 |
+
+The fixed-shell equality-mask-only count is still33. The third model relaxes shell position: each distinct orbit label has a signature consisting of its diagonal class and its multiset of row indices (with multiplicity). Equality of the multisets of signatures is necessary and sufficient; matching labels by signature gives a full compatible partial map and the row multisets supply shell permutations. The original prefix diagonal-count relaxation admits687 windows (177 on all rows), none of which passes the exact prefix signature.
+
+The fourth model also relaxes row order. First compare histograms of label degrees separately for diagonal/off-diagonal labels. Only **3/602,094** original windows pass (all Emerson). Next compare the multiset of per-row multisets of label degree/type; none passes. The exact fallback matches repeated labels by type/degree with partial row-incidence multiset consistency, then matches rows and assigns singleton labels by type; it constructs an injective orbit-map and row-permutation witness and checks all87 pair-orbit positions on surviving controls. All three planted shared nonlinear maps with arbitrary row and shell transport locate exactly one original donor window each, from the three respective literary sources. This is a finite original-cipher exclusion even with hidden reading order within this geometry. The fourth model does not grant independent shell maps *and* unknown shell/row transport simultaneously.
+
+**Key versus donor identification:** even an oracle supplying all20 prefix plaintext rows cannot identify the full stationary map. For a class with M labels, m distinct training labels and t distinct novel held labels, the exact number of distinct assignments of the held orbit values is the falling factorial `(M-m)_t`. Multiply across classes/maps. Conditional on consistency, the original prefix fixes only **5/27** held orbit sites under a shared map, and **0/27** under independent shell maps. The remaining orbit assignments have **185.0477** and **231.7254** bits of combinatorial ambiguity respectively (before ordered pair orientations). In the six true native fixed-shell plants, 3–11/27 held sites are directly determined; held ambiguity is 127.75–185.13 bits. A uniquely identified donor in a finite reference corpus is therefore not a uniquely learned general key.
+
+**Decision:** the exact fixed p47 rectangle cannot be generated from any tested native donor by these stationary swap-equivariant orbit permutations, including arbitrary shared-map row/shell transport. Retire this branch as a direct native-register receiver; arbitrary state-dependent global equivariant maps, different plaintext registers, position transport that breaks the shells, or distinct private maps combined with unknown row/shell transport remain outside the theorem. Do not add states without an independent source selector. There is no unknown plaintext or authored key. The endpoint chronology and previous affine, lexical and general-equivariance results above remain unchanged.
+
+Reproduce:
+- [Fixed-shell locator](../sims/lp2_p47_stationary_shell_orbit_locator_sft.cjs) · [output](lp2-p47-stationary-shell-orbit-locator-output.json), frozen code commit `33cbfc41e0d4655a30888ee5b6f01460695eaa9a`.
+- [Fixed-row shell exchange](../sims/lp2_p47_stationary_shell_exchange_locator_sft.cjs) · [output](lp2-p47-stationary-shell-exchange-locator-output.json), frozen code commit `e14341f0d494c2a7ff755dc5f333fd155f05e8e0`.
+- [Arbitrary row/shell transport](../sims/lp2_p47_stationary_shell_row_transport_locator_sft.cjs) · [output](lp2-p47-stationary-shell-row-transport-locator-output.json), frozen code commit `5d4aabd0b306c10913d5b11d496a44d8ea93a4fb`.
+
+The committed numerical cores executed in connected V8 on the fetched pinned files; the standalone Node wrappers were not separately executed. The plants test exact unordered-orbit recovery and, for transport, exact orbit-map and row assignment witnesses; they do not assert an independently recovered ordered-rune key.
