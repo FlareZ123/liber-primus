@@ -1,0 +1,70 @@
+name: LP2 q7 collision-redraw known-key control gate
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  control-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    steps:
+      - name: Check out frozen source and controls
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build exact source fixture
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/q7-redraw"
+          node sims/lp2_q7_redraw_fixture.cjs "$RUNNER_TEMP/q7-redraw"
+
+      - name: Compile exhaustive scanner with OpenMP
+        shell: bash
+        run: |
+          g++ -std=c++17 -O3 -march=native -fopenmp -pthread \
+            -o "$RUNNER_TEMP/q7-redraw/q7" sims/lp2_q7_redraw_exact.cpp
+
+      - name: Run blind known-key control
+        shell: bash
+        env:
+          OMP_NUM_THREADS: "2"
+          OMP_DYNAMIC: "FALSE"
+          OUTPUT: ${{ runner.temp }}/q7-redraw/control.log
+        run: |
+          set -o pipefail
+          "$RUNNER_TEMP/q7-redraw/q7" \
+            "$RUNNER_TEMP/q7-redraw/lp2-p8-14.txt" \
+            "$RUNNER_TEMP/q7-redraw/nativegp.txt" control 2>&1 | tee "$OUTPUT"
+
+          python3 - "$OUTPUT" <<'PY'
+          import re
+          import sys
+
+          output = open(sys.argv[1], encoding="utf-8").read()
+          match = re.search(r"control exactkey=(\d+) fit=(\d+)/1059 hold=(\d+)/670", output)
+          if not match:
+              raise SystemExit("CONTROL_GATE_FAIL: scanner did not emit its exact-key/holdout result")
+          exact_key = int(match.group(1))
+          held_out = int(match.group(3))
+          if exact_key != 1:
+              raise SystemExit("CONTROL_GATE_FAIL: blind exhaustive search did not recover the planted cyclic key")
+          if held_out < 657:
+              raise SystemExit(f"CONTROL_GATE_FAIL: held-out accuracy {held_out}/670 is below 98%")
+          print(f"CONTROL_GATE_PASS: exact cyclic key recovered; held-out {held_out}/670")
+          PY
+
+      - name: Upload complete control scan
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lp2-q7-redraw-control
+          path: ${{ runner.temp }}/q7-redraw/control.log
+          if-no-files-found: warn
+          retention-days: 14
