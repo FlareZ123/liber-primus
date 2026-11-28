@@ -107,6 +107,16 @@ function advance(exponent, steps) {
   return exponent;
 }
 
+function powMod(base, exponent, modulus) {
+  let out = 1 % modulus;
+  while (exponent > 0) {
+    if (exponent & 1) out = (out * base) % modulus;
+    base = (base * base) % modulus;
+    exponent >>= 1;
+  }
+  return out;
+}
+
 const tapes = [
   seamWords(Array.from({ length: 50 }, (_, index) => index), "p0-49"),
   seamWords([51, 52, 53, 54, 55], "p51-55"),
@@ -165,6 +175,41 @@ assert.deepEqual(
   [[47, 38, 42]],
 );
 
+// The visual tuple plus the uniquely selected raw edge reconstructs the
+// historical DH23 register without using solved p57 or the conditional group47.
+const selected = hits[0];
+const X = selected.left;
+const Y = selected.right;
+const sum29 = (values) => mod(values.reduce((sum, value) => sum + value, 0));
+const product29 = (values) => values.reduce((product, value) => mod(product * value), 1);
+
+const recovered = {
+  q: X.length,
+  p: sum29(X),
+  a: product29(X),
+  g: floral.g,
+  K: floral.K,
+  e: floral.e,
+  b: X[2],
+};
+assert.deepEqual(X, [1, recovered.e, recovered.b, recovered.q]);
+assert.equal(Y.length, recovered.K);
+assert.equal(sum29(Y), recovered.e);
+assert.equal(product29(Y), 1);
+assert.equal((recovered.e * recovered.b) % (recovered.p - 1), 1);
+
+recovered.A = powMod(recovered.g, recovered.a, recovered.p);
+recovered.B = powMod(recovered.g, recovered.b, recovered.p);
+const sharedFromA = powMod(recovered.A, recovered.b, recovered.p);
+const sharedFromB = powMod(recovered.B, recovered.a, recovered.p);
+assert.deepEqual(
+  recovered,
+  { q: 4, p: 23, a: 6, g: 5, K: 2, e: 3, b: 15, A: 8, B: 19 },
+);
+assert.equal(sharedFromA, recovered.K);
+assert.equal(sharedFromB, recovered.K);
+
+
 // Inside the decorated p40-p55 chapter there are four Q/ROAD edges.
 // The 3/2/5 visual legend still selects only p47.
 const regional = edges.filter((edge) => edge.from.page >= 40 && edge.from.page <= 55);
@@ -185,8 +230,14 @@ console.log(JSON.stringify({
   floral,
   edges,
   selected: hits[0],
+  recovered_DH23: {
+    ...recovered,
+    sharedFromA,
+    sharedFromB,
+    edgeShape: "[1,e,b,q] | [K,e,product1]",
+  },
   regional_edge_pages: regional.map((edge) => edge.from.page),
   decision:
-    "The source-visible floral cardinalities e/K/g=3/2/5 select p47:38->42 uniquely among all six frozen Q/ROAD edges and among the four edges inside the decorated p40-p55 chapter. P52 shares e=3 and g=5 but fails K because its next word has length5, so the two outlined left sites are discriminating rather than redundant.",
+    "The source-visible floral cardinalities e/K/g=3/2/5 select p47:38->42 uniquely among all six frozen Q/ROAD edges and among the four edges inside the decorated p40-p55 chapter. The selected raw pair then reconstructs q=4,p=23,a=6,b=15,A=8,B=19 and verifies shared K=2, without using solved p57 or group47. P52 shares e=3 and g=5 but fails K because its next word has length5.",
 }, null, 2));
 console.log("SFT PASS: floral 3/2/5 uniquely selects the p47 Q/ROAD edge");

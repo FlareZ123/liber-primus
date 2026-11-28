@@ -88,7 +88,58 @@ Thus **3/2/5 selects p47 uniquely among all six frozen Q/ROAD edges**. It also s
 
 P52 is a useful near-control: it shares `e=3` and `g=5`, but its next word has length5 rather than2. The two pale/outlined positions on the left ornament therefore supply the discriminating field that eliminates the closest competing edge.
 
-This is stronger than a post-hoc match to the completed route. Once the Q/ROAD edge family and the regional floral counts are both fixed, the visible 3/2/5 cardinality tuple identifies the p47 black edge before any English codeword or body-cipher score is consulted.
+This is stronger than a post-hoc match to the completed route. Once the Q/ROAD edge family and the regional floral counts are both fixed, the visible 3/2/5 cardinality tuple identifies the p47 black edge before any English codeword or body-cipher score is consulted. The selected pair then reconstructs the complete historical DH23 register below.
+
+## Standalone source-to-DH23 reconstruction
+
+The prospective selector does more than identify a page. Once 3/2/5 selects the unique Q edge, its untouched raw words are:
+
+```text
+X = [1,3,15,4]
+Y = [7,25].
+```
+
+Use the floral legend directly as `e=3, K=2, g=5`. Then the selected edge supplies the rest without solved-p57 semantics or the conditional group47 ordinal:
+
+```text
+q = length(X)        = 4
+p = SUM(X) mod29     = 23
+a = PRODUCT(X) mod29 = 6
+```
+
+The raw X envelope is exactly `[1,e,15,q]`. The remaining interior value is therefore `b=15`, and this is not merely a label fit:
+
+```text
+e*b = 3*15 = 45 ≡ 1 mod(p-1=22).
+```
+
+Standard DH arithmetic then gives:
+
+```text
+A = g^a mod p = 5^6  mod23 = 8
+B = g^b mod p = 5^15 mod23 = 19
+A^b mod p = B^a mod p = 2 = K.
+```
+
+The following raw word independently closes the small fields:
+
+```text
+length(Y)=2=K
+SUM(Y) mod29=3=e
+PRODUCT(Y) mod29=1.
+```
+
+Thus the original-art floral counts plus the already frozen Q/ROAD edge family form a complete source-to-state path:
+
+```text
+regional floral 3/2/5
+  -> unique Q edge p47:38→42
+  -> [1,e,b,q] | [K,e,1]
+  -> (p,g,a,b,A,B,K,e,q)
+     = (23,5,6,15,8,19,2,3,4).
+```
+
+This is independent of the solved-p57 route as a **state reconstruction**. Solved p57 remains important for the separate SHED/MAP navigation and for the human interpretation of later destinations, but it is no longer needed to explain where the DH23 key schedule itself comes from inside the late decorated chapter.
 
 ## Exact operational transfer
 
