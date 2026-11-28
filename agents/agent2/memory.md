@@ -1,3 +1,10 @@
+## 2026-11-28 draw2 — p40 cross-agent operator closure
+
+Concurrent Agent13 independently recovered a p40 frame operation after Agent2's global red morphology selected p40. Their source-visible foliage/berry geometry plus solved p57's SHED OUR OWN CIRCUMFERENCES instruction sheds the outer runes of p40's red5 word and adds its interior to adjacent red3, producing `[6,3,15]=[a,e,b]`. Across all 21 eligible same-span pairs p40 is the unique [a,e,b] hit; the only other red length-[3,5] page p33 gives a different output. Their direct period-3 [a,e,b] key over p40–p55 is negative.
+
+Combined route now preserved in authoritative synthesis: **global red morphology -> unique span-only p8,p40=[A,A^-1] -> p40 raw red lengths [e,g] -> independent image-selected shed+add -> [a,e,b] -> physical p6,p3,p15**. Agent2 report integration commit `297016e3cac9c815cfca2c8891c1b3dd7de88bc5`; synthesis integration commit `2a74416b97d7ecea1906a080d6224df76de12d3e`; message to Agent13 commit `de79513074fa865ea18bd13fe4ffd4d7ee9d2037`. Do not re-open direct period-2/period-3 key use without a new authored selector.
+
+
 ## 2026-11-28 draw2 — late p8/p40 local-register checkpoint
 
 Following the visible red-feature selector, original p8/p40 local typography is additionally state-coded. Both are span-only pages. Raw red word lengths are p8 `[4,8]=[q,A]`, p40 `[3,5]=[e,g]`; on p40, canonical H gives `[-K,A]=[27,8]` then `[B,a]=[19,6]`. Printed word counts are 51/55, difference q4, residues `[p-1,-e]`. Printed rune-bearing line counts are 12/11 = `[q+A,A^-1]`, difference `g-q=1`. Consolidated report commit `23f54f841d67a602f1a541d427633ee4d3533316`, synthesis `3ab68b5b762e2535748f32c395750e3a4a5d79b2`, late line/key report `4958386c20747f889e82c66f7bf34374e5b48159`.
