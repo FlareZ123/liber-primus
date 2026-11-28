@@ -16,3 +16,11 @@ Each original anchor independently has zero compatible chart in each mode. The e
 Frozen source: [SFT](../sims/lp2_p47_nonlinear_shell_feedback_sft.cjs), commit 4687122661567ed6d6d15011edfdf941355526c3. Executed exact committed JS in V8 with repository input files and assert adapters; standalone Node command from repository root is documented in the script. [Machine-readable output](lp2-p47-nonlinear-shell-feedback-output.json), commit 3fe3a24c55196b38f3015b5ca4442b62b3b0a319.
 
 Decision: do not fit additional affine parameters for this particular nonlinear outer-to-inner shell transition. This excludes a source-shaped input-dependent receiver, not the p47 state object itself. No original plaintext recovered.
+
+## Stronger arbitrary-selector gate
+
+Remove every restriction on the row state. For each mirrored plaintext/ciphertext pair, compute the two required additive differences; enumerate the exact set of affine value charts (812 nonzero-slope lambda,beta) under which one permitted source pair produces them. Intersect these sets across all paired positions, ignoring the singleton center entirely, and union across all same-width dictionary candidates. This relaxes row choice independently per shell, including arbitrary non-affine row labels, arbitrary feedback and arbitrary initial rows. It even allows the most permissive family to choose each of the three depths, raw or descriptor representation and left/right orientation independently.
+
+Fixed-depth raw pair counts 29/28/28, fixed-depth descriptor 28/28/28, fully mixed family 268 unique ordered pairs. On all seven anchors the two fixed-depth families give zero individual word/chart hits. The fully mixed family gives maximum 5/7 common-chart support (one chart [3,21]); no complete seven-anchor support, and many per-anchor word candidates. This wider result does not exclude a model permitting two out-of-vocabulary anchors and is not a plaintext candidate. All three planted gates recover their common [17,6] chart uniquely over seven anchors.
+
+[SFT](../sims/lp2_p47_arbitrary_shell_selector_gate_sft.cjs) frozen at 529cec7714951683ea474bbb503bdc3ef4a2619c; [output](lp2-p47-arbitrary-shell-selector-output.json) 1cf482f5457cdb6e0d06eb577d4657872742d3fc. Exact V8 execution. Ordinary same-width shell-additive hypotheses only; no literal-F hold claim.
