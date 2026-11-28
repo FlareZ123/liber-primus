@@ -1,0 +1,340 @@
+{
+  "lex": 29060,
+  "anchors": [
+    [
+      631,
+      13
+    ],
+    [
+      754,
+      14
+    ],
+    [
+      833,
+      13
+    ],
+    [
+      1353,
+      14
+    ],
+    [
+      2341,
+      14
+    ],
+    [
+      2752,
+      13
+    ],
+    [
+      2886,
+      13
+    ]
+  ],
+  "controlScore": -2.798468145530366,
+  "modes": [
+    {
+      "v": 0,
+      "f": 0,
+      "calibration": {
+        "per": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "hist": [
+          659343,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            7,
+            12,
+            11,
+            9
+          ]
+        ]
+      },
+      "heldExact": 15,
+      "direct": [
+        {
+          "l": 1,
+          "mean": -3.402652584423547,
+          "longWords": 559,
+          "hits": 0,
+          "first": "BXDTHIFATH THFOOU AEEEO IOSP SIOOE UIYLTEIOLEOYD EYIOPA FXTHL DTHG XIR XLOR MGS OBMNIOY DMHEOMDHHXUP UX EAE EXR OEWY PFOESIOGW NHINGRTH YTHPOEOOEGJ OEING HXWL EY THWOE"
+        },
+        {
+          "l": 28,
+          "mean": -3.404584256959122,
+          "longWords": 559,
+          "hits": 0,
+          "first": "PRYNEAEACIO EAWRFN EIOA BGR ECC JYAECETHAEUUTI WEAEOBF OEAED NAEN FXL DESM DCO LRBIOAN UHEACIWIEOHUI DW UY IOEAIO JAC AEMAEOESTHE DJNXO HIWDBDIOT WB OETHEAL OER GOEO"
+        }
+      ],
+      "original": {
+        "per": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hist": [
+          659344,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    },
+    {
+      "v": 0,
+      "f": 1,
+      "calibration": {
+        "per": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "hist": [
+          659343,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            7,
+            13,
+            12,
+            9
+          ]
+        ]
+      },
+      "heldExact": 15,
+      "direct": [
+        {
+          "l": 1,
+          "mean": -3.407154172685519,
+          "longWords": 559,
+          "hits": 0,
+          "first": "BCEOWEOELTH ARHRIO JOEOE XHTH WOTH OANOEBTHFTINGHJ INGRLNOE OELJA IOIE LDR EAEANX THTHU OEACAEAG XEORHIAXEACOTH NY SING XOES SEAN OEEAAUWAB IOWGPG YTUYAEMOJ JP INEAH OEEO CDAE"
+        },
+        {
+          "l": 28,
+          "mean": -3.405722627238803,
+          "longWords": 559,
+          "hits": 0,
+          "first": "PJAEAFLCIO GMEANEO OEFNO SXP EASTH SEOCEOTHEASHEACL YBINGJJ DXWU EAAF REAF LXXX OSAE XUARPD TXEAINGTWEAAHAED XM MI IOPJ IOOEA IOOEINGIOYTHA AEOEWYT WOHDBUOEEO CJ OEWOEB GJ THHB"
+        }
+      ],
+      "original": {
+        "per": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hist": [
+          659344,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    },
+    {
+      "v": 1,
+      "f": 0,
+      "calibration": {
+        "per": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "hist": [
+          659343,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            8,
+            12,
+            12,
+            9
+          ]
+        ]
+      },
+      "heldExact": 15,
+      "direct": [
+        {
+          "l": 1,
+          "mean": -3.406266913263428,
+          "longWords": 559,
+          "hits": 0,
+          "first": "EOMMJDUCG LMTHHO EAXGTH PHAE OYU OETHOEAIOGOEEOSYR BEALIC XXXM DOED OEYT HSHB BJP AEIOLBOEF LENHRJFXSEOAE RH GU XEAT HTX INGCLIEATG SLPPING OELIOAEAXOY DS FHEOU ITH AFP"
+        },
+        {
+          "l": 28,
+          "mean": -3.405921054182125,
+          "longWords": 559,
+          "hits": 0,
+          "first": "ETHIBOSUD CEACEAL TAEGOE XXM AEMH ULHEOEOIMXEAEAP LXPOING BRIIO GYN EAIOEA WESX INGJH JIOBEAMF SRUNLHCYPYIO YN LA ARP INGIOTH OECAINGWPG INGNAECP BIOEOINGEAAEX OEN UOEAER IOX RIOX"
+        }
+      ],
+      "original": {
+        "per": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hist": [
+          659344,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    },
+    {
+      "v": 1,
+      "f": 1,
+      "calibration": {
+        "per": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "hist": [
+          659343,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            8,
+            13,
+            13,
+            9
+          ]
+        ]
+      },
+      "heldExact": 15,
+      "direct": [
+        {
+          "l": 1,
+          "mean": -3.4056333456931513,
+          "longWords": 559,
+          "hits": 0,
+          "first": "EOHJAELPXG CTHOYEO INGWJO FJING IGTH CILBHWIOEOBRG FPTYU TSTHU PUH IOAA THYTHX OJW JIOSOEOEX EOEBSPWHMOTHING JS OR INGYG IDTH AEFAENFE RLTHPC WWIINGINGIOUA BG EOIORO IOF FXING"
+        },
+        {
+          "l": 28,
+          "mean": -3.4049640432313453,
+          "longWords": 559,
+          "hits": 0,
+          "first": "EHAEIINGAEJD AEINGRTIO EOSUE FJD AEEOTH PYDBJDBEOONAE EHAEDO FMTA PRI YION BTINGX THGM AEIOXGMS EORSXPACRIYR EOU THIO LNL OIOTH AEOTOAYD MNJYB YEOEAEAINGOEAEA EAE LEBOE UD WBING"
+        }
+      ],
+      "original": {
+        "per": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hist": [
+          659344,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    }
+  ]
+}
