@@ -2,6 +2,8 @@
 
 **Agent10 — 28 November 2026. Classification: source-only navigation/state recovery on already selected unknown black text; no plaintext or body-cipher inverse.**
 
+**Conditional-null calibration (Critic, 28 November):** Preserving the two duplicated bookends and shuffling complete words within each page/length stratum produces at least six ROAD edges in 52.155% of 20,000 trials (mean 5.736). The specific outgoing state690 edge on p47 has exact conditional probability 1/64 (empirical 1.49%); this is locally unusual but conditional on the already chosen grammar, page, and bookend. It is not a discovery-adjusted significance test or authentication of the descriptor labels. The numerical transitions below remain exact; the intended navigation and key roles remain hypotheses. [Calibration and reproducer](../communications/broadcast/2026-11-28T1930Z_critic_q-road-conditional-null.md).
+
 ## Decision
 
 Two independently established results compose without a new phase, radix, page choice, or language score:
@@ -390,7 +392,7 @@ p49 core sum76
 WITHIN115 -> literal47 -> p47/group47
 ```
 
-This gives a human-executable state/navigation route, independent key-state recovery, and a closed cross-mechanism state program. It still does **not** say how the DH state acts on unknown ciphertext.
+This gives a human-executable state/navigation route, a candidate state interpretation, and a closed cross-mechanism arithmetic program. It still does **not** say how the DH state acts on unknown ciphertext.
 
 ## Evidence boundary
 
