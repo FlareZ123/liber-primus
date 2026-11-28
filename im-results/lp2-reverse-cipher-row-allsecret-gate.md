@@ -51,4 +51,4 @@ The solved p57 plaintext includes “SHED OUR OWN CIRCUMFERENCES” and “FIND 
 
 The reverse page-private q1 chart family has no source-compatible passage on 54 pages; the only p49 exception is null-like and leaves about 806 decimal orders of magnitude of key ambiguity. The seeded reverse plant validates the exact inverse, but does not rescue the original. Since the donor gate fails and no source selects reverse emission, no blind original inverse, suffix/prefix transfer or prose fit is justified. This is a **finite native-reference exclusion for this exact reverse one-prior family**, not a universal proof against unknown plaintext, non-native sources, changing state or a different cipher architecture.
 
-Reproduction: node sims/lp2_prev_ciph_reverse_perpage_anysource_locator_sft.cjs. The committed JSON contains every page/source count, p49 offsets, null trials and positive-plant page coverage.
+Reproduction: node sims/lp2_prev_ciph_reverse_perpage_anysource_locator_sft.cjs. The compact JSON records the exact p49 offsets, all matched-null trials and key-coverage summaries; the reproducer emits every page/source count and positive-plant page diagnostic.
