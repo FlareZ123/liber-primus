@@ -131,6 +131,57 @@ def compare_page(visual,expected):
 
 
 
+
+def glyph_with_attached_dot(item, templates):
+    """Recover rune from an x-connected small punctuation square.
+
+    Remove only disconnected 2-D components whose width/height are <=20px,
+    area <=250px. Reclassify the remaining stencil without consulting text.
+    The retained ink is 114px-tall; this does not delete a GP rune.
+    """
+    if item['width']<20:return None
+    nbits=118*105
+    source=np.unpackbits(np.frombuffer(
+        item['bits'].to_bytes((nbits+7)//8,'big'),dtype=np.uint8))[-nbits:]
+    source=source.reshape(118,105).astype(np.uint8)
+    visited=np.zeros((118,105),dtype=np.uint8)
+    tiny=[]
+    for y in range(118):
+        for x in range(105):
+            if not source[y,x] or visited[y,x]:continue
+            stack=[(y,x)]
+            visited[y,x]=1
+            cells=[]
+            ymin=ymax=y
+            xmin=xmax=x
+            while stack:
+                yy,xx=stack.pop()
+                cells.append((yy,xx))
+                ymin=min(ymin,yy);ymax=max(ymax,yy)
+                xmin=min(xmin,xx);xmax=max(xmax,xx)
+                for v in (yy-1,yy,yy+1):
+                    if not 0<=v<118:continue
+                    for u in (xx-1,xx,xx+1):
+                        if not 0<=u<105 or visited[v,u] or not source[v,u]:continue
+                        visited[v,u]=1
+                        stack.append((v,u))
+            if len(cells)<=250 and xmax-xmin+1<=20 and ymax-ymin+1<=20:
+                tiny.extend(cells)
+    if not tiny:return None
+    for y,x in tiny:source[y,x]=0
+    ys,xs=np.where(source>0)
+    if not len(xs):return None
+    left=int(xs.min())
+    width=int(xs.max()-left+1)
+    if width>=item['width']:return None
+    reduced=np.zeros_like(source)
+    reduced[:,2:2+width]=source[:,left:left+width]
+    b=int.from_bytes(np.packbits(reduced).tobytes(),'big')
+    obj=dict(item,bits=b,width=width)
+    (d,k),(e,_)=nearest(obj,templates)
+    if d>.06 or e-d<.01:return None
+    return (d,k,e-d,left-2,width,len(tiny))
+
 def source_shaped_joined_doublet(item, anchors):
     """Decode touching rune pair with no canonical-word, dictionary or crib input.
 
@@ -274,17 +325,26 @@ def main():
     report['source_pixel_spacing']=spacing_gate(visual)
     print('SOURCE_PIXEL_SPACING',json.dumps(report['source_pixel_spacing']))
     decomp_cache={}
+    dot_cache={}
     merged=[]
+    dotted=[]
     for x in data:
-        if x['hash'] in decomp_cache:
-            candidate=decomp_cache[x['hash']]
-        elif x['hash'] in calls and (calls[x['hash']][0]<=.06
-                                 and calls[x['hash']][2]>=.01):
-            candidate=None
-            decomp_cache[x['hash']]=candidate
-        else:
-            candidate=source_shaped_joined_doublet(x,sources)
-            decomp_cache[x['hash']]=candidate
+        if (calls[x['hash']][0]<=.06 and calls[x['hash']][2]>=.01):
+            continue
+        if x['hash'] not in dot_cache:
+            dot_cache[x['hash']]=glyph_with_attached_dot(x,templates)
+        tiny=dot_cache[x['hash']]
+        if tiny is not None:
+            d,k,margin,dx,width,npixels=tiny
+            visual.append(dict(page=x['page'],x=x['x']+dx,y=x['y'],
+                               width=width,rune=k,distance=d,margin=margin))
+            dotted.append(dict(page=x['page'],x=x['x'],y=x['y'],
+                               rune=GP[k],removed_pixels=npixels,
+                               distance=round(d,5)))
+            continue
+        if x['hash'] not in decomp_cache:
+            decomp_cache[x['hash']]=source_shaped_joined_doublet(x,sources)
+        candidate=decomp_cache[x['hash']]
         if candidate is None:
             continue
         (error,left,right,dx),margin=candidate
@@ -298,7 +358,9 @@ def main():
                            first=GP[left],second=GP[right],separation=dx,
                            distance=round(error,5),margin=round(margin,5)))
     report['independently_read_joined_pairs']=merged
+    report['independently_read_punctuation_attached_runes']=dotted
     print('CONNECTED_RUNE_DOUBLETS',len(merged))
+    print('PUNCTUATION_ATTACHED_RUNES',len(dotted))
     print('CONNECTED_RUNE_DOUBLET_EXAMPLES',json.dumps(merged[:16]))
     canonical=folder/'lp2-corpus.json'
     if canonical.exists():
