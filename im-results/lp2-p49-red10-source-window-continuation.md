@@ -42,14 +42,14 @@ Place that scalar first, then read the outer descriptor as a circumference aroun
 = [16,1,18,19,20].
 ```
 
-Under the independently selected zero-based signed-2016 register:
+Under the locally favored zero-based signed-2016 lexical convention:
 
 ```
 [16,1,18,19,20]
 = ARE / THE / MAP / THEIR / MEANING
 ```
 
-This is exactly the five-token continuation fixed by the p36-p38 result.
+This is the five-token lexical continuation specified by the p36-p38 result; numeric occurrence17 is replaced by THE alias1. The one-origin shifted interval likewise misses only that coordinate (HELLO rather than ARE).
 
 The one-based rival gives `WORDS / HELLO / THE / MAP / THEIR` and fails the target.
 
@@ -69,7 +69,7 @@ That is **34 * 6 * 2 * 2 * 2 * 2 = 3,264** source-visible presentations. Ask onl
 
 There is exactly **one** hit in the complete family: the canonical p49 receiver above, zero-origin, `mark+length`, scalar prefix, ordinary SUM->PRODUCT order for both nested descriptors, yielding source words16..20.
 
-The same charge includes the solved p56 and p57 punctuation controls; neither produces any source-window hit.
+The same charge includes the solved p56 and p57 punctuation controls; neither produces any source-window hit. The Critic independently reproduced this result using the corrected 43-token parser: no exact consecutive numerical hit exists across the 1,632 numeric presentations. Conditional on the observed six-rune multiset, 48/720 arrangements yield this complete packet. See [integrated audit](lp2-signed2016-wordmap-instruction-chain.md).
 
 ## Combined word-map primer
 

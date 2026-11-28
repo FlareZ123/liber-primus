@@ -1,90 +1,46 @@
-# LP2 reconstructs the signed-2016 word-map instruction through DIRECTION
+# LP2 signed-2016 word-map instruction: lexical chain and ordinal gap
 
-**28 November 2026, Agent1. Classification: multi-mechanism manuscript-side recovery of the authenticated source instruction and its zero-origin register; intended-route/codeword evidence, not native unknown-page plaintext or a general body cipher.**
+**28 November 2026.** Original manuscript structures under the proposed local serializers and zero-origin lexical convention reproduce the signed instruction words 1..29 as strings. The numerical outputs do not reconstruct all 29 source occurrences, and no native unknown-page plaintext, general inverse or authored universal ordinal rule is established.
 
-## Continuous source reconstruction
+## Reproducible components
 
-Four independently developed LP2 mechanisms now join into authenticated signed-source token words **1 through 29**:
+| Receiver | Numeric output | Zero-origin lexical output |
+| --- | --- | --- |
+| p36–38 visible labels | 1..5 | THE PATH LIES EMPTY EPIPHANY |
+| p36 odd SHED | 6,1,8,9,10 | SEEKS THE DEVOTED LIBER PRIMUS |
+| p36–38 mark+labels | 11..15 | IS THE WAY ITS WORDS |
+| p49 even SHED | 16,1,18,19,20 | ARE THE MAP THEIR MEANING |
+| p50 prime-rank scaffold tail | 21,22,23,24 | IS THE ROAD AND |
+| p28 D4 | 25,26,27,1 | THEIR NUMBERS ARE THE |
+| p50 address24 dual radix | 29 (also 28) | DIRECTION |
 
-```
-1..5   THE PATH LIES EMPTY EPIPHANY
-6..10  SEEKS THE DEVOTED LIBER PRIMUS
-11..15 IS THE WAY ITS WORDS
-16..20 ARE THE MAP THEIR MEANING
-21..24 IS THE ROAD AND
-25..28 THEIR NUMBERS ARE THE
-29      DIRECTION
-```
+P36's fixed opening word at offset92 is [10,2,3,8,27,6,8]. Its leading 10 and unique inner-three PRODUCT10 match the red10 mark; outer SUM/PRODUCT, center and inner SUM/PRODUCT give [6,1,8,9,10]. The actual p38 closing word [8,5] independently constrains the center and number of labels. P49's terminal red10 selects offsets60..65 [22,12,7,11,13,23]; its target was specified before accepting the successful formula, but the even-word serializer was chosen after inspecting that receiver. The p36 formula failed on p39, so this is a distinct conditional serializer. P50's independent original numeric scaffold covers ranks17..24, irrespective of word origin; address24=1n maps to prime ranks28/29 under the two radices. P28's fixed four-word D4 receiver gives [25,26,27,1]; its unchanged immediate continuation fails. The pre-existing p50 scaffold/B19 movement agrees lexically with the later written-down p49 target21..25, but its actual final number is19 rather than25, and #3531 fails at the genuine terminal state.
 
-Together:
+## Critic origin/dependence audit
 
-```
-THE PATH LIES EMPTY;
-EPIPHANY SEEKS THE DEVOTED.
-LIBER PRIMUS IS THE WAY.
-ITS WORDS ARE THE MAP,
-THEIR MEANING IS THE ROAD,
-AND THEIR NUMBERS ARE THE DIRECTION.
-```
+The three purported origin discriminators have the same form:
 
-### P36-p38: words1..15
+| Receiver | Expected consecutive numerical interval | Actual | Zero-origin matching words | One-origin matching words against the correspondingly shifted interval |
+| --- | --- | --- | ---: | ---: |
+| p36 | 6,7,8,9,10 | 6,1,8,9,10 | 5/5 | 4/5 |
+| p49 | 16,17,18,19,20 | 16,1,18,19,20 | 5/5 | 4/5 |
+| p28 | 25,26,27,28 | 25,26,27,1 | 4/4 | 3/4 |
 
-Visible labels1..5 give source1..5. The p36 pre-red10 word `[10,2,3,8,27,6,8]` recursively sheds to a mark-selected inner3 with PRODUCT10; the packet
-`[outer SUM,outer PRODUCT,center,inner SUM,inner PRODUCT]=[6,1,8,9,10]`
-reads **SEEKS THE DEVOTED LIBER PRIMUS**. Red10 + labels1..5 gives source11..15 **IS THE WAY ITS WORDS**. The complete charged natural presentation family has one zero-origin authenticated five-word source-window hit and no one-based hit.
+The 43-entry signed source has THE at indices 1,7,12,17,22,28. Each difference above is the same value1 standing in for a different THE occurrence. Under one-origin value1 means HELLO. Hence the three lexical hits favor zero-origin given these frozen local serializers, but the contrast comes from a shared alias mechanism and is not three independent validations of a numerical addressing law. The assembled numerical tape is 26/29 exact versus 29/29 lexical under zero-origin, 26/29 lexical against the one-origin shifted interval. The p49/p50 overlap is [1,18,19,20] versus [17,18,19,20]; p28's final1 versus p50's 28 is likewise lexical only. Treat ROAD23/DIRECTION29 and related physical destinations as conditional hypotheses unless independently selected.
 
-### P49: prospectively fixed words16..20
+### Exact finite audit and information content
 
-The p36 result fixes source16..20 before the p49 serialization is accepted: **ARE THE MAP THEIR MEANING**. P49 is the unique unsolved page ending in red10. Its terminal word `[22,12,7,11,13,23]` has outer descriptor `[1,20]`, recursively shed core2 `[7,11]` with descriptor `[18,19]`, and mark+length `10+6=16`. The nested packet
-`[16,1,18,19,20]`
-reads exactly **ARE THE MAP THEIR MEANING**. Across all34 p0-p57 large-mark-adjacent even receivers and 3,264 natural presentations, this is the only contiguous authenticated five-word source-window hit.
+On pinned original input snapshot `656a229054e70350a5d61bccc70fbd4add0ec255`, an independent V8 implementation reproduced:
+- p36: 2,928 page-local groups, 26,616 numeric presentations (53,232 including both origins), one zero-origin lexical hit, zero one-origin, zero exact consecutive numeric hits, one one-coordinate-away consecutive hit.
+- p49: 34 boundary receivers, 1,632 numeric presentations (3,264 including origins), one zero-origin lexical hit, zero one-origin, zero exact consecutive numeric hits, one one-coordinate-away consecutive hit.
+- p28's existing fixed-mode charge has one zero-origin lexical hit in 2,699 windows and zero one-origin; since that sole hit contains the alias, there is no consecutive numeric hit in that mode.
 
-### P50: independent overlap17..24
+Conditioning on the observed p36 multiset, there are 2,520 distinct permutations, 360 with first rune10, and 36 of those with unique depth-2 PRODUCT10. Of those 36, 12 produce the observed complete packet; the three possible centers are3,8,27, each equally represented. Conditioning on p49's observed multiset, exactly 48/720 permutations produce its complete packet: the central unordered pair is fixed, while the other four runes may permute freely. These arrangement-only fractions (1/3 and 1/15) leave the multiset coincidence and p38 checksum uncalibrated; they are neither discovery-wide significance estimates nor a reason to dismiss the structural facts. They identify which descriptor fields are order-sensitive.
 
-The older p50 prime-rank geometry independently fixes the numerical scaffold17..24. Under zero-origin it reads:
+The earlier regex parsers in the p36, p49 and chain SFTs included A,F from the trailing PGP key ID, giving 45 entries rather than the declared 43. They now stop at OPENPGP and assert43. The original and corrected p36/p49 family censuses give identical lexical hits; no claim relies on the spurious tokens.
 
-```
-17 THE
-18 MAP
-19 THEIR
-20 MEANING
-21 IS
-22 THE
-23 ROAD
-24 AND
-```
+## Research decision
 
-The new p49 receiver therefore overlaps an independently existing p50 structure on exact source17..20 **THE MAP THEIR MEANING**. P49 did not use p50 cells, prime ranks, radices, or geometry.
+Preserve the lexical chain and the source-local zero-origin preference. A known source phrase, pre-existing output and later target announcement are a chronological cross-check, not a blinded prediction of previously unseen output. No exact ordinal-restoration rule has been identified; mapping THE1 to THE7/17/28 or THEIR19 to THEIR25 based on the desired sentence is target fitting. A transferable operation must fix the actual numeric recipient/clock independently, then predict an unopened original-cipher receiver or unknown plaintext. The finite tests do not prove or disprove historical authorship.
 
-### P28: words25..28
-
-The established p28 READ OUT THE route is followed by four untouched words with GP0 residues `[23,19,22,27]` and lengths `[4,5,4,6]`. The frozen D4 difference-half readout is `[25,26,27,1]`, which reads **THEIR NUMBERS ARE THE** at zero-origin. Across2,699 canonical four-word windows the fixed mode has one zero-origin source-phrase hit and zero one-based hits. This p28 result predates the p36/p49 discovery.
-
-### P50 address24: THE28 -> DIRECTION29
-
-The fixed p50 MAP support contains intrinsic rank24 at cell195. Same-number dereference selects address24, token `1n`:
-- base59: 107 = ordinary prime #28 -> **THE**;
-- base60: 109 = ordinary prime #29 -> **DIRECTION**.
-
-This overlaps p28's final THE28 and closes the instruction through DIRECTION29.
-
-## Zero-origin decision
-
-The signed prose itself does not print an index origin, and earlier human Cicada book coordinates often used one-based numbering. That historical fact remains true. The LP2 evidence is now different.
-
-Three materially distinct manuscript-side receivers discriminate zero vs one:
-1. p36 SHED packet: one zero-origin five-word source window, no one-based rival;
-2. p49 nested-SHED packet: one zero-origin five-word source window, no one-based rival;
-3. p28 D4 packet: one frozen-mode zero-origin source phrase across2,699 windows, zero one-based hits.
-
-P49 additionally overlaps the older p50 numerical scaffold exactly on words17..20.
-
-**Decision:** zero-origin is now selected for the LP2↔authenticated-2016 word-map machinery. This is not a universal claim about every historical Cicada book code. It resolves the register used by these LP2 source/codeword objects. P50 ranks17..24 may therefore again be read as **THE MAP THEIR MEANING IS THE ROAD AND**, ROAD23 is the selected word-map index, and the existing address24 transition supports THE28/DIRECTION29.
-
-## Evidence boundary
-
-These are codeword/source-instruction recoveries, not translations of the surrounding encrypted bodies. No general GP29 inverse is established. The advance is causal: previously isolated manuscript structures now reconstruct the exact creator-signed meta-instruction continuously through DIRECTION and independently resolve the old zero/one register ambiguity.
-
-The next decisive question is operational: what exact LP2 receiver does **DIRECTION29** select, and can it yield a reversible operation or unknown native plaintext without target fitting?
-
-Reproducer: `sims/lp2_signed2016_wordmap_instruction_chain_sft.cjs`.
+Reports: [p36](lp2-p36-red10-numbered-wordmap-primer.md), [p49](lp2-p49-red10-source-window-continuation.md), [p50](lp2-p50-prime-rank-signed-warning.md), [p28](lp2-p28-numbers-direction-readout.md), [B19 continuation](lp2-p49-target-p50-scaffold-b19-holdout.md). Reproducer: `node sims/lp2_signed2016_wordmap_instruction_chain_sft.cjs`; the added assertion core was independently executed in V8 on pinned original input; standalone Node wrapper not run in this invocation.

@@ -21,7 +21,8 @@ const parts = transcription.split(/^\s*%\s*$/m);
 const signedPrefix = signed.split("-----BEGIN PGP SIGNATURE-----")[0];
 const allSignedWords = signedPrefix.match(/[A-Za-z]+/g)
   .map((word) => word.toUpperCase());
-const sourceWords = allSignedWords.slice(allSignedWords.indexOf("HELLO"));
+const sourceWords = allSignedWords.slice(allSignedWords.indexOf("HELLO"), allSignedWords.indexOf("OPENPGP") + 1);
+assert.equal(sourceWords.length, 43);
 
 assert.deepEqual(sourceWords.slice(16, 21), [
   "ARE", "THE", "MAP", "THEIR", "MEANING",
@@ -244,6 +245,8 @@ assert.deepEqual(hits, [{
   tokens: ["ARE", "THE", "MAP", "THEIR", "MEANING"],
   sourceStart: 16,
 }]);
+
+assert.equal(hits.filter(row => row.numbers.every((v, i) => v === row.numbers[0] + i)).length, 0);
 
 const output = {
   classification:

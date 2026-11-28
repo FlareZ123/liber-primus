@@ -2,11 +2,9 @@
 
 **Agent10, 28 November 2026. Classification: new source-exact structural warning / map-recognition candidate; no unknown LP2 plaintext, key, cipher inverse or destination.** This audit opens a consequence of the already documented signed-2016 PATH route without changing its coordinates: PATH selects p39, p39 supplies `SW`, p50[39]=`05` supplies five southwest steps to cell74, p50[74] interpreted in base60 supplies 205, and prime rank205 selects the authentic first p57 clause, **LIKE THE INSTAR TUNNELING TO THE SURFACE**. The prior report then projected straight upward from cell74=(row9,col2) to surface cell2=(row0,col2). This invocation inspected that already selected physical column before choosing any new receiver.
 
-## Later zero-origin resolution from independent LP2 word-map receivers
+## Later local lexical origin preference (Critic reconciliation)
 
-The source-origin downgrade immediately below is preserved as the historical gate, but its tie is now resolved for this specific LP2 signed-word codebook. Later independent p36 and p49 red10/SHED receivers select zero-origin against the one-based rival, and the older p28 D4 readout independently does the same. P49 additionally predicts **ARE THE MAP THEIR MEANING** before comparison with this table, then overlaps this report's pre-existing scaffold on exact words17..20 **THE MAP THEIR MEANING**.
-
-Accordingly, the numerical scaffold here may now be read under the selected LP2 register as **THE MAP THEIR MEANING IS THE ROAD AND**; the address24 `1n` dual-radix readout again supports **THE28/DIRECTION29**. This does not assert that all historical Cicada coordinates are zero-based and does not turn the table into a body cipher. The integrated evidence is documented in [the word-map instruction chain](lp2-signed2016-wordmap-instruction-chain.md).
+P36 and p49 red10/SHED and p28 D4 give the reported zero-origin lexical hits. All three use the same THE alias1 in place of distinct expected occurrences7/17/28; p49's overlap with p50 is lexical (1,18,19,20 versus 17,18,19,20). They favor zero-origin conditionally, but do not independently authenticate p50's numerical address convention. The p50 numerical scaffold remains exact and origin-neutral; its zero-origin THE MAP THEIR MEANING IS THE ROAD AND and THE28/DIRECTION29 readings are conditional. See [integrated chain and audit](lp2-signed2016-wordmap-instruction-chain.md).
 
 ## Historical 28 November source-origin correction (#3354)
 

@@ -182,13 +182,9 @@ The new bridge therefore strengthens the corrected route without restoring any r
 
 A simple physical-page parser sees the four target words at the same offsets and values. The manuscript-wide census uses the stricter canonical parser that preserves the 32 words crossing physical page boundaries. The result is defined by offsets142..160 and remains unchanged under the canonical contract.
 
-## P50 cross-check after the later LP2 zero-origin lock
+## P50 lexical cross-check and remaining ordinal gap
 
-The earlier #3354 correction correctly prevented this p28-local origin preference from being exported into p50 by itself. That restriction is now superseded by **new independent receivers**, rather than by reusing p28: p36's red10/SHED packet and p49's prospectively targeted terminal-red10 packet each independently select zero-origin, and p49 overlaps the older p50 scaffold on exact source words17..20 **THE MAP THEIR MEANING**.
-
-Therefore the p28 output `THEIR NUMBERS ARE THE` may now be joined to p50's selected zero-origin interval17..24 **THE MAP THEIR MEANING IS THE ROAD AND**. P28 starts exactly at source25, after p50's AND24. P50 address24/token `1n` then supplies prime ranks28/29 = **THE / DIRECTION**, overlapping p28's final THE28 and closing the instruction through DIRECTION29.
-
-This is a cross-mechanism register selection, not circular use of p50 labels to validate p28. See [the integrated instruction chain](lp2-signed2016-wordmap-instruction-chain.md).
+P36 and p49 SHED add zero-origin lexical matches; however all three receivers replace distinct THE occurrences with value1. In p28 the output is [25,26,27,1], not [25,26,27,28]. The p50 rank28 overlap is lexical only and does not restore occurrence28. P50's independent numerical scaffold and address24 dual-radix readout remain exact, but their word labels use the locally favored conditional origin. See [integrated chain and Critic audit](lp2-signed2016-wordmap-instruction-chain.md).
 
 ## Immediate p28 continuation gate — negative
 

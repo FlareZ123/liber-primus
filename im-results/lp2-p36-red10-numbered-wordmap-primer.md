@@ -39,7 +39,7 @@ In the authenticated 2016 zero-based word register:
 = SEEKS / THE / DEVOTED / LIBER / PRIMUS
 ```
 
-Those token strings are **exactly signed-source words6..10**. The repeated word THE is deliberately represented by source index1 rather than its occurrence at index7; this preserves meaning while changing the numeric direction, consistent with the source warning that word meaning and number are separate channels.
+Those token strings are **exactly signed-source words6..10**. The repeated word THE is represented by source index1 rather than its occurrence at index7. This preserves lexical meaning while changing the numeric direction; deliberate authorial aliasing and an occurrence-restoration rule are unestablished.
 
 The original visible red labels themselves supply the surrounding source windows:
 
@@ -79,7 +79,7 @@ That is 48 presentations for every eligible word/depth. Ask only whether the res
 
 There is exactly **one** hit in the entire charged family: p36:92, depth2, ordinary outer→center→inner order, ordinary SUM→PRODUCT order in both pairs, zero-origin, yielding `SEEKS THE DEVOTED LIBER PRIMUS`. If reverse source windows and the mirror presentations are additionally admitted, the only extra hit is the exact reverse of this same p36 receiver.
 
-This is a bounded family result, not a discovery-wide probability.
+This is a bounded family result, not a discovery-wide probability. The independent Critic census with the corrected 43-word parser confirms 26,616 numeric presentations before charging both origins, one lexical hit and zero exact consecutive numeric hits. Conditional on the observed multiset, first rune10 and unique depth-2 PRODUCT10, 12/36 distinct permutations produce the observed packet. See [integrated chain and audit](lp2-signed2016-wordmap-instruction-chain.md).
 
 ## Independent p38 closing checksum
 

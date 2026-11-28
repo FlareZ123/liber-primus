@@ -20,7 +20,8 @@ const parts = transcription.split(/^\s*%\s*$/m);
 
 const signedPrefix = signed.split("-----BEGIN PGP SIGNATURE-----")[0];
 const allSignedWords = signedPrefix.match(/[A-Za-z]+/g).map((word) => word.toUpperCase());
-const sourceWords = allSignedWords.slice(allSignedWords.indexOf("HELLO"));
+const sourceWords = allSignedWords.slice(allSignedWords.indexOf("HELLO"), allSignedWords.indexOf("OPENPGP") + 1);
+assert.equal(sourceWords.length, 43);
 assert.deepEqual(sourceWords.slice(0, 16), [
   "HELLO", "THE", "PATH", "LIES", "EMPTY", "EPIPHANY", "SEEKS", "THE",
   "DEVOTED", "LIBER", "PRIMUS", "IS", "THE", "WAY", "ITS", "WORDS",
@@ -246,6 +247,8 @@ assert.deepEqual(familyHits, [{
   numbers: [6, 1, 8, 9, 10],
   tokens: ["SEEKS", "THE", "DEVOTED", "LIBER", "PRIMUS"],
 }]);
+
+assert.equal(familyHits.filter(row => row.numbers.every((v, i) => v === row.numbers[0] + i)).length, 0);
 
 // Independent closing-bracket checksum.
 const p38Words = pageWords(38);
