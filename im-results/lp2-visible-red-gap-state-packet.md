@@ -172,6 +172,24 @@ Whole-page printed word counts add a separate exact transition: p8 has 51 words 
 
 These identities were recognized after the state was known, but they are fixed source typography on a page selected independently by the red-feature contingency. They strengthen p40's role as a state-bearing target while still stopping short of a body decoder.
 
+### Fixed two-rune body keys from p40's red register are negative
+
+The raw p40 red register `[e,g]=[3,5]` and its first two H images `[-K,A]=[27,8]`, `[B,a]=[19,6]` define a small, source-fixed direct consumer family. Using each pair as a phase-zero period-2 GP29 additive key on the 223-rune p40 black body, in both signs, gives no language signal; the best IoC is **0.03615723** (`[e,g]`, subtraction), versus raw 0.03361209, and all six outputs are visibly nonprose. No phase rotation or other pair was searched.
+
+So p40's red state register should not be reused as an ordinary two-symbol Vigenère key without a new authored instruction.
+
+### Printed line geometry adds one more p8/p40 state lock
+
+The original transcription preserves **12 printed rune-bearing lines on p8** and **11 on p40**:
+
+```text
+p8 line count  = 12 = q+A
+p40 line count = 11 = A^-1
+difference      =  1 = g-q.
+```
+
+This is source-visible structure on the already independently selected pair. It strengthens the state-role interpretation but is retrospective and does not itself specify a body cipher.
+
 ### Literal qg-shed transfer is negative
 
 The exact black-body drop `243-223=qg=20` licenses one minimal direct-transfer test. If p40 were literally p8 after "shedding" 20 boundary runes, there are only 21 possible two-end trims of the 243-rune p8 body. Exhausting all 21 against the 223-rune p40 body gives **no exact match**; the best unshifted alignments match 15/223 runes. The only source-forced scalar transition, `q->g=q+1`, was also tested as fixed ±1 GP29 shifts on those same 21 windows; the best shifted alignment is 13/223.
