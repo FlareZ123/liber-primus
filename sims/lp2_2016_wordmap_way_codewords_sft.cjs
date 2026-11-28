@@ -297,6 +297,38 @@ assert.equal((5n ** 6n) % 23n, 8n);
 
 assert.deepEqual(H(p26Oriented), [15, 7, 27, 9, 12]);
 
+const terminal13FinalWords = [];
+for (const page of ink.pages.filter((entry) => entry.page >= 0 && entry.page <= 55)) {
+  const corpusPage = corpus.pages.find((entry) => entry.page === page.page);
+  const hasTerminal13 = (page.large_punctuation ?? []).some(
+    ([offset, count, color]) =>
+      offset === corpusPage.runic_count && count === 13 && color === 'red'
+  );
+  if (!hasTerminal13) continue;
+  const finalWord = pageWords(page.page).at(-1);
+  assert.ok(finalWord);
+  terminal13FinalWords.push({
+    page: page.page,
+    start: finalWord.start,
+    values: finalWord.values,
+  });
+}
+assert.equal(terminal13FinalWords.length, 9);
+const terminalWayHeaderFinals = terminal13FinalWords.filter(
+  (row) => row.values[0] === 13
+);
+assert.deepEqual(terminalWayHeaderFinals, [{
+  page: 53,
+  start: 177,
+  values: [13, 9],
+}]);
+const p53Oriented = [9, 13];
+assert.deepEqual(
+  p53Oriented.map((value) => signedWords[value]),
+  ['LIBER', 'WAY'],
+);
+
+
 console.log(JSON.stringify({
   signed2016RouteWords: {
     PATH: 2,
@@ -320,6 +352,12 @@ console.log(JSON.stringify({
     p39: p39Oriented.map((value) => signedWords[value]),
     p26: p26Oriented.map((value) => signedWords[value]),
     publicDhContentNumbers: codebookPublicDh,
+    p53TerminalAnchorTransfer: {
+      terminal13PageCount: terminal13FinalWords.length,
+      uniqueLeading13Final: terminalWayHeaderFinals,
+      orientedValues: p53Oriented,
+      orientedWords: p53Oriented.map((value) => signedWords[value]),
+    },
   },
   stateChecks: {
     p3H3: H(p3.values),
