@@ -189,6 +189,57 @@ So the untouched selected black pair reproduces the complete worked state:
 
 The adjacent word also independently repeats `e=3` as its sum and `K=2` as its length. The earlier p40 frame result had already produced `[a,e,b]=[6,3,15]` from a separate original-art shed/add operation, so the private triple is not being defined here for the first time.
 
+## The bookend is not an isolated seed: group47 SHED selects it upstream
+
+The earlier solved-p57 receiver fixes **p47/group47** before its values are interpreted. Its original line wrap is:
+
+```text
+full group47      [19 | 1,10,27,11,3]
+receiving suffix       [1,10,27,11,3]
+```
+
+Apply the already operational recursive SHED instruction to the five-rune receiving suffix:
+
+```text
+[1,10,27,11,3]
+ -> [10,27,11]
+ -> [27].
+```
+
+Under the authenticated numbers-as-direction rule, this selects **physical p27**.
+
+P27 was independently known to contain the exact six-rune marker:
+
+```text
+p27[28..34) = [23,11,1,17,18,10]
+```
+
+and that marker is the **same two-word Q/ROAD bookend** used by the handoff in this report:
+
+```text
+[23,11,1] | [17,18,10].
+```
+
+Therefore the bookend is not chosen after a corpus scan. It is the exact object reached by the pre-existing group47 SHED direction.
+
+The complete source-selected front half is now:
+
+```text
+p47/group47
+  -- SHED receiving suffix to 27 -->
+p27
+  -- exact six-rune marker -->
+bookend Q70 | Q429
+  -- first word length3 ROAD -->
+Q429
+  -- second word length3 ROAD -->
+Q690
+  -- unique outgoing canonical ROAD realization -->
+p47:38 black edge.
+```
+
+This connects the two independently fixed p47 objects: the self-indexed group47 receiver at offsets206..212 and the Q/ROAD black edge at offsets38..44.
+
 ## Recovered state depths close the black edge back through p55/p49 MAP
 
 The recovered fields are operational, not just labels. The p47 ROAD edge has exact state path
@@ -251,7 +302,26 @@ This closes a gap between two previously separate Q/ROAD results. The duplicated
 The strongest causal chain is therefore:
 
 ```text
-p27/p55 duplicated bookend
+p47/group47
+  -- SHED center27 -->
+p27 exact marker/bookend
+  -- own-length ROAD -->
+second bookend word
+  -- own-length ROAD -->
+state690
+  -- unique outgoing ROAD realization -->
+p47 black pair
+  -- source descriptors -->
+DH23 state
+  -- e=3 ROAD steps -->
+p55 MAP start133
+  -- g=5 MAP edges -->
+p49 core sum76
+  -- cell76 -> start114; K=2 MAP edges -->
+WITHIN115 -> literal47 -> p47/group47
+```
+
+For comparison, the bookend-only suffix of that chain begins at
   -- own-length ROAD -->
 second bookend word
   -- own-length ROAD -->
