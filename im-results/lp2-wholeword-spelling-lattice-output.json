@@ -4,7 +4,7 @@
     "runes": 12956,
     "carries": 32
   },
-  "normalization": "QU→CW,V→U,K/Q→C,Z→S; strict longest match including ING/IO; broad all segmentations of normalized Latin spelling, explicitly unattested",
+  "normalization": "QU→CW,V→U,K/Q→C,Z→S; strict longest match including ING/IO; broad all segmentations of normalized Latin spelling, explicitly unattested; typoBroad adds the one observed WIDSOM form to WISDOM as sensitivity, not a general typo law",
   "toyChecks": 4096,
   "nativePlants": [
     {
@@ -108,6 +108,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -115,6 +118,9 @@
           "strict": {
             "windows": 59,
             "firstWindowExactMaximum": 44,
+            "maximumExact": 49,
+            "bestOffset": 17,
+            "matchingEvaluations": 6,
             "maxUpper": 49,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -125,6 +131,22 @@
           "broad": {
             "windows": 59,
             "firstWindowExactMaximum": 45,
+            "maximumExact": 51,
+            "bestOffset": 48,
+            "matchingEvaluations": 7,
+            "maxUpper": 51,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 59,
+            "firstWindowExactMaximum": 45,
+            "maximumExact": 51,
+            "bestOffset": 48,
+            "matchingEvaluations": 7,
             "maxUpper": 51,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -140,6 +162,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -147,6 +172,9 @@
           "strict": {
             "windows": 143,
             "firstWindowExactMaximum": 34,
+            "maximumExact": 50,
+            "bestOffset": 140,
+            "matchingEvaluations": 17,
             "maxUpper": 50,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -157,6 +185,22 @@
           "broad": {
             "windows": 143,
             "firstWindowExactMaximum": 36,
+            "maximumExact": 51,
+            "bestOffset": 140,
+            "matchingEvaluations": 16,
+            "maxUpper": 51,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 143,
+            "firstWindowExactMaximum": 36,
+            "maximumExact": 51,
+            "bestOffset": 140,
+            "matchingEvaluations": 16,
             "maxUpper": 51,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -170,6 +214,9 @@
           "strict": {
             "windows": 116,
             "firstWindowExactMaximum": 45,
+            "maximumExact": 50,
+            "bestOffset": 113,
+            "matchingEvaluations": 6,
             "maxUpper": 50,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -180,6 +227,22 @@
           "broad": {
             "windows": 116,
             "firstWindowExactMaximum": 46,
+            "maximumExact": 52,
+            "bestOffset": 113,
+            "matchingEvaluations": 7,
+            "maxUpper": 52,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 116,
+            "firstWindowExactMaximum": 46,
+            "maximumExact": 52,
+            "bestOffset": 113,
+            "matchingEvaluations": 7,
             "maxUpper": 52,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -193,6 +256,9 @@
           "strict": {
             "windows": 22,
             "firstWindowExactMaximum": 38,
+            "maximumExact": 38,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
             "maxUpper": 38,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -203,6 +269,22 @@
           "broad": {
             "windows": 22,
             "firstWindowExactMaximum": 40,
+            "maximumExact": 40,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
+            "maxUpper": 40,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 22,
+            "firstWindowExactMaximum": 40,
+            "maximumExact": 40,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
             "maxUpper": 40,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -218,6 +300,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -226,6 +311,9 @@
             "windows": 0
           },
           "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
             "windows": 0
           }
         },
@@ -236,6 +324,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -243,6 +334,9 @@
           "strict": {
             "windows": 674,
             "firstWindowExactMaximum": 51,
+            "maximumExact": 55,
+            "bestOffset": 362,
+            "matchingEvaluations": 5,
             "maxUpper": 55,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -253,6 +347,22 @@
           "broad": {
             "windows": 674,
             "firstWindowExactMaximum": 53,
+            "maximumExact": 59,
+            "bestOffset": 673,
+            "matchingEvaluations": 7,
+            "maxUpper": 59,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 674,
+            "firstWindowExactMaximum": 53,
+            "maximumExact": 59,
+            "bestOffset": 673,
+            "matchingEvaluations": 7,
             "maxUpper": 59,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -266,6 +376,9 @@
           "strict": {
             "windows": 74647,
             "firstWindowExactMaximum": 47,
+            "maximumExact": 61,
+            "bestOffset": 40218,
+            "matchingEvaluations": 15,
             "maxUpper": 61,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -276,6 +389,22 @@
           "broad": {
             "windows": 74647,
             "firstWindowExactMaximum": 50,
+            "maximumExact": 63,
+            "bestOffset": 49854,
+            "matchingEvaluations": 14,
+            "maxUpper": 63,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74647,
+            "firstWindowExactMaximum": 50,
+            "maximumExact": 63,
+            "bestOffset": 49854,
+            "matchingEvaluations": 14,
             "maxUpper": 63,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -289,6 +418,9 @@
           "strict": {
             "windows": 12477,
             "firstWindowExactMaximum": 53,
+            "maximumExact": 57,
+            "bestOffset": 12183,
+            "matchingEvaluations": 5,
             "maxUpper": 57,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -299,6 +431,22 @@
           "broad": {
             "windows": 12477,
             "firstWindowExactMaximum": 54,
+            "maximumExact": 59,
+            "bestOffset": 12179,
+            "matchingEvaluations": 6,
+            "maxUpper": 59,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12477,
+            "firstWindowExactMaximum": 54,
+            "maximumExact": 59,
+            "bestOffset": 12179,
+            "matchingEvaluations": 6,
             "maxUpper": 59,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -312,6 +460,9 @@
           "strict": {
             "windows": 54124,
             "firstWindowExactMaximum": 45,
+            "maximumExact": 64,
+            "bestOffset": 14663,
+            "matchingEvaluations": 20,
             "maxUpper": 64,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -322,6 +473,22 @@
           "broad": {
             "windows": 54124,
             "firstWindowExactMaximum": 46,
+            "maximumExact": 65,
+            "bestOffset": 33133,
+            "matchingEvaluations": 20,
+            "maxUpper": 65,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 54124,
+            "firstWindowExactMaximum": 46,
+            "maximumExact": 65,
+            "bestOffset": 33133,
+            "matchingEvaluations": 20,
             "maxUpper": 65,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -335,6 +502,9 @@
           "strict": {
             "windows": 4515,
             "firstWindowExactMaximum": 46,
+            "maximumExact": 58,
+            "bestOffset": 3533,
+            "matchingEvaluations": 13,
             "maxUpper": 58,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -345,6 +515,22 @@
           "broad": {
             "windows": 4515,
             "firstWindowExactMaximum": 48,
+            "maximumExact": 60,
+            "bestOffset": 1581,
+            "matchingEvaluations": 13,
+            "maxUpper": 60,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4515,
+            "firstWindowExactMaximum": 48,
+            "maximumExact": 60,
+            "bestOffset": 1581,
+            "matchingEvaluations": 13,
             "maxUpper": 60,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -371,6 +557,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -379,6 +568,9 @@
             "windows": 0
           },
           "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
             "windows": 0
           }
         },
@@ -389,6 +581,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -397,6 +592,9 @@
             "windows": 0
           },
           "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
             "windows": 0
           }
         },
@@ -407,6 +605,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -415,6 +616,9 @@
             "windows": 0
           },
           "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
             "windows": 0
           }
         },
@@ -425,6 +629,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -433,6 +640,9 @@
             "windows": 0
           },
           "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
             "windows": 0
           }
         },
@@ -443,6 +653,9 @@
           },
           "broad": {
             "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
           }
         },
         {
@@ -450,6 +663,9 @@
           "strict": {
             "windows": 71,
             "firstWindowExactMaximum": 249,
+            "maximumExact": 253,
+            "bestOffset": 61,
+            "matchingEvaluations": 5,
             "maxUpper": 253,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -460,7 +676,23 @@
           "broad": {
             "windows": 71,
             "firstWindowExactMaximum": 279,
+            "maximumExact": 281,
+            "bestOffset": 61,
+            "matchingEvaluations": 3,
             "maxUpper": 281,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 71,
+            "firstWindowExactMaximum": 280,
+            "maximumExact": 282,
+            "bestOffset": 61,
+            "matchingEvaluations": 3,
+            "maxUpper": 282,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
             "maxExactAmongCandidates": 0,
@@ -473,6 +705,9 @@
           "strict": {
             "windows": 74044,
             "firstWindowExactMaximum": 310,
+            "maximumExact": 382,
+            "bestOffset": 49095,
+            "matchingEvaluations": 73,
             "maxUpper": 382,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -483,6 +718,22 @@
           "broad": {
             "windows": 74044,
             "firstWindowExactMaximum": 322,
+            "maximumExact": 396,
+            "bestOffset": 49095,
+            "matchingEvaluations": 75,
+            "maxUpper": 396,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74044,
+            "firstWindowExactMaximum": 322,
+            "maximumExact": 396,
+            "bestOffset": 49095,
+            "matchingEvaluations": 75,
             "maxUpper": 396,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -496,6 +747,9 @@
           "strict": {
             "windows": 11874,
             "firstWindowExactMaximum": 314,
+            "maximumExact": 314,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
             "maxUpper": 314,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -506,6 +760,22 @@
           "broad": {
             "windows": 11874,
             "firstWindowExactMaximum": 335,
+            "maximumExact": 335,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
+            "maxUpper": 335,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 11874,
+            "firstWindowExactMaximum": 335,
+            "maximumExact": 335,
+            "bestOffset": 0,
+            "matchingEvaluations": 1,
             "maxUpper": 335,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -519,6 +789,9 @@
           "strict": {
             "windows": 53521,
             "firstWindowExactMaximum": 308,
+            "maximumExact": 371,
+            "bestOffset": 48964,
+            "matchingEvaluations": 64,
             "maxUpper": 371,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -529,6 +802,22 @@
           "broad": {
             "windows": 53521,
             "firstWindowExactMaximum": 323,
+            "maximumExact": 392,
+            "bestOffset": 48962,
+            "matchingEvaluations": 70,
+            "maxUpper": 392,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53521,
+            "firstWindowExactMaximum": 323,
+            "maximumExact": 392,
+            "bestOffset": 48962,
+            "matchingEvaluations": 70,
             "maxUpper": 392,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -542,6 +831,9 @@
           "strict": {
             "windows": 3912,
             "firstWindowExactMaximum": 300,
+            "maximumExact": 371,
+            "bestOffset": 3904,
+            "matchingEvaluations": 72,
             "maxUpper": 371,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
@@ -552,6 +844,22 @@
           "broad": {
             "windows": 3912,
             "firstWindowExactMaximum": 320,
+            "maximumExact": 394,
+            "bestOffset": 3903,
+            "matchingEvaluations": 75,
+            "maxUpper": 394,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 3912,
+            "firstWindowExactMaximum": 320,
+            "maximumExact": 394,
+            "bestOffset": 3903,
+            "matchingEvaluations": 75,
             "maxUpper": 394,
             "upperSurvivors": 0,
             "exactSurvivors": 0,
