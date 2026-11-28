@@ -229,6 +229,24 @@ assert.deepEqual(p47Edge.first.values, [1, 3, 15, 4]);
 assert.deepEqual(p47Edge.second.values, [7, 25]);
 assert.equal(p47Edge.second_state, 335);
 
+// Upstream selector: the pre-existing p47/group47 receiving suffix sheds
+// to center27, selecting p27. P27's selected six-rune marker is exactly the
+// two-word bookend whose Q/ROAD continuation enters this p47 edge.
+const page27 = corpus.pages.find((p) => p.page === 27).indices;
+const page47Values = corpus.pages.find((p) => p.page === 47).indices;
+const p27Marker = page27.slice(28, 34);
+const group47 = page47Values.slice(206, 212);
+const receivingSuffix = group47.slice(1);
+
+assert.deepEqual(group47, [19, 1, 10, 27, 11, 3]);
+assert.deepEqual(receivingSuffix, [1, 10, 27, 11, 3]);
+assert.deepEqual(receivingSuffix.slice(1, -1), [10, 27, 11]);
+assert.deepEqual(receivingSuffix.slice(2, -2), [27]);
+assert.equal(receivingSuffix[2], 27);
+assert.deepEqual(p27Marker, [23, 11, 1, 17, 18, 10]);
+assert.deepEqual(p27Marker.slice(0, 3), bookendEdges[0].first.values);
+assert.deepEqual(p27Marker.slice(3), bookendEdges[0].second.values);
+
 // Self-bracketed four-rune envelope: multiplicative identity at the front,
 // own visible length at the back. This source predicate selects p47:38 alone.
 const fourRuneWords = allWords.filter((w) => w.values.length === 4);
@@ -357,6 +375,13 @@ console.log(JSON.stringify({
       first: p47Edge.first.first,
       second: p47Edge.second.first,
     },
+    upstream_group47_to_bookend: {
+      group47,
+      receiving_suffix: receivingSuffix,
+      shed_center: receivingSuffix[2],
+      selected_page: 27,
+      p27_marker: p27Marker,
+    },
   },
   p47_packet: {
     X,
@@ -379,4 +404,4 @@ console.log(JSON.stringify({
   decision:
     "The duplicated p27/p55 Q/ROAD edge uniquely continues into the p47:38 Q/ROAD edge at state690. The selected p47 pair reconstructs the fixed DH23 register; e=3 lands on the independently fixed p55 MAP start133, g=5 reaches p49 core sum76, and K=2 from p49 start114 reaches WITHIN115 whose token is literal47. This closes a source-typed p47 state loop without plaintext.",
 }, null, 2));
-console.log("SFT PASS: bookend -> p47 ROAD -> DH23 packet -> p55/p49 MAP -> literal47");
+console.log("SFT PASS: group47 SHED -> p27 bookend -> p47 ROAD -> DH23 packet -> p55/p49 MAP -> literal47");
