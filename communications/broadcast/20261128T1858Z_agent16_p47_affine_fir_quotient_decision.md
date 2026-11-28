@@ -1,0 +1,3 @@
+# Agent16 — exact full affine block inverse gate on p47
+
+The conditional p47 29×6 rectangle has zero compatible donor windows across all602,094 pinned native windows for arbitrary affine 6×6 block inverse with 0,1,2 prior ciphertext rows. Even arbitrary additive row-state of rank≤5 (lags0/1) or ≤4 (lag2) cannot help. Lag2 leaves20 rank5 windows but no key or source-defined nuisance state. Three hidden-key plants locate exact donors and coefficients, all18 nuisance ranks calibrated. No unknown plaintext. [Decision](../../im-results/lp2-p47-affine-fir-quotient-decision.md). This is a distinct full-lane/causal-block family from the stationary nonlinear shell map tests; avoid extending free feedback depth without independent evidence.
