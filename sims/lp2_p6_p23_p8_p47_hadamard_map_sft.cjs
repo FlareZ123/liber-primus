@@ -11,6 +11,7 @@ const assert = require("node:assert/strict");
 
 const read = (p) => fs.readFileSync(path.join(process.cwd(), p), "utf8");
 const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
 const ink = JSON.parse(read("resources/liber-primus/lp2-ink-annotations.json"));
 const transcription = read("resources/liber-primus/lp2-transcription.txt").replace(/\r/g, "");
 const signed = read("resources/historical/cicada2016-4gq25-outguess.asc").replace(/\r/g, "");
@@ -561,6 +562,41 @@ assert.deepEqual(theAliasChecks, [
   { index: 28, toPath: true, toHello: true },
 ]);
 
+const sourceOrdinalDirectionAudit = (() => {
+  const sourceTransitions = sourceOrder.slice(0, -1).map((i) => ({
+    from: i,
+    to: i + 1,
+    hit: combinedAdj[i].includes(i + 1),
+  }));
+  const clauses = [
+    { name: "THE PATH LIES EMPTY", edges: [[1, 2], [2, 3], [3, 4]] },
+    { name: "EPIPHANY SEEKS THE DEVOTED", edges: [[5, 6], [6, 7], [7, 8]] },
+    { name: "LIBER PRIMUS IS THE WAY", edges: [[9, 10], [10, 11], [11, 12], [12, 13]] },
+    { name: "ITS WORDS ARE THE MAP", edges: [[14, 15], [15, 16], [16, 17], [17, 18]] },
+    { name: "THEIR MEANING IS THE ROAD", edges: [[19, 20], [20, 21], [21, 22], [22, 23]] },
+    { name: "AND THEIR NUMBERS ARE THE DIRECTION", edges: [[24, 25], [25, 26], [26, 27], [27, 28]] },
+  ].map((clause) => ({
+    name: clause.name,
+    expectedEdges: clause.edges.length,
+    foundEdges: clause.edges.filter(([from, to]) => combinedAdj[from].includes(to)),
+  }));
+  const selectors = [
+    { name: "current word index mod 6", column: (i) => i % 6 },
+    { name: "next word index mod 6", column: (i) => (i + 1) % 6 },
+    { name: "p50 base-60 byte mod 6", column: (i) => grid.bytes[i] % 6 },
+    { name: "next p50 base-60 byte mod 6", column: (i) => grid.bytes[(i + 1) % 29] % 6 },
+  ].map((rule) => {
+    const hits = sourceTransitions.filter(({ from, to }) => combinedAdj[from][rule.column(from)] === to);
+    return { name: rule.name, hits: hits.length, transitions: sourceTransitions.length, matched: hits };
+  });
+  return {
+    anyEdgeHits: sourceTransitions.filter((edge) => edge.hit).length,
+    anyEdgeTransitions: sourceTransitions.length,
+    clauses,
+    selectors,
+  };
+})();
+
 const output = {
   field: "GF(29)",
   p6: {
@@ -671,13 +707,14 @@ const output = {
       roots: [],
       reachableFromRow6Count: combinedReachFrom6.length,
     },
+    sourceOrdinalDirectionAudit,
     aliasStateCandidate: {
       row6Targets,
       uniqueTwoStepPathToPath: { start: 6, via: viaPathFromRow6[0], target: 2 },
       theAliasChecks,
       caveat: "This is conditional on the p47 group47 endpoint and zero-origin word register; it is a graph consequence, not proof of intended traversal.",
     },
-    warning: "The branch choices in the illustrative LIES→SEEKS→MAP→ROAD walk are not source-selected; do not treat it as a decipherment.",
+    warning: "The illustrative LIES→SEEKS→MAP→ROAD walk is not source-selected. Fixed source-order and ordinal-column audits do not recover a direct signed-message walk; do not treat the alias path as a decipherment.",
   },
   caveats: [
     "The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29x6 reshape depend on the conditional local group47 self-index hypothesis.",

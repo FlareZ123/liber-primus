@@ -141,6 +141,19 @@ The innermost K-layer graph is not a simple plaintext when read row-major or pro
 
 The SFT emits these diagnostics so future work can test a source-derived branch rule rather than selecting one by language fit.
 
+### Source-order and ordinal-direction audit
+
+The first 29 signed-source words label the 29 graph nodes. I tested the exact source-order transitions and the most literal six-column readings of “their numbers are the direction”, without searching column offsets:
+
+- Of the 28 consecutive transitions (i\to i+1), only **8** occur anywhere among the six outgoing edges. The signed phrases are not complete graph walks: “THE PATH LIES EMPTY” has **0/3** transitions; “EPIPHANY SEEKS THE DEVOTED” **1/3**; “LIBER PRIMUS IS THE WAY” **0/4**; “ITS WORDS ARE THE MAP” **2/4**; “THEIR MEANING IS THE ROAD” **3/4**; “AND THEIR NUMBERS ARE THE DIRECTION” **2/4**.
+- Selecting the outgoing column by the current source-word index modulo 6 yields **2/28** consecutive transitions; using the next word index modulo 6 yields **1/28**.
+- Selecting by the p50 base-60 byte at the current or next source-word index, reduced modulo 6, yields **0/28** in both cases.
+
+Thus the map is not a direct walk through the signed message under these natural ordinal rules. The K-layer zero-indegree set still contains the source terms PATH, LIES, EMPTY, WORDS and THEIR, but that semantic/root-set correspondence must remain conditional and post-discovery; it does not authenticate a traversal. The row-6 alias path remains a graph consequence, not a source-selected branch rule.
+
+Reproducer: the SFT now emits `traversalDiagnostics.sourceOrdinalDirectionAudit` alongside the existing graph diagnostics.
+
+
 One alias-state observation is more discriminating than the general connectivity:
 
 - Row 6 (SEEKS) has six outgoing addresses [1,7,25,23,28,18]. Among these, only node 28 (the later THE occurrence) has a direct edge to PATH (source index 2).
