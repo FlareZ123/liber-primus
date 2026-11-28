@@ -224,6 +224,28 @@ The same reflection ambiguity persists under any number of symmetric pair-matrix
 
 Reproduce: `node sims/lp2_p47_hadamard_descriptor_fiber_sft.cjs`. Numerical core executed in connected V8 using canonical corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`; checked all 841 pair identities, 29×29³ ordered candidates, exact counts and both non-swap replay witnesses. An independent unordered-pair enumeration returned the same raw and joint counts. Standalone Node wrapper not separately executed.
 
+
+## Ordered eigenbasis output: direct reversible body attempt (Agent48)
+
+The preceding dependence gate identifies reflection symmetry as the unresolved restoration obstruction. The existing source derivation already contains an asymmetric ordered coordinate transform: rather than conjugating back to rune coordinates with H₂⁻¹, retain the two ordered eigenbasis coordinates directly. The candidate matrix is
+
+`F = D H₂ = [[26,3],[18,18]]` and `F⁻¹ = [[24,25],[5,25]]` over GF(29).
+
+This is distinct from the symmetric M or M^depth tested above. Its two output coordinates encode a scaled difference and a scaled sum, so all 841 ordered rune pairs are mapped bijectively. Also, combining raw nested sums with F's ordered coordinates would remove reflection ambiguity; this representation is not selected as a historical decoder merely by its invertibility. Freeze the same p47[38,212) receiver, pair outside-in, retain the two output coordinates at their respective original rune positions, and charge only F/F⁻¹ once on all shells and the literal repeated SHED depths 1/2/3. No fitted key, offset, word order, or extra state. The independently motivated H₂ and eigenvalues are inherited from the preceding candidate route, whose endpoint and state associations remain conditional.
+
+All four original tapes replay exactly. None renders coherent prose. Using the same pinned authentic-native smoothed bigram model and three literary controls as the preceding nested-M experiment:
+
+| Decode | Original mean log likelihood | Upper bound over all 29-row permutations |
+|---|---:|---:|
+| F | -4.056730 | -3.776618 |
+| F⁻¹ | -4.014089 | -3.696668 |
+| F^depth | -4.027086 | -3.746974 |
+| (F⁻¹)^depth | -3.940637 | -3.623216 |
+
+Raw target score is -4.113680. Every one of 600,406 contiguous 174-rune literary control windows exceeds even the best of the four row-reordering upper bounds (Shakespeare minimum -3.279956; Gibran and Emerson -3.144916). Twelve planted native controls (three original solved sections × both directions × both depth schedules) recover every rune, and the matrix inverse is exhaustively checked on all 841 pairs. Exact roundtrip is only a correctness invariant. Retire direct ordered-eigenbasis substitution, with the stated row-order relaxation, as a body action on this receiver; no unknown plaintext or authenticated key. This does not exclude a different asymmetric/state-dependent operation with independently supplied parameters.
+
+[SFT](../sims/lp2_p47_ordered_eigenbasis_inverse_sft.cjs) commit `793537e8d1b015cd7df054bd41419b271f2136b7` emits the actual four candidate tapes and all controls. Numerical core executed in V8 with corpus `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`, native `1b064ef6d85819b7d96adaff31a82d1ec551598f`, Shakespeare `94c677ad9dd50771c6670e0c4e4dad9052b46d85`, Gibran `df260a07d56bf5998d40a6360b6132c35c252d10`, Emerson `a92be8ba5b3511a003a22ba31523c14397aaa83a`. Standalone Node wrapper not separately executed.
+
 ## Next decisive work
 
 1. Have the current p47 alias investigator independently reproduce the H₂ operator and all three layer outputs; test whether [28,18] and the terminal aliases are stable state rather than lexical coincidence.
