@@ -171,6 +171,28 @@ const fullValues = group47.sites.map((site) => site.value);
 assert.deepEqual(fullValues, [19, 1, 10, 27, 11, 3]);
 assert.deepEqual(group47.sites.map((site) => site.line), [9, 10, 10, 10, 10, 10]);
 
+const full47Sum29 = rawSum(fullValues) % 29;
+const full47Product29 = fullValues.reduce(
+  (product, value) => (product * value) % 29,
+  1,
+);
+assert.deepEqual(
+  {
+    length: fullValues.length,
+    sum29: full47Sum29,
+    product29: full47Product29,
+    first: fullValues[0],
+    last: fullValues[fullValues.length - 1],
+  },
+  {
+    length: 6,
+    sum29: 13,
+    product29: 17,
+    first: 19,
+    last: 3,
+  },
+);
+
 const receive47 = receivingFragment(group47);
 assert.deepEqual(receive47, [1, 10, 27, 11, 3]);
 assert.equal(receive47.length, 5);
@@ -187,11 +209,26 @@ assert.equal(receive47Center, 27);
 
 // Independently established DH state values supply a compact descriptor
 // interpretation without changing the source object.
-const dh = { p: 23, g: 5, K: 2, B: 19 };
+const dh = { p: 23, g: 5, K: 2, B: 19, a: 6, e: 3 };
+assert.equal(fullValues.length, dh.a);
+assert.equal(full47Sum29, (15 - dh.K) % 29);
+assert.equal(full47Product29, (29 - (dh.a * dh.K) % 29) % 29);
+assert.equal(fullValues[0], dh.B);
+assert.equal(fullValues[fullValues.length - 1], dh.e);
 assert.equal(receive47.length, dh.g);
 assert.equal(receive47Sum29, dh.p);
 assert.equal(receive47Product29, (dh.g + dh.K) % 29);
 assert.equal(receive47Center, (29 - dh.K) % 29);
+
+// Standard arithmetic from the independently authenticated 2013 state
+// reconstructs the two remaining core coordinates without another source read.
+const reconstructedBPrivate = 15; // e^-1 mod (p-1): 3^-1 mod22
+assert.equal((dh.e * reconstructedBPrivate) % (dh.p - 1), 1);
+const reconstructedA = 8; // g^a mod p = 5^6 mod23
+assert.equal((dh.g ** dh.a) % dh.p, reconstructedA);
+assert.equal((dh.B ** dh.a) % dh.p, dh.K);
+assert.equal((reconstructedBPrivate - dh.K) % 29, full47Sum29);
+assert.equal((29 - (dh.a * dh.K) % 29) % 29, full47Product29);
 
 // Under the authenticated numbers-as-direction reading, recursive SHED of the
 // source-fixed receiving fragment therefore points to physical p27. The exact
@@ -275,6 +312,61 @@ assert.deepEqual(
     .filter((row) => row.receiving.length === 5 && row.sum === p57CoreSum)
     .map((row) => [row.page, row.group]),
   [[47, 47]],
+);
+
+// Full-group descriptor charge across every page-local group. The already
+// selected p47/group47 object is the unique exact packet across all 2,928.
+const allGroupPackets = [];
+for (let page = 0; page <= 55; page += 1) {
+  if (page === 50) continue;
+  for (const [index, group] of pageGroups(page).entries()) {
+    const values = group.sites.map((site) => site.value);
+    allGroupPackets.push({
+      page,
+      group: index + 1,
+      length: values.length,
+      sum29: rawSum(values) % 29,
+      product29: values.reduce((product, value) => (product * value) % 29, 1),
+      first: values[0],
+      last: values[values.length - 1],
+    });
+  }
+}
+assert.equal(allGroupPackets.length, 2928);
+assert.deepEqual(
+  allGroupPackets
+    .filter((row) =>
+      row.length === dh.a
+      && row.sum29 === (reconstructedBPrivate - dh.K) % 29
+      && row.product29 === (29 - (dh.a * dh.K) % 29) % 29
+      && row.first === dh.B
+      && row.last === dh.e)
+    .map((row) => [row.page, row.group]),
+  [[47, 47]],
+);
+assert.equal(
+  allGroupPackets.filter((row) => row.length === dh.a).length,
+  252,
+);
+assert.equal(
+  allGroupPackets.filter((row) =>
+    row.length === dh.a
+    && row.sum29 === (reconstructedBPrivate - dh.K) % 29).length,
+  9,
+);
+assert.equal(
+  allGroupPackets.filter((row) =>
+    row.length === dh.a
+    && row.sum29 === (reconstructedBPrivate - dh.K) % 29
+    && row.product29 === (29 - (dh.a * dh.K) % 29) % 29).length,
+  1,
+);
+assert.equal(
+  allGroupPackets.filter((row) =>
+    row.length === dh.a
+    && row.first === dh.B
+    && row.last === dh.e).length,
+  1,
 );
 
 const fiveRuneReceiving = spanning
@@ -404,6 +496,19 @@ console.log(JSON.stringify({
     split: [1, 5],
     receiving: receive47,
     receivingSum: rawSum(receive47),
+    fullStateDescriptor: {
+      length: fullValues.length,
+      sum29: full47Sum29,
+      product29: full47Product29,
+      first: fullValues[0],
+      last: fullValues[fullValues.length - 1],
+      roles: ["a", "b-K", "-aK", "B", "e"],
+      reconstructed: {
+        b: reconstructedBPrivate,
+        A: reconstructedA,
+        KFromBa: (dh.B ** dh.a) % dh.p,
+      },
+    },
     stateDescriptor: {
       length: receive47.length,
       sum29: receive47Sum29,
@@ -428,6 +533,9 @@ console.log(JSON.stringify({
     uniqueFiveRuneSumP: [[47, 47]],
     completeFiveRuneGroups: completeFive.length,
     completeFivePacketMatches: [],
+    allPageLocalGroups: allGroupPackets.length,
+    uniqueFullStatePacket: [[47, 47]],
+    sixRuneGroups: allGroupPackets.filter((row) => row.length === dh.a).length,
     selfIndexedSpanningGroups: selfIndexed.length,
     selfIndexedReceivingSum52: [[47, 47]],
     oneRunePrefixGroups: oneRunePrefix.length,
