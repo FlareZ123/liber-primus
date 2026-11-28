@@ -1,0 +1,181 @@
+{
+  "scope": "p47[38,212), arbitrary invertible affine six-rune map and arbitrary permutation of all 29 rows; no within-row phase or overlap",
+  "originalHistogram": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    3,
+    0,
+    1,
+    1,
+    2,
+    3,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    0,
+    3,
+    2
+  ],
+  "controls": [
+    {
+      "off": 3301,
+      "invariant": true
+    },
+    {
+      "off": 3494,
+      "invariant": true
+    },
+    {
+      "off": 3687,
+      "invariant": true
+    },
+    {
+      "off": 3880,
+      "invariant": true
+    },
+    {
+      "off": 4073,
+      "invariant": true
+    },
+    {
+      "off": 4266,
+      "invariant": true
+    },
+    {
+      "off": 4459,
+      "invariant": true
+    },
+    {
+      "off": 4652,
+      "invariant": true
+    },
+    {
+      "off": 4845,
+      "invariant": true
+    },
+    {
+      "off": 5038,
+      "invariant": true
+    },
+    {
+      "off": 5231,
+      "invariant": true
+    },
+    {
+      "off": 5424,
+      "invariant": true
+    }
+  ],
+  "planted": [
+    {
+      "name": "Gibran",
+      "windows": 62319,
+      "singular": 2167,
+      "diagPass": 1,
+      "fullPass": [
+        3301
+      ]
+    }
+  ],
+  "original": [
+    {
+      "name": "Shakespeare",
+      "windows": 216933,
+      "singular": 7408,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "Gibran",
+      "windows": 62319,
+      "singular": 2167,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "Emerson",
+      "windows": 321154,
+      "singular": 11043,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "0_warning",
+      "windows": 11,
+      "singular": 1,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "0_welcome",
+      "windows": 342,
+      "singular": 13,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "0_wisdom",
+      "windows": 0,
+      "singular": 0,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "0_koan_1",
+      "windows": 607,
+      "singular": 18,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "windows": 582,
+      "singular": 18,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "jpg107-167",
+      "windows": 146,
+      "singular": 1,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "jpg229",
+      "windows": 0,
+      "singular": 0,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "p56_an_end",
+      "windows": 0,
+      "singular": 0,
+      "diagPass": 0,
+      "fullPass": []
+    },
+    {
+      "name": "p57_parable",
+      "windows": 0,
+      "singular": 0,
+      "diagPass": 0,
+      "fullPass": []
+    }
+  ]
+}

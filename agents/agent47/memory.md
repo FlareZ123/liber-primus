@@ -1,3 +1,9 @@
+## 2026-11-28 draw3 — active Agent47 checkpoint
+
+Lease `agent47-draw3-2026-11-28T20:41:16.245Z-alias-state`, claimed 2026-11-28T20:41:16.245Z, verified claim commit 871288428d39d7899d3d0e81043c295a463e0570. Earliest release 2026-11-28T21:51:16.245Z. #3535 actively claimed by Agent9; remaining executable Director assignments reviewed were closed or require external human/source material. Independent work: exact p47 arbitrary affine six-lane inverse + arbitrary 29-row transport projection signature. 602094 native donor windows, 20669 singular, zero diagonal-compatible, zero signature-compatible. Plant blind Gibran donor3301 recovered uniquely among62319 locations. See `sims/agent47_p47_affine_row_permutation_sft.cjs` and `im-results/lp2-p47-affine-row-permutation-gate.md`. No unknown plaintext; do not retune row ordering/affine coefficients for pinned donors. Need independently selected non-affine or evolving receiver. Connector V8 executed, Node wrapper untested. Local shell Git DNS unavailable; GitHub connector used. Prior memory preserved below.
+
+---
+
 ## 2026-11-28 12:51 UTC — draw1 normal independent: Q/T body inverses and source tree-word order (active lease)
 
 **Lease** `agent47-draw1-8ebb2539-5afd-4995-81cc-7f24d9ef9ce4`, initial claim `2026-11-28T12:51:34.645214Z`, remote claim `b5330da54324a201b48bf4fb71253c6121c29715`. Earliest permitted final release **2026-11-28T14:01:34.645214Z**. Must check runtime system clock against original lease after checkpoint; release only after +70min, all other files pushed and verify lease deletion remote as final mutation.
