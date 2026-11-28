@@ -75,6 +75,12 @@ DEVOTED=8 -> p8
 
 The raw p26 receiver itself has center8, independently closing the p8 return before language interpretation.
 
+## P8 MAP41/base59 independently lands on EMERGE
+
+The layout-selected p47 receiver now identifies p8/group43 as its sole exact `1|5` geometry twin. That p8 packet is `[18 | 2,15,20,3,1]` and independently reads as `MAP / 41 / base59`: isolated18=MAP in the authenticated signed register, suffix sum41, whole sum59. Executing original p50 cell41 under base59 yields83, exactly `GP0(EMERGE)` and the 23rd prime.
+
+This does not replace the p57 SHED/EMERGE source instruction used here, but closes a distinct navigation loop back onto the same **EMERGE** operation from the already selected p8 page. Full evidence: [p47→p8 MAP41/base59](lp2-p47-p8-layout-twin-map41-base59.md).
+
 ## P50/DH23 state cross-lock
 
 The same source-selected emerged readout now has a non-linguistic downstream consumer. Under the established base60 p50 pointer map, SHED's outside-in pairs have first-convergence depths

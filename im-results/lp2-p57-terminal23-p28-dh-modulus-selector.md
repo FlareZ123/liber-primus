@@ -80,6 +80,12 @@ Base59 has exactly one edge: **13 -> 23**. Base60 has none. No language scoring 
 
 This strengthens the later p28/p57 result in which the solved phrase `WE MUST SHED` selects the drop-`f` base59 state. The punctuation bridge reaches the same radix directly from the solved parable's visible red objects.
 
+### Independent p8 MAP41/base59 reproduction
+
+A separate original-page packet now reproduces this exact transition. The source-selected p47/group47 `1|5` receiver has one other exact-offset `1|5` geometry twin, p8/group43. Its printed split is `[18 | 2,15,20,3,1]`: under the already audited zero-origin signed register, isolated18 is **MAP**; the five-rune suffix raw sum is **41**; the whole group raw sum is **59**. Therefore the packet independently supplies `MAP / address41 / radix59`, giving the same `p50[41]=1O -> 83 = GP0(EMERGE)=23rd prime` closure without using the p57 punctuation counts to choose the address or radix.
+
+This is a post-discovery cross-lock because the p57 bridge was already known, but it materially strengthens base59 as an intended local reading at cell41 and provides a second human-visible path to EMERGE. See [p47→p8 MAP41/base59](lp2-p47-p8-layout-twin-map41-base59.md).
+
 ## Why the 13-dot marker must be treated differently
 
 The same census corrects an important selection issue around p27.
