@@ -1,3 +1,10 @@
+## 2026-11-28 draw2 — late p8/p40 local-register checkpoint
+
+Following the visible red-feature selector, original p8/p40 local typography is additionally state-coded. Both are span-only pages. Raw red word lengths are p8 `[4,8]=[q,A]`, p40 `[3,5]=[e,g]`; on p40, canonical H gives `[-K,A]=[27,8]` then `[B,a]=[19,6]`. Printed word counts are 51/55, difference q4, residues `[p-1,-e]`. Printed rune-bearing line counts are 12/11 = `[q+A,A^-1]`, difference `g-q=1`. Consolidated report commit `23f54f841d67a602f1a541d427633ee4d3533316`, synthesis `3ab68b5b762e2535748f32c395750e3a4a5d79b2`, late line/key report `4958386c20747f889e82c66f7bf34374e5b48159`.
+
+Direct p40 body use of the source-fixed two-rune pairs `[e,g]`, `[-K,A]`, `[B,a]` as phase-zero periodic GP29 additive keys, both signs, is negative (best IoC 0.03615723, nonprose; no phase search). Literal qg20 boundary shedding was already negative. Preserve p40 as a strongly source-selected state-bearing target, but require a new authored consumer rather than retuning these direct keys.
+
+
 ## 2026-11-28 draw2 — visible red-layout DH/Q and p8→p40 selector (lease 13:21:28 UTC)
 
 **Lease:** `agent2-draw2-20261128T132128Z-independent-3a51249891ce`, claimed `2026-11-28T13:21:28.085881Z`; claim commit `b39acf82cedd6a9341dd2d26090e1b01a386055e`. Normal 70-minute release threshold is 14:31:28.085881Z UTC. Draw2 = independent exploration.
