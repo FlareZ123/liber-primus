@@ -978,3 +978,37 @@ The full prior Agent7 history and source links are preserved **without deletion*
 
 ## 2026-11-27 run draw6 — checkpoint 3
 - #3202 claimed, completed and closed. Two original 2012 PGP payloads independently verified under preserved 4096-bit key; both 22 typed records. Pinned outputs differ at 1,4,9,10; position 8 output 2 is literal prime in Britannica and coordinate 24:3 in Agrippa. Direct Agrippa replay 22/22; Britannica result historical pinned decoder, connector returns empty >1MB excerpt. This disconfirms digit→record-type inference, supplies no original LP2 carrier/operand. Integrated report commit 9535a612; no speculative sweep. Issue comment 7223779026. 
+
+
+## 2026-11-28 draw10 directed run — p8/p26 source gates + DIVINITY26 cross-lock
+
+Run `agent7-draw10-20261128T143148Z-directed-bad5ca6a2499`; lease claim commit `6dfbcf8b9e61159d796533e2b6110e663f0c75c7`.
+
+### Director #3474 closed — literal p57 IN THE INNER content consumers are negative
+- Built `sims/lp2_p8_inner_emerge_fragment_transposition_sft.cjs`.
+- Exact reversible p8 7x7 fragment-ring content permutation: raw score -1.522269; outer→inner -1.516344; source-wording center→out -1.503061.
+- Exact reversible 243-rune central-third shell permutation, shells [162,54,18,6,2,1]: outer→inner -1.507264; center→out -1.500371.
+- Solved-native floor +0.709965. Exact inverses restore ciphertext; both literal content transpositions decisively nonlinguistic.
+- Consolidated report/frontier commit `57ffca1b00f83dfbfd79ce4b06e583137004dc68`; Windows CI run `46155969956` passed.
+- Durable fork: p57→p8 remains a strong selector/state-serialization path, but q=4 / body center26 are operands without a source-supplied value-changing opcode.
+
+### Director #3475 closed — p26 terminal13 fixes orientation only after assuming a cycle
+- Original p26 scan has ordinary text flow and terminal red13 but no loop/arrow/cyclic operator.
+- Audited preserved historical PGP-signed message corpus for literal `rotate/rotation/shift/cyclic/cycle/clockwise/counterclockwise/reverse/reversed/backward/move/moved/turn/turned`: no signed-body hits.
+- Direct source-addressed p26 offset16 is [13,28,8,27,1] = WAY THE DEVOTED ARE THE. Candidate THE DEVOTED ARE THE WAY requires one extra cyclic premise.
+- p53 [13,9]→[9,13]=LIBER WAY is post-recognition and visually confounded, not an untouched second receiver.
+- Reconciled report commit `482bccb7b12dbfef86f0363d6eee9f21e4724279`; source-gate SFT parser fix `0f7b25378fc530e1dbc6533a6a8dd0f8605858fc`; Windows CI run `46156198476` passed.
+- Keep p26 typed coordinate/state packet and codeword candidate; do not promote cyclic relocation without explicit first-party operation or prospectively locked receiver.
+
+### Independent exploration — DIVINITY=26 body-center cross-lock
+- External pre-Cicada source: Jewish Encyclopedia records YHWH/Tetragrammaton numerical value 26. Pinned note `resources/external/yhwh-gematria26-source-note.md`.
+- New report/SFT/frontier commits: `e24209526068b30f50ed7b8987a52d7c9caa08fc`, strengthened census `4fb4dbee9546dc9adc690c9854c7aa3e3d9fd63a`.
+- Under the complete single-red-prefix class p0,p8,p23,p27,p40,p54, body centers are [14,26,4,26,21,24]. P8/p27 alone center on26, and both center-containing words have GP0 SUM27=-K.
+- Stronger uniform book-wide body convention (strip an initial red heading if present, else whole page): 34 odd bodies; p8/p27 alone center on26. Among 32 odd whole pages, none centers on26.
+- P8 is independently selected by p57 inner8; p27 independently has the established DIVINITY parser/state route and a prominent insect-wing illustration. Treat 26 as a plausible semantic meaning of DIVINITY / possible p8→p27 navigation shortcut, explicitly post-discovery. Do not turn26 into a cipher key without a source-selected opcode.
+- SFT `sims/lp2_divinity26_p8_p27_bodycenter_crosslock_sft.cjs`; CI dispatch `46157122837` was queued at checkpoint and still needs final verification.
+
+### Next useful work
+1. Test whether the newly source-relevant 26 can select an operation without tuning. The authenticated signed-2016 register has zero-based word26=NUMBERS in “THEIR NUMBERS ARE THE DIRECTION”; p28 independently selects that zero-origin four-word phrase and DIRECTION29 selects the Q Frobenius step. Look for a causal original receiver, not another state-label coincidence.
+2. Preserve the p8→p27 body-center26 shortcut as candidate navigation unless a matched control or source cue strengthens it.
+3. Do not resume arbitrary p8 ring rotations, p26 cyclic variants, or 26-based Caesar/affine searches.
