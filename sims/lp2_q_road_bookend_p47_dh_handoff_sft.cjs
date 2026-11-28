@@ -1,0 +1,334 @@
+#!/usr/bin/env node
+"use strict";
+
+/**
+ * Q/ROAD duplicated-bookend -> p47 state handoff.
+ *
+ * Reconstructs from canonical repository sources:
+ *  - all complete unknown-word Q states;
+ *  - the frozen base60/zero-origin/forward own-length ROAD edge family;
+ *  - the unique second-word continuation into another ROAD edge start;
+ *  - the p47:38 self-bracketed four-rune packet;
+ *  - the complete historical DH23 state implied by ordinary descriptors
+ *    plus the pre-existing state relation g=q+1.
+ *
+ * This is source-only navigation/state recovery. It does not decrypt unknown
+ * plaintext and does not define a body cipher.
+ *
+ * Run: node sims/lp2_q_road_bookend_p47_dh_handoff_sft.cjs
+ */
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+
+const ROOT = path.resolve(__dirname, "..");
+/** @param {string} p */
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r/g, "");
+
+const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
+const transcription = read("resources/liber-primus/lp2-transcription.txt");
+
+const MOD = 29;
+const ORDER = 840;
+/** @param {number} x @param {number} [m] */
+const mod = (x, m = MOD) => ((x % m) + m) % m;
+
+/** @param {[number,number]} x @param {[number,number]} y */
+function multiply(x, y) {
+  return [
+    mod(x[0] * y[0] + 8 * x[1] * y[1]),
+    mod(x[0] * y[1] + x[1] * y[0] + 3 * x[1] * y[1]),
+  ];
+}
+
+/** @param {number[]} values */
+function evaluate(values) {
+  let total = [0, 0];
+  let power = [1, 0];
+  for (const coefficient of values) {
+    total = [
+      mod(total[0] + coefficient * power[0]),
+      mod(total[1] + coefficient * power[1]),
+    ];
+    power = multiply(power, [0, 1]);
+  }
+  return total;
+}
+
+const Q = [17, 24];
+const dlog = new Map();
+let qState = [1, 0];
+for (let exponent = 0; exponent < ORDER; exponent += 1) {
+  dlog.set(qState.join(","), exponent);
+  qState = multiply(qState, Q);
+}
+assert.deepEqual(qState, [1, 0]);
+
+const runeIndex = new Map(corpus.runes.map((r, i) => [r, i]));
+const parts = transcription.split(/^\s*%\s*$/m).slice(0, 55);
+
+/**
+ * Parse complete words across page seams, with p50 separating the two tapes.
+ * @param {number[]} pages
+ * @param {string} tape
+ */
+function seamWords(pages, tape) {
+  const words = [];
+  let current = [];
+  let first = null;
+
+  const flush = () => {
+    if (!current.length) return;
+    words.push({ values: current.slice(), first, tape });
+    current = [];
+    first = null;
+  };
+
+  for (const page of pages) {
+    const source = corpus.pages.find((x) => x.page === page).indices;
+    const segment = parts[page >= 51 ? page - 1 : page];
+    let offset = 0;
+
+    for (const ch of segment) {
+      const value = runeIndex.get(ch);
+      if (value !== undefined) {
+        if (!current.length) first = { page, local: offset };
+        assert.equal(source[offset], value, "transcription/corpus mismatch");
+        current.push(value);
+        offset += 1;
+      } else if (ch === "/" || /\s/u.test(ch)) {
+        continue;
+      } else {
+        flush();
+      }
+    }
+    assert.equal(offset, source.length, "page rune-count mismatch");
+  }
+  flush();
+  return words;
+}
+
+const tapes = [
+  seamWords(Array.from({ length: 50 }, (_, i) => i), "p0-49"),
+  seamWords([51, 52, 53, 54, 55], "p51-55"),
+];
+assert.deepEqual(tapes.map((x) => x.length), [2712, 184]);
+
+const tokens = grid.pages.flatMap((p) => p.tokens);
+const alphabet60 = grid.alphabet;
+
+/** @param {string} token */
+function tokenValue60(token) {
+  const high = alphabet60.indexOf(token[0]);
+  const low = alphabet60.indexOf(token[1]);
+  assert.ok(high >= 0 && low >= 0);
+  return high * 60 + low;
+}
+
+/** @param {number} exponent */
+function nextRoad(exponent) {
+  const address = exponent % MOD;
+  return (exponent + tokenValue60(tokens[address])) % ORDER;
+}
+
+/** @param {number} exponent @param {number} steps */
+function advance(exponent, steps) {
+  for (let i = 0; i < steps; i += 1) exponent = nextRoad(exponent);
+  return exponent;
+}
+
+/** @param {number[]} values */
+function exponentOf(values) {
+  return dlog.get(evaluate(values).join(","));
+}
+
+/** @param {number[]} values */
+function sum29(values) {
+  return mod(values.reduce((a, b) => a + b, 0));
+}
+
+/** @param {number[]} values */
+function product29(values) {
+  return values.reduce((a, b) => mod(a * b), 1);
+}
+
+const allWords = tapes.flat();
+const edges = [];
+let adjacentPairs = 0;
+
+for (const tape of tapes) {
+  for (let i = 0; i + 1 < tape.length; i += 1) {
+    adjacentPairs += 1;
+    const first = tape[i];
+    const second = tape[i + 1];
+    const a = exponentOf(first.values);
+    const b = exponentOf(second.values);
+    if (a === undefined || b === undefined) continue;
+    if (advance(a, first.values.length) !== b) continue;
+
+    edges.push({
+      first,
+      second,
+      first_state: a,
+      second_state: b,
+      continuation: advance(b, second.values.length),
+    });
+  }
+}
+
+assert.equal(adjacentPairs, 2894);
+assert.equal(edges.length, 6);
+assert.deepEqual(
+  edges.map((x) => [x.first.first.page, x.first.first.local, x.second.first.local]),
+  [
+    [12, 250, 254],
+    [27, 28, 31],
+    [41, 122, 130],
+    [47, 38, 42],
+    [52, 34, 38],
+    [55, 70, 73],
+  ],
+);
+
+const edgeStartStates = new Set(edges.map((x) => x.first_state));
+const continuationStates = new Set(edges.map((x) => x.continuation));
+const continuationToEdgeStart = [...continuationStates]
+  .filter((x) => edgeStartStates.has(x))
+  .sort((a, b) => a - b);
+assert.deepEqual(continuationToEdgeStart, [690]);
+
+const bookendEdges = edges.filter(
+  (x) => x.first.values.join(",") === "23,11,1" &&
+    x.second.values.join(",") === "17,18,10",
+);
+assert.equal(bookendEdges.length, 2);
+assert.deepEqual(bookendEdges.map((x) => x.first.first.page), [27, 55]);
+assert.ok(bookendEdges.every((x) => x.first_state === 70));
+assert.ok(bookendEdges.every((x) => x.second_state === 429));
+assert.ok(bookendEdges.every((x) => x.continuation === 690));
+
+const state690Words = allWords.filter((w) => exponentOf(w.values) === 690);
+assert.deepEqual(
+  state690Words.map((w) => [w.first.page, w.first.local, w.values.length]),
+  [
+    [12, 69, 1],
+    [36, 233, 5],
+    [40, 167, 4],
+    [47, 38, 4],
+  ],
+);
+
+const state690EdgeStarts = edges.filter((x) => x.first_state === 690);
+assert.equal(state690EdgeStarts.length, 1);
+const p47Edge = state690EdgeStarts[0];
+assert.deepEqual(p47Edge.first.first, { page: 47, local: 38 });
+assert.deepEqual(p47Edge.second.first, { page: 47, local: 42 });
+assert.deepEqual(p47Edge.first.values, [1, 3, 15, 4]);
+assert.deepEqual(p47Edge.second.values, [7, 25]);
+assert.equal(p47Edge.second_state, 335);
+
+// Self-bracketed four-rune envelope: multiplicative identity at the front,
+// own visible length at the back. This source predicate selects p47:38 alone.
+const fourRuneWords = allWords.filter((w) => w.values.length === 4);
+assert.equal(fourRuneWords.length, 513);
+
+const selfBracketed = fourRuneWords.filter(
+  (w) => w.values[0] === 1 && w.values[3] === w.values.length,
+);
+assert.equal(selfBracketed.length, 1);
+assert.deepEqual(selfBracketed[0].first, { page: 47, local: 38 });
+
+const inverseInterior22 = fourRuneWords.filter(
+  (w) => mod(w.values[1] * w.values[2], 22) === 1,
+);
+assert.equal(inverseInterior22.length, 9);
+assert.ok(inverseInterior22.some((w) => w.first.page === 47 && w.first.local === 38));
+
+// Reconstruct the fixed DH23 state from ordinary source descriptors.
+// The q->g relation is pre-existing project state structure, not inferred
+// from a language fit in this test.
+const X = p47Edge.first.values;
+const Y = p47Edge.second.values;
+const q = X.length;
+const p = sum29(X);
+const a = product29(X);
+const e = sum29(Y);
+const b = X[2];
+const KfromLength = Y.length;
+
+assert.equal(X[0], 1);
+assert.equal(X[3], q);
+assert.equal(X[1], e);
+assert.equal(mod(e * b, p - 1), 1);
+assert.equal(product29(Y), 1);
+
+const g = q + 1;
+/** @param {number} base @param {number} exponent @param {number} modulus */
+function powMod(base, exponent, modulus) {
+  let out = 1 % modulus;
+  base %= modulus;
+  while (exponent > 0) {
+    if (exponent & 1) out = out * base % modulus;
+    base = base * base % modulus;
+    exponent = Math.floor(exponent / 2);
+  }
+  return out;
+}
+
+const A = powMod(g, a, p);
+const B = powMod(g, b, p);
+const Kserver = powMod(B, a, p);
+const Kclient = powMod(A, b, p);
+assert.equal(Kserver, Kclient);
+assert.equal(Kserver, KfromLength);
+
+const recovered = { p, g, a, b, A, B, K: Kserver, e };
+assert.deepEqual(recovered, { p: 23, g: 5, a: 6, b: 15, A: 8, B: 19, K: 2, e: 3 });
+
+console.log(JSON.stringify({
+  schema: "lp2-q-road-bookend-p47-dh-handoff-v1",
+  classification: "source-only navigation/state recovery; no plaintext or body cipher",
+  corpus: {
+    complete_word_counts: tapes.map((x) => x.length),
+    adjacent_pairs: adjacentPairs,
+    four_rune_words: fourRuneWords.length,
+  },
+  road: {
+    physical_edges: edges.map((x) => ({
+      first: x.first.first,
+      second: x.second.first,
+      first_state: x.first_state,
+      second_state: x.second_state,
+      second_word_continuation: x.continuation,
+    })),
+    continuation_to_edge_start_intersection: continuationToEdgeStart,
+    bookend_continuations: bookendEdges.map((x) => ({
+      page: x.first.first.page,
+      states: [x.first_state, x.second_state, x.continuation],
+    })),
+    state690_words: state690Words.map((w) => ({
+      first: w.first,
+      length: w.values.length,
+      values: w.values,
+    })),
+    unique_state690_outgoing_edge: {
+      first: p47Edge.first.first,
+      second: p47Edge.second.first,
+    },
+  },
+  p47_packet: {
+    X,
+    Y,
+    X_descriptors: { length: X.length, sum29: sum29(X), product29: product29(X) },
+    Y_descriptors: { length: Y.length, sum29: sum29(Y), product29: product29(Y) },
+    X_inner: X.slice(1, -1),
+    self_bracketed_four_rune_words: selfBracketed.length,
+    four_rune_inverse_interior_mod22: inverseInterior22.length,
+    recovered_DH23_state: recovered,
+  },
+  decision:
+    "The duplicated p27/p55 Q/ROAD edge uniquely continues into the p47:38 Q/ROAD edge at state690. The selected p47 pair is the corpus-unique four-rune [1,...,own-length] envelope and its ordinary descriptors reconstruct the fixed DH23 register under the pre-existing q->g relation. This is state/navigation recovery, not plaintext.",
+}, null, 2));
+console.log("SFT PASS: bookend -> state690 -> p47 ROAD -> DH23 packet");
