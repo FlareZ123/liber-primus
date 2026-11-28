@@ -181,14 +181,51 @@ function chapters(data){
   const g=compile(es,a);return {chapter:k,a,b,n:b-a,rows:g.rows,labels:g.labels,equalities:g.equal.length,
    distinctRows:g.different.length,scan:scan(g,data.refs,b-a)};});
 }
+function terminal(data){
+ const a=data.cuts[8],b=data.N,h=data.spans.find(x=>x.page===55).a;
+ // Relabel only the terminal chapter's own 841 rows, avoiding meaningless
+ // ambiguity from unused charts of the other eight chapters.
+ const es=events(data,data.cipher,true).out.filter(e=>e[0]>=a).map(([i,r,c])=>[i,r-8*R,c]);
+ const train=es.filter(e=>e[0]<h),held=es.filter(e=>e[0]>=h),g=compile(train,a),full=compile(es,a);
+ const trainCandidates=scan(g,data.refs,b-a),fullCandidates=scan(full,data.refs,b-a),witnesses=[];
+ for(let j=0;j<data.refs.length;j++){
+  const offset=fullCandidates[j].examples[0];if(offset===undefined)continue;
+  const p=new Uint8Array(data.N);p.set(data.refs[j].tape.slice(offset,offset+b-a),a);
+  const coverage=predict(train,held,p,R),inv=new Int8Array(R*A).fill(-1),fwd=new Int8Array(R*A).fill(-1);
+  for(const [i,r,c] of es){const x=r*A+p[i],y=r*A+c;
+   check(inv[y]<0||inv[y]===p[i],"terminal inverse");check(fwd[x]<0||fwd[x]===c,"terminal forward");
+   inv[y]=p[i];fwd[x]=c;
+  }
+  for(let r=0;r<R;r++){
+   const ps=[],cs=[];for(let x=0;x<A;x++){if(fwd[r*A+x]<0)ps.push(x);if(inv[r*A+x]<0)cs.push(x);}
+   check(ps.length===cs.length,"terminal completion");
+   for(let k=0;k<ps.length;k++){fwd[r*A+ps[k]]=cs[k];inv[r*A+cs[k]]=ps[k];}
+  }
+  // Complete original forward replay uses the stored original cipher at
+  // the deliberately free positions; this is not a recovered sidecar.
+  const observed=new Map(es.map(e=>[e[0],e])),replayed=[],omitted=[];
+  for(let i=a;i<b;i++){
+   if(!observed.has(i)){replayed.push(data.cipher[i]);omitted.push({global:i,cipher:data.cipher[i],oraclePlain:p[i]});continue;}
+   const [,r,c]=observed.get(i);const prev=29*replayed[i-a-2]+replayed[i-a-1];
+   check(prev===r,"terminal causal context");const output=fwd[r*A+p[i]];
+   check(output===c&&inv[r*A+c]===p[i],"terminal replay");replayed.push(output);
+  }
+  check(replayed.every((x,i)=>x===data.cipher[a+i]),"terminal full replay with explicit free positions");
+  witnesses.push({source:data.refs[j].name,offset,coverage,plain:Array.from(p.slice(a)),chartReplayEvents:es.length,omitted});
+ }
+ const differences=witnesses.slice(1).map(w=>({source:w.source,
+  full:w.plain.filter((x,i)=>x!==witnesses[0].plain[i]).length,
+  held:w.plain.slice(h-a).filter((x,i)=>x!==witnesses[0].plain[h-a+i]).length}));
+ return {a,b,h,trainEvents:train.length,heldEvents:held.length,trainCandidates,fullCandidates,witnesses,differences};
+}
 function run(data){
  const regressions=testCore(),shared=calibrate(data,false);
  check(shared.every(x=>x.trainIdentified),"shared plant source not identified; stop before original");
  const privatePlants=calibrate(data,true);
  check(privatePlants.every(x=>x.trainIdentified),"private plant source not identified; stop before original");
- return {regressions,shared,privatePlants,originalShared:original(data,false),originalPrivate:original(data,true),independentChapterSources:chapters(data)};
+ return {regressions,shared,privatePlants,originalShared:original(data,false),originalPrivate:original(data,true),independentChapterSources:chapters(data),terminal:terminal(data)};
 }
-module.exports={FILES,input,events,compile,compatible,naive,scan,predict,plant,split,testCore,calibrate,original,chapters,run};
+module.exports={FILES,input,events,compile,compatible,naive,scan,predict,plant,split,testCore,calibrate,original,chapters,terminal,run};
 if(require.main===module){
  const fs=require("node:fs"),path=require("node:path"),root=path.resolve(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
  const data=input(JSON.parse(read("resources/liber-primus/lp2-corpus.json")),read("resources/liber-primus/lp2-transcription.txt"),FILES.map(x=>read(x[1])));
