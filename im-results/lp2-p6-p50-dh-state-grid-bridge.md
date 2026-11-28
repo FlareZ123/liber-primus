@@ -179,6 +179,25 @@ rotL(H4(title lengths),1) = [26,5,6,2].
 A finite convention charge over all four cyclic rotations, reversal/no-reversal, and one global sign (`4×2×2=16` candidates) yields **exactly one** match: no reversal, rotation1, positive global sign.
 
 This is the strongest form of the bridge found in this invocation. It uses only original p6 title lengths, original p50 token positions/codecs, prime-rank edge order, and physical directions. It does not use unknown LP2 plaintext or fitted q-block keys. The remaining caveat is discovery history: the p50 edge family and p6 H packet were each recognized before this cross-link, but the cross-link itself is retrospective.
+## P50 token differences give a second p6 state signature, but not a q-block key
+
+The four strict support edges also have a source-exact token-value difference under the canonical base60 byte rule in `resources/liber-primus/lp2-grid-256.json`:
+
+| Prime-rank edge | Original tokens | Base60 values | Difference |
+|---|---|---:|---:|
+| 17→18, cell 219→211 | `0x`→`11` | 59→61 | 2 = K |
+| 22→23, cell 40→41 | `1K`→`1O` | 80→84 | 4 = q |
+| 38→39, cell 126→182 | `2h`→`2l` | 163→167 | 4 = q |
+| 39→40, cell 2→26 | `2l`→`2r` | 167→173 | 6 = a |
+
+In prime-rank order, the raw base60 edge-difference vector is therefore `[2,4,4,6] = [K,q,q,a]`. This is a second post-discovery p6-state signature carried by the same four p50 supports; it is not evidence that the differences are themselves a key.
+
+A cheap pretarget test applies this vector as a scalar schedule to the eight frozen p6 q-block receivers under the same five low-description clock conventions already charged for `[-e,g,a,K]=[26,5,6,2]`: word-restart, word-slot-offset, word-constant, block-continuous, and corridor-continuous. The result is **0/8 key-checksum matches in every mode** (0/40 receiver checks total). The original H4-rotation schedule also remains 0/8 in each mode.
+
+**Decision:** the token-difference vector is a useful state-structure cross-check, but simple scalar consumption of either p50 vector does not supply the missing q-block value operation. Do not tune offsets or signs to rescue these failures. A successful continuation needs a genuinely vector-valued/stateful operation with an independent source selector, or another reversible mechanism. No unknown plaintext or key was recovered.
+
+Reproduction is included in `sims/lp2_p50_p6_directed_schedule_qblock_pretarget_sft.cjs`.
+
 ## MAP/ROAD state intersection isolates a hex-29 cell among the support crossings
 
 Once the four physical support lines are relabeled by p6 state, the ROAD row is `g=5` and the MAP column is `e=3`. Their intersection is therefore the source-selected state address `(g,e)`:

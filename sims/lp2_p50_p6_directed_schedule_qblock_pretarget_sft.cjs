@@ -28,44 +28,65 @@ const blocks=[
 ];
 
 const modes=['word-restart','word-slot-offset','word-constant','block-continuous','corridor-continuous'];
-const candidates=[];
-for(const mode of modes){
- let corridor=0;
- const candidate={mode,schedule:schedule.slice(),blocks:[],checksumMatches:0};
- for(const block of blocks){
-  let blockClock=0;
-  const bout={name:block.name,receivers:[]};
-  for(let slot=0;slot<4;slot++){
-   const r=block.rec[slot],C=p[r.page].indices.slice(r.start,r.start+r.length),key=[];
-   assert.equal(C.length,r.length);
-   for(let j=0;j<r.length;j++){
-    let at;
-    if(mode==='word-restart') at=j%4;
-    else if(mode==='word-slot-offset') at=(slot+j)%4;
-    else if(mode==='word-constant') at=slot;
-    else if(mode==='block-continuous') at=blockClock%4;
-    else at=corridor%4;
-    key.push(schedule[at]);
-    blockClock++; corridor++;
+const grid=JSON.parse(fs.readFileSync(path.join(root,'resources/liber-primus/lp2-grid-256.json'),'utf8'));
+const gridTokens=grid.pages.flatMap(page=>page.tokens);
+assert.equal(grid.bytes.length,256);
+assert.equal(grid.alphabet.length,60);
+const supportEdges=[[219,211],[40,41],[126,182],[2,26]];
+const edgeTokens=supportEdges.map(([from,to])=>[gridTokens[from],gridTokens[to]]);
+assert.deepEqual(edgeTokens,[['0x','11'],['1K','1O'],['2h','2l'],['2l','2r']]);
+const tokenDeltaSchedule=supportEdges.map(([from,to])=>grid.bytes[to]-grid.bytes[from]);
+assert.deepEqual(tokenDeltaSchedule,[2,4,4,6]); // [K,q,q,a] in prime-rank order.
+
+function runSchedule(scheduleName,values){
+ const output=[];
+ for(const mode of modes){
+  let corridor=0;
+  const candidate={scheduleName,mode,schedule:values.slice(),blocks:[],checksumMatches:0};
+  for(const block of blocks){
+   let blockClock=0;
+   const bout={name:block.name,receivers:[]};
+   for(let slot=0;slot<4;slot++){
+    const r=block.rec[slot],C=p[r.page].indices.slice(r.start,r.start+r.length),key=[];
+    assert.equal(C.length,r.length);
+    for(let j=0;j<r.length;j++){
+     let at;
+     if(mode==='word-restart') at=j%4;
+     else if(mode==='word-slot-offset') at=(slot+j)%4;
+     else if(mode==='word-constant') at=slot;
+     else if(mode==='block-continuous') at=blockClock%4;
+     else at=corridor%4;
+     key.push(values[at]);
+     blockClock++; corridor++;
+    }
+    const keySum=key.reduce((a,b)=>M(a+b),0);
+    const checksumMatch=keySum===block.sigma[slot];
+    candidate.checksumMatches+=Number(checksumMatch);
+    const decoded=C.map((x,j)=>M(x-key[j]));
+    assert.deepEqual(decoded.map((x,j)=>M(x+key[j])),C);
+    bout.receivers.push({...r,sigma:block.sigma[slot],ciphertext:C,key,keySum,checksumMatch,decoded});
    }
-   const keySum=key.reduce((a,b)=>M(a+b),0);
-   const checksumMatch=keySum===block.sigma[slot];
-   candidate.checksumMatches+=Number(checksumMatch);
-   const decoded=C.map((x,j)=>M(x-key[j]));
-   assert.deepEqual(decoded.map((x,j)=>M(x+key[j])),C);
-   bout.receivers.push({...r,sigma:block.sigma[slot],ciphertext:C,key,keySum,checksumMatch,decoded});
+   candidate.blocks.push(bout);
   }
-  candidate.blocks.push(bout);
+  output.push(candidate);
  }
- candidates.push(candidate);
+ return output;
 }
+const candidates=runSchedule('p6-h4-rotation',schedule);
+const tokenDeltaCandidates=runSchedule('p50-base60-token-differences',tokenDeltaSchedule);
 assert.equal(candidates.length,5);
-const hist={};for(const c of candidates)hist[c.checksumMatches]=(hist[c.checksumMatches]||0)+1;
+assert.equal(tokenDeltaCandidates.length,5);
+assert(candidates.every(candidate=>candidate.checksumMatches===0));
+assert(tokenDeltaCandidates.every(candidate=>candidate.checksumMatches===0));
+const histogram=rows=>{const h={};for(const c of rows){h[c.checksumMatches]=(h[c.checksumMatches]||0)+1;}return h;};
 console.log(JSON.stringify({
- schema:1,author:'Agent11',date:'2026-11-28',
+ schema:1,author:'Agent11 + Agent13 follow-up',date:'2026-11-28',
  grading:'PRETARGET NO-PLAINTEXT / CHECKSUM HELD OUT',
  sourceSchedule:{titleLengths,titleH,p50DirectedRotation:schedule},
+ p50TokenDifferenceSchedule:{supportEdges,edgeTokens,base60Values:supportEdges.map(([from,to])=>[grid.bytes[from],grid.bytes[to]]),values:tokenDeltaSchedule},
  modes,
- checksumHistogram:hist,
- candidates
+ h4ScheduleChecksumHistogram:histogram(candidates),
+ h4ScheduleCandidates:candidates,
+ tokenDeltaChecksumHistogram:histogram(tokenDeltaCandidates),
+ tokenDeltaCandidates
 },null,2));
