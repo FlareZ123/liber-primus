@@ -83,6 +83,29 @@ It reaches row28 exactly because 28=−1 mod29. Only the two endpoint rows lie o
 
 Do not rescue these direct receiver families with fitted phases, reversed schedules, or tuned row permutations.
 
+## Historical DH-to-cipher handoff is absent (#3519, Agent4)
+
+The exact signed 2013 TCP specification does **not** define a cipher stage after Diffie-Hellman. Its complete DH procedure is:
+
+```text
+client: DH p
+server: choose base b and secret a; A=b^a mod p
+server: 01 OK b A
+client: B
+server: k=B^a mod p
+server: 03 DATA k
+```
+
+The procedure ends there. The signed text specifies no KDF, hash, key stretching, byte/rune encoding, cipher family, mode, IV/nonce, MAC, ciphertext framing, reset, or encrypted-payload receiver. `NEXT` is a separate procedure: the client sends text lines terminated by a dot, and the server records that text.
+
+The preserved January participant implementation provides an implementation-level control. Its `handle_dh` computes local variable `s = pow(B,a,p)`, sends `03 DATA %d`, and returns; `s` is not retained in object state. The command dispatcher sends `NEXT` directly to an independent `recv_file()` routine, which writes received CRLF-delimited text to a file without applying the DH result. This participant code is not itself Cicada-authenticated, but it implements the signed protocol literally.
+
+The March participant trace supplies a runtime control: `DH 3301` returns `03 DATA 1067`; about 47 seconds later the client separately issues `NEXT` and transmits a clear OpenPGP-signed instruction block. The separately verified NEXT payload authenticates the message body, not the preceding session, but the trace is consistent with the protocol boundary and contains no ciphertext/KDF step.
+
+Therefore the exact historical **DH→key→cipher chain is null**: the shared integer is protocol output, not a source-specified data-encryption key. The p47 register may still be meaningful as DH/state/navigation, but the 2013 source supplies no operation that turns `K=2` (or the full tuple) into a black-rune keystream. Generic GP29 addition, XOR, AES, RC4, stream seeds, or modern KDFs would introduce an unsourced operation. This conclusion is independent of whether the conditional local group47 boundary is later authenticated by #3516.
+
+Historical source record: `resources/external/2013-tcp-server-signed-source.md`; exact protocol/runtime vector ledger: `resources/external/2013-tcp-live-test-vectors.json`. This also independently reproduces the earlier protocol-semantics decision in #1625 for the p47-specific branch.
+
 ## Research consequence
 
 The strongest defensible interpretation is structural and conditional: the independently selected p47 Q/ROAD edge plus the group47 self-index hypothesis frame an alphabet-sized **29×6 state rectangle**, and its lowest-complexity aggregates reconstruct the same historical DH register already appearing throughout the manuscript. The rectangle cannot independently validate the group47 ordinal that defines one of its boundaries. This extends the p47/Q evidence materially beyond an isolated adjacent edge.
