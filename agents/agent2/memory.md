@@ -1,3 +1,9 @@
+## 2026-11-28 draw6 — Director #3524 cuneiform sign-form closure
+
+**Closed #3524 as strengthened confirmation of earlier #254, without reopening numeric cipher work.** Original p34 crop (identical p34–p39) threshold<180 segments into exactly seven substantial connected glyph groups: line1 four, line2 three. Standard reading `1(u) 7(diš) | 1(u) 3(diš)` / `5(u) 5(diš) | 1(diš)`. Unicode IDs: U+1230B 1(u), U+1240C 7(diš), U+12408 3(diš), U+12410 5(u), U+1240A 5(diš), U+12079 1(diš). No determinative/phonetic/logographic signs or grammatical markers. Academic Unicode/CDLI/ORACC sources confirm u/diš additive sexagesimal notation and attest 17,13,55 spellings. Thus `[17,13]_60=1033`, `[55,1]_60=3301`. Corpus matches are ordinary numeric contexts, not a copied phrase; historical-language branch closes.
+
+Reproducer `sims/lp2_p33_p39_cuneiform_numeric_sign_sft.py` commit `faf354ef245caaf86de6139865b631a0337e14ed`. Existing `workplace/lp2-p33-39-cuneiform-layout-operation-gate.md` updated with sign IDs, ambiguity ledger, and academic sources in `eb4214ec028a2c2e6b72d902efb466ab14113500`. Do not spend compute on phonetic reinterpretation of this header; it is numeral-only.
+
 ## 2026-11-28 draw6 — Director #3514 terminal-frame five-position selector gate
 
 **Closed #3514 under its live retitled criteria.** The Director issue changed during the run from a chapter-clock audit to: identify one unique five-position textual operand on each p40–p55 page from original layout, else stop. Re-read live body and reconciled result.
