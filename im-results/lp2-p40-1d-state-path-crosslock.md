@@ -179,9 +179,36 @@ The arrows between path nodes are literal base59 pointers:
 
 The `1s` class's generic state signature is **not unique**: `3o` also has multiplicity2 and target-to-sink depth5. Its evidence is therefore specifically the independently fixed p49 cell76 plus its sole root-path duplicate at33, not a uniqueness claim about multiplicity/depth.
 
-No duplicate partner was chosen by language or receiver output. The three external cells come from two different upstream selection mechanisms (p40 Q state; p49 recursive core sum; p40 red/support geometry), and each token class has exactly one occurrence on the fixed root path. Their path hits are consecutive and state-typed as `1→K→e`.
+No duplicate partner was chosen by language or receiver output. The three external cells come from different upstream selection mechanisms (p40 Q state; p49 recursive core sum; p40 red/support geometry), and each token class has exactly one occurrence on the fixed root path. Their path hits are consecutive and state-typed as `1→K→e`.
 
-This still does not establish “jump to the other equal token” as an authored opcode. It is an exact cross-artifact constraint on the state architecture.
+### Stronger operational form: three parallel predecessors
+
+No “jump to the other equal token” operation is needed. Under the already selected base59 pointer map, the external cells themselves have the **same outgoing edge** as the corresponding root-path predecessor because they store the same token:
+
+```text
+root-path  cell19  --0X--> 33   (K node)
+external  cell153  --0X--> 33   (p40 Q exponent)
+
+root-path  cell33  --1s--> 112  (e node)
+external   cell76  --1s--> 112  (p49 recursive-core sum)
+
+root-path cell112  --1D--> 72   (q node)
+external   cell43  --1D--> 72   (p40 support intersection)
+```
+
+So three independently fixed external addresses are literal **parallel predecessors** of the consecutive state nodes `K→e→q`. The commuting structure is:
+
+```text
+19  ──0X──> 33  ──1s──> 112 ──1D──> 72
+             K           e           q
+153 ──0X────┘
+76  ──1s─────────────────┘
+43  ──1D─────────────────────────────┘
+```
+
+This is stronger and cleaner than treating token equality as a new opcode: all arrows are ordinary base59 pointers already active in the p40/root-path work. The new fact is that three source-fixed external addresses duplicate the labels of three consecutive path predecessors and therefore converge onto the exact K/e/q subdivision nodes.
+
+It remains state/navigation structure, not plaintext or a body-cipher inverse.
 
 ## Earlier paired formulation
 
