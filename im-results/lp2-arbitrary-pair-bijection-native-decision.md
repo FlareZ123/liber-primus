@@ -44,3 +44,19 @@ SFTs and committed outputs, all under repository paths:
 * [Chapter CSP](../sims/lp2_arbitrary_pair_bijection_csp_sft.cjs) · [output](lp2-arbitrary-pair-bijection-csp-outer-outer-output.json). 200 brute force tiny matching support controls.
 
 The exact committed JavaScript cores were executed against repository input bytes in V8. Do not interpret a failed finite native or lexical receiver as failure of every possible cipher. No arbitrary transposition of individual runes before pair formation, variable-length pair coding, F holds, or unrestricted stateful body cipher was ruled out.
+
+## Stronger full-histogram majorization decision
+
+For each state partition, the aligned rank sum majorizes every possible output histogram, not merely its mode or collision statistic. For arbitrary choice among q maps, sorted groups of q likewise bound every top-k prefix (the union of k output bins has at most kq distinct input labels). Compare each native window's sorted cumulative histogram with the entire capacity. Between successive equal-count bucket endpoints the native prefix is linear and the capacity concave, so checking endpoints is exact. A 28-rank pointwise minimum screen first discards impossible candidates, then simultaneous full-prefix comparison searches for the first surviving native window. The 100 tiny sliding-window oracle tests check both grid and bucket endpoints. No synthetic key recovery is inferred from a witness.
+
+| Cipher geometry | First periodic q surviving (1..60) | First adversarial q surviving (1..15) | Previous first/last component |
+|---|---:|---:|---|
+| adj-left |39|6|both excluded|
+| adj-right |41|6|both excluded|
+| outside-in |40|6|both excluded|
+| stream0 |44|7|both excluded|
+| stream1 |45|7|both excluded|
+
+Thus every fixed pair period through 38 (word) or 43 (continuous) fails; all five geometries exclude arbitrary event-level choice among five keys, and both continuous phases exclude six. The original previous-first and previous-last component partitions now fail in all five geometries, including the previously passing mode/collision cases. Page, full previous pair, and word-contained chapter×depth/page×depth/chapter×length/chapter×length×depth remain histogram-feasible, not established ciphers. Periods are not monotone: e.g. adjacent-left period40 and stream1 period47 fail despite smaller passing periods. All failures are already certified by at least one of the 28 screened ranks; joint checks add witnesses rather than additional exclusions in this run.
+
+[Majorization SFT](../sims/lp2_arbitrary_pair_majorization_sft.cjs) · [word outputs](lp2-arbitrary-pair-majorization-words-output.json) (2f49b032) · [stream outputs](lp2-arbitrary-pair-majorization-stream-output.json) (c14fa528). Exact V8 execution in two separate runs after the initial all-geometry run timed out. No timeout treated as a negative.
