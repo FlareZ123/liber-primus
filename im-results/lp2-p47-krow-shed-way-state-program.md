@@ -497,7 +497,7 @@ The transparent-F inverse uses exact DP over phase and the two previous plaintex
 
 Freeze commit [e3818cad](https://github.com/FlareZ123/liber-primus/commit/e3818cad0b7ff5771c87055f057c7dffd56ce6e5) precedes scoring. [SFT](../sims/lp2_p47_qcycle_key_receiver_sft.cjs), [all exact outputs](lp2-p47-qcycle-key-receiver-output.json) ([0f7c2a53](https://github.com/FlareZ123/liber-primus/commit/0f7c2a5313f658335708fdc8acb0d2747b331467)). Core executed with fetched exact source files in V8 using minimal Node fs/assert adapters; native Node/Windows CI was not run.
 
-**Decision:** retire these two autonomous q-graph additive emissions under the stated clocks and receivers. This does not reject the graph as a navigation instruction, an independently selected feedback law, a non-additive consumer or other source register. Do not widen to alternative emissions or fitted phases without independent instruction.
+**Decision:** retire these two autonomous q-graph additive emissions under the stated clocks and receivers. The separate literal 6→4→2 layered PRODUCT clock is also excluded as a continuous native-GP body sender: all 87 initial states enter period3/9 cycles, and even arbitrary secret state-indexed charts with every literal-F interruption have full-book modal count ≤1,205 versus the pinned native minimum1,408. [Exact layered-clock gate](lp2-p47-layered-shed-clock-gate.md). This leaves navigation, an independently selected input-dependent feedback law or a different source register open. Do not widen to alternative static emissions or fitted phases without independent instruction.
 
 ## Evidence boundary
 
