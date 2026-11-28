@@ -361,6 +361,49 @@ assert.deepEqual(
 );
 assert.equal(tokens[115], "47");
 
+// Freeze a small natural descriptor family for the whole-page recursive-core
+// object before using the WITHIN self-check. Only raw center-sum + base60
+// reaches GP-prime(WITHIN)=115 under the source-local depth2.
+const p57CoreProduct29 = p57.cores.reduce((product, value) => (product * value) % 29, 1);
+const p57CorePrimeSum = p57.cores.reduce(
+  (sum, value) => sum + corpus.prime[value],
+  0,
+);
+const p57CoreDescriptors = [
+  ["count", p57.cores.length],
+  ["raw_sum", p57.coreGp0],
+  ["sum_mod29", p57.coreGp0 % 29],
+  ["product_mod29", p57CoreProduct29],
+  ["prime_sum", p57CorePrimeSum],
+];
+assert.deepEqual(p57CoreDescriptors, [
+  ["count", 7],
+  ["raw_sum", 52],
+  ["sum_mod29", 23],
+  ["product_mod29", 0],
+  ["prime_sum", 184],
+]);
+
+const descriptorRadixRows = [];
+for (const [name, address] of p57CoreDescriptors) {
+  for (const [radix, map] of [["base60", grid.bytes], ["base59", bytes59]]) {
+    const start = map[address];
+    descriptorRadixRows.push({
+      name,
+      radix,
+      address,
+      start,
+      endpoint: advance(map, start, 2),
+    });
+  }
+}
+assert.deepEqual(
+  descriptorRadixRows
+    .filter((row) => row.endpoint === gpPrime("WITHIN"))
+    .map((row) => [row.name, row.radix, row.address]),
+  [["raw_sum", "base60", 52]],
+);
+
 // Among all addressable physical p0-p57 page-core objects, p49/p57 are the
 // only duplicated base60 (K,q) endpoint pair. Base59 has no duplicate pair.
 const extendedRows = [];
@@ -465,6 +508,7 @@ console.log(JSON.stringify({
       sourceLocalDepthPhrase: "FIND THE DIVINITY WITHIN -> 2",
       uniqueSelfCheckingOddWord: "WITHIN",
       receiverToken: tokens[115],
+      descriptorRadixSelfCheck: ["raw_sum", "base60", 52],
     },
     broadStateDepthHits: broadHits,
   },
