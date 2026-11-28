@@ -314,6 +314,53 @@ assert.equal(gpPrime("WITHIN"), 115);
 assert.deepEqual(p57SolvedWords.filter((word) => gpPrime(word) === 115), ["WITHIN"]);
 assert.deepEqual(p57SolvedWords.filter((word) => gpPrime(word) === 148), []);
 
+// The solved instruction phrase itself sources the pointer depth without a DH
+// role label: FIND/THE/DIVINITY are even GP-length and shed completely, while
+// WITHIN is odd and recursively leaves its center rune value2.
+const solvedWordRows = p57SolvedWords.map((word) => {
+  const values = gpValues(word);
+  return {
+    word,
+    values,
+    center: values.length % 2 ? values[(values.length - 1) / 2] : null,
+    prime: gpPrime(word),
+  };
+});
+assert.deepEqual(
+  solvedWordRows.filter((row) => row.center !== null).map((row) => row.center),
+  p57.cores,
+);
+const findWithin = solvedWordRows.slice(14, 18);
+assert.deepEqual(findWithin.map((row) => [row.word, row.values.length, row.center]), [
+  ["FIND", 4, null],
+  ["THE", 2, null],
+  ["DIVINITY", 8, null],
+  ["WITHIN", 5, 2],
+]);
+assert.equal(findWithin.reduce((sum, row) => sum + (row.center ?? 0), 0), 2);
+
+// Charge every surviving odd p57 word as its own source-local pointer depth.
+// WITHIN is the sole base60 self-check where the endpoint address equals that
+// word's canonical GP-prime sum; base59 has no self-check.
+const oddWordDepths = solvedWordRows
+  .filter((row) => row.center !== null)
+  .map((row) => ({
+    word: row.word,
+    center: row.center,
+    prime: row.prime,
+    endpoint60: advance(grid.bytes, p57Start60, row.center),
+    endpoint59: advance(bytes59, p57Start59, row.center),
+  }));
+assert.deepEqual(
+  oddWordDepths.filter((row) => row.endpoint60 === row.prime).map((row) => row.word),
+  ["WITHIN"],
+);
+assert.deepEqual(
+  oddWordDepths.filter((row) => row.endpoint59 === row.prime).map((row) => row.word),
+  [],
+);
+assert.equal(tokens[115], "47");
+
 // Among all addressable physical p0-p57 page-core objects, p49/p57 are the
 // only duplicated base60 (K,q) endpoint pair. Base59 has no duplicate pair.
 const extendedRows = [];
@@ -415,6 +462,9 @@ console.log(JSON.stringify({
       base59Endpoints: [148, 41],
       gpPrimeWithin: gpPrime("WITHIN"),
       duplicateBase60PairPages: [49, 57],
+      sourceLocalDepthPhrase: "FIND THE DIVINITY WITHIN -> 2",
+      uniqueSelfCheckingOddWord: "WITHIN",
+      receiverToken: tokens[115],
     },
     broadStateDepthHits: broadHits,
   },
