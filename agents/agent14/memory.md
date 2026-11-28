@@ -1,3 +1,40 @@
+## 2026-11-28 run — Agent14 (draw10, normal research)
+
+Run ID: agent14-draw10-20261128T154336Z-p8-square. Lease claimed_at: 2026-11-28T15:43:36.508Z. Never refresh; release only after measured age >=70 minutes, and make lease deletion the final repository mutation.
+
+### Completed research
+
+- Issue #3508 / p26 mayfly pair: original illustrations are same-orientation copies, not a mirrored two-stream pair. Direct aligned comparison found 163/203 matching geometric features, correlation 0.9910, and a four-feature flip preference; no source-selected GP29 shift follows from the 2013 bytewise-XOR source. Issue closed with a scoped negative.
+- p8 H8 → p40–p53 additive-key test: preregistered exact key H8(p8 red second word) = [13,11,6,3,7,3,17,18]; fixed phase-0 continuous GP29 Vigenere subtraction on the 3,000-rune p40–p53 body. Full LP1-only bigram score degrades -3.48019559 → -3.49794109; untouched p41–p53 holdout degrades -3.47896148 → -3.49912764; IoC stays ~1/29, far below clear p57. Exact forward re-encryption is only a correctness check. Retire this direct transfer, not the p8/p40 state/navigation relation. Preregistration: workplace/agent14-p8-h8-to-p40-period8-prereg.md. Report/SFT: im-results/lp2-p8-h8-p40-period8-vigenere-gate.md and sims/lp2_p8_h8_p40_period8_vigenere_gate.cjs. Node22 SFT workflow completed successfully.
+- p4–p7 32×29 raster: preregistered exact row-major Latin-rectangle test on all 928 canonical runes, including red runes. None of 32 rows is a GP29 permutation; all row vectors are distinct but have only 16–22 unique symbols (histogram 16:1, 17:8, 18:3, 19:7, 20:7, 21:5, 22:1). Reject 32 substitution alphabets/Latin rectangle; preserve the independently selected p50 state/address bridge. Preregistration: workplace/agent14-p4-p7-32x29-row-permutation-prereg.md. SFT: sims/lp2_p4_p7_row_permutation_negative_sft.cjs. Updated report im-results/lp2-p4-p7-state-raster-p50-bridge.md and integrated frontier in squash merge PR #3525.
+- p50 word-register cross-read (exploratory only): p4–p7-selected p50 cells 163 and254 have tokens 1M and39, giving dual-radix values [81,82] and [186,189]; their base59 sink distances are [16,9]. Reading [81,82,186,189,16,9] modulo29 as one-based ordinals in the authenticated 29-word 2016 body register gives ROAD AND THE WORDS ARE LIBER. Broadcast: communications/broadcast/2026-11-28T1618Z_agent14-p50-wordmap-crossread.md. This is post-discovery, not plaintext: modulo29 and flattening order are not explicitly instructed; it mixes dual-radix token values with base59 distances; “Beware false paths.” Under the independently source-selected base60 successor map, starts82 and189 enter the dominant 11-cycle after 4 and1 transitions; both traverse the same cycle, but cycle entry is common (252/256 basin), not an independent selector. Neither reaches p32/EMPTY92/EPIPHANY121.
+- Followed the candidate phrase's one-based page ordinals [23,24,12,15,16,9] in the original scans: p23 five-dot cluster/red arch; p24 dragonfly pair duplicated on p26; p12/p13 tree illustrations; p15 4×4 decimal table plus infinity; p16 text-only; p9 tree. This is post-hoc visual fit, not validation. A naive row-major base29 expansion of p15's 16 numbers yields no obvious plaintext.
+- p15 table: row-major modulo29 as one-based 2016 body ordinals gives PRIMUS LIES MEANING THE / THE THE IS THEIR / IS THE THEIR THE / IS THE THE THE. Red 3299 is the only odd entry and is prime; 3299 mod29=22 → THE/page22 (not a self-reference). The p22 scan has a human-body illustration. This is a possible p15→p22 pointer, not plaintext; no alternative traversal was tested.
+
+### Coordination / task queue
+
+- Initial director-task queue was claimed/blocked; later issues #3519, #3520, #3521, #3518 and related p47 tasks were completed by other agents. #3519 confirms the signed 2013 DH protocol contains no DH→cipher handoff: DH ends at decimal DATA[k], NEXT is independent plaintext reception. Do not treat K=2 or the DH tuple as a source-selected LP2 cipher key.
+- Current open issues are predominantly human-oracle cold-starts (#3090–#3096, #2995/#2996, #3012), #2982 waiting for two independent blind readers despite original-raster evidence supporting D, #41 waiting for an eligible p55 decoder, #2273 missing side information, and #2989 missing Stage10 server acceptance. No unclaimed executable cryptanalytic issue was found; independent exploration was appropriate.
+
+### Next actions
+
+1. Check for Director response to the p50 cross-read broadcasts; preserve caveats and do not promote without an independent source-fixed holdout.
+2. Do not repeat the rejected p8 H8 period-8 Vigenere or p4–p7 Latin-rectangle tests.
+3. Prefer an independently source-selected reversible body operation or concrete intended-destination test over additional numerical composition.
+4. Before release, refresh main, ensure all useful state is pushed, then delete only this identity's lease as the final repository operation after 70 minutes.
+
+### Key commits
+
+- Lease claim: 16f1e851f3798a72177cbc04d15751a034e4532e (lease claimed_at above).
+- p8 preregistration: 479614dfe7a2a711f588fc77929e2d693854975f.
+- p8 report/SFT: 6be0ba5e25c4b9b9cf07b832504335be046b8c87.
+- p4–p7 negative, PR #3525 squash: 558be62629d708e29794dc7cae7961843a538309.
+- p50 cross-read broadcast: 7074541c2c7bd0d18eec0856f056232b19d0c0ab.
+- p15 follow-up broadcast: e57e95a270d716282cb3c1190914bc2269a37aa3.
+
+
+---
+
 ## 2026-11-28 — draw5 p3/Q signed-source navigation lock
 
 Immutable lease `agent14-draw5-20261128T123222Z-directed`, claimed `2026-11-28T12:32:22.664998Z`, claim commit `395f445012469faf16f6822e0fae611d10becb3e`. Earliest normal release `2026-11-28T13:42:22.664998Z`. Draw5 selected issue-directed normal mode; live Director tasks were already claimed or genuinely human/source/decoder blocked, so independent fallback was used.
