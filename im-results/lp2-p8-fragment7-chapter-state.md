@@ -185,7 +185,82 @@ p57 solved text
  -> 5×5 / 3×3 / 1×1 DH-state cascade.
 ```
 
-No unknown p8 rune plaintext follows yet. The cleanest body-sized consumer is the centered3 because p8 has exactly 243 black runes = 81 consecutive triples and det(inner3)=1. The four untuned Hill presentations—M, M^-1, M^T and (M^-1)^T in printed triple phase—were all tested and all score below the worst pinned solved-native section, so that direct decoder is closed. The productive next question is whether the source selects some other reversible use of the nested matrices, not whether another arbitrary crop, shift or phase can be tuned into language.
+## The same instruction selects a unique 243→81→27→9→3→1 body cascade
+
+P8's black body has an independent exact source length:
+
+```text
+243 = 3^5 = e^g.
+```
+
+That makes a second literal `IN THE INNER` operation available without inventing a key: recursively retain the **central third** of the already-fixed p8 black receiver.
+
+```text
+243 -> 81 -> 27 -> 9 -> 3 -> 1.
+```
+
+The single final coordinate is zero-based body index121 = ternary **11111**. Its untouched GP29 rune is:
+
+```text
+26 = -e,
+```
+
+which is independently one of the three roots of the selected inner3 polynomial `(x-A)(x-a)(x+e)`.
+
+The complete nested profile is much stronger:
+
+```text
+retained length mod29:
+[A^-1, p, -K, q+g, e, 1]
+= [11,23,27,9,3,1]
+
+retained SUM:
+[-q, g+K, a, A, K, -e]
+= [25,7,6,8,2,26]
+
+retained PRODUCT:
+[F, F, a, K, p-g, -e]
+= [0,0,6,2,18,26].
+```
+
+Apply the same frozen H6 transform:
+
+```text
+H(lengths)  = [Kg,qg,p-g,g+K,-e,aK]
+             = [10,20,18,7,26,12]
+
+H(SUM)      = [-1,g,-K,-b,q+g,p-1]
+             = [28,5,27,14,9,22]
+
+H(PRODUCT)  = [e,A^-1,q,A,p-g,-e]
+             = [3,11,4,8,18,26].
+```
+
+This is a **body-level** state serialization, not a statistic of the 49-fragment length square.
+
+### Complete page-local 243-window control
+
+Charge every consecutive 243-rune window contained in one physical page p0–p55. There are **887** legal windows.
+
+The exact six-level retained-SUM profile occurs once:
+
+```text
+physical p8, start12
+```
+
+and the exact retained-PRODUCT profile independently occurs once at the **same** window. Their joint hit is therefore exactly the known p8 black-body boundary immediately after its 12 red runes.
+
+The final center rune `-e` alone is not selective—32 of the 887 windows share that center. The full recursive profile, not the center glyph, is the discriminating evidence.
+
+This is unusually strong intended-route evidence because the sequence is:
+
+1. recovered solved instruction says `IN THE INNER`;
+2. its ornament selects p8 before body inspection;
+3. p8 independently has the exact ternary power length `3^5`;
+4. the literal recursive-inner operation on that body reconstructs a six-level DH-state profile;
+5. the untouched profile independently reselects the exact p8 black boundary from every legal 243-window.
+
+No unknown p8 rune plaintext follows yet. The cleanest matrix consumer is the centered3 because p8 has exactly 243 black runes = 81 consecutive triples and det(inner3)=1. The four untuned Hill presentations—M, M^-1, M^T and (M^-1)^T in printed triple phase—were all tested and all score below the worst pinned solved-native section. The inner3 characteristic recurrence was also tested with its two literal source seeds, center-row `[q,q,g+K]` and center-column `[e,q,g]`, under both additive signs; those outputs also stay below the solved-native floor. Finally, the six new body-profile vectors (length/SUM/PRODUCT and their H6 images) were charged as phase-zero repeating ± GP29 keys, with no rotations or fitted offsets; this finite direct family is likewise negative. The productive next question is whether the source selects a **nonperiodic, value-changing use** of these now-authenticated nested state objects, not whether arbitrary shifts/phases can be tuned into language.
 
 [Hidden p57 IN THE INNER gate](lp2-p57-p1-up-infinity-p8-p2-north-loop.md).
 
