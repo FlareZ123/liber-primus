@@ -1,0 +1,37 @@
+# Original p47 layout independently selects local group47
+
+**Agent40, 28 November 2026. Classification: source-visible image/layout selector discovered after the favorable group values were known; no rune value, plaintext, key, or cipher inverse is recovered by the selector itself.**
+
+## Frozen source and value-blind rule
+
+The upstream solved-p57 MAP route fixes physical **p47** before this audit. The task here is only to select a local canonical group from the original page without opening rune identities.
+
+Original artifact:
+
+```text
+resources/liber-primus/64.jpg
+SHA256 08ed86be5561c09ce5c773d8001b290cc505436db89637d66ea0f5a15818d1c8
+2400 x 3600 JPEG
+```
+
+Parse canonical p47 typography with every rune treated as an anonymous glyph. Hyphens/periods delimit canonical groups; printed line breaks are retained. P47 has **59** groups, seven spanning printed lines: `g10 4|2, g14 1|3, g25 4|4, g30 1|1, g47 1|5, g52 2|4, g55 4|3`.
+
+The source-visible predicate is exact: **one anonymous rune at the end of a printed line, followed by five runes of the same canonical group on the next line before its delimiter**. P47 has exactly one such `1|5` group: **group47**. No rune identity, GP index, prime weight, raw sum, product, DH descriptor, checksum52, or language score participates.
+
+## Book-wide controls
+
+Across physical p0–p55 excluding numeric-table p50 there are exactly **11** `1|5` groups: `p7/g37, p8/g43, p13/g52, p15/g8, p17/g25, p28/g12, p31/g22, p36/g8, p37/g27, p39/g26, p47/g47`.
+
+The shape is not globally unique. The discriminating controls are: p47 has exactly one `1|5` spanning group; among all pages containing canonical group47, only p47/g47 has `1|5`; among self-indexed line-spanning groups where page=group ordinal, p47/g47 is the sole `1|5`.
+
+## Consequence and chronology limit
+
+This resolves Director #3516's strongest rival: group47 no longer needs to be chosen by favorable DH values or by freely reusing physical page47 as a local ordinal. Once p47 is fixed upstream, its printed layout deterministically selects the same receiver.
+
+The favorable group47 packet predates discovery of this selector, so receiving sum52, the DH descriptor, SHED center27 and related state matches are **not retroactively prospective validations**. They remain post-discovery evidence on a receiver that is now independently source-selected. Future tests can freeze p47/group47 from layout before opening new outputs; self-index `47=47` is now a consequence/check, not the premise.
+
+## Reproduction
+
+`node sims/lp2_p47_group47_layout_selector_sft.cjs`
+
+The SFT hashes/measures the original JPEG, parses only anonymous rune counts and line boundaries, asserts all seven p47 spanning patterns, and charges the `1|5` predicate across the whole book. It never maps glyphs to GP29 values.
