@@ -237,6 +237,9 @@ assert.deepEqual(pageRoadLocks, [{
 const p12Hits = hits.filter((hit) => hit.page === 12);
 assert.deepEqual(p12Hits, pageRoadLocks);
 
+const p2Hits = hits.filter((hit) => hit.page === 2);
+assert.deepEqual(p2Hits, []);
+
 const canonicalHits = hits.filter((hit) =>
   hit.radix === 60 &&
   hit.address_origin === 0 &&
@@ -289,6 +292,11 @@ const output = {
     total_length_rule_hits_across_eight_presentations: hits.length,
     canonical_hits: canonicalHits,
     page_road_locks: pageRoadLocks,
+  },
+  path_branch_control: {
+    upstream_pages: [12, 2],
+    p12_hits: p12Hits.length,
+    p2_hits: p2Hits.length,
   },
   p12: {
     first_word: [0, 9, 27, 5],
