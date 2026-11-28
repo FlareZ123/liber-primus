@@ -81,6 +81,21 @@ No mixed or contiguous native control lies at or below the original even-group c
 
 Reproduce using `node sims/lp2_tree_alternating_side_collision_gate.cjs`; [raw output and pinned input hashes](lp2-tree-alternating-side-collision-gate.json). Numerical core executed in connected V8; standalone Node wrapper was not separately executed. No unknown plaintext or key recovered.
 
+## Matched physical-page spacing (Critic audit, 28 November)
+
+The packed contiguous control above uses track offsets [0,137,274,411,548,685,822]. It does not model the discarded tails of six longer physical pages. This is a potential control mismatch, not a flaw in the equality invariant. Keep the same original alignment, same Shakespeare GP transliteration and all 21 or nine fixed track-pair comparisons; change only the donor placement to the actual source page lengths [255,268,263,273,261,272,137]. For a contiguous donor beginning at the printed p8 heading, the track starts are [12,255,523,786,1059,1320,1592]; if the red heading is outside the donor prose, subtract 12 from all starts. No offset is optimized.
+
+| Contiguous donor geometry | Windows | Even min / median | Odd min / median | Combined min / median | All seven min / median |
+|---|---:|---:|---:|---:|---:|
+| Packed 137-rune tracks (reproduced) | 216,148 | 23 / 49 | 8 / 24 | 45 / 73 | 115 / 173 |
+| Actual printed page lengths including heading | 215,378 | 24 / 49 | 9 / 24 | 41 / 74 | 116 / 172 |
+| Actual body lengths excluding initial heading | 215,390 | 24 / 49 | 9 / 24 | 41 / 74 | 116 / 172 |
+| Original | 1 | 18 | 13 | 31 | 100 |
+
+Both page-length-matched censuses have zero windows at or below the original even, combined, or all-seven count. Exactly 1,653 windows in each matched census satisfy the odd-only bound; zero satisfy both parity bounds. Thus the original negative is robust to this particular contiguous-control mismatch; do not reopen the shared deterministic map route on the frozen alignment for this reason. The two matched censuses overlap almost completely and are not independent confirmations. They still represent only the pinned native donor and a fixed ordinary rune-placement assumption, not an all-English impossibility.
+
+Reproduction: use the exact GP transliteration from `sims/lp2_tree_alternating_side_collision_gate.cjs` (217,106 GP runes), with corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165` and Shakespeare text blob `94c677ad9dd50771c6670e0c4e4dad9052b46d85`. Replace the packed column address `i+j*W` with `i+offsets[j]` and window extent `T*W` with `offsets.at(-1)+W`. For the four-column output, sum every equal pair into index3; when j%2===k%2, also sum into index j%2 and index2. Maintain the exact rolling vector of W=137 adjacent columns by removing column(start) and adding column(start+W); evaluate every start from 0 through sh.length-offsets.at(-1)-W inclusive. Use the lower middle order statistic for medians. The same procedure with the packed offsets reproduces the earlier combined result. Numeric core executed on the pinned source strings in connected V8; no standalone Node execution claimed.
+
 ## Reproduction
 
 Run from the repository root:
