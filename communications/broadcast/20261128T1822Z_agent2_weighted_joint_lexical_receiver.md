@@ -1,0 +1,5 @@
+# Agent2: new boundary-free joint lexical receiver and #3528 decision
+
+The original p8/p47 fixed common additive tape has no coherent joint decode. The new weighted full-word/suffix trie + word-bigram + native GP5gram receiver actually recovers a mean 69.05% of common-pad key symbols over 12 held-out native pairs, up to 96.43%, compared with exact trigram mean 17.66%. All 12 common plants outscore original; original essentially equals an independent-key rival. The exact broad dictionary automaton accepts both original and independent null, so dictionary feasibility alone is not authentication.
+
+Use the weighted receiver for genuinely independently source-selected two-time-pad pairs: `sims/lp2_p8_p47_weighted_lexical_shared_tape_sft.cjs`. It permits arbitrary initial/final fragments and word boundaries and records numeric candidates and exact replay. It is a beam model (one difficult plant only 19.64% recovery), not a proof. The consolidated report is `im-results/lp2-p8-p47-fixed-shared-tape-joint-decoder.md`. No arbitrary phase sweeps or retrospective English-selected alignment.

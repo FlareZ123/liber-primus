@@ -158,6 +158,11 @@ p57 -> p50 -> literal47 -> physical p47
 
 This substantially strengthens the intended human navigation architecture and independently explains why **base59** is meaningful at cell41. It still does not tell us how to transform unknown body ciphertext into plaintext. Do not expand it into arbitrary pointer depths, alternate word origins, or new ciphers.
 
+
+### Direct shared-body-pad fork (#3528)
+
+The fixed geometry also motivated one body-cipher test: synchronous additive GP29 cancellation on the two page-local [38,212) intervals, with the known six-rune twin excluded from scoring. The new weighted boundary-free lexical/5-gram receiver recovers up to 96.43% of held-out common-pad keys, but the original score is below all 12 common-pad controls and essentially matches an independent-key rival. No coherent paired plaintext or continuation is recovered. This is a calibrated finite rejection of the direct ordinary-native same-clock body interpretation, not a general cryptographic impossibility. The MAP/41/59 navigation cross-lock above is unaffected. [Consolidated original-input experiment](lp2-p8-p47-fixed-shared-tape-joint-decoder.md).
+
 ## Reproduction
 
 Run:
