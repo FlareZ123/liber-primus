@@ -1141,6 +1141,29 @@ assert.deepEqual(innerBodySumHits, [[8, 12]]);
 assert.deepEqual(innerBodyProductHits, [[8, 12]]);
 assert.deepEqual(innerBodyJointHits, [[8, 12]]);
 
+// Direct body consumer for the newly recovered six-level profiles. Freeze
+// phase zero and the literal inward ordering; test only +/- GP29 repetition.
+const innerBodyPeriodicResults = [];
+for (const [keyName, key] of [
+  ['lengths', p8InnerBody.lengths],
+  ['sums', p8InnerBody.sums],
+  ['products', p8InnerBody.products],
+  ['H-lengths', H(p8InnerBody.lengths)],
+  ['H-sums', H(p8InnerBody.sums)],
+  ['H-products', H(p8InnerBody.products)],
+]) {
+  for (const sign of [-1, 1]) {
+    const decoded = p8Black.map((x, i) => mod(x + sign * key[i % key.length]));
+    innerBodyPeriodicResults.push({
+      key: keyName,
+      sign,
+      score: score(decoded),
+      ioc: ioc(decoded),
+    });
+  }
+}
+assert.ok(innerBodyPeriodicResults.every((x) => x.score < nativeMin));
+
 const lfsrResults = [];
 for (const [polyName, polynomial, seedName, seed] of [
   ['A', cubicA, 'B', cubicB],
@@ -1258,7 +1281,8 @@ console.log(JSON.stringify({
       windows: innerBodyWindows,
       sumHits: innerBodySumHits,
       productHits: innerBodyProductHits,
-      jointHits: innerBodyJointHits
+      jointHits: innerBodyJointHits,
+      periodicResults: innerBodyPeriodicResults
     }
   },
   status: 'PASS',
