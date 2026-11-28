@@ -1,0 +1,1662 @@
+{
+  "control": {
+    "windowOracleTrials": 100,
+    "plant": {
+      "count": 200,
+      "distinct": 180,
+      "orderedCollisions": 44,
+      "mode": 3
+    },
+    "bound": {
+      "maxMode": 8,
+      "maxCollisions": 828,
+      "states": 5
+    }
+  },
+  "donors": [
+    {
+      "name": "shakespeare_first300k.txt",
+      "words": 55407,
+      "runes": 217106
+    },
+    {
+      "name": "gibran_prophet_58585.txt",
+      "words": 15733,
+      "runes": 62492
+    },
+    {
+      "name": "emerson_essays_2944.txt",
+      "words": 77932,
+      "runes": 321327
+    }
+  ],
+  "whole": [
+    {
+      "geometry": "adj-left",
+      "actual": {
+        "count": 5753,
+        "distinct": 828,
+        "orderedCollisions": 40840,
+        "mode": 17
+      },
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "native": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-left",
+          "windows": 89791,
+          "minDistinct": 295,
+          "maxDistinct": 334,
+          "minCollisions": 268000,
+          "maxCollisions": 341320,
+          "minMode": 136,
+          "maxMode": 262
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-right",
+          "windows": 89791,
+          "minDistinct": 299,
+          "maxDistinct": 339,
+          "minCollisions": 273400,
+          "maxCollisions": 357494,
+          "minMode": 132,
+          "maxMode": 235
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "outer",
+          "windows": 89791,
+          "minDistinct": 409,
+          "maxDistinct": 452,
+          "minCollisions": 204310,
+          "maxCollisions": 252172,
+          "minMode": 111,
+          "maxMode": 177
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream0",
+          "windows": 102801,
+          "minDistinct": 419,
+          "maxDistinct": 473,
+          "minCollisions": 170802,
+          "maxCollisions": 210814,
+          "minMode": 80,
+          "maxMode": 161
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream1",
+          "windows": 102800,
+          "minDistinct": 417,
+          "maxDistinct": 480,
+          "minCollisions": 173796,
+          "maxCollisions": 211370,
+          "minMode": 89,
+          "maxMode": 157
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-left",
+          "windows": 21797,
+          "minDistinct": 276,
+          "maxDistinct": 326,
+          "minCollisions": 328790,
+          "maxCollisions": 472870,
+          "minMode": 176,
+          "maxMode": 369
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-right",
+          "windows": 21797,
+          "minDistinct": 281,
+          "maxDistinct": 330,
+          "minCollisions": 335024,
+          "maxCollisions": 466394,
+          "minMode": 164,
+          "maxMode": 327
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "outer",
+          "windows": 21797,
+          "minDistinct": 387,
+          "maxDistinct": 440,
+          "minCollisions": 254794,
+          "maxCollisions": 362166,
+          "minMode": 178,
+          "maxMode": 316
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream0",
+          "windows": 25494,
+          "minDistinct": 402,
+          "maxDistinct": 449,
+          "minCollisions": 199440,
+          "maxCollisions": 251024,
+          "minMode": 113,
+          "maxMode": 219
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream1",
+          "windows": 25493,
+          "minDistinct": 405,
+          "maxDistinct": 446,
+          "minCollisions": 193554,
+          "maxCollisions": 250068,
+          "minMode": 108,
+          "maxMode": 205
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-left",
+          "windows": 137573,
+          "minDistinct": 281,
+          "maxDistinct": 353,
+          "minCollisions": 297930,
+          "maxCollisions": 388930,
+          "minMode": 168,
+          "maxMode": 361
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-right",
+          "windows": 137573,
+          "minDistinct": 284,
+          "maxDistinct": 367,
+          "minCollisions": 307598,
+          "maxCollisions": 397810,
+          "minMode": 162,
+          "maxMode": 333
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "outer",
+          "windows": 137573,
+          "minDistinct": 391,
+          "maxDistinct": 481,
+          "minCollisions": 227310,
+          "maxCollisions": 303698,
+          "minMode": 163,
+          "maxMode": 326
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream0",
+          "windows": 154911,
+          "minDistinct": 401,
+          "maxDistinct": 477,
+          "minCollisions": 187710,
+          "maxCollisions": 227292,
+          "minMode": 101,
+          "maxMode": 171
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream1",
+          "windows": 154911,
+          "minDistinct": 413,
+          "maxDistinct": 476,
+          "minCollisions": 188340,
+          "maxCollisions": 222726,
+          "minMode": 100,
+          "maxMode": 185
+        }
+      ],
+      "phase": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 40840,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 19,
+          "maxCollisions": 46406,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 29,
+          "maxCollisions": 52204,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 29,
+          "maxCollisions": 57706,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 30,
+          "maxCollisions": 62994,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 36,
+          "maxCollisions": 69298,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 39,
+          "maxCollisions": 74294,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 40,
+          "maxCollisions": 79970,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 45,
+          "maxCollisions": 86280,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 51,
+          "maxCollisions": 91580,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 51,
+          "maxCollisions": 99344,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 47,
+          "maxCollisions": 101792,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 53,
+          "maxCollisions": 109710,
+          "states": 13
+        },
+        {
+          "q": 15,
+          "maxMode": 53,
+          "maxCollisions": 117426,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 56,
+          "maxCollisions": 124712,
+          "states": 16
+        },
+        {
+          "q": 19,
+          "maxMode": 63,
+          "maxCollisions": 139266,
+          "states": 19
+        },
+        {
+          "q": 23,
+          "maxMode": 72,
+          "maxCollisions": 163200,
+          "states": 23
+        },
+        {
+          "q": 29,
+          "maxMode": 86,
+          "maxCollisions": 197084,
+          "states": 29
+        },
+        {
+          "q": 43,
+          "maxMode": 104,
+          "maxCollisions": 273636,
+          "states": 43
+        },
+        {
+          "q": 59,
+          "maxMode": 132,
+          "maxCollisions": 367944,
+          "states": 59
+        },
+        {
+          "q": 60,
+          "maxMode": 132,
+          "maxCollisions": 370540,
+          "states": 60
+        },
+        {
+          "q": 87,
+          "maxMode": 174,
+          "maxCollisions": 522356,
+          "states": 87
+        },
+        {
+          "q": 256,
+          "maxMode": 311,
+          "maxCollisions": 1464222,
+          "states": 256
+        }
+      ],
+      "depth": {
+        "maxMode": 31,
+        "maxCollisions": 56188,
+        "states": 7
+      }
+    },
+    {
+      "geometry": "adj-right",
+      "actual": {
+        "count": 5753,
+        "distinct": 833,
+        "orderedCollisions": 40322,
+        "mode": 19
+      },
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "native": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-left",
+          "windows": 89791,
+          "minDistinct": 295,
+          "maxDistinct": 334,
+          "minCollisions": 268000,
+          "maxCollisions": 341320,
+          "minMode": 136,
+          "maxMode": 262
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-right",
+          "windows": 89791,
+          "minDistinct": 299,
+          "maxDistinct": 339,
+          "minCollisions": 273400,
+          "maxCollisions": 357494,
+          "minMode": 132,
+          "maxMode": 235
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "outer",
+          "windows": 89791,
+          "minDistinct": 409,
+          "maxDistinct": 452,
+          "minCollisions": 204310,
+          "maxCollisions": 252172,
+          "minMode": 111,
+          "maxMode": 177
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream0",
+          "windows": 102801,
+          "minDistinct": 419,
+          "maxDistinct": 473,
+          "minCollisions": 170802,
+          "maxCollisions": 210814,
+          "minMode": 80,
+          "maxMode": 161
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream1",
+          "windows": 102800,
+          "minDistinct": 417,
+          "maxDistinct": 480,
+          "minCollisions": 173796,
+          "maxCollisions": 211370,
+          "minMode": 89,
+          "maxMode": 157
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-left",
+          "windows": 21797,
+          "minDistinct": 276,
+          "maxDistinct": 326,
+          "minCollisions": 328790,
+          "maxCollisions": 472870,
+          "minMode": 176,
+          "maxMode": 369
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-right",
+          "windows": 21797,
+          "minDistinct": 281,
+          "maxDistinct": 330,
+          "minCollisions": 335024,
+          "maxCollisions": 466394,
+          "minMode": 164,
+          "maxMode": 327
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "outer",
+          "windows": 21797,
+          "minDistinct": 387,
+          "maxDistinct": 440,
+          "minCollisions": 254794,
+          "maxCollisions": 362166,
+          "minMode": 178,
+          "maxMode": 316
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream0",
+          "windows": 25494,
+          "minDistinct": 402,
+          "maxDistinct": 449,
+          "minCollisions": 199440,
+          "maxCollisions": 251024,
+          "minMode": 113,
+          "maxMode": 219
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream1",
+          "windows": 25493,
+          "minDistinct": 405,
+          "maxDistinct": 446,
+          "minCollisions": 193554,
+          "maxCollisions": 250068,
+          "minMode": 108,
+          "maxMode": 205
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-left",
+          "windows": 137573,
+          "minDistinct": 281,
+          "maxDistinct": 353,
+          "minCollisions": 297930,
+          "maxCollisions": 388930,
+          "minMode": 168,
+          "maxMode": 361
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-right",
+          "windows": 137573,
+          "minDistinct": 284,
+          "maxDistinct": 367,
+          "minCollisions": 307598,
+          "maxCollisions": 397810,
+          "minMode": 162,
+          "maxMode": 333
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "outer",
+          "windows": 137573,
+          "minDistinct": 391,
+          "maxDistinct": 481,
+          "minCollisions": 227310,
+          "maxCollisions": 303698,
+          "minMode": 163,
+          "maxMode": 326
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream0",
+          "windows": 154911,
+          "minDistinct": 401,
+          "maxDistinct": 477,
+          "minCollisions": 187710,
+          "maxCollisions": 227292,
+          "minMode": 101,
+          "maxMode": 171
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream1",
+          "windows": 154911,
+          "minDistinct": 413,
+          "maxDistinct": 476,
+          "minCollisions": 188340,
+          "maxCollisions": 222726,
+          "minMode": 100,
+          "maxMode": 185
+        }
+      ],
+      "phase": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 40322,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 20,
+          "maxCollisions": 45760,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 28,
+          "maxCollisions": 51612,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 26,
+          "maxCollisions": 56886,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 31,
+          "maxCollisions": 61786,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 35,
+          "maxCollisions": 67860,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 38,
+          "maxCollisions": 75028,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 37,
+          "maxCollisions": 80188,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 43,
+          "maxCollisions": 85950,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 46,
+          "maxCollisions": 89856,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 48,
+          "maxCollisions": 96822,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 52,
+          "maxCollisions": 101798,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 52,
+          "maxCollisions": 107724,
+          "states": 13
+        },
+        {
+          "q": 15,
+          "maxMode": 56,
+          "maxCollisions": 117056,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 59,
+          "maxCollisions": 125122,
+          "states": 16
+        },
+        {
+          "q": 19,
+          "maxMode": 65,
+          "maxCollisions": 140370,
+          "states": 19
+        },
+        {
+          "q": 23,
+          "maxMode": 69,
+          "maxCollisions": 162206,
+          "states": 23
+        },
+        {
+          "q": 29,
+          "maxMode": 80,
+          "maxCollisions": 195256,
+          "states": 29
+        },
+        {
+          "q": 43,
+          "maxMode": 100,
+          "maxCollisions": 273956,
+          "states": 43
+        },
+        {
+          "q": 59,
+          "maxMode": 131,
+          "maxCollisions": 365660,
+          "states": 59
+        },
+        {
+          "q": 60,
+          "maxMode": 129,
+          "maxCollisions": 368280,
+          "states": 60
+        },
+        {
+          "q": 87,
+          "maxMode": 174,
+          "maxCollisions": 520834,
+          "states": 87
+        },
+        {
+          "q": 256,
+          "maxMode": 317,
+          "maxCollisions": 1465236,
+          "states": 256
+        }
+      ],
+      "depth": {
+        "maxMode": 34,
+        "maxCollisions": 55702,
+        "states": 7
+      }
+    },
+    {
+      "geometry": "outer",
+      "actual": {
+        "count": 5753,
+        "distinct": 839,
+        "orderedCollisions": 39380,
+        "mode": 18
+      },
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "native": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-left",
+          "windows": 89791,
+          "minDistinct": 295,
+          "maxDistinct": 334,
+          "minCollisions": 268000,
+          "maxCollisions": 341320,
+          "minMode": 136,
+          "maxMode": 262
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-right",
+          "windows": 89791,
+          "minDistinct": 299,
+          "maxDistinct": 339,
+          "minCollisions": 273400,
+          "maxCollisions": 357494,
+          "minMode": 132,
+          "maxMode": 235
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "outer",
+          "windows": 89791,
+          "minDistinct": 409,
+          "maxDistinct": 452,
+          "minCollisions": 204310,
+          "maxCollisions": 252172,
+          "minMode": 111,
+          "maxMode": 177
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream0",
+          "windows": 102801,
+          "minDistinct": 419,
+          "maxDistinct": 473,
+          "minCollisions": 170802,
+          "maxCollisions": 210814,
+          "minMode": 80,
+          "maxMode": 161
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream1",
+          "windows": 102800,
+          "minDistinct": 417,
+          "maxDistinct": 480,
+          "minCollisions": 173796,
+          "maxCollisions": 211370,
+          "minMode": 89,
+          "maxMode": 157
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-left",
+          "windows": 21797,
+          "minDistinct": 276,
+          "maxDistinct": 326,
+          "minCollisions": 328790,
+          "maxCollisions": 472870,
+          "minMode": 176,
+          "maxMode": 369
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-right",
+          "windows": 21797,
+          "minDistinct": 281,
+          "maxDistinct": 330,
+          "minCollisions": 335024,
+          "maxCollisions": 466394,
+          "minMode": 164,
+          "maxMode": 327
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "outer",
+          "windows": 21797,
+          "minDistinct": 387,
+          "maxDistinct": 440,
+          "minCollisions": 254794,
+          "maxCollisions": 362166,
+          "minMode": 178,
+          "maxMode": 316
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream0",
+          "windows": 25494,
+          "minDistinct": 402,
+          "maxDistinct": 449,
+          "minCollisions": 199440,
+          "maxCollisions": 251024,
+          "minMode": 113,
+          "maxMode": 219
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream1",
+          "windows": 25493,
+          "minDistinct": 405,
+          "maxDistinct": 446,
+          "minCollisions": 193554,
+          "maxCollisions": 250068,
+          "minMode": 108,
+          "maxMode": 205
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-left",
+          "windows": 137573,
+          "minDistinct": 281,
+          "maxDistinct": 353,
+          "minCollisions": 297930,
+          "maxCollisions": 388930,
+          "minMode": 168,
+          "maxMode": 361
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-right",
+          "windows": 137573,
+          "minDistinct": 284,
+          "maxDistinct": 367,
+          "minCollisions": 307598,
+          "maxCollisions": 397810,
+          "minMode": 162,
+          "maxMode": 333
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "outer",
+          "windows": 137573,
+          "minDistinct": 391,
+          "maxDistinct": 481,
+          "minCollisions": 227310,
+          "maxCollisions": 303698,
+          "minMode": 163,
+          "maxMode": 326
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream0",
+          "windows": 154911,
+          "minDistinct": 401,
+          "maxDistinct": 477,
+          "minCollisions": 187710,
+          "maxCollisions": 227292,
+          "minMode": 101,
+          "maxMode": 171
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream1",
+          "windows": 154911,
+          "minDistinct": 413,
+          "maxDistinct": 476,
+          "minCollisions": 188340,
+          "maxCollisions": 222726,
+          "minMode": 100,
+          "maxMode": 185
+        }
+      ],
+      "phase": [
+        {
+          "q": 1,
+          "maxMode": 18,
+          "maxCollisions": 39380,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 20,
+          "maxCollisions": 45018,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 23,
+          "maxCollisions": 50286,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 30,
+          "maxCollisions": 56426,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 32,
+          "maxCollisions": 63040,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 33,
+          "maxCollisions": 67042,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 39,
+          "maxCollisions": 74482,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 45,
+          "maxCollisions": 79080,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 42,
+          "maxCollisions": 84268,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 46,
+          "maxCollisions": 91356,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 52,
+          "maxCollisions": 95480,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 52,
+          "maxCollisions": 101262,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 49,
+          "maxCollisions": 106436,
+          "states": 13
+        },
+        {
+          "q": 15,
+          "maxMode": 57,
+          "maxCollisions": 119354,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 61,
+          "maxCollisions": 124738,
+          "states": 16
+        },
+        {
+          "q": 19,
+          "maxMode": 64,
+          "maxCollisions": 140628,
+          "states": 19
+        },
+        {
+          "q": 23,
+          "maxMode": 70,
+          "maxCollisions": 160546,
+          "states": 23
+        },
+        {
+          "q": 29,
+          "maxMode": 87,
+          "maxCollisions": 197408,
+          "states": 29
+        },
+        {
+          "q": 43,
+          "maxMode": 109,
+          "maxCollisions": 274592,
+          "states": 43
+        },
+        {
+          "q": 59,
+          "maxMode": 129,
+          "maxCollisions": 361138,
+          "states": 59
+        },
+        {
+          "q": 60,
+          "maxMode": 131,
+          "maxCollisions": 371944,
+          "states": 60
+        },
+        {
+          "q": 87,
+          "maxMode": 169,
+          "maxCollisions": 521662,
+          "states": 87
+        },
+        {
+          "q": 256,
+          "maxMode": 326,
+          "maxCollisions": 1466578,
+          "states": 256
+        }
+      ],
+      "depth": {
+        "maxMode": 33,
+        "maxCollisions": 55406,
+        "states": 7
+      }
+    },
+    {
+      "geometry": "stream0",
+      "actual": {
+        "count": 6478,
+        "distinct": 832,
+        "orderedCollisions": 51416,
+        "mode": 19
+      },
+      "envelope": {
+        "maxDistinct": 493,
+        "minCollisions": 218058,
+        "minMode": 91,
+        "windows": 1303018
+      },
+      "native": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-left",
+          "windows": 89066,
+          "minDistinct": 302,
+          "maxDistinct": 337,
+          "minCollisions": 340754,
+          "maxCollisions": 429122,
+          "minMode": 156,
+          "maxMode": 290
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-right",
+          "windows": 89066,
+          "minDistinct": 309,
+          "maxDistinct": 342,
+          "minCollisions": 350456,
+          "maxCollisions": 441454,
+          "minMode": 148,
+          "maxMode": 254
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "outer",
+          "windows": 89066,
+          "minDistinct": 421,
+          "maxDistinct": 460,
+          "minCollisions": 261036,
+          "maxCollisions": 316346,
+          "minMode": 123,
+          "maxMode": 200
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream0",
+          "windows": 102076,
+          "minDistinct": 432,
+          "maxDistinct": 479,
+          "minCollisions": 218058,
+          "maxCollisions": 262488,
+          "minMode": 91,
+          "maxMode": 176
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream1",
+          "windows": 102075,
+          "minDistinct": 427,
+          "maxDistinct": 486,
+          "minCollisions": 220284,
+          "maxCollisions": 267200,
+          "minMode": 100,
+          "maxMode": 172
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-left",
+          "windows": 21072,
+          "minDistinct": 295,
+          "maxDistinct": 331,
+          "minCollisions": 415078,
+          "maxCollisions": 593580,
+          "minMode": 200,
+          "maxMode": 417
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-right",
+          "windows": 21072,
+          "minDistinct": 296,
+          "maxDistinct": 336,
+          "minCollisions": 419696,
+          "maxCollisions": 582244,
+          "minMode": 188,
+          "maxMode": 361
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "outer",
+          "windows": 21072,
+          "minDistinct": 400,
+          "maxDistinct": 447,
+          "minCollisions": 319340,
+          "maxCollisions": 456052,
+          "minMode": 203,
+          "maxMode": 350
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream0",
+          "windows": 24769,
+          "minDistinct": 413,
+          "maxDistinct": 458,
+          "minCollisions": 251238,
+          "maxCollisions": 317630,
+          "minMode": 126,
+          "maxMode": 244
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream1",
+          "windows": 24768,
+          "minDistinct": 417,
+          "maxDistinct": 453,
+          "minCollisions": 246934,
+          "maxCollisions": 315572,
+          "minMode": 122,
+          "maxMode": 231
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-left",
+          "windows": 136848,
+          "minDistinct": 298,
+          "maxDistinct": 358,
+          "minCollisions": 377820,
+          "maxCollisions": 498686,
+          "minMode": 190,
+          "maxMode": 417
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-right",
+          "windows": 136848,
+          "minDistinct": 294,
+          "maxDistinct": 374,
+          "minCollisions": 393200,
+          "maxCollisions": 508518,
+          "minMode": 183,
+          "maxMode": 378
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "outer",
+          "windows": 136848,
+          "minDistinct": 403,
+          "maxDistinct": 493,
+          "minCollisions": 291240,
+          "maxCollisions": 389760,
+          "minMode": 194,
+          "maxMode": 366
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream0",
+          "windows": 154186,
+          "minDistinct": 411,
+          "maxDistinct": 485,
+          "minCollisions": 239132,
+          "maxCollisions": 286346,
+          "minMode": 113,
+          "maxMode": 181
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream1",
+          "windows": 154186,
+          "minDistinct": 424,
+          "maxDistinct": 485,
+          "minCollisions": 238666,
+          "maxCollisions": 281004,
+          "minMode": 118,
+          "maxMode": 204
+        }
+      ],
+      "phase": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 51416,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 24,
+          "maxCollisions": 57680,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 25,
+          "maxCollisions": 64838,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 33,
+          "maxCollisions": 70682,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 34,
+          "maxCollisions": 76902,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 37,
+          "maxCollisions": 83772,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 42,
+          "maxCollisions": 90068,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 44,
+          "maxCollisions": 98080,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 46,
+          "maxCollisions": 102008,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 52,
+          "maxCollisions": 107960,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 51,
+          "maxCollisions": 115166,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 55,
+          "maxCollisions": 122000,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 55,
+          "maxCollisions": 129236,
+          "states": 13
+        },
+        {
+          "q": 15,
+          "maxMode": 60,
+          "maxCollisions": 142500,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 70,
+          "maxCollisions": 149158,
+          "states": 16
+        },
+        {
+          "q": 19,
+          "maxMode": 65,
+          "maxCollisions": 163878,
+          "states": 19
+        },
+        {
+          "q": 23,
+          "maxMode": 76,
+          "maxCollisions": 190034,
+          "states": 23
+        },
+        {
+          "q": 29,
+          "maxMode": 95,
+          "maxCollisions": 230068,
+          "states": 29
+        },
+        {
+          "q": 43,
+          "maxMode": 105,
+          "maxCollisions": 313926,
+          "states": 43
+        },
+        {
+          "q": 59,
+          "maxMode": 129,
+          "maxCollisions": 412936,
+          "states": 59
+        },
+        {
+          "q": 60,
+          "maxMode": 137,
+          "maxCollisions": 425608,
+          "states": 60
+        },
+        {
+          "q": 87,
+          "maxMode": 188,
+          "maxCollisions": 599356,
+          "states": 87
+        },
+        {
+          "q": 256,
+          "maxMode": 358,
+          "maxCollisions": 1668940,
+          "states": 256
+        }
+      ],
+      "depth": null
+    },
+    {
+      "geometry": "stream1",
+      "actual": {
+        "count": 6477,
+        "distinct": 838,
+        "orderedCollisions": 50964,
+        "mode": 17
+      },
+      "envelope": {
+        "maxDistinct": 493,
+        "minCollisions": 218010,
+        "minMode": 91,
+        "windows": 1303033
+      },
+      "native": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-left",
+          "windows": 89067,
+          "minDistinct": 302,
+          "maxDistinct": 337,
+          "minCollisions": 340692,
+          "maxCollisions": 428984,
+          "minMode": 156,
+          "maxMode": 290
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "adj-right",
+          "windows": 89067,
+          "minDistinct": 309,
+          "maxDistinct": 342,
+          "minCollisions": 350348,
+          "maxCollisions": 441214,
+          "minMode": 148,
+          "maxMode": 254
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "outer",
+          "windows": 89067,
+          "minDistinct": 421,
+          "maxDistinct": 460,
+          "minCollisions": 261006,
+          "maxCollisions": 316264,
+          "minMode": 123,
+          "maxMode": 200
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream0",
+          "windows": 102077,
+          "minDistinct": 432,
+          "maxDistinct": 479,
+          "minCollisions": 218010,
+          "maxCollisions": 262426,
+          "minMode": 91,
+          "maxMode": 176
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "geometry": "stream1",
+          "windows": 102076,
+          "minDistinct": 427,
+          "maxDistinct": 486,
+          "minCollisions": 220138,
+          "maxCollisions": 267148,
+          "minMode": 100,
+          "maxMode": 172
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-left",
+          "windows": 21073,
+          "minDistinct": 295,
+          "maxDistinct": 331,
+          "minCollisions": 415040,
+          "maxCollisions": 593338,
+          "minMode": 200,
+          "maxMode": 417
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "adj-right",
+          "windows": 21073,
+          "minDistinct": 296,
+          "maxDistinct": 336,
+          "minCollisions": 419586,
+          "maxCollisions": 582200,
+          "minMode": 188,
+          "maxMode": 361
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "outer",
+          "windows": 21073,
+          "minDistinct": 400,
+          "maxDistinct": 447,
+          "minCollisions": 319256,
+          "maxCollisions": 455974,
+          "minMode": 203,
+          "maxMode": 350
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream0",
+          "windows": 24770,
+          "minDistinct": 413,
+          "maxDistinct": 458,
+          "minCollisions": 251198,
+          "maxCollisions": 317556,
+          "minMode": 126,
+          "maxMode": 244
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "geometry": "stream1",
+          "windows": 24769,
+          "minDistinct": 417,
+          "maxDistinct": 453,
+          "minCollisions": 246854,
+          "maxCollisions": 315412,
+          "minMode": 122,
+          "maxMode": 231
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-left",
+          "windows": 136849,
+          "minDistinct": 298,
+          "maxDistinct": 358,
+          "minCollisions": 377764,
+          "maxCollisions": 498564,
+          "minMode": 190,
+          "maxMode": 417
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "adj-right",
+          "windows": 136849,
+          "minDistinct": 294,
+          "maxDistinct": 374,
+          "minCollisions": 393052,
+          "maxCollisions": 507784,
+          "minMode": 183,
+          "maxMode": 378
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "outer",
+          "windows": 136849,
+          "minDistinct": 403,
+          "maxDistinct": 493,
+          "minCollisions": 291188,
+          "maxCollisions": 389692,
+          "minMode": 194,
+          "maxMode": 366
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream0",
+          "windows": 154187,
+          "minDistinct": 411,
+          "maxDistinct": 485,
+          "minCollisions": 239032,
+          "maxCollisions": 286302,
+          "minMode": 113,
+          "maxMode": 181
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "geometry": "stream1",
+          "windows": 154187,
+          "minDistinct": 424,
+          "maxDistinct": 485,
+          "minCollisions": 238514,
+          "maxCollisions": 280808,
+          "minMode": 118,
+          "maxMode": 203
+        }
+      ],
+      "phase": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 50964,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 23,
+          "maxCollisions": 57002,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 27,
+          "maxCollisions": 64096,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 32,
+          "maxCollisions": 69564,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 34,
+          "maxCollisions": 76876,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 39,
+          "maxCollisions": 82304,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 40,
+          "maxCollisions": 88870,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 44,
+          "maxCollisions": 94924,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 46,
+          "maxCollisions": 101500,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 47,
+          "maxCollisions": 107374,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 50,
+          "maxCollisions": 113976,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 50,
+          "maxCollisions": 120292,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 58,
+          "maxCollisions": 127794,
+          "states": 13
+        },
+        {
+          "q": 15,
+          "maxMode": 60,
+          "maxCollisions": 140948,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 63,
+          "maxCollisions": 145714,
+          "states": 16
+        },
+        {
+          "q": 19,
+          "maxMode": 67,
+          "maxCollisions": 165034,
+          "states": 19
+        },
+        {
+          "q": 23,
+          "maxMode": 77,
+          "maxCollisions": 189178,
+          "states": 23
+        },
+        {
+          "q": 29,
+          "maxMode": 93,
+          "maxCollisions": 229336,
+          "states": 29
+        },
+        {
+          "q": 43,
+          "maxMode": 113,
+          "maxCollisions": 315862,
+          "states": 43
+        },
+        {
+          "q": 59,
+          "maxMode": 127,
+          "maxCollisions": 410544,
+          "states": 59
+        },
+        {
+          "q": 60,
+          "maxMode": 134,
+          "maxCollisions": 423500,
+          "states": 60
+        },
+        {
+          "q": 87,
+          "maxMode": 179,
+          "maxCollisions": 595114,
+          "states": 87
+        },
+        {
+          "q": 256,
+          "maxMode": 341,
+          "maxCollisions": 1660878,
+          "states": 256
+        }
+      ],
+      "depth": null
+    }
+  ]
+}
