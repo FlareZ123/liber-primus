@@ -68,9 +68,8 @@ const signed2016 = fs.readFileSync(
   path.join(ROOT, 'resources/historical/cicada2016-4gq25-outguess.asc'),
   'utf8'
 );
-const messageBody = signed2016
-  .split('Hash: SHA1\n\n')[1]
-  .split('\n-----BEGIN PGP SIGNATURE-----')[0];
+const messageBody = signedBody(signed2016);
+assert.notEqual(messageBody, null, '2016 carrier is a signed message');
 const sourceWords = messageBody.match(/[A-Za-z]+/g).slice(0, 43)
   .map((word) => word.toUpperCase());
 assert.equal(sourceWords.length, 43);
