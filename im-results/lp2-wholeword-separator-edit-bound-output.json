@@ -1,0 +1,717 @@
+{
+  "scale": 10000,
+  "toyChecks": 5460,
+  "shortCaps": [
+    {
+      "name": "WARNING",
+      "n": 45,
+      "U": 40
+    },
+    {
+      "name": "WELCOME",
+      "n": 124,
+      "U": 78
+    },
+    {
+      "name": "SOME WISDOM",
+      "n": 31,
+      "U": 29
+    },
+    {
+      "name": "KOAN1",
+      "n": 208,
+      "U": 83
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "n": 181,
+      "U": 106
+    },
+    {
+      "name": "KOAN2",
+      "n": 87,
+      "U": 47
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "n": 18,
+      "U": 18
+    },
+    {
+      "name": "AN END",
+      "n": 25,
+      "U": 23
+    },
+    {
+      "name": "PARABLE",
+      "n": 20,
+      "U": 19
+    },
+    {
+      "name": "solved concatenated descriptive",
+      "n": 739,
+      "U": 303
+    }
+  ],
+  "nativeControls": [
+    {
+      "name": "WARNING",
+      "groups": 45,
+      "runes": 184,
+      "internalGaps": 44,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 184,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "WELCOME",
+      "groups": 124,
+      "runes": 515,
+      "internalGaps": 123,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 515,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "SOME WISDOM",
+      "groups": 31,
+      "runes": 157,
+      "internalGaps": 30,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 157,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "KOAN1",
+      "groups": 208,
+      "runes": 778,
+      "internalGaps": 207,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 780,
+      "externalBoundaryEdits": null
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "groups": 181,
+      "runes": 755,
+      "internalGaps": 180,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 755,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "KOAN2",
+      "groups": 87,
+      "runes": 319,
+      "internalGaps": 86,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 319,
+      "externalBoundaryEdits": 1
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "groups": 18,
+      "runes": 89,
+      "internalGaps": 17,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 89,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "AN END",
+      "groups": 25,
+      "runes": 85,
+      "internalGaps": 24,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 85,
+      "externalBoundaryEdits": 0
+    },
+    {
+      "name": "PARABLE",
+      "groups": 20,
+      "runes": 95,
+      "internalGaps": 19,
+      "greedyBoundaryEdits": 0,
+      "externalRuneCount": 95,
+      "externalBoundaryEdits": 0
+    }
+  ],
+  "plants": [
+    {
+      "name": "WARNING",
+      "edits": 2,
+      "originalDistinct": 38,
+      "corruptedDistinct": 38,
+      "fixedBound": 0,
+      "variableBound": 0
+    },
+    {
+      "name": "WARNING",
+      "edits": 6,
+      "originalDistinct": 38,
+      "corruptedDistinct": 42,
+      "fixedBound": 4,
+      "variableBound": 3
+    },
+    {
+      "name": "WARNING",
+      "edits": 8,
+      "originalDistinct": 38,
+      "corruptedDistinct": 40,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "WELCOME",
+      "edits": 2,
+      "originalDistinct": 74,
+      "corruptedDistinct": 75,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "WELCOME",
+      "edits": 6,
+      "originalDistinct": 74,
+      "corruptedDistinct": 78,
+      "fixedBound": 4,
+      "variableBound": 3
+    },
+    {
+      "name": "WELCOME",
+      "edits": 24,
+      "originalDistinct": 74,
+      "corruptedDistinct": 88,
+      "fixedBound": 12,
+      "variableBound": 7
+    },
+    {
+      "name": "SOME WISDOM",
+      "edits": 2,
+      "originalDistinct": 27,
+      "corruptedDistinct": 27,
+      "fixedBound": 0,
+      "variableBound": 0
+    },
+    {
+      "name": "SOME WISDOM",
+      "edits": 6,
+      "originalDistinct": 27,
+      "corruptedDistinct": 30,
+      "fixedBound": 4,
+      "variableBound": 2
+    },
+    {
+      "name": "SOME WISDOM",
+      "edits": 6,
+      "originalDistinct": 27,
+      "corruptedDistinct": 28,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "KOAN1",
+      "edits": 2,
+      "originalDistinct": 80,
+      "corruptedDistinct": 82,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "KOAN1",
+      "edits": 6,
+      "originalDistinct": 80,
+      "corruptedDistinct": 86,
+      "fixedBound": 6,
+      "variableBound": 3
+    },
+    {
+      "name": "KOAN1",
+      "edits": 40,
+      "originalDistinct": 80,
+      "corruptedDistinct": 112,
+      "fixedBound": 26,
+      "variableBound": 16
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "edits": 2,
+      "originalDistinct": 93,
+      "corruptedDistinct": 96,
+      "fixedBound": 2,
+      "variableBound": 2
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "edits": 6,
+      "originalDistinct": 93,
+      "corruptedDistinct": 102,
+      "fixedBound": 6,
+      "variableBound": 5
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "edits": 36,
+      "originalDistinct": 93,
+      "corruptedDistinct": 122,
+      "fixedBound": 20,
+      "variableBound": 15
+    },
+    {
+      "name": "KOAN2",
+      "edits": 2,
+      "originalDistinct": 44,
+      "corruptedDistinct": 45,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "KOAN2",
+      "edits": 6,
+      "originalDistinct": 44,
+      "corruptedDistinct": 52,
+      "fixedBound": 6,
+      "variableBound": 4
+    },
+    {
+      "name": "KOAN2",
+      "edits": 16,
+      "originalDistinct": 44,
+      "corruptedDistinct": 55,
+      "fixedBound": 10,
+      "variableBound": 6
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "edits": 2,
+      "originalDistinct": 17,
+      "corruptedDistinct": 17,
+      "fixedBound": 0,
+      "variableBound": 0
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "edits": 6,
+      "originalDistinct": 17,
+      "corruptedDistinct": 18,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "edits": 2,
+      "originalDistinct": 17,
+      "corruptedDistinct": 18,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "AN END",
+      "edits": 2,
+      "originalDistinct": 22,
+      "corruptedDistinct": 22,
+      "fixedBound": 0,
+      "variableBound": 0
+    },
+    {
+      "name": "AN END",
+      "edits": 6,
+      "originalDistinct": 22,
+      "corruptedDistinct": 25,
+      "fixedBound": 4,
+      "variableBound": 2
+    },
+    {
+      "name": "AN END",
+      "edits": 4,
+      "originalDistinct": 22,
+      "corruptedDistinct": 23,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "PARABLE",
+      "edits": 2,
+      "originalDistinct": 18,
+      "corruptedDistinct": 19,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "PARABLE",
+      "edits": 6,
+      "originalDistinct": 18,
+      "corruptedDistinct": 19,
+      "fixedBound": 2,
+      "variableBound": 1
+    },
+    {
+      "name": "PARABLE",
+      "edits": 2,
+      "originalDistinct": 18,
+      "corruptedDistinct": 18,
+      "fixedBound": 0,
+      "variableBound": 0
+    }
+  ],
+  "scopes": [
+    {
+      "name": "chapter8",
+      "N": 66,
+      "L": 308,
+      "D": 66,
+      "Rmax": 3,
+      "uniqueAnchors": 62,
+      "upstreamU": 65,
+      "U": 65,
+      "deficit": 1,
+      "elementary": 1,
+      "equalElementary": 2,
+      "nonincrease": {
+        "bound": 1
+      },
+      "nondecrease": {
+        "bound": 1
+      },
+      "fixed": {
+        "bound": 2
+      },
+      "variableBound": 1
+    },
+    {
+      "name": "chapter7",
+      "N": 669,
+      "L": 3008,
+      "D": 662,
+      "Rmax": 4,
+      "uniqueAnchors": 528,
+      "upstreamU": 396,
+      "U": 396,
+      "deficit": 266,
+      "elementary": 133,
+      "equalElementary": 178,
+      "nonincrease": {
+        "bound": 265,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 6610000
+        }
+      },
+      "nondecrease": {
+        "bound": 134,
+        "witness": {
+          "lambda": 19000,
+          "alpha": 10000,
+          "minimum": 6487741
+        }
+      },
+      "fixed": {
+        "bound": 266,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 6610000
+        }
+      },
+      "variableBound": 134
+    },
+    {
+      "name": "chapter0",
+      "N": 158,
+      "L": 729,
+      "D": 156,
+      "Rmax": 3,
+      "uniqueAnchors": 136,
+      "upstreamU": 131,
+      "U": 131,
+      "deficit": 25,
+      "elementary": 13,
+      "equalElementary": 18,
+      "nonincrease": {
+        "bound": 25,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 1560000
+        }
+      },
+      "nondecrease": {
+        "bound": 13
+      },
+      "fixed": {
+        "bound": 26,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 1560000
+        }
+      },
+      "variableBound": 13
+    },
+    {
+      "name": "chapter1",
+      "N": 255,
+      "L": 1145,
+      "D": 252,
+      "Rmax": 4,
+      "uniqueAnchors": 217,
+      "upstreamU": 190,
+      "U": 190,
+      "deficit": 62,
+      "elementary": 31,
+      "equalElementary": 42,
+      "nonincrease": {
+        "bound": 62,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 2520000
+        }
+      },
+      "nondecrease": {
+        "bound": 32,
+        "witness": {
+          "lambda": 18000,
+          "alpha": 10000,
+          "minimum": 2460937
+        }
+      },
+      "fixed": {
+        "bound": 62,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 2520000
+        }
+      },
+      "variableBound": 32
+    },
+    {
+      "name": "chapter2",
+      "N": 383,
+      "L": 1729,
+      "D": 377,
+      "Rmax": 4,
+      "uniqueAnchors": 320,
+      "upstreamU": 259,
+      "U": 259,
+      "deficit": 118,
+      "elementary": 59,
+      "equalElementary": 80,
+      "nonincrease": {
+        "bound": 117,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3759998
+        }
+      },
+      "nondecrease": {
+        "bound": 60,
+        "witness": {
+          "lambda": 18000,
+          "alpha": 10000,
+          "minimum": 3659108
+        }
+      },
+      "fixed": {
+        "bound": 118,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3759998
+        }
+      },
+      "variableBound": 60
+    },
+    {
+      "name": "chapter3",
+      "N": 437,
+      "L": 1903,
+      "D": 430,
+      "Rmax": 4,
+      "uniqueAnchors": 337,
+      "upstreamU": 290,
+      "U": 290,
+      "deficit": 140,
+      "elementary": 70,
+      "equalElementary": 94,
+      "nonincrease": {
+        "bound": 140,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 4300000
+        }
+      },
+      "nondecrease": {
+        "bound": 71,
+        "witness": {
+          "lambda": 19500,
+          "alpha": 10000,
+          "minimum": 4270946
+        }
+      },
+      "fixed": {
+        "bound": 140,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 4300000
+        }
+      },
+      "variableBound": 71
+    },
+    {
+      "name": "chapter4",
+      "N": 224,
+      "L": 1021,
+      "D": 224,
+      "Rmax": 3,
+      "uniqueAnchors": 193,
+      "upstreamU": 171,
+      "U": 171,
+      "deficit": 53,
+      "elementary": 27,
+      "equalElementary": 36,
+      "nonincrease": {
+        "bound": 53,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 2240000
+        }
+      },
+      "nondecrease": {
+        "bound": 27
+      },
+      "fixed": {
+        "bound": 54,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 2240000
+        }
+      },
+      "variableBound": 27
+    },
+    {
+      "name": "chapter5",
+      "N": 326,
+      "L": 1433,
+      "D": 320,
+      "Rmax": 3,
+      "uniqueAnchors": 267,
+      "upstreamU": 230,
+      "U": 230,
+      "deficit": 90,
+      "elementary": 45,
+      "equalElementary": 60,
+      "nonincrease": {
+        "bound": 90,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3199999
+        }
+      },
+      "nondecrease": {
+        "bound": 46,
+        "witness": {
+          "lambda": 19500,
+          "alpha": 10000,
+          "minimum": 3185108
+        }
+      },
+      "fixed": {
+        "bound": 90,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3199999
+        }
+      },
+      "variableBound": 46
+    },
+    {
+      "name": "chapter6",
+      "N": 378,
+      "L": 1680,
+      "D": 375,
+      "Rmax": 4,
+      "uniqueAnchors": 305,
+      "upstreamU": 257,
+      "U": 257,
+      "deficit": 118,
+      "elementary": 59,
+      "equalElementary": 80,
+      "nonincrease": {
+        "bound": 118,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3750000
+        }
+      },
+      "nondecrease": {
+        "bound": 60,
+        "witness": {
+          "lambda": 19000,
+          "alpha": 10000,
+          "minimum": 3694624
+        }
+      },
+      "fixed": {
+        "bound": 118,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 3750000
+        }
+      },
+      "variableBound": 60
+    },
+    {
+      "name": "all",
+      "N": 2896,
+      "L": 12956,
+      "D": 2731,
+      "Rmax": 6,
+      "uniqueAnchors": 2035,
+      "upstreamU": 1212,
+      "U": 1212,
+      "deficit": 1519,
+      "elementary": 760,
+      "equalElementary": 1014,
+      "nonincrease": {
+        "bound": 1519,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 27304980
+        }
+      },
+      "nondecrease": {
+        "bound": 760
+      },
+      "fixed": {
+        "bound": 1520,
+        "witness": {
+          "lambda": 10000,
+          "alpha": 0,
+          "minimum": 27304980
+        }
+      },
+      "variableBound": 760
+    }
+  ],
+  "inputBlobs": {
+    "resources/transcriptions/lp2-image-corrected.txt": "f7b534a33edeb212d427329798438325307463d7",
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "im-results/lp2-wholeword-spelling-lattice-output.json": "22ce4790d1cd930184bdf911d43500a59b2fb41b",
+    "resources/liber-primus/lp1-plaintext-reference.txt": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d",
+    "resources/transcriptions/liber_primus_master.txt": "ba553b1d43bc491a1bab66ebd02534249263ae90",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+  }
+}
