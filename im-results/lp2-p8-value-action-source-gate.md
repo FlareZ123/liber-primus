@@ -65,25 +65,32 @@ Decision: retire **phase-zero forward H3 on the 81 consecutive black triples** a
 
 Reproducer: `sims/lp2_p8_blockwise_h3_body_gate_sft.cjs`.
 
-## Full 3^5 tensor-H3 is also directly negative
+## Full 3^5 tensor-H3: both global directions are directly negative
 
-P8's body is not merely divisible by3; it is exactly `3^5`. Combining that frozen geometry with p8's locally demonstrated H3 gives one stronger no-key/no-phase transform: view the body as a five-dimensional ternary tensor and apply the same forward H3 along all five base-3 axes (strides 1,3,9,27,81). The axis operations commute, so there is no axis-order search.
+P8's selected black body has exactly **243 = 3^5** runes. The source-motivated separable transform applies the locally demonstrated H3 along all five base-3 axes (strides 1, 3, 9, 27, 81). The previously recorded forward-only test already rejected H3 along every axis. This update tests the previously untested **exact global inverse**, not a repeat of that forward run.
 
-The transform is exactly reversible and a planted solved-native 243-rune window recovers byte-for-byte under the inverse tensor transform.
+For outputs [d,m,s], the exact local inverse is:
 
-Original p8 result:
+\[
+H_3^{-1}(d,m,s)=[15(d+s),\,m,\,15(s-d)]\pmod{29},
+\]
 
-| stream | mean GP trigram log score | percentile among 3,714 native 243-rune windows |
+because \(2^{-1}=15\) in GF(29). Applying it along strides [81, 27, 9, 3, 1] is the only inverse-direction candidate. The five separable axis maps commute; no axis-order search is required or permitted.
+
+| stream | mean GP trigram log score | percentile among 3,714 solved-native 243-rune windows |
 | --- | ---: | ---: |
 | raw p8 black body | -10.469568 | 0 / 3,714 |
-| five-axis tensor-H3 | **-10.479034** | **0 / 3,714** |
-| solved-native range | -8.070953 .. -7.267580 | — |
+| forward five-axis H3 | -10.479034 | 0 / 3,714 |
+| **inverse five-axis H3** | **-10.423857** | **0 / 3,714** |
+| solved-native window range | -8.070953 .. -7.267580 | — |
 
-The full multiscale H transform is therefore also nonlinguistic and slightly worse than raw.
+The inverse is slightly less poor than raw, but remains 2.352903 log-score units below even the weakest native window. Its complete output is nonlinguistic. The forward output remains the already-recorded negative.
 
-Decision: retire exact forward **H3^⊗5** on the `3^5` body. Do not open inverse direction, partial-axis subsets, phase shifts, or hybrid H/INNER transforms without a new source clue.
+**Controls:** two disjoint 243-rune windows from the solved-native reference (starts 700 and 1400) were independently planted under each global direction. All four inverse/forward recoveries were exact. Both original-input round trips also passed. These establish the implementation and mathematical inverse, not key identity or historical authorship.
 
-Reproducer: `sims/lp2_p8_tensor_h3_3pow5_body_gate_sft.cjs`.
+The complete raw, forward, and inverse GP-index and transliteration streams are preserved in im-results/lp2-p8-tensor-h3-bidirectional-output.json; the standalone Node22 reproducer is sims/lp2_p8_tensor_h3_bidirectional_sft.cjs.
+
+Decision: retire exact full five-axis H3 tensor transfer in **both global directions** on the p8 black body. Do not add partial-axis, mixed-direction, phase, reset, or hybrid variants without a new independent source selector. This does not reject other source-selected value operations; the p8 black-body value-changing opcode remains unidentified.
 
 ## Adjacent p7 quartic is source-selected but fails the body domain gate
 
