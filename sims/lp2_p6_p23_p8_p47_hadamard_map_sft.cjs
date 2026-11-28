@@ -522,6 +522,28 @@ const row6LiesPath = [
   { node: 18, word: sourceWords[18], chosenEdge: 0, next: 23 },
 ];
 const graphComponents = stronglyConnectedComponents(selected.desc);
+const combinedAdj = Array.from({ length: 29 }, (_, i) => [
+  ...selectedLayers.desc.a[i],
+  ...selectedLayers.desc.q[i],
+  ...selectedLayers.desc.K[i],
+]);
+const combinedComponents = stronglyConnectedComponents(combinedAdj);
+const combinedIndegree = Array(29).fill(0);
+for (const edges of combinedAdj) for (const x of edges) combinedIndegree[x]++;
+const combinedReachFrom6 = (() => {
+  const seen = new Set();
+  const stack = [6];
+  while (stack.length) {
+    const x = stack.pop();
+    if (seen.has(x)) continue;
+    seen.add(x);
+    stack.push(...combinedAdj[x]);
+  }
+  return [...seen].sort((a, b) => a - b);
+})();
+assert.deepEqual(combinedComponents, [Array.from({ length: 29 }, (_, i) => i)]);
+assert.equal(combinedReachFrom6.length, 29);
+assert.deepEqual(combinedIndegree.map((n, i) => n === 0 ? i : null).filter((x) => x !== null), []);
 
 const output = {
   field: "GF(29)",
@@ -624,6 +646,15 @@ const output = {
     rowMajorAddressLcsWithSourceOrder: lcsLength(flatAddresses, sourceOrder),
     longestContiguousSourceOrderMatch: longestContiguousMatch(flatAddresses, sourceOrder),
     illustrativeLiesToRoadWalk: row6LiesPath,
+    combinedThreeLayerGraph: {
+      nodeCount: 29,
+      outdegreePerNode: 6,
+      edgeCount: 174,
+      sccs: combinedComponents,
+      indegree: combinedIndegree,
+      roots: [],
+      reachableFromRow6Count: combinedReachFrom6.length,
+    },
     warning: "The branch choices in the illustrative LIES→SEEKS→MAP→ROAD walk are not source-selected; do not treat it as a decipherment.",
   },
   caveats: [
