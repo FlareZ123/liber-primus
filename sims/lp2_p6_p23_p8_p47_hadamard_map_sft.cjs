@@ -1,0 +1,365 @@
+#!/usr/bin/env node
+"use strict";
+
+// Reproduce the source-derived GF(29) 2x2 map operator and its p47 result.
+// Run from the repository root:
+//   node sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs
+
+const fs = require("node:fs");
+const path = require("node:path");
+const assert = require("node:assert/strict");
+
+const read = (p) => fs.readFileSync(path.join(process.cwd(), p), "utf8");
+const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const ink = JSON.parse(read("resources/liber-primus/lp2-ink-annotations.json"));
+const transcription = read("resources/liber-primus/lp2-transcription.txt").replace(/\r/g, "");
+const signed = read("resources/historical/cicada2016-4gq25-outguess.asc").replace(/\r/g, "");
+const mod = (x) => ((x % 29) + 29) % 29;
+
+function inv(a) {
+  a = mod(a);
+  for (let x = 1; x < 29; x++) if (mod(a * x) === 1) return x;
+  throw new Error("noninvertible GF(29) element: " + a);
+}
+
+function H(v) {
+  const n = v.length;
+  const out = [];
+  for (let i = 0; i < Math.floor(n / 2); i++) out.push(mod(v[i] - v[n - 1 - i]));
+  if (n % 2) out.push(v[Math.floor(n / 2)]);
+  for (let i = Math.floor(n / 2) - 1; i >= 0; i--) out.push(mod(v[i] + v[n - 1 - i]));
+  return out;
+}
+
+function findAll(haystack, needle) {
+  const found = [];
+  for (let i = 0; i + needle.length <= haystack.length; i++) {
+    if (needle.every((v, j) => haystack[i + j] === v)) found.push(i);
+  }
+  return found;
+}
+
+const runeIndex = new Map(corpus.runes.map((r, i) => [r, i]));
+const parts = transcription.split(/^\s*%\s*$/m).slice(0, 55);
+
+function pageWords(page) {
+  const block = page >= 51 ? page - 1 : page;
+  const words = [];
+  let current = [];
+  let start = -1;
+  let offset = 0;
+  const flush = () => {
+    if (current.length) words.push({ start, end: offset, values: current.slice(), length: current.length });
+    current = [];
+  };
+  for (const ch of parts[block]) {
+    const value = runeIndex.get(ch);
+    if (value !== undefined) {
+      if (!current.length) start = offset;
+      current.push(value);
+      offset++;
+    } else if (!/[\s/]/u.test(ch)) {
+      flush();
+    }
+  }
+  flush();
+  assert.equal(offset, corpus.pages[page].indices.length, "transcription/corpus page offset mismatch: " + page);
+  return words;
+}
+
+function spanFor(page) {
+  const record = ink.pages.find((x) => x.page === page);
+  assert(record, "missing ink annotation page " + page);
+  assert.equal(record.red_spans.length, 1, "expected one red span on p" + page);
+  return record.red_spans[0];
+}
+
+function matVec(M, v) {
+  return [
+    mod(M[0][0] * v[0] + M[0][1] * v[1]),
+    mod(M[1][0] * v[0] + M[1][1] * v[1]),
+  ];
+}
+
+function descriptor(core, M) {
+  const transformed = matVec(M, core);
+  return {
+    transformed,
+    address: [mod(transformed[0] + transformed[1]), mod(transformed[0] * transformed[1])],
+  };
+}
+
+function graphForWindow(values, M) {
+  assert.equal(values.length, 174);
+  const rows = Array.from({ length: 29 }, (_, i) => values.slice(6 * i, 6 * i + 6));
+  const desc = rows.map((row) => descriptor(row.slice(2, 4), M).address);
+  const indegree = Array(29).fill(0);
+  for (const [a, b] of desc) {
+    indegree[a]++;
+    indegree[b]++;
+  }
+  return {
+    rows,
+    desc,
+    indegree,
+    zero: indegree.map((n, i) => n === 0 ? i : null).filter((x) => x !== null),
+  };
+}
+
+const p6Span = spanFor(6);
+const p23Span = spanFor(23);
+assert.deepEqual([p6Span.start, p6Span.length], [71, 11]);
+assert.deepEqual([p23Span.start, p23Span.length], [0, 16]);
+
+const p6RedWords = pageWords(6).filter((w) => w.start >= p6Span.start && w.end <= p6Span.start + p6Span.length);
+const p6Widths = p6RedWords.map((w) => w.length);
+assert.deepEqual(p6Widths, [4, 1, 4, 2]);
+
+// p6's four red title widths, transformed by the same outside-in H rule.
+const p6TitleH = H(p6Widths);
+assert.deepEqual(p6TitleH, [2, 26, 5, 6]);
+const K = p6TitleH[0];
+const minusE = p6TitleH[1];
+const g = p6TitleH[2];
+const a = p6TitleH[3];
+const q = p6Widths[0];
+assert.deepEqual([K, minusE, g, a, q], [2, 26, 5, 6, 4]);
+const e = mod(-minusE);
+assert.equal(e, 3);
+
+// Recover the first complete black successor word after each red span.
+const p6Successor = pageWords(6).find((w) => w.start === p6Span.start + p6Span.length);
+const p23Successor = pageWords(23).find((w) => w.start === p23Span.start + p23Span.length);
+assert(p6Successor && p23Successor);
+assert.equal(p6Successor.length, 7);
+assert.equal(p23Successor.length, 8);
+const p6H = H(p6Successor.values);
+const p23H = H(p23Successor.values);
+assert.deepEqual(p6H, [12, 17, 22, 25, 5, 1, 0]);
+assert.deepEqual(p23H, [0, 16, 8, 12, 9, 22, 25, 27]);
+const adjacent = (v) => v.slice(0, -1).map((x, i) => [x, v[i + 1]]);
+const p23Pairs = adjacent(p23H);
+const sharedPairs = adjacent(p6H).filter(([x, y]) => p23Pairs.some(([a, b]) => a === x && b === y));
+assert.deepEqual(sharedPairs, [[22, 25]]);
+const [m00, m01] = sharedPairs[0];
+
+// The p47 page is mirror-symmetric. Use the shared ordered pair as the first
+// row of a symmetric 2x2 map. The p6 state supplies det(M)=q, fixing m11.
+const m10 = m01;
+const m11 = mod((q + m01 * m01) * inv(m00));
+const M = [[m00, m01], [m10, m11]];
+assert.deepEqual(M, [[22, 25], [25, 22]]);
+const det = mod(M[0][0] * M[1][1] - M[0][1] * M[1][0]);
+assert.equal(det, q);
+
+// The same matrix is the H2 spectral reconstruction with eigenvalues [-e, p-g].
+const eigen = [mod(M[0][0] - M[0][1]), mod(M[0][0] + M[0][1])];
+assert.deepEqual(eigen, [minusE, 18]);
+
+// Inverse and the p8 layout-twin packet provide independent state consistency.
+const invDet = inv(det);
+const MInv = [
+  [mod(M[1][1] * invDet), mod(-M[0][1] * invDet)],
+  [mod(-M[1][0] * invDet), mod(M[0][0] * invDet)],
+];
+assert.deepEqual(MInv, [[20, 1], [1, 20]]);
+const p8Packet = corpus.pages[8].indices.slice(206, 212);
+const p47Terminal = corpus.pages[47].indices.slice(206, 212);
+assert.deepEqual(p8Packet, [18, 2, 15, 20, 3, 1]);
+assert.deepEqual(p47Terminal, [19, 1, 10, 27, 11, 3]);
+assert.deepEqual(matVec(M, p8Packet.slice(2, 4)), [p8Packet[0], p8Packet[4]]);
+assert.deepEqual([MInv[0][0], MInv[0][1]], [mod(q * g), 1]);
+assert.deepEqual([p8Packet[0], p8Packet[4]], [18, e]);
+
+// Zero-origin signed source word register, including HELLO at index 0.
+const clear = signed.split("-----BEGIN PGP SIGNATURE-----")[0];
+const helloAt = clear.indexOf("Hello.");
+assert(helloAt >= 0);
+const sourceWords = clear.slice(helloAt)
+  .split(/[^A-Za-z0-9]+/u)
+  .filter((x) => /^[A-Za-z]+$/u.test(x))
+  .map((x) => x.toUpperCase());
+assert.equal(sourceWords.length, 43);
+assert.deepEqual([sourceWords[2], sourceWords[3], sourceWords[4], sourceWords[15], sourceWords[19]], [
+  "PATH", "LIES", "EMPTY", "WORDS", "THEIR",
+]);
+assert.deepEqual([sourceWords[18], sourceWords[28]], ["MAP", "THE"]);
+
+const mapStart = 38;
+const mapValues = corpus.pages[47].indices.slice(mapStart, mapStart + 174);
+assert.equal(mapValues.length, 174);
+const selected = graphForWindow(mapValues, M);
+assert.deepEqual(selected.rows[6], [15, 6, 13, 24, 18, 3]);
+assert.deepEqual(selected.rows[28], p47Terminal);
+assert.deepEqual(selected.rows[6].slice(2, 4), [13, 24]);
+assert.deepEqual(descriptor([13, 24], M), { transformed: [16, 12], address: [28, 18] });
+assert.deepEqual(descriptor([10, 27], M), { transformed: [25, 3], address: [28, 17] });
+assert.deepEqual(selected.desc[6], [28, 18]);
+assert.deepEqual(selected.desc[28], [28, 17]);
+assert.deepEqual(selected.zero, [2, 3, 4, 15, 19]);
+assert.deepEqual(selected.zero.map((i) => sourceWords[i]), ["PATH", "LIES", "EMPTY", "WORDS", "THEIR"]);
+const rowsWithTheMap = selected.desc.map((d, i) => d[0] === 28 && d[1] === 18 ? i : null).filter((x) => x !== null);
+assert.deepEqual(rowsWithTheMap, [6]);
+
+// Whole-book control: all page-local 174-rune windows, excluding numeric p50.
+const targetZero = [2, 3, 4, 15, 19];
+let windowCount = 0;
+let row6TargetCount = 0;
+let zeroSetCount = 0;
+const conjunctions = [];
+for (let page = 0; page < 56; page++) {
+  if (page === 50) continue;
+  const values = corpus.pages[page].indices;
+  for (let start = 0; start + 174 <= values.length; start++) {
+    windowCount++;
+    const result = graphForWindow(values.slice(start, start + 174), M);
+    const row6Target = result.desc[6][0] === 28 && result.desc[6][1] === 18;
+    const zeroTarget = result.zero.length === targetZero.length &&
+      result.zero.every((x, i) => x === targetZero[i]);
+    if (row6Target) row6TargetCount++;
+    if (zeroTarget) zeroSetCount++;
+    if (row6Target && zeroTarget) conjunctions.push({ page, start });
+  }
+}
+assert.equal(windowCount, 3870);
+assert.equal(row6TargetCount, 11);
+assert.equal(zeroSetCount, 4);
+assert.deepEqual(conjunctions, [{ page: 47, start: 38 }]);
+
+// Exhaust all symmetric matrices with det=q across the same full-book windows.
+// This tests whether the source-derived matrix is selected by the map signature.
+const detQMatrices = [];
+for (let x = 0; x < 29; x++) {
+  for (let y = 0; y < 29; y++) {
+    if (mod(x * x - y * y) === q) detQMatrices.push([x, y]);
+  }
+}
+assert.equal(detQMatrices.length, 28);
+const detQMatches = [];
+for (const [x, y] of detQMatrices) {
+  const candidate = [[x, y], [y, x]];
+  for (let page = 0; page < 56; page++) {
+    if (page === 50) continue;
+    const values = corpus.pages[page].indices;
+    for (let start = 0; start + 174 <= values.length; start++) {
+      const result = graphForWindow(values.slice(start, start + 174), candidate);
+      const row6Target = result.desc[6][0] === 28 && result.desc[6][1] === 18;
+      const zeroTarget = result.zero.length === targetZero.length &&
+        result.zero.every((z, i) => z === targetZero[i]);
+      if (row6Target && zeroTarget) detQMatches.push({ page, start, matrix: candidate });
+    }
+  }
+}
+assert.deepEqual(detQMatches, [{ page: 47, start: 38, matrix: M }]);
+
+// On the already selected p47 window, only two of 784 invertible symmetric
+// matrices reproduce row6 THE/MAP, the root set, and the terminal-row alias.
+const selectedMatrixMatches = [];
+let invertibleSymmetricCount = 0;
+for (let x = 0; x < 29; x++) {
+  for (let y = 0; y < 29; y++) {
+    const d = mod(x * x - y * y);
+    if (d === 0) continue;
+    invertibleSymmetricCount++;
+    const candidate = [[x, y], [y, x]];
+    const result = graphForWindow(mapValues, candidate);
+    const row6Target = result.desc[6][0] === 28 && result.desc[6][1] === 18;
+    const row28Target = result.desc[28][0] === 28 && result.desc[28][1] === 17;
+    const zeroTarget = result.zero.length === targetZero.length &&
+      result.zero.every((z, i) => z === targetZero[i]);
+    if (row6Target && row28Target && zeroTarget) {
+      selectedMatrixMatches.push({ a: x, b: y, determinant: d });
+    }
+  }
+}
+assert.equal(invertibleSymmetricCount, 784);
+assert.deepEqual(selectedMatrixMatches, [
+  { a: 22, b: 25, determinant: 4 },
+  { a: 25, b: 22, determinant: 25 },
+]);
+
+// Controls: identity, inverse, and the common complex/rotation arrangement.
+function compactControl(candidate) {
+  const result = graphForWindow(mapValues, candidate);
+  return {
+    row6: result.desc[6],
+    row28: result.desc[28],
+    zero: result.zero,
+    zeroWords: result.zero.map((i) => sourceWords[i]),
+  };
+}
+const controls = {
+  identity: compactControl([[1, 0], [0, 1]]),
+  inverse: compactControl(MInv),
+  complex: compactControl([[22, 4], [25, 22]]),
+};
+
+const output = {
+  field: "GF(29)",
+  p6: {
+    redSpan: { start: p6Span.start, length: p6Span.length },
+    redWordLengths: p6Widths,
+    titleH: p6TitleH,
+    q, K, e, g, a,
+    successor: p6Successor.values,
+    successorH: p6H,
+  },
+  p23: {
+    redSpan: { start: p23Span.start, length: p23Span.length },
+    successor: p23Successor.values,
+    successorH: p23H,
+  },
+  sharedAdjacentHPair: sharedPairs[0],
+  p8Packet: p8Packet,
+  matrix: M,
+  determinant: det,
+  eigenvaluesInH2Basis: eigen,
+  inverse: MInv,
+  p8CoreToStateCheck: {
+    core: p8Packet.slice(2, 4),
+    mapped: matVec(M, p8Packet.slice(2, 4)),
+    expected: [p8Packet[0], p8Packet[4]],
+  },
+  p47: {
+    mapStart,
+    mapLength: mapValues.length,
+    row6: {
+      raw: selected.rows[6],
+      core: selected.rows[6].slice(2, 4),
+      mapped: [16, 12],
+      address: selected.desc[6],
+      words: selected.desc[6].map((i) => sourceWords[i]),
+    },
+    terminalRow28: {
+      raw: selected.rows[28],
+      core: selected.rows[28].slice(2, 4),
+      mapped: [25, 3],
+      address: selected.desc[28],
+      words: selected.desc[28].map((i) => sourceWords[i]),
+    },
+    rowsWithTheMap,
+    zeroIndegree: selected.zero,
+    zeroIndegreeWords: selected.zero.map((i) => sourceWords[i]),
+    allRowAddresses: selected.desc,
+  },
+  fullBookControl: {
+    windows: windowCount,
+    row6TheMapHits: row6TargetCount,
+    exactRootSetHits: zeroSetCount,
+    conjunctions,
+  },
+  symmetricMatrixControls: {
+    determinantQMatrixCount: detQMatrices.length,
+    determinantQMatches: detQMatches,
+    invertibleSymmetricCount,
+    selectedWindowMatches: selectedMatrixMatches,
+  },
+  controls,
+  caveats: [
+    "The p8 DH23 field labels and the semantic interpretation of the five zero-indegree words are post-discovery consistency, not independent authentication.",
+    "The zero-origin source-word register includes HELLO at index 0; the signed source does not explicitly authenticate a universal ordinal origin.",
+    "The target root set was noticed after the selected p47 map was opened; the full-book scan is a conditional uniqueness control, not a p-value.",
+    "This establishes a source-constrained candidate map operator and a strong p47 cross-lock, not a full LP2 body decryption or final Cicada destination.",
+  ],
+};
+process.stdout.write(JSON.stringify(output, null, 2) + "\n");
