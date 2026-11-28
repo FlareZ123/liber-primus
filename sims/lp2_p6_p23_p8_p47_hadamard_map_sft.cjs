@@ -169,18 +169,30 @@ const p23Pairs = adjacent(p23H);
 const sharedPairs = adjacent(p6H).filter(([x, y]) => p23Pairs.some(([a, b]) => a === x && b === y));
 assert.deepEqual(sharedPairs, [[22, 25]]);
 const [m00, m01] = sharedPairs[0];
+const p8Packet = corpus.pages[8].indices.slice(206, 212);
 
-// The p47 page is mirror-symmetric. Use the shared ordered pair as the first
-// row of a symmetric 2x2 map. The p6 state supplies det(M)=q, fixing m11.
+// Spectral construction: H2(x,y)=(x-y,x+y), with eigenvalues supplied by
+// -e from p6 and the raw first value of the p8 layout-twin packet.
+const lambda1 = minusE;
+const lambda2 = p8Packet[0];
+const half = inv(2);
+const spectralDiagonal = mod((lambda1 + lambda2) * half);
+const spectralOffDiagonal = mod((lambda2 - lambda1) * half);
+const spectralM = [
+  [spectralDiagonal, spectralOffDiagonal],
+  [spectralOffDiagonal, spectralDiagonal],
+];
+
+// Independent pair/determinant construction: shared p6/p23 H-pair is the
+// first row, symmetry supplies m10, and det(M)=q fixes m11.
 const m10 = m01;
 const m11 = mod((q + m01 * m01) * inv(m00));
-const M = [[m00, m01], [m10, m11]];
+const pairAndDetM = [[m00, m01], [m10, m11]];
+assert.deepEqual(spectralM, pairAndDetM);
+const M = spectralM;
 assert.deepEqual(M, [[22, 25], [25, 22]]);
 const det = mod(M[0][0] * M[1][1] - M[0][1] * M[1][0]);
 assert.equal(det, q);
-
-// The same matrix is the H2 spectral reconstruction with eigenvalues [-e, p-g].
-const p8Packet = corpus.pages[8].indices.slice(206, 212);
 const eigen = [mod(M[0][0] - M[0][1]), mod(M[0][0] + M[0][1])];
 assert.deepEqual(eigen, [minusE, p8Packet[0]]);
 
