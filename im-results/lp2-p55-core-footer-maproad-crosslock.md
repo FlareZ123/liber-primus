@@ -130,6 +130,29 @@ Those are also the centers of the known solved p57 plaintext word segmentation. 
 
 and **115 is exactly GP-prime(WITHIN)**. Among the 20 solved p57 words, WITHIN is the sole word with GP-prime sum115. Continuing to the locally known q=4 depth gives192.
 
+More importantly, the depth2 need not be imported as a retrospective DH role at all. The solved source literally says:
+
+```text
+FIND THE DIVINITY WITHIN
+```
+
+In canonical GP rune arity those four words are `[4,2,8,5]`. Under the same recursive circumference shedding, **FIND, THE and DIVINITY vanish completely because they are even-length; WITHIN alone survives and its center rune is raw value2**. Thus the source phrase itself computes the pointer depth2 before the map endpoint is opened.
+
+Charge every odd-length solved p57 word the same way: use its own center rune as the pointer depth from base60 start86, then ask whether the resulting p50 address equals that word's canonical GP-prime sum. There are seven surviving odd words. **WITHIN is the sole self-check**:
+
+```text
+word       center depth   GP-prime(word)   MAP endpoint
+PARABLE          24              449            115
+TUNNELING         9              339             47
+SURFACE           0              246             86
+OUR               1               21            111
+OWN               7               55             68
+WITHIN            2              115            115   <- sole equality
+AND               9              215             47
+```
+
+The matched base59 map has zero such self-checks. Cell115's original token is literally **`47`**, so the already established literal-page consumer continues this solved-source route directly to physical p47/group47. This is a compact human-solvable chain: **SHED the solved instruction page → source-local WITHIN depth2 → THE MAP/base60 → GP-prime(WITHIN) self-check → literal47 receiver**.
+
 Extend the unchanged recursive-core→p50→(K,q) calculation to every physical p0–p57 page whose core sum can address p50. There are **14** such pages. The only duplicated base60 `(K,q)` endpoint pair is:
 
 ```text
@@ -139,7 +162,7 @@ p57 -> (115,192)
 
 No other two addressable pages share their pair. Under the matched base59 pointer map there are **zero duplicated endpoint pairs**; solved p57 gives `(148,41)`, and 148 is not a GP-prime sum of any solved p57 word.
 
-This supplies a native solved-page control for the exact **base60 + K-depth pointer primitive** already active in the p49 branch before the new p55 test. It also strengthens cell115 as the WITHIN node without using p55 ciphertext values. P55 is then a held-out divergence of the same primitive: its K/q pair is the unique forward-consecutive physical-page pair `46→47`.
+This supplies a native solved-page control for the exact **base60 + two-edge pointer primitive** already active in the p49 branch before the new p55 test, while the literal p57 phrase sources the number2 independently of the DH role name K. It also strengthens cell115 as the WITHIN node without using p55 ciphertext values. P55 is then a held-out divergence of the same primitive: its locally selected K/q pair is the unique forward-consecutive physical-page pair `46→47`.
 
 The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. Do not turn K/q or the footer into a periodic pad. The next decisive test is whether the already fixed p47/p46 downstream machinery yields a fresh consequence from this p55 entry without adding another receiver choice or changing its descriptor grammar.
 
