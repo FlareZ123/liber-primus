@@ -147,6 +147,52 @@ assert.deepEqual(
   ],
 );
 
+const selectedHitExponents = [5, 14, 18, 28];
+
+/** @param {[number, number]} base @param {string[]} register @returns {number[]} */
+function lexicalHitExponents(base, register) {
+  const out = [];
+  for (let exponent = 1; exponent <= 28; exponent += 1) {
+    const coordinate = fieldPower(base, exponent);
+    const lexical = [register[coordinate[0]], register[coordinate[1]]];
+    if (
+      lexical.every(Boolean)
+      && adjacentLexicalBigrams.has(`${lexical[0]}\u0000${lexical[1]}`)
+    ) out.push(exponent);
+  }
+  return out;
+}
+
+// Exhaust every nonzero field element under the same origin-0 29-word register.
+const nonzeroFieldControls = [];
+for (let a = 0; a < MOD; a += 1) {
+  for (let b = 0; b < MOD; b += 1) {
+    if (a === 0 && b === 0) continue;
+    const base = [a, b];
+    const hitExponents = lexicalHitExponents(base, sourceWords.slice(0, 29));
+    if (selectedHitExponents.every((exponent) => hitExponents.includes(exponent))) {
+      nonzeroFieldControls.push({base, hitExponents});
+    }
+  }
+}
+assert.deepEqual(nonzeroFieldControls, [{base: [17, 24], hitExponents: selectedHitExponents}]);
+
+// Exhaust every contiguous 29-word window available inside the exact 43-word signed source.
+const registerControls = [];
+for (let origin = 0; origin <= sourceWords.length - 29; origin += 1) {
+  const register = sourceWords.slice(origin, origin + 29);
+  const hitExponents = lexicalHitExponents(Q, register);
+  registerControls.push({
+    origin,
+    hitExponents,
+    containsSelectedSet: selectedHitExponents.every((exponent) => hitExponents.includes(exponent)),
+    exactSelectedSet: hitExponents.length === selectedHitExponents.length
+      && hitExponents.every((exponent, index) => exponent === selectedHitExponents[index]),
+  });
+}
+assert.deepEqual(registerControls.filter((row) => row.containsSelectedSet).map((row) => row.origin), [0]);
+assert.deepEqual(registerControls.filter((row) => row.exactSelectedSet).map((row) => row.origin), [0]);
+
 // Source-visible p40/p57 receiver facts. The p57 geometry is reproduced independently by
 // sims/lp2_p57_dot_onion_sft.py: 23 dots, five columns, circumference onion [14,8,1].
 const p40 = corpus.pages.find((page) => page.page === 40);
@@ -198,6 +244,12 @@ console.log(JSON.stringify({
     hitExponents: hits.map((row) => row.exponent),
     sourceExponentSetEqualsCompleteHitSet: true,
     lexicalRule: "coordinate word identities must equal an ordered adjacent bigram appearing anywhere in the exact signed 2016 source",
+    nonzeroFieldElementCount: 840,
+    fieldElementsContainingAllSelectedHits: nonzeroFieldControls,
+    contiguous29WordRegisterWindows: registerControls.length,
+    registerOriginsContainingAllSelectedHits: registerControls
+      .filter((row) => row.containsSelectedSet)
+      .map((row) => row.origin),
   },
   geometryReproducer: "sims/lp2_p57_dot_onion_sft.py",
   classification: (
