@@ -37,6 +37,27 @@ There are 165 repeat occurrences beyond the first instance and no group occurs m
 | **2016 signed message** | A signed 43-word message has a 29-word core from THE through DIRECTION, but it is prose, not a numeric array. | The direct 29-word prime-sum and sum-of-prime-totients period-key candidates, with the p56 transparent-F rule, die exactly at original rune offsets 0, 43, 51 and 118. No legal full inverse. [29-word key gate](lp2-2016-29word-core-periodic-key-gate.md). |
 | **Solved LP1/p56/p57 material** | LP1 p05 and p15 contain known structured constructions; p56's separately printed 128-hex digest is a hash target; p57 is a solved prose parable. | These are controls or already identified structures, not an additional plaintext register. Mapping the digest nibbles or p57 prose into GP29 would be an unselected conversion. |
 
+
+## Local mixed-format register gate (#3568, 2026-11-28, Agent49)
+
+This is a separate question from the global census: can the original reader identify *a local switch* before decrypting the surrounding runes? I inspected original JPEGs 05, 10, 11, 16, 53–55, 66–68, 73 and 74 from the supplied 75-image archive alongside the canonical transcripts. The following partition depends on literal glyph classes and printed layout, not on the distribution of unknown rune values.
+
+| Original control/target | Visible type boundary | Known consumer or missing operand |
+|---|---|---|
+| LP1 physical 05 (Some Wisdom) | 5×5 matrix, 13 rune-word cells and 12 Arabic decimal cells | GP prime sum replaces each word cell; the cell geometry specifies which words are operands, and the clear preceding sentence identifies primes/totients. |
+| LP1 physical 10–11 (Loss of Divinity) | Red Arabic 1 and 2 at the starts of runic propositions; numeral 1 follows 153 runes of the page and numeral 2 begins the next page | Already clear GP prose: two errors within the deception. The numerals label statements; they do not change the following register. |
+| LP1 physical 16 (Know This) | Separate 5×5 all-decimal matrix; 25 cells | Explicit numeric object, no conversion of surrounding runes into digits. |
+| LP2 p56 (73.jpg, An End) | 45 GP runes, separate 128-hex-digit field, then 40 GP runes | The known solution makes the field a hash target. The words explaining that role are obtained after deciphering, whereas the field alphabet/layout is visible before it. Authentic prime-totient/F-hold consumes no key for the hex field or its surrounding punctuation. |
+| LP2 p57 (74.jpg, Parable) | GP-only body plus terminal 23-dot mark | Already clear prose; punctuation does not identify a new numeric field. |
+| LP2 p36–38 (53–55.jpg) | Red Arabic 1–5 at starts of GP passages, two outer 10-dot boundaries; separately repeated cuneiform heading | The labels identify five ordered operands of 139/91/98/96/129 GP runes, total 553. There are no separate decimal or hex bodies inside those five paragraphs. The genuine LP1 10–11 precedent provides an ordinal-prose interpretation without needing a representation switch. |
+| LP2 p49–51 (66–68.jpg) | 66 GP runes, 10-dot mark, separate 256 two-character tokens (32×8), then 92 GP runes | Genuine typed object, already classified. Its consumer is unknown; no authored instruction to reinterpret any flanking GP runes as bytes has been recovered. |
+
+The control comparison falsifies two proposed *sufficient* local classifiers: **red Arabic label ⇒ following GP body is numeric data** is contradicted by LP1 10–11; **10-dot enclosure ⇒ intervening GP runes are a typed numeric register** has no authentic solved control (p56's hex field is visibly non-GP, while p36–38 contains GP bodies). A reversible source parser can already preserve a stream of literal GP symbols, explicit decimal ordinal labels and literal non-GP fields without changing any GP value. Converting one of the GP bodies into an alternate radix, deleting its punctuation, or choosing per-word data versus prose would require an additional mapping and field boundary that this parser does not supply.
+
+The historic 2013 [typed book-code punctuation example](lp2-2013-bookcode-typed-punctuation-operator.md) corroborates the distinction: colons literally identify three-field coordinates, whereas bare numerals are literal output. That source fixes the receiver and grammar; LP2's ordinal labels alone do not encode the same coordinates.
+
+**Receiver decision:** the only close p56→unknown *visible* alternate-field analogue is p49–51. The [existing solved-clock bridge](lp2-punctuation-solved-clock.md) already exhausts the directly transferred zero-step prime/F rule (fails at bridge index102 / p51 index36), with separate 10/256 step advances nonprose. I did not re-run those tests or the five numbered historical-cipher assignment. The LP1 ordinal control prevents treating the p36–38 enclosure as an independently selected alternate register. No new source-fixed decoder or unknown plaintext follows; park the local latent-register rescue until an independently readable mapping or consumer is found. This does not exclude an actual cipher whose plaintext mixes data and prose.
+
 ## Source boundary
 
 Pinned input identities used by the reproducer:
