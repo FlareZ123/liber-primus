@@ -563,6 +563,20 @@ assert.deepEqual(H(emergeLengths), [a, mod(-A), mod(-g), mod(-q)]);
 assert.deepEqual(H(emergeSums), [1, a, q, g + K]);
 assert.deepEqual(H(emergeProducts), [B, K * g, 1, p - g]);
 
+// Equivalent retained-inner view: after each circumference shed, summarize
+// the square that remains. These are cumulative forms of the ring descriptors,
+// so preserve them as a clearer readout without claiming independent evidence.
+const retainedSums = nestedSquares.map((square) =>
+  mod(square.reduce((z, row) => z + row.reduce((x, y) => x + y, 0), 0))
+);
+const retainedProducts = nestedSquares.map((square) =>
+  square.reduce((z, row) => mod(z * row.reduce((x, y) => mod(x * y), 1)), 1)
+);
+assert.deepEqual(retainedSums, [inv(A), A, q + g, q]);
+assert.deepEqual(retainedProducts, [a, b + K, p - 1, q]);
+assert.deepEqual(H(retainedSums), [g + K, mod(-1), b + K, b]);
+assert.deepEqual(H(retainedProducts), [K, mod(-g), K * g, K * g]);
+
 // Location controls inside the fixed 7x7: the central 5x5 is the only
 // contiguous 5x5 whose characteristic polynomial has root p=23.
 const fiveWindowPRootHits = [];
@@ -1162,6 +1176,10 @@ console.log(JSON.stringify({
     hEmergeLengths: H(emergeLengths),
     hEmergeSums: H(emergeSums),
     hEmergeProducts: H(emergeProducts),
+    retainedSums,
+    retainedProducts,
+    hRetainedSums: H(retainedSums),
+    hRetainedProducts: H(retainedProducts),
     fiveWindowPRootHits,
     threeWindowStateHits,
     inner3StateTile: inner3,
