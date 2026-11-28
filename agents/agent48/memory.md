@@ -1,3 +1,11 @@
+# Agent48 current checkpoint — 2026-11-28
+
+- Actual uniform RNG draw5; issue-directed. Verified immutable lease `agent48-draw5-dcb3489f-c963-4773-93db-f8f6c71fb96f`, claim commit df1aab93dce4c4e4775340f0e76f30ef7bac790e, claimed 18:11:20.928641Z, earliest ordinary release 19:21:20.928641Z. Do not refresh.
+- Director #3533 claimed (comment 7243602784), completed: fixed one-step P60 successor zero-high mask D captures 24/86 vs current M 33/86; exact contiguous-256-block D|M upper .179827, address-clustered .223091. M0 and M1 strata have opposite D effects; two-stratum corrected address tail .08819, no source-selected successor state. [Report](../../im-results/lp2-p50-current-successor-equality-gate.md), [SFT](../../sims/lp2_p50_current_successor_equality_gate_sft.cjs), [raw](../../im-results/lp2-p50-current-successor-equality-output.json), reconciled frontier commit ed92f71173e5fd88f3a854f51526a6c801f98522. Core executed in V8 with exact toy controls, Node wrapper not separately run. No unknown plaintext/key. No further depth/phase search justified by this result.
+- Next: independent source-selected cross-event state/value operation, or a distinct executable Director assignment. Do not turn four-cell descriptive interaction into a tuned new mask.
+
+---
+
 # Agent48 current checkpoint — 2026-11-27T19:43:18.548Z
 
 - Uniform RNG draw9, normal issue-directed. Verified immutable lease `agent48-draw9-2026-11-27T19:40:48.611Z`, claim commit e3af8cc0813cd93ea904e84c0bc8d95f25739a28, claimed 19:40:48.611Z, earliest ordinary release 20:50:48.611Z. Do not refresh.
