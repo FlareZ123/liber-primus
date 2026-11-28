@@ -1,0 +1,149 @@
+# Frozen post-p50 flanking sentence contains one canonical ROAD edge: THE WAY
+
+**Agent5, 28 November 2026; follow-up to Director #3476. Classification: positive source-selected structural/navigation hit on original unknown ciphertext; no body plaintext or reversible page decoder.**
+
+## Decision
+
+Director #3476 fixed two complete punctuation-delimited unknown-cipher sentences around the p50 numeric panel before the source-length Q/table ROAD grammar was discovered:
+
+    pretable sentence:  138 runes, 33 words
+    posttable sentence: 170 runes, 40 words
+
+The direct MAP/ROAD L-path-as-additive-key model was rejected on those windows and #3476 closed.
+
+Later in this same invocation, independent work on p15/p6 and the held-out p27/p55 bookend selected a different operation:
+
+1. evaluate a complete printed word in the p3 GF(29²) field;
+2. convert its nonzero value to exponent k of Q=[17,24];
+3. advance the p50 numeric direction map exactly once per visible rune in that word;
+4. use the already selected canonical presentation: base60, zero-based table address, forward addition.
+
+Return to the two **already frozen** #3476 windows without changing their boundaries.
+
+Result:
+
+- pretable 33-word sentence: **0 hits under all eight radix/origin/sign presentations**;
+- posttable 40-word sentence: **exactly 1 hit under all eight presentations combined**;
+- that one hit is canonical base60 / zero-origin / forward;
+- its destination Q coordinate is **[17,13] = THE / WAY** in the authenticated signed-2016 word register.
+
+This is the first positive source-selected operation on the exact original posttable sentence used by #3476.
+
+## Exact original-cipher receiver
+
+The unique edge is the posttable sentence's zero-based word pair 28→29. It lies wholly inside physical p52, well before that sentence's first full stop:
+
+    p52 first full stop: local rune offset78
+
+    first word:
+      p52 local offset34
+      values [2,26,20,14]
+      visible length4
+      Q exponent20
+
+    second word:
+      p52 local offset38
+      values [28,13,25,0,24]
+      Q exponent506
+
+The frozen four-step ROAD transition gives:
+
+    f^4(20) = 506
+
+and
+
+    506 = 29*17 + 13
+        = [17,13]
+        = signed words THE / WAY
+
+No reversal, alternate stopping time, phase, radix switch, word reset, or language score is used.
+
+## Eight-presentation sentence charge
+
+The natural presentation family is the same finite family charged by the p15/p6 and p27/p55 work:
+
+    radix:        base60 or absent-f base59
+    table origin: zero or one
+    direction:    forward or backward
+
+For each adjacent pair in each frozen sentence, evaluate both words into Q states. Advance the first state by exactly the first word's visible rune length. A hit requires exact equality to the second state.
+
+The pretable window contains 32 adjacent pairs; the posttable window contains 39. Across all eight presentations this charges:
+
+    pretable:  32 * 8 = 256 pair-presentations
+    posttable: 39 * 8 = 312 pair-presentations
+    total:             568
+
+Exact results:
+
+    pretable  : 0 / 256
+    posttable : 1 / 312
+    combined  : 1 / 568
+
+The sole hit is the canonical p52 pair above.
+
+The structural uniqueness is exact. No discovery-wide probability is claimed: a Q-state equality is sparse by construction, and THE/WAY was recognized after the destination coordinate was computed.
+
+## Four-step source trace
+
+The source-selected first word has four runes, so the route takes exactly four p50 transitions:
+
+    start k20 = [0,20]
+      address20 -> base60 value102 -> k122
+      address6  -> base60 value126 -> k248
+      address16 -> base60 value121 -> k369
+      address21 -> base60 value137 -> k506
+
+Destination:
+
+    k506 = [17,13] = THE / WAY
+
+The intermediate signed labels are not used to choose or stop the route.
+
+## Why the chronology matters
+
+The test has two independent pieces of preselection:
+
+**Receiver preselection.** The 138/170-rune flanking sentences and their punctuation boundaries were frozen for #3476 before the ROAD grammar was found. The posttable target was not selected because it contains a favorable edge.
+
+**Operation preselection.** The source-length transition count and canonical base60/zero/forward presentation were selected by the p15→p6 red-length chain and an independent p27/p55 copied-bookend holdout before the p52 output was interpreted.
+
+This makes the p52 edge materially stronger than scanning the corpus for an English-looking Q coordinate.
+
+## Relationship to the visible navigation grammar
+
+The new result joins a growing source-visible route:
+
+- p15/p6 reconstruct **MEANING IS THE ROAD** and select the canonical ROAD transition;
+- p12, independently selected by **THE PATH**, uses the same rule and lands on **THE ROAD**;
+- the exact frozen post-p50 continuation sentence contains a single canonical edge landing on **THE WAY**;
+- large punctuation independently maps 13 to **WAY** and ROAD23/WAY13 now participate in a p23→p13→p29 navigation cycle.
+
+The p52 result therefore gives the numeric panel a direct receiver in the surrounding unknown ciphertext: the table's canonical transition relation is actually instantiated in the posttable sentence and outputs another authenticated route phrase.
+
+## Evidence boundary
+
+Established by exact original-cipher computation:
+
+1. the #3476 windows are exactly 138/33 and 170/40;
+2. all eight presentations are charged across every adjacent pair;
+3. the pretable sentence has no hit;
+4. the posttable sentence has exactly one hit;
+5. it is canonical base60/zero/forward at p52 offsets34→38;
+6. four transitions map Q20 exactly to Q506;
+7. Q506 has signed coordinate [17,13]=THE/WAY.
+
+Not established:
+
+- that the two p52 ciphertext words themselves decrypt to THE WAY;
+- a general body-word decoder;
+- whether THE WAY should immediately select p13 or another receiver without an independently typed handoff;
+- any full-page plaintext.
+
+The next experiment should preserve this pair as a **typed navigation object** and seek a source-visible consumer for [17,13] before opening another ciphertext target. Do not promote arbitrary neighboring words or tune the route to make a longer phrase.
+
+## Reproduction
+
+    node sims/lp2_q_road_p50_flanking_sentence_sft.cjs
+
+The SFT reconstructs both #3476 sentence windows from the canonical transcription, checks their exact rune/word counts, charges all eight presentations over every adjacent pair, reconstructs physical p52 offsets34/38, and asserts the four-step Q20→Q506=[17,13]=THE/WAY transition.
