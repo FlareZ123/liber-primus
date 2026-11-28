@@ -82,6 +82,20 @@ On the original source ciphertext, **every one of the 29 multipliers** produces 
 
 The [original-source all-29 cipher-feedback SFT](../sims/lp2_p55_1876_cipherfeedback_all29_sft.cjs) retains all 29 observed counts and the synthetic positive plant. This **excludes first-order constant-scalar GF29 cipher-feedback plus an arbitrary period-1,876 additive key as a sufficient explanation for ordinary native sequential GP29 prose**, including the historical DH-derived scalar candidates. It leaves arbitrary nonlinear feedback, plaintext-feedback, time-varying affine multipliers, longer internal state, codebook/homophonic transformations, and source-selected transpositions open. The result is stronger than another negative additive keystream sweep because it rules out the **entire 29×29^1876 family** at a once by an input-derived invariant; it does not assert a universal cryptographic impossibility.
 
+### Direct self-matrix block decryption does not recover prose
+
+The p55-derived 5×5 C1, unlike the source 2014 inner5×5 square, is itself a literal 25-symbol candidate **key**. A complete exact GF29 inversion gives its row-major inverse
+
+    [10,25,21,26,10;
+      9, 7, 8,12,13;
+     25, 0,17, 4,27;
+     15,14, 5,18,22;
+      4,15,21,21, 9].
+
+Tested on the original entire 12,956-rune ciphertext, all five block alignments × row/column convention for **fixed C1** and **moving C1^t** with t selected by (i) block number, (ii) rune number or (iii) the authenticated physical mark-event clock yield **40 complete exactly re-encryptable candidates**. Every decoded tape remains at IoC **less than 0.035** (native GP29 prose donor above 0.05), compared with the original **0.034478**. The original's 86 adjacent duplicates increase to hundreds. The [frozen full-book fixed and moving Hill source test](../sims/lp2_p55_selfmatrix_hill5_fullbook_sft.cjs) also encrypts and decrypts an independent native GP29 Gibran plant exactly.
+
+Applying all three p55 **3×3,5×5,3×3 matrices** as a direct 11-rune triple-block Hill key, both row/column conventions × 11 initial phases (22 original-data tests), also leaves IoC **0.03445–0.03451**, not plaintext. This latter narrow 11-symbol gate has been executed against source files in the connector runtime but is **not separately preserved in the script**. Neither ordinary fixed nor moving vectorized Hill use of these source-derived matrices is currently a viable mechanism. Do not invent an additional unfixed phase or unrelated cascade to rescue the result.
+
 ## Finite original-input controls (diagnostics, not a discovery-calibrated p-value)
 
 The new [source-exact SFT](../sims/lp2_p55_source_square_core_det_sft.cjs) reads the canonical rune corpus, derived p55 group boundaries and original 2014 square text, then independently verifies all values above. It uses deterministic GF29 elimination, checks identity and row-swap determinants, and computes full eigenroot sets.
