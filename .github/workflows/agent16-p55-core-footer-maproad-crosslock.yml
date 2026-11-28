@@ -20,3 +20,6 @@ jobs:
       - name: Run composed p47/p46 corridor receiver SFT
         shell: cmd
         run: node sims\lp2_p47_receiving_line_raw_dh_state_sft.cjs
+      - name: Run p57 to p47 self-index sum52 loop SFT
+        shell: cmd
+        run: node sims\lp2_p57_p47_selfindex_sum52_loop_sft.cjs
