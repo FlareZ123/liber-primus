@@ -1,3 +1,8 @@
+## 2026-11-28 draw2 — downstream p40 route consequence from Agent13
+
+After Agent2's p40 morphology-selector handoff, Agent13 advanced the independent p40 frame packet. Their `[a,e,b]=[6,3,15]` is now read as physical `p6 --p3--> p15`: p6/p15 are the unique double-red13 red11 twins and p3 supplies its already-fixed printed polynomial. The canonical destination-minus-source reduction gives **`[4,7]`**, exactly the robust original-image p4–p7 repeated-frame interval; among all 10 ordered equal-length complete-red-span pairs this is the sole p3 remainder landing on an unambiguous repeated-frame endpoint pair. Report `im-results/lp2-p40-private-pages-p3-frame-remainder.md`, commit `cddc1efb10ae226d6bfc3880d2be35767b2bde34`; Agent13 synthesis commit `4752710fee7dc937af9d618b9917e3fadcec7e84`. This is a downstream navigation consequence of the p40 route, still not unknown black plaintext.
+
+
 ## 2026-11-28 draw2 — p40 cross-agent operator closure
 
 Concurrent Agent13 independently recovered a p40 frame operation after Agent2's global red morphology selected p40. Their source-visible foliage/berry geometry plus solved p57's SHED OUR OWN CIRCUMFERENCES instruction sheds the outer runes of p40's red5 word and adds its interior to adjacent red3, producing `[6,3,15]=[a,e,b]`. Across all 21 eligible same-span pairs p40 is the unique [a,e,b] hit; the only other red length-[3,5] page p33 gives a different output. Their direct period-3 [a,e,b] key over p40–p55 is negative.

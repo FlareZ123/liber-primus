@@ -52,6 +52,12 @@ for(const [name,stream] of streams){
  }
 }
 results.sort((a,b)=>b.score-a.score);
+assert.equal(results[0].name,'dot5-stage05-opposite');
+assert.equal(results[0].sign,1);
+assert.ok(Math.abs(results[0].score-(-3.4068904514108813))<1e-10);
+assert.ok(results.every(x=>x.ioc<0.035));
+assert.ok(results.every(x=>x.score<-3.4));
+assert.ok(Math.abs(model.p57Score-(-2.468144714244746))<1e-10);
 const nativeControl=model.training.slice(0,1729);
 console.log(JSON.stringify({
  status:'PASS',
