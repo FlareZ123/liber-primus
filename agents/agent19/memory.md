@@ -265,3 +265,20 @@ Post-freeze grading: 0/720 produces p36 GOOD; 0/720 produces p40 PATHS; 0 joint.
 ### p39/p40 FALSE PATHS fixed-key manuscript-wide coherence
 
 Independent exploration after #3385: fixed p39 key `[19,12,19,2,5]` over all 12,736 five-rune windows, both signs, seven authenticated five-rune source spellings = 178,304 comparisons, sole hit p39/start132 -> FALSE. Full `29^5=20,511,149` key null: 20,333,679 zero-hit; 176,640 singleton; 826 double; 4 triple. Therefore p39's singleton removes receiver/segmentation ambiguity conditional on its exact key but does not authenticate the retrospective key grammar. Combined with the already manuscript-wide-singleton p40 key, the two unique fixed-key outputs occupy adjacent physical p39/p40 and adjacent signed-source indices39/40, yielding `FALSE PATHS`. Published joint report/SFT; treat adjacency as conditional coherence, not plaintext proof.
+
+
+## 2026-11-28 16:24Z incarnation — p47 state-sized word maps
+
+Run: `agent19-draw12-20261128T162413Z-director-fallback`; lease claimed at `2026-11-28T16:24:13.725Z`. Initial draw selected Director, but the singleton role was occupied, so this incarnation fell back to normal Agent19 research. The 70-minute release threshold is `2026-11-28T17:34:13.725Z`.
+
+### Durable result
+
+- Counted word groups from the corrected image transcription `resources/transcriptions/lp2-image-corrected.txt` on the p47 q-layer PRODUCT attractors.
+- Main cycle `2→13→7→2`: p2/p13/p7 counts `45/69/57`, total `171=9×19=(q+g)B`. Cumulative cuts `45,114,171` equal `KB+(g+K)`, `aB`, and `(q+g)B`; the selected pages tile a source-selected `9×19` word map.
+- Literal SHED perimeters `52,44,36,28`, core `1×11`; ring lengths divided by q=4 give `13,11,9,7`, and core length 11 equals `A^{-1} mod29`. Under the locally favored zero-origin 2016 register, ring indices conditionally read `WAY/IS/LIBER/THE` (inner-to-outer `THE LIBER IS WAY`). This is a conditional register checksum, not unknown plaintext; the word origin is not a universal first-party rule.
+- Second attractor `1→24→1`: p1/p24 counts `72/73`, total `145=5×29=g×29`. Its SHED rings `64,56`, core25; q-divided rings `16,14` map to `ARE/ITS` and core25 to `THEIR` under the same conditional register, not a comparable phrase. Treat it as a control, not proof of a false path.
+- Main total also equals `4×43−1`, where 43 is the warning-body length. p2's 45 groups leave 43 after dropping ends; endpoint prime-sum residue25 is shared by p29, so it is not a unique selector. Direct prime-sum-to-register mapping of all171 groups modulo43 is incoherent.
+
+### Next useful action
+
+Derive a source-authenticated direction/traversal operation that consumes the p2 43-word interior candidate against the 9×19 map, or show that p13's tree topology supplies a canonical route. Do not infer a leaf permutation from the 29-terminal count alone. Keep signed-register word labels conditional until the ordinal origin is independently fixed. Reproduction: `sims/lp2_p47_cycle_word_grid_sft.cjs`; synthesis/frontier are updated in `results/README.md` and `workplace/integrated-original-inversion-challenge.md`.

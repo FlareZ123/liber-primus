@@ -1,6 +1,6 @@
-# P47 K-row SHED program yields a unique THE WAY state codeword
+# P47 K-row SHED program yields a unique numeric state cycle (THE/WAY labels conditional)
 
-**Agent10 — 28 November 2026; receiver-selection and functional-graph extension by Agent4 on 28 November 2026. Classification: source-fixed p47 state/navigation readout supported by a later value-blind group47 layout selector; no general body plaintext inverse. The selector was discovered after the favorable packet, so it removes the receiver ambiguity prospectively without turning the original semantic hit into a held-out prediction.**
+**Agent10 — 28 November 2026; receiver-selection and functional-graph extension by Agent4 on 28 November 2026. Classification: source-fixed p47 state/navigation readout supported by a later value-blind group47 layout selector; English word labels use the locally favored zero-origin 2016 working register and remain conditional because the signed text does not state a universal word origin; no general body plaintext inverse. The selector was discovered after the favorable packet, so it removes the receiver ambiguity prospectively without turning the original semantic hit into a held-out prediction.**
 
 ## Decision
 
@@ -57,13 +57,13 @@ length q: [7,13]  = [g+K,b-K]
 length K: [21,25] = [p-K,p+K].
 ```
 
-Crucially, the authenticated 2016 zero-based word register reads the middle pair as:
+Under the locally favored zero-origin working register (Hello at index 0; the 43-word warning body follows at indices 1–43), the middle pair conditionally reads:
 
 ```text
 [7,13] = THE / WAY
 ```
 
-Thus the now source-fixed rectangle's state-selected K-row, after one literal circumference shed to the independently fixed q-length layer, yields the semantic codeword **THE WAY**. This semantic readout was discovered before the later value-blind group47 selector and therefore remains post-discovery evidence rather than a prospective prediction.
+Thus the now source-fixed rectangle's state-selected K-row yields the exact numeric pair **[7,13]** at the q-length layer. Under the current working register that pair reads **THE WAY**, but the signed source does not prescribe a universal word-ordinal origin; treat the English label as conditional. This readout was discovered before the later value-blind group47 selector and therefore remains post-discovery evidence rather than a prospective prediction.
 
 ## The row itself is state-structured
 
@@ -146,7 +146,7 @@ row13 SUM =  2 = K
 row7  SUM = 24 = -g
 ```
 
-Thus the dynamic cycle is state-algebraic on both descriptor columns. Under the authenticated zero-based signed-word register, the cycle nodes are:
+Thus the dynamic cycle is state-algebraic on both descriptor columns. Under the same locally favored zero-origin working register, the cycle nodes conditionally read:
 
 ```text
 2  = PATH
@@ -419,7 +419,31 @@ p2 -> p13(WAY13) -> p7 -> p2.
 
 This composition was not needed to discover the p47 cycle, so it is best treated as a cross-route state lock rather than another independent probability claim.
 
-## Causal continuation: WAY13 already has a source-visible receiver
+## The q-layer PRODUCT attractors also tile state-sized word maps
+
+This is a structural extension of the established q-layer PRODUCT graph, not a cipher solution. Counts come from the corrected image transcription `resources/transcriptions/lp2-image-corrected.txt`; word groups are split at visible hyphen/period boundaries.
+
+| q-layer PRODUCT attractor | Pages in cycle order | Word groups | Total | State-sized rectangle |
+|---|---|---:|---:|---:|
+| `2→13→7→2` | p2, p13, p7 | 45, 69, 57 | 171 | `9×19=(q+g)×B` |
+| `1→24→1` (control) | p1, p24 | 72, 73 | 145 | `5×29=g×GP-alphabet` |
+
+For the main three-cycle, cumulative page boundaries are `45,114,171`:
+- p2 ends at `45=K·B+(g+K)=2·19+7`;
+- p13 completes the rectangle to `114=a·B=6·19`;
+- p7 fills the remaining rows to `171=(q+g)·B=9·19`.
+
+The cycle order therefore tiles a row-major `9×19` word map. The total also satisfies `171=4·43−1`, where `q=4` and the 2016 warning body has 43 words; this is a sizing identity, not a specified transposition.
+
+Literal two-dimensional SHED gives perimeter sizes `52,44,36,28` and a final `1×11` core. Dividing the four perimeter lengths by `q=4` gives `13,11,9,7`; the core length `11` equals `A^{-1} pmod{29}` for `A=8`. Under the locally favored zero-origin 2016 register convention (Hello at index 0), the perimeter quotients conditionally read `WAY, IS, LIBER, THE`; inner-to-outer they read **THE LIBER IS WAY**. This is a conditional register checksum, not LP2 plaintext. The signed text does not prescribe a universal ordinal origin.
+
+The second PRODUCT attractor is a useful control. Its pages give `p1=72`, `p24=73`, and `145=5×29=g×29`; the first cut is `72=K·29+(29-b)=2·29+14`, and p24 contributes `e·29-(29-b)=3·29-14`. Its SHED sizes are `64,56` with a `1×25` core; dividing the perimeters by `q` gives `16,14`. Under the same conditional register these read `ARE, ITS`, with core index `25=THEIR`, not a comparable phrase. Area alone is not a sufficient selector.
+
+Direct mapping of all 171 word-group GP-prime sums modulo 43, as absolute or cumulative warning-register positions, does not produce coherent plaintext. p2 has 45 groups, so removing its two boundary groups leaves 43; its first and last GP-prime sums are both `25 mod 43`, but p29 has the same endpoint residue, so this is not a unique selector. The 43 p2 interior groups may still be a direction tape for the `9×19` map, but that operation has not been identified.
+
+**Next decisive question:** what source-authenticated direction or traversal rule consumes the 43 p2 interior word numbers against the `9×19` map? The p13 tree's 29-terminal topology is a candidate source of directions, but do not infer a leaf permutation from cardinality alone. No unknown plaintext, key, or complete inverse is recovered. Reproduce with [`lp2_p47_cycle_word_grid_sft.cjs`](../sims/lp2_p47_cycle_word_grid_sft.cjs).
+
+## Causal continuation: the provisional WAY13 label points to a source-visible receiver
 
 The output is not an isolated English-looking pair. Before this result, the independent ROAD/WAY/DIRECTION navigation cycle had established:
 
@@ -430,9 +454,9 @@ p13 full tree29 -> DIRECTION29
 p29 -> THE ROAD / ROAD23
 ```
 
-The new p47 K-row readout supplies exactly **THE WAY / 13**. Under the already authenticated numbers-as-direction grammar, its typed WAY component therefore has an existing source-visible receiver at p13; the p13 tree re-emits the same WAY13 before continuing to DIRECTION29.
+Under the working register, the q-layer pair conditionally reads **THE WAY / 13**; the numeric pair is exact, while the English label remains conditional. Under the existing numbers-as-direction interpretation, its typed WAY component therefore has an existing source-visible receiver at p13; the p13 tree re-emits the same WAY13 before continuing to DIRECTION29.
 
-This gives a plausible human continuation from a state-bearing black rectangle into the visible navigation network:
+This gives a plausible candidate human continuation from a state-bearing black rectangle into the visible navigation network:
 
 ```text
 p47 29×6 rectangle
@@ -483,7 +507,7 @@ What is established computationally:
 - recovered K=2 selects row2 and recovered q=4 selects the one-shed layer;
 - recursive circumference lengths are exactly `[a,q,K,F]=[6,4,2,0]`;
 - raw ordered sum/product pairs are exactly `[e,p]`, `[7,13]`, and `[p-K,p+K]`;
-- `[7,13]` maps to THE/WAY in the authenticated source register;
+- under the locally favored zero-origin register, `[7,13]` conditionally reads THE/WAY; the ordinal origin is not a universal first-party rule;
 - the full three-layer descriptor signature is unique across all3,870 same-sized page-local windows;
 - the q-layer PRODUCT map has the exact closed state cycle `2→13→7→2`, unique across all3,870 windows even before SUM checks;
 - every nonempty SHED depth has exactly two PRODUCT attractors composed entirely of recovered state values/one-operation expressions: a-layer `{-e}` plus `{1,p-1,b}`, q-layer `{K,b-K,g+K}` plus `{1,-g}`, and K-layer `{F,K,p+K,q}` plus `{p-K,p,-g}`;
@@ -493,7 +517,7 @@ What is established computationally:
 - the companion SUM coordinate independently closes into recovered-state automata at all three SHED depths; its three topology signatures jointly occur only at p47 start38, and SUM+PRODUCT topology intersects uniquely at p47 on every layer;
 - literal 2D perimeter shedding of the same 29×6 rectangle gives widths `a→q→K`, perimeter-length residues `[A,F,p-K]`, and perimeter SUMs `[b-1,K,F]=[14,2,0]`; the SUM packet alone occurs only at p47 start38 across all3,870 windows;
 - the six orthogonal column descriptors give SUM `[b-1,A^-1,B,-e,-g,q+g]` and PRODUCT `[b-1,p+K,F,F,F,F]`; each ordered vector independently occurs only at p47 start38 across all3,870 windows;
-- WAY13 already has an independently established source-visible p13 receiver.
+- p13 is a source-visible candidate receiver for the conditional WAY13 label.
 
 What remains interpretive:
 
@@ -501,11 +525,11 @@ What remains interpretive:
 - **THE WAY** is a conditional, post-discovery semantic readout, not a direct rune-by-rune plaintext decryption;
 - this result does not yet provide the reversible operation for the surrounding p47 body.
 
-The next decisive receiver should start from the pre-existing p13/DIRECTION29 continuation or use the K-row's full nested state signature to predict another independently typed object. Do not tune a language cipher around THE WAY.
+The next decisive receiver should start from the pre-existing p13/DIRECTION29 continuation or use the K-row's full nested state signature to predict another independently typed object. Do not tune a language cipher around the conditional THE/WAY label.
 
 ## Later independent receiver selection
 
-The original K-row semantic result was discovered while the far endpoint still depended on the retrospective group47 self-index. That dependency has since been narrowed independently from **value-blind original layout**: physical p47 is selected upstream by solved-p57 navigation, and p47's ordinal47 spanning group is the sole `1|5` split among that page's seven spanning groups; p47/group47 is also the only self-indexed spanning `1|5` case in the manuscript.
+The original K-row conditional semantic label was discovered while the far endpoint still depended on the retrospective group47 self-index. That dependency has since been narrowed independently from **value-blind original layout**: physical p47 is selected upstream by solved-p57 navigation, and p47's ordinal47 spanning group is the sole `1|5` split among that page's seven spanning groups; p47/group47 is also the only self-indexed spanning `1|5` case in the manuscript.
 
 This later selector fixes the same endpoint without opening group47's rune values. It makes the 29×6 rectangle a justified receiver for **future prospective tests** and removes the current receiver ambiguity. Because it was discovered after THE WAY and the favorable state packet, it does not retroactively turn those discoveries into blind predictions. The exact numerical controls remain valid as descriptive fingerprints on an independently selectable receiver; the occupancy census shows their uniqueness is typical.
 
