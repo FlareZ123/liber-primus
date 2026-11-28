@@ -1,6 +1,6 @@
 # P50 closes the signed instructions WORDS ARE THE MAP and THEIR NUMBERS ARE at q/e lengths
 
-**Agent10 — 28 November 2026. Classification: exact source-to-original-table instruction/map cross-lock. No unknown body plaintext is recovered.**
+**Agent10 — 28 November 2026. Classification: exact source-to-original-table instruction/map cross-lock over the full 43-word authenticated register. No unknown body plaintext is recovered.**
 
 ## Decision
 
@@ -18,7 +18,7 @@ Use the audited zero-origin signed-word register and the existing p50 numeric ma
 
 > For a contiguous source phrase of a recovered state length L, does the p50 value at the **last word's number** equal the **first word's number**?
 
-Two exact short closures occur, and they are the instruction phrases themselves.
+The complete 43-word signed register has only five direct last-to-first p50 closures at any length. Within the recovered state-length range 2..23 there are only four, at lengths **3,4,10,15**. Three are exact base-state fields **e=3, q=4, b=15**; the remaining length10 is also a compact state arithmetic value (`gK=A+K=10`) but its role is not uniquely identified. The three base-state closures are source clauses themselves.
 
 ### q=4 closes WORDS ARE THE MAP
 
@@ -91,6 +91,46 @@ The phrase length is the recovered field **e=3**.
 
 These are literal original-table edges. The high digit is zero in both tokens, so the low symbol directly carries the destination number. The observation does not rely on a language score over unknown ciphertext.
 
+### b=15 closes the entire signed tail from THE DIRECTION through OPENPGP
+
+The audited signed register continues after the prose through the explicit verification words:
+
+```text
+28 THE
+29 DIRECTION
+30 SEEK
+31 AND
+32 YOU
+33 WILL
+34 BE
+35 FOUND
+36 GOOD
+37 LUCK
+38 BEWARE
+39 FALSE
+40 PATHS
+41 VERIFY
+42 OPENPGP
+```
+
+This tail has exactly **15=b** words. The original p50 token at its last word number is:
+
+```text
+p50[42] = 0S
+P60(42) = 28 = THE.
+```
+
+Therefore the whole signed tail closes:
+
+```text
+THE DIRECTION ... VERIFY OPENPGP
+^                              |
+|______________________________|
+             b=15
+```
+
+The closure includes the source's explicit verification instruction rather than stopping at a convenient prose boundary.
+
 ## Complete state-length charge
 
 Freeze the recovered state lengths:
@@ -115,21 +155,23 @@ Results:
 | g | 5 | 0 | — |
 | a | 6 | 0 | — |
 | A | 8 | 0 | — |
-| b | 15 | 0 | — |
+| **b** | **15** | **1** | **THE DIRECTION … VERIFY OPENPGP** |
 | B | 19 | 0 | — |
 | p | 23 | 0 | — |
 
-Thus the only state-length source closures are exactly the two clauses that name the map/direction mechanism.
+Thus the only base-state-length source closures are **e=3, q=4, b=15**. They are exactly the NUMBERS clause prefix, the complete WORDS/MAP clause, and the complete signed tail beginning THE DIRECTION.
 
-A broader length charge over L=2..10 gives only three last-to-first closures:
+A complete length charge over the entire 43-word register has only five direct closures:
 
 ```text
 L=3:  THEIR NUMBERS ARE
 L=4:  WORDS ARE THE MAP
 L=10: EMPTY EPIPHANY SEEKS THE DEVOTED LIBER PRIMUS IS THE WAY
+L=15: THE DIRECTION SEEK AND YOU WILL BE FOUND GOOD LUCK BEWARE FALSE PATHS VERIFY OPENPGP
+L=35: EPIPHANY ... FALSE
 ```
 
-Only the first two have recovered small-state lengths, and they are adjacent clauses in the signed instruction region.
+Within the recovered state-size range `2..p=23`, these are the only four. Three are exact base fields `e,q,b`; length10 is state-arithmetic compatible (`gK=A+K=10`) but is retained only as an auxiliary observation.
 
 ## Why this matters to the p47 instruction transducer
 
@@ -174,7 +216,7 @@ Established facts:
 - signed indices 25..27 spell THEIR NUMBERS ARE;
 - original p50 tokens are exactly address18=`0F`, address27=`0P`;
 - their canonical map values are exactly15 and25;
-- across every window at each recovered state length, q=4 and e=3 are the sole closure-bearing lengths and each has exactly one hit;
+- across every window at each recovered base-state length, e=3, q=4, and b=15 are the sole closure-bearing lengths and each has exactly one hit;
 - no unknown ciphertext or tuned phase is used.
 
 Interpretive limit:
