@@ -1,0 +1,1221 @@
+{
+  "status": "PASS",
+  "classification": "bounded direct SHED-center plaintext gate; no cipher or key recovered",
+  "sources": {
+    "image": "resources/liber-primus/25.jpg",
+    "transcription": {
+      "path": "resources/lp2-transcription.txt",
+      "blobSha": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    },
+    "corpus": {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "blobSha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    "inkAnnotations": {
+      "path": "resources/liber-primus/lp2-ink-annotations.json",
+      "blobSha": "0614aca67969a14ae006e0c1ae6aee6dcd8136e6"
+    },
+    "nativeControl": {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "blobSha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    }
+  },
+  "input": {
+    "physicalPage": 8,
+    "pageRuneCount": 255,
+    "redSpans": [
+      {
+        "start": 0,
+        "length": 12,
+        "runes": "ᛉᛁᛉᛗᚢᛉᛗᚳᚦᛈᚩᛒ"
+      }
+    ],
+    "redFragments": 2,
+    "redLengths": [
+      4,
+      8
+    ],
+    "blackFragments": 49,
+    "blackRunes": 243,
+    "firstBlackOffset": 12,
+    "lastBlackEnd": 255
+  },
+  "operation": "Strip first and last rune repeatedly per black page-local fragment; keep one central rune for odd lengths and both central runes for even lengths.",
+  "fragments": [
+    {
+      "blackIndex": 1,
+      "pageFragmentIndex": 3,
+      "printedLine": 1,
+      "start": 12,
+      "end": 15,
+      "length": 3,
+      "values": [
+        27,
+        9,
+        16
+      ],
+      "center": [
+        9
+      ]
+    },
+    {
+      "blackIndex": 2,
+      "pageFragmentIndex": 4,
+      "printedLine": 2,
+      "start": 15,
+      "end": 17,
+      "length": 2,
+      "values": [
+        28,
+        14
+      ],
+      "center": [
+        28,
+        14
+      ]
+    },
+    {
+      "blackIndex": 3,
+      "pageFragmentIndex": 5,
+      "printedLine": 2,
+      "start": 17,
+      "end": 20,
+      "length": 3,
+      "values": [
+        13,
+        4,
+        26
+      ],
+      "center": [
+        4
+      ]
+    },
+    {
+      "blackIndex": 4,
+      "pageFragmentIndex": 6,
+      "printedLine": 2,
+      "start": 20,
+      "end": 29,
+      "length": 9,
+      "values": [
+        3,
+        5,
+        28,
+        19,
+        21,
+        6,
+        14,
+        20,
+        1
+      ],
+      "center": [
+        21
+      ]
+    },
+    {
+      "blackIndex": 5,
+      "pageFragmentIndex": 7,
+      "printedLine": 2,
+      "start": 29,
+      "end": 33,
+      "length": 4,
+      "values": [
+        21,
+        10,
+        16,
+        3
+      ],
+      "center": [
+        10,
+        16
+      ]
+    },
+    {
+      "blackIndex": 6,
+      "pageFragmentIndex": 8,
+      "printedLine": 3,
+      "start": 33,
+      "end": 36,
+      "length": 3,
+      "values": [
+        11,
+        0,
+        21
+      ],
+      "center": [
+        0
+      ]
+    },
+    {
+      "blackIndex": 7,
+      "pageFragmentIndex": 9,
+      "printedLine": 3,
+      "start": 36,
+      "end": 40,
+      "length": 4,
+      "values": [
+        15,
+        20,
+        9,
+        23
+      ],
+      "center": [
+        20,
+        9
+      ]
+    },
+    {
+      "blackIndex": 8,
+      "pageFragmentIndex": 10,
+      "printedLine": 3,
+      "start": 40,
+      "end": 42,
+      "length": 2,
+      "values": [
+        3,
+        19
+      ],
+      "center": [
+        3,
+        19
+      ]
+    },
+    {
+      "blackIndex": 9,
+      "pageFragmentIndex": 11,
+      "printedLine": 3,
+      "start": 42,
+      "end": 44,
+      "length": 2,
+      "values": [
+        12,
+        25
+      ],
+      "center": [
+        12,
+        25
+      ]
+    },
+    {
+      "blackIndex": 10,
+      "pageFragmentIndex": 12,
+      "printedLine": 3,
+      "start": 44,
+      "end": 50,
+      "length": 6,
+      "values": [
+        4,
+        23,
+        7,
+        16,
+        11,
+        2
+      ],
+      "center": [
+        7,
+        16
+      ]
+    },
+    {
+      "blackIndex": 11,
+      "pageFragmentIndex": 13,
+      "printedLine": 4,
+      "start": 50,
+      "end": 53,
+      "length": 3,
+      "values": [
+        26,
+        2,
+        15
+      ],
+      "center": [
+        2
+      ]
+    },
+    {
+      "blackIndex": 12,
+      "pageFragmentIndex": 14,
+      "printedLine": 4,
+      "start": 53,
+      "end": 60,
+      "length": 7,
+      "values": [
+        25,
+        26,
+        18,
+        15,
+        14,
+        22,
+        17
+      ],
+      "center": [
+        15
+      ]
+    },
+    {
+      "blackIndex": 13,
+      "pageFragmentIndex": 15,
+      "printedLine": 4,
+      "start": 60,
+      "end": 63,
+      "length": 3,
+      "values": [
+        28,
+        4,
+        12
+      ],
+      "center": [
+        4
+      ]
+    },
+    {
+      "blackIndex": 14,
+      "pageFragmentIndex": 16,
+      "printedLine": 4,
+      "start": 63,
+      "end": 67,
+      "length": 4,
+      "values": [
+        13,
+        21,
+        1,
+        13
+      ],
+      "center": [
+        21,
+        1
+      ]
+    },
+    {
+      "blackIndex": 15,
+      "pageFragmentIndex": 17,
+      "printedLine": 4,
+      "start": 67,
+      "end": 70,
+      "length": 3,
+      "values": [
+        3,
+        2,
+        14
+      ],
+      "center": [
+        2
+      ]
+    },
+    {
+      "blackIndex": 16,
+      "pageFragmentIndex": 18,
+      "printedLine": 5,
+      "start": 70,
+      "end": 78,
+      "length": 8,
+      "values": [
+        24,
+        8,
+        22,
+        4,
+        21,
+        1,
+        18,
+        4
+      ],
+      "center": [
+        4,
+        21
+      ]
+    },
+    {
+      "blackIndex": 17,
+      "pageFragmentIndex": 19,
+      "printedLine": 5,
+      "start": 78,
+      "end": 82,
+      "length": 4,
+      "values": [
+        26,
+        20,
+        14,
+        20
+      ],
+      "center": [
+        20,
+        14
+      ]
+    },
+    {
+      "blackIndex": 18,
+      "pageFragmentIndex": 20,
+      "printedLine": 5,
+      "start": 82,
+      "end": 85,
+      "length": 3,
+      "values": [
+        27,
+        20,
+        4
+      ],
+      "center": [
+        20
+      ]
+    },
+    {
+      "blackIndex": 19,
+      "pageFragmentIndex": 21,
+      "printedLine": 5,
+      "start": 85,
+      "end": 89,
+      "length": 4,
+      "values": [
+        13,
+        7,
+        12,
+        9
+      ],
+      "center": [
+        7,
+        12
+      ]
+    },
+    {
+      "blackIndex": 20,
+      "pageFragmentIndex": 22,
+      "printedLine": 5,
+      "start": 89,
+      "end": 94,
+      "length": 5,
+      "values": [
+        28,
+        24,
+        4,
+        14,
+        21
+      ],
+      "center": [
+        4
+      ]
+    },
+    {
+      "blackIndex": 21,
+      "pageFragmentIndex": 23,
+      "printedLine": 6,
+      "start": 94,
+      "end": 99,
+      "length": 5,
+      "values": [
+        26,
+        15,
+        8,
+        1,
+        20
+      ],
+      "center": [
+        8
+      ]
+    },
+    {
+      "blackIndex": 22,
+      "pageFragmentIndex": 24,
+      "printedLine": 6,
+      "start": 99,
+      "end": 101,
+      "length": 2,
+      "values": [
+        15,
+        26
+      ],
+      "center": [
+        15,
+        26
+      ]
+    },
+    {
+      "blackIndex": 23,
+      "pageFragmentIndex": 25,
+      "printedLine": 6,
+      "start": 101,
+      "end": 104,
+      "length": 3,
+      "values": [
+        6,
+        9,
+        1
+      ],
+      "center": [
+        9
+      ]
+    },
+    {
+      "blackIndex": 24,
+      "pageFragmentIndex": 26,
+      "printedLine": 6,
+      "start": 104,
+      "end": 108,
+      "length": 4,
+      "values": [
+        12,
+        25,
+        9,
+        9
+      ],
+      "center": [
+        25,
+        9
+      ]
+    },
+    {
+      "blackIndex": 25,
+      "pageFragmentIndex": 27,
+      "printedLine": 6,
+      "start": 108,
+      "end": 112,
+      "length": 4,
+      "values": [
+        3,
+        25,
+        18,
+        23
+      ],
+      "center": [
+        25,
+        18
+      ]
+    },
+    {
+      "blackIndex": 26,
+      "pageFragmentIndex": 28,
+      "printedLine": 7,
+      "start": 112,
+      "end": 119,
+      "length": 7,
+      "values": [
+        24,
+        3,
+        11,
+        27,
+        1,
+        24,
+        14
+      ],
+      "center": [
+        27
+      ]
+    },
+    {
+      "blackIndex": 27,
+      "pageFragmentIndex": 29,
+      "printedLine": 7,
+      "start": 119,
+      "end": 124,
+      "length": 5,
+      "values": [
+        4,
+        14,
+        27,
+        22,
+        11
+      ],
+      "center": [
+        27
+      ]
+    },
+    {
+      "blackIndex": 28,
+      "pageFragmentIndex": 30,
+      "printedLine": 7,
+      "start": 124,
+      "end": 134,
+      "length": 10,
+      "values": [
+        19,
+        10,
+        12,
+        20,
+        28,
+        8,
+        2,
+        19,
+        28,
+        26
+      ],
+      "center": [
+        28,
+        8
+      ]
+    },
+    {
+      "blackIndex": 29,
+      "pageFragmentIndex": 31,
+      "printedLine": 8,
+      "start": 134,
+      "end": 140,
+      "length": 6,
+      "values": [
+        6,
+        17,
+        5,
+        13,
+        14,
+        5
+      ],
+      "center": [
+        5,
+        13
+      ]
+    },
+    {
+      "blackIndex": 30,
+      "pageFragmentIndex": 32,
+      "printedLine": 8,
+      "start": 140,
+      "end": 152,
+      "length": 12,
+      "values": [
+        9,
+        22,
+        22,
+        15,
+        6,
+        19,
+        13,
+        18,
+        16,
+        20,
+        9,
+        11
+      ],
+      "center": [
+        19,
+        13
+      ]
+    },
+    {
+      "blackIndex": 31,
+      "pageFragmentIndex": 33,
+      "printedLine": 8,
+      "start": 152,
+      "end": 156,
+      "length": 4,
+      "values": [
+        11,
+        5,
+        21,
+        3
+      ],
+      "center": [
+        5,
+        21
+      ]
+    },
+    {
+      "blackIndex": 32,
+      "pageFragmentIndex": 34,
+      "printedLine": 8,
+      "start": 156,
+      "end": 161,
+      "length": 5,
+      "values": [
+        10,
+        7,
+        20,
+        28,
+        17
+      ],
+      "center": [
+        20
+      ]
+    },
+    {
+      "blackIndex": 33,
+      "pageFragmentIndex": 35,
+      "printedLine": 9,
+      "start": 161,
+      "end": 164,
+      "length": 3,
+      "values": [
+        0,
+        24,
+        18
+      ],
+      "center": [
+        24
+      ]
+    },
+    {
+      "blackIndex": 34,
+      "pageFragmentIndex": 36,
+      "printedLine": 9,
+      "start": 164,
+      "end": 166,
+      "length": 2,
+      "values": [
+        16,
+        21
+      ],
+      "center": [
+        16,
+        21
+      ]
+    },
+    {
+      "blackIndex": 35,
+      "pageFragmentIndex": 37,
+      "printedLine": 9,
+      "start": 166,
+      "end": 172,
+      "length": 6,
+      "values": [
+        9,
+        13,
+        28,
+        3,
+        16,
+        2
+      ],
+      "center": [
+        28,
+        3
+      ]
+    },
+    {
+      "blackIndex": 36,
+      "pageFragmentIndex": 38,
+      "printedLine": 9,
+      "start": 172,
+      "end": 182,
+      "length": 10,
+      "values": [
+        8,
+        21,
+        14,
+        13,
+        8,
+        13,
+        5,
+        13,
+        4,
+        1
+      ],
+      "center": [
+        8,
+        13
+      ]
+    },
+    {
+      "blackIndex": 37,
+      "pageFragmentIndex": 39,
+      "printedLine": 10,
+      "start": 182,
+      "end": 186,
+      "length": 4,
+      "values": [
+        20,
+        0,
+        18,
+        22
+      ],
+      "center": [
+        0,
+        18
+      ]
+    },
+    {
+      "blackIndex": 38,
+      "pageFragmentIndex": 40,
+      "printedLine": 10,
+      "start": 186,
+      "end": 195,
+      "length": 9,
+      "values": [
+        6,
+        24,
+        17,
+        0,
+        10,
+        25,
+        0,
+        1,
+        22
+      ],
+      "center": [
+        10
+      ]
+    },
+    {
+      "blackIndex": 39,
+      "pageFragmentIndex": 41,
+      "printedLine": 10,
+      "start": 195,
+      "end": 201,
+      "length": 6,
+      "values": [
+        19,
+        0,
+        26,
+        21,
+        11,
+        5
+      ],
+      "center": [
+        26,
+        21
+      ]
+    },
+    {
+      "blackIndex": 40,
+      "pageFragmentIndex": 42,
+      "printedLine": 10,
+      "start": 201,
+      "end": 206,
+      "length": 5,
+      "values": [
+        8,
+        16,
+        0,
+        20,
+        25
+      ],
+      "center": [
+        0
+      ]
+    },
+    {
+      "blackIndex": 41,
+      "pageFragmentIndex": 43,
+      "printedLine": 11,
+      "start": 206,
+      "end": 212,
+      "length": 6,
+      "values": [
+        18,
+        2,
+        15,
+        20,
+        3,
+        1
+      ],
+      "center": [
+        15,
+        20
+      ]
+    },
+    {
+      "blackIndex": 42,
+      "pageFragmentIndex": 44,
+      "printedLine": 11,
+      "start": 212,
+      "end": 220,
+      "length": 8,
+      "values": [
+        25,
+        3,
+        24,
+        19,
+        22,
+        1,
+        7,
+        12
+      ],
+      "center": [
+        19,
+        22
+      ]
+    },
+    {
+      "blackIndex": 43,
+      "pageFragmentIndex": 45,
+      "printedLine": 11,
+      "start": 220,
+      "end": 228,
+      "length": 8,
+      "values": [
+        17,
+        9,
+        15,
+        20,
+        21,
+        11,
+        22,
+        9
+      ],
+      "center": [
+        20,
+        21
+      ]
+    },
+    {
+      "blackIndex": 44,
+      "pageFragmentIndex": 46,
+      "printedLine": 11,
+      "start": 228,
+      "end": 231,
+      "length": 3,
+      "values": [
+        19,
+        20,
+        17
+      ],
+      "center": [
+        20
+      ]
+    },
+    {
+      "blackIndex": 45,
+      "pageFragmentIndex": 47,
+      "printedLine": 12,
+      "start": 231,
+      "end": 233,
+      "length": 2,
+      "values": [
+        22,
+        16
+      ],
+      "center": [
+        22,
+        16
+      ]
+    },
+    {
+      "blackIndex": 46,
+      "pageFragmentIndex": 48,
+      "printedLine": 12,
+      "start": 233,
+      "end": 242,
+      "length": 9,
+      "values": [
+        9,
+        23,
+        17,
+        3,
+        9,
+        2,
+        27,
+        8,
+        22
+      ],
+      "center": [
+        9
+      ]
+    },
+    {
+      "blackIndex": 47,
+      "pageFragmentIndex": 49,
+      "printedLine": 12,
+      "start": 242,
+      "end": 248,
+      "length": 6,
+      "values": [
+        4,
+        13,
+        9,
+        0,
+        13,
+        23
+      ],
+      "center": [
+        9,
+        0
+      ]
+    },
+    {
+      "blackIndex": 48,
+      "pageFragmentIndex": 50,
+      "printedLine": 12,
+      "start": 248,
+      "end": 254,
+      "length": 6,
+      "values": [
+        15,
+        3,
+        10,
+        28,
+        26,
+        9
+      ],
+      "center": [
+        10,
+        28
+      ]
+    },
+    {
+      "blackIndex": 49,
+      "pageFragmentIndex": 51,
+      "printedLine": 13,
+      "start": 254,
+      "end": 255,
+      "length": 1,
+      "values": [
+        12
+      ],
+      "center": [
+        12
+      ]
+    }
+  ],
+  "output": {
+    "values": [
+      9,
+      28,
+      14,
+      4,
+      21,
+      10,
+      16,
+      0,
+      20,
+      9,
+      3,
+      19,
+      12,
+      25,
+      7,
+      16,
+      2,
+      15,
+      4,
+      21,
+      1,
+      2,
+      4,
+      21,
+      20,
+      14,
+      20,
+      7,
+      12,
+      4,
+      8,
+      15,
+      26,
+      9,
+      25,
+      9,
+      25,
+      18,
+      27,
+      27,
+      28,
+      8,
+      5,
+      13,
+      19,
+      13,
+      5,
+      21,
+      20,
+      24,
+      16,
+      21,
+      28,
+      3,
+      8,
+      13,
+      0,
+      18,
+      10,
+      26,
+      21,
+      0,
+      15,
+      20,
+      19,
+      22,
+      20,
+      21,
+      20,
+      22,
+      16,
+      9,
+      9,
+      0,
+      10,
+      28,
+      12
+    ],
+    "runes": [
+      "ᚾ",
+      "ᛠ",
+      "ᛉ",
+      "ᚱ",
+      "ᛝ",
+      "ᛁ",
+      "ᛏ",
+      "ᚠ",
+      "ᛚ",
+      "ᚾ",
+      "ᚩ",
+      "ᛗ",
+      "ᛇ",
+      "ᚫ",
+      "ᚹ",
+      "ᛏ",
+      "ᚦ",
+      "ᛋ",
+      "ᚱ",
+      "ᛝ",
+      "ᚢ",
+      "ᚦ",
+      "ᚱ",
+      "ᛝ",
+      "ᛚ",
+      "ᛉ",
+      "ᛚ",
+      "ᚹ",
+      "ᛇ",
+      "ᚱ",
+      "ᚻ",
+      "ᛋ",
+      "ᚣ",
+      "ᚾ",
+      "ᚫ",
+      "ᚾ",
+      "ᚫ",
+      "ᛖ",
+      "ᛡ",
+      "ᛡ",
+      "ᛠ",
+      "ᚻ",
+      "ᚳ",
+      "ᛈ",
+      "ᛗ",
+      "ᛈ",
+      "ᚳ",
+      "ᛝ",
+      "ᛚ",
+      "ᚪ",
+      "ᛏ",
+      "ᛝ",
+      "ᛠ",
+      "ᚩ",
+      "ᚻ",
+      "ᛈ",
+      "ᚠ",
+      "ᛖ",
+      "ᛁ",
+      "ᚣ",
+      "ᛝ",
+      "ᚠ",
+      "ᛋ",
+      "ᛚ",
+      "ᛗ",
+      "ᛟ",
+      "ᛚ",
+      "ᛝ",
+      "ᛚ",
+      "ᛟ",
+      "ᛏ",
+      "ᚾ",
+      "ᚾ",
+      "ᚠ",
+      "ᛁ",
+      "ᛠ",
+      "ᛇ"
+    ],
+    "translit": "NEAXRNGITFLNOMEOAEWTTHSRNGUTHRNGLXLWEORHSYNAENAEEIAIAEAHCPMPCNGLATNGEAOHPFEIYNGFSLMOELNGLOETNNFIEAEO",
+    "length": 77,
+    "score": -1.677968675976241,
+    "ioc": 0.03793574846206425
+  },
+  "seamControl": {
+    "p8Tail": [
+      12
+    ],
+    "p9First": [
+      26,
+      7,
+      25,
+      6,
+      11
+    ],
+    "joinedWord": [
+      12,
+      26,
+      7,
+      25,
+      6,
+      11
+    ],
+    "joinedCenter": [
+      7,
+      25
+    ],
+    "outputLength": 78,
+    "score": -1.6648278208454075,
+    "ioc": 0.03796203796203796
+  },
+  "rawBodyControl": {
+    "length": 243,
+    "score": -1.5222689860738736,
+    "ioc": 0.034044145155256264
+  },
+  "nativeControls": {
+    "sections": [
+      {
+        "name": "0_warning",
+        "runes": 184,
+        "score": 0.7996140792735372
+      },
+      {
+        "name": "0_welcome",
+        "runes": 515,
+        "score": 0.8873810750642547
+      },
+      {
+        "name": "0_wisdom",
+        "runes": 157,
+        "score": 0.7099651888107639
+      },
+      {
+        "name": "0_koan_1",
+        "runes": 780,
+        "score": 1.0300374790592959
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "runes": 755,
+        "score": 0.8876840831593009
+      },
+      {
+        "name": "jpg107-167",
+        "runes": 319,
+        "score": 0.9597827215323886
+      },
+      {
+        "name": "jpg229",
+        "runes": 89,
+        "score": 0.9531939851538888
+      },
+      {
+        "name": "p56_an_end",
+        "runes": 85,
+        "score": 0.8600049645907393
+      },
+      {
+        "name": "p57_parable",
+        "runes": 95,
+        "score": 0.876617179295112
+      }
+    ],
+    "sectionScoreRange": [
+      0.7099651888107639,
+      1.0300374790592959
+    ],
+    "matched49FragmentWindows": 409,
+    "outputLengthRange": [
+      65,
+      84
+    ],
+    "scoreRange": [
+      0.13719439452448687,
+      0.6389862986276114
+    ],
+    "scoreMedian": 0.4362610284001294,
+    "iocRange": [
+      0.059125085440874914,
+      0.10596491228070175
+    ],
+    "iocMedian": 0.07927927927927927,
+    "allControlsOutscoreP8": true,
+    "controlsAreOverlappingAndDescriptive": true
+  },
+  "decision": "Direct center-as-plaintext is rejected. The page-seam corrected whole-word center is also negative. No typed key structure or source-selected independent prediction is supplied; do not enter the 2016/Q mapping stage."
+}
