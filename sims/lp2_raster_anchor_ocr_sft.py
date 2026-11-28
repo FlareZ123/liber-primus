@@ -127,7 +127,17 @@ def compare_page(visual,expected):
                          offset=ci,distance=round(g['distance'],5),
                          margin=round(g['margin'],5),
                          left_exact=flankL,right_exact=flankR))
-    return ctr,hits,dp[n][m]
+    omissions=[]
+    for k,(kind,vi,ci) in enumerate(back):
+        if kind!='delete':continue
+        before=next((visual[a] for typ,a,_ in reversed(back[:k])
+                     if typ=='match' and a is not None),None)
+        after=next((visual[a] for typ,a,_ in back[k+1:]
+                    if typ=='match' and a is not None),None)
+        omissions.append(dict(offset=ci,rune=GP[expected[ci]],
+                              before=(dict(x=before['x'],y=before['y']) if before else None),
+                              after=(dict(x=after['x'],y=after['y']) if after else None)))
+    return ctr,hits,omissions,dp[n][m]
 
 
 
@@ -366,21 +376,27 @@ def main():
     if canonical.exists():
         book=json.loads(canonical.read_text(encoding='utf-8'))
         pages={x['page']:x['indices'] for x in book['pages']}
-        edit_ctr=Counter();all_sub=[];per_page=[]
+        edit_ctr=Counter();all_sub=[];all_unread=[];per_page=[]
         for p in range(58):
             if p==50 or not pages.get(p):continue
             seen=sorted((x for x in visual if x['page']==p),
                         key=lambda x:(x['y'],x['x']))
-            ctr,sub,lev=compare_page(seen,pages[p])
+            ctr,sub,miss,lev=compare_page(seen,pages[p])
+            all_unread.extend([dict(page=p,**entry) for entry in miss])
             edit_ctr.update(ctr);all_sub.extend(sub)
             per_page.append((p,len(seen),len(pages[p]),lev,len(sub)))
         high=[x for x in all_sub if x['left_exact']>=2 and x['right_exact']>=2
               and x['distance']<=0.045 and x['margin']>=0.015]
         report['canonical_compare']=dict(edits=dict(edit_ctr),
                                          high_confidence_differences=high,
-                                         all_substitutions=all_sub,per_page=per_page)
+                                         all_substitutions=all_sub,
+                                         unread_source_positions=all_unread,
+                                         per_page=per_page)
         print('ALIGNMENT_EDITS',dict(edit_ctr))
         print('HIGH_CONFIDENCE_DISCREPANCIES',json.dumps(high))
+        print('SOURCE_UNREAD_RUNE_POSITIONS',json.dumps(all_unread))
+        assert edit_ctr.get('insert',0)==0 and edit_ctr.get('sub',0)==0, 'Source rune mismatch must be reviewed'
+        assert edit_ctr.get('match',0)>=13087 and edit_ctr.get('delete',0)<=49, 'Source reader census regressed'
         print('PAGE_ALIGNMENTS',json.dumps(per_page))
     if opts.json_out:
         opts.json_out.parent.mkdir(parents=True,exist_ok=True)
