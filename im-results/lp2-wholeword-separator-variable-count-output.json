@@ -1,0 +1,5963 @@
+{
+  "rows": [
+    {
+      "name": "chapter8",
+      "N": 66,
+      "D": 66,
+      "U": 65,
+      "variableBound": 1,
+      "refinedVariableBound": 1,
+      "reason": "No λ=1, α=0 DP witness needed for this tiny deficit."
+    },
+    {
+      "name": "chapter7",
+      "N": 669,
+      "D": 662,
+      "U": 396,
+      "variableBound": 134,
+      "refinedVariableBound": 177,
+      "nonincreaseBound": 265,
+      "fixedBound": 266,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 6610000
+      },
+      "previous": {
+        "e": 176,
+        "M": 845,
+        "upper": 484,
+        "rawCap": 484,
+        "maximumLHS": 6600000,
+        "required": 6610000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 177,
+        "M": 846,
+        "upper": 484,
+        "rawCap": 484,
+        "maximumLHS": 6610000,
+        "required": 6610000,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter0",
+      "N": 158,
+      "D": 156,
+      "U": 131,
+      "variableBound": 13,
+      "refinedVariableBound": 15,
+      "nonincreaseBound": 25,
+      "fixedBound": 26,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 1560000
+      },
+      "previous": {
+        "e": 14,
+        "M": 172,
+        "upper": 141,
+        "rawCap": 141,
+        "maximumLHS": 1550000,
+        "required": 1560000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 15,
+        "M": 173,
+        "upper": 142,
+        "rawCap": 142,
+        "maximumLHS": 1570000,
+        "required": 1560000,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter1",
+      "N": 255,
+      "D": 252,
+      "U": 190,
+      "variableBound": 32,
+      "refinedVariableBound": 39,
+      "nonincreaseBound": 62,
+      "fixedBound": 62,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 2520000
+      },
+      "previous": {
+        "e": 38,
+        "M": 293,
+        "upper": 213,
+        "rawCap": 213,
+        "maximumLHS": 2510000,
+        "required": 2520000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 39,
+        "M": 294,
+        "upper": 213,
+        "rawCap": 213,
+        "maximumLHS": 2520000,
+        "required": 2520000,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter2",
+      "N": 383,
+      "D": 377,
+      "U": 259,
+      "variableBound": 60,
+      "refinedVariableBound": 75,
+      "nonincreaseBound": 117,
+      "fixedBound": 118,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 3759998
+      },
+      "previous": {
+        "e": 74,
+        "M": 457,
+        "upper": 300,
+        "rawCap": 300,
+        "maximumLHS": 3740000,
+        "required": 3759998,
+        "possible": false
+      },
+      "boundary": {
+        "e": 75,
+        "M": 458,
+        "upper": 301,
+        "rawCap": 301,
+        "maximumLHS": 3760000,
+        "required": 3759998,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter3",
+      "N": 437,
+      "D": 430,
+      "U": 290,
+      "variableBound": 71,
+      "refinedVariableBound": 94,
+      "nonincreaseBound": 140,
+      "fixedBound": 140,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 4300000
+      },
+      "previous": {
+        "e": 93,
+        "M": 530,
+        "upper": 336,
+        "rawCap": 336,
+        "maximumLHS": 4290000,
+        "required": 4300000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 94,
+        "M": 531,
+        "upper": 336,
+        "rawCap": 336,
+        "maximumLHS": 4300000,
+        "required": 4300000,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter4",
+      "N": 224,
+      "D": 224,
+      "U": 171,
+      "variableBound": 27,
+      "refinedVariableBound": 33,
+      "nonincreaseBound": 53,
+      "fixedBound": 54,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 2240000
+      },
+      "previous": {
+        "e": 32,
+        "M": 256,
+        "upper": 191,
+        "rawCap": 191,
+        "maximumLHS": 2230000,
+        "required": 2240000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 33,
+        "M": 257,
+        "upper": 191,
+        "rawCap": 191,
+        "maximumLHS": 2240000,
+        "required": 2240000,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter5",
+      "N": 326,
+      "D": 320,
+      "U": 230,
+      "variableBound": 46,
+      "refinedVariableBound": 60,
+      "nonincreaseBound": 90,
+      "fixedBound": 90,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 3199999
+      },
+      "previous": {
+        "e": 59,
+        "M": 385,
+        "upper": 260,
+        "rawCap": 260,
+        "maximumLHS": 3190000,
+        "required": 3199999,
+        "possible": false
+      },
+      "boundary": {
+        "e": 60,
+        "M": 386,
+        "upper": 261,
+        "rawCap": 261,
+        "maximumLHS": 3210000,
+        "required": 3199999,
+        "possible": true
+      }
+    },
+    {
+      "name": "chapter6",
+      "N": 378,
+      "D": 375,
+      "U": 257,
+      "variableBound": 60,
+      "refinedVariableBound": 76,
+      "nonincreaseBound": 118,
+      "fixedBound": 118,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 3750000
+      },
+      "previous": {
+        "e": 75,
+        "M": 453,
+        "upper": 298,
+        "rawCap": 298,
+        "maximumLHS": 3730000,
+        "required": 3750000,
+        "possible": false
+      },
+      "boundary": {
+        "e": 76,
+        "M": 454,
+        "upper": 299,
+        "rawCap": 299,
+        "maximumLHS": 3750000,
+        "required": 3750000,
+        "possible": true
+      }
+    },
+    {
+      "name": "all",
+      "N": 2896,
+      "D": 2731,
+      "U": 1212,
+      "variableBound": 760,
+      "refinedVariableBound": 1150,
+      "nonincreaseBound": 1519,
+      "fixedBound": 1520,
+      "certificate": {
+        "lambda": 10000,
+        "alpha": 0,
+        "minimum": 27304980
+      },
+      "previous": {
+        "e": 1149,
+        "M": 4045,
+        "upper": 1580,
+        "rawCap": 1580,
+        "maximumLHS": 27290000,
+        "required": 27304980,
+        "possible": false
+      },
+      "boundary": {
+        "e": 1150,
+        "M": 4046,
+        "upper": 1581,
+        "rawCap": 1581,
+        "maximumLHS": 27310000,
+        "required": 27304980,
+        "possible": true
+      }
+    }
+  ],
+  "scans": 868,
+  "uniqueNormalizedWords": 12636,
+  "toyChecks": 2532,
+  "capacities": [
+    {
+      "M": 172,
+      "cap": 141,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 75,
+          "start": 36,
+          "window": 172
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 103,
+          "start": 5,
+          "window": 172
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 112,
+          "start": 45,
+          "window": 172
+        },
+        {
+          "name": "Emerson",
+          "cap": 136,
+          "start": 18550,
+          "window": 172
+        },
+        {
+          "name": "Gibran",
+          "cap": 122,
+          "start": 12102,
+          "window": 172
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 141,
+          "start": 17378,
+          "window": 172
+        },
+        {
+          "name": "Blake",
+          "cap": 136,
+          "start": 4331,
+          "window": 172
+        }
+      ]
+    },
+    {
+      "M": 173,
+      "cap": 142,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 75,
+          "start": 35,
+          "window": 173
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 104,
+          "start": 5,
+          "window": 173
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 112,
+          "start": 32,
+          "window": 173
+        },
+        {
+          "name": "Emerson",
+          "cap": 136,
+          "start": 18509,
+          "window": 173
+        },
+        {
+          "name": "Gibran",
+          "cap": 122,
+          "start": 12072,
+          "window": 173
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 142,
+          "start": 17378,
+          "window": 173
+        },
+        {
+          "name": "Blake",
+          "cap": 136,
+          "start": 4330,
+          "window": 173
+        }
+      ]
+    },
+    {
+      "M": 174,
+      "cap": 142,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 75,
+          "start": 32,
+          "window": 174
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 105,
+          "start": 5,
+          "window": 174
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 112,
+          "start": 31,
+          "window": 174
+        },
+        {
+          "name": "Emerson",
+          "cap": 137,
+          "start": 18509,
+          "window": 174
+        },
+        {
+          "name": "Gibran",
+          "cap": 123,
+          "start": 12090,
+          "window": 174
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 142,
+          "start": 17377,
+          "window": 174
+        },
+        {
+          "name": "Blake",
+          "cap": 136,
+          "start": 4329,
+          "window": 174
+        }
+      ]
+    },
+    {
+      "M": 177,
+      "cap": 144,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 77,
+          "start": 31,
+          "window": 177
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 4,
+          "window": 177
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 115,
+          "start": 37,
+          "window": 177
+        },
+        {
+          "name": "Emerson",
+          "cap": 139,
+          "start": 18506,
+          "window": 177
+        },
+        {
+          "name": "Gibran",
+          "cap": 125,
+          "start": 12090,
+          "window": 177
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 144,
+          "start": 17378,
+          "window": 177
+        },
+        {
+          "name": "Blake",
+          "cap": 136,
+          "start": 4320,
+          "window": 177
+        }
+      ]
+    },
+    {
+      "M": 184,
+      "cap": 148,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 77,
+          "start": 24,
+          "window": 184
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 118,
+          "start": 29,
+          "window": 184
+        },
+        {
+          "name": "Emerson",
+          "cap": 144,
+          "start": 18538,
+          "window": 184
+        },
+        {
+          "name": "Gibran",
+          "cap": 129,
+          "start": 12073,
+          "window": 184
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 148,
+          "start": 33084,
+          "window": 184
+        },
+        {
+          "name": "Blake",
+          "cap": 141,
+          "start": 4340,
+          "window": 184
+        }
+      ]
+    },
+    {
+      "M": 254,
+      "cap": 189,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 149,
+          "start": 340,
+          "window": 254
+        },
+        {
+          "name": "Emerson",
+          "cap": 187,
+          "start": 18527,
+          "window": 254
+        },
+        {
+          "name": "Gibran",
+          "cap": 163,
+          "start": 12035,
+          "window": 254
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 189,
+          "start": 4126,
+          "window": 254
+        },
+        {
+          "name": "Blake",
+          "cap": 184,
+          "start": 4320,
+          "window": 254
+        }
+      ]
+    },
+    {
+      "M": 256,
+      "cap": 191,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 150,
+          "start": 358,
+          "window": 256
+        },
+        {
+          "name": "Emerson",
+          "cap": 188,
+          "start": 18525,
+          "window": 256
+        },
+        {
+          "name": "Gibran",
+          "cap": 164,
+          "start": 12033,
+          "window": 256
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 191,
+          "start": 4127,
+          "window": 256
+        },
+        {
+          "name": "Blake",
+          "cap": 186,
+          "start": 4320,
+          "window": 256
+        }
+      ]
+    },
+    {
+      "M": 257,
+      "cap": 191,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 150,
+          "start": 340,
+          "window": 257
+        },
+        {
+          "name": "Emerson",
+          "cap": 188,
+          "start": 18524,
+          "window": 257
+        },
+        {
+          "name": "Gibran",
+          "cap": 165,
+          "start": 12047,
+          "window": 257
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 191,
+          "start": 4126,
+          "window": 257
+        },
+        {
+          "name": "Blake",
+          "cap": 186,
+          "start": 4318,
+          "window": 257
+        }
+      ]
+    },
+    {
+      "M": 264,
+      "cap": 195,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 152,
+          "start": 330,
+          "window": 264
+        },
+        {
+          "name": "Emerson",
+          "cap": 192,
+          "start": 18509,
+          "window": 264
+        },
+        {
+          "name": "Gibran",
+          "cap": 167,
+          "start": 12042,
+          "window": 264
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 195,
+          "start": 4134,
+          "window": 264
+        },
+        {
+          "name": "Blake",
+          "cap": 190,
+          "start": 4312,
+          "window": 264
+        }
+      ]
+    },
+    {
+      "M": 278,
+      "cap": 204,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 157,
+          "start": 358,
+          "window": 278
+        },
+        {
+          "name": "Emerson",
+          "cap": 202,
+          "start": 18503,
+          "window": 278
+        },
+        {
+          "name": "Gibran",
+          "cap": 173,
+          "start": 12047,
+          "window": 278
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 204,
+          "start": 4134,
+          "window": 278
+        },
+        {
+          "name": "Blake",
+          "cap": 199,
+          "start": 4298,
+          "window": 278
+        }
+      ]
+    },
+    {
+      "M": 290,
+      "cap": 211,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 163,
+          "start": 357,
+          "window": 290
+        },
+        {
+          "name": "Emerson",
+          "cap": 208,
+          "start": 18503,
+          "window": 290
+        },
+        {
+          "name": "Gibran",
+          "cap": 176,
+          "start": 12030,
+          "window": 290
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 211,
+          "start": 1553,
+          "window": 290
+        },
+        {
+          "name": "Blake",
+          "cap": 205,
+          "start": 4286,
+          "window": 290
+        }
+      ]
+    },
+    {
+      "M": 292,
+      "cap": 212,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 163,
+          "start": 355,
+          "window": 292
+        },
+        {
+          "name": "Emerson",
+          "cap": 209,
+          "start": 18503,
+          "window": 292
+        },
+        {
+          "name": "Gibran",
+          "cap": 177,
+          "start": 12030,
+          "window": 292
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 212,
+          "start": 1553,
+          "window": 292
+        },
+        {
+          "name": "Blake",
+          "cap": 206,
+          "start": 4286,
+          "window": 292
+        }
+      ]
+    },
+    {
+      "M": 293,
+      "cap": 213,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 163,
+          "start": 354,
+          "window": 293
+        },
+        {
+          "name": "Emerson",
+          "cap": 209,
+          "start": 18487,
+          "window": 293
+        },
+        {
+          "name": "Gibran",
+          "cap": 177,
+          "start": 12029,
+          "window": 293
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 213,
+          "start": 4127,
+          "window": 293
+        },
+        {
+          "name": "Blake",
+          "cap": 207,
+          "start": 4287,
+          "window": 293
+        }
+      ]
+    },
+    {
+      "M": 294,
+      "cap": 213,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 164,
+          "start": 358,
+          "window": 294
+        },
+        {
+          "name": "Emerson",
+          "cap": 210,
+          "start": 18487,
+          "window": 294
+        },
+        {
+          "name": "Gibran",
+          "cap": 178,
+          "start": 12031,
+          "window": 294
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 213,
+          "start": 1553,
+          "window": 294
+        },
+        {
+          "name": "Blake",
+          "cap": 207,
+          "start": 4282,
+          "window": 294
+        }
+      ]
+    },
+    {
+      "M": 302,
+      "cap": 217,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 165,
+          "start": 343,
+          "window": 302
+        },
+        {
+          "name": "Emerson",
+          "cap": 215,
+          "start": 18478,
+          "window": 302
+        },
+        {
+          "name": "Gibran",
+          "cap": 180,
+          "start": 341,
+          "window": 302
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 217,
+          "start": 1552,
+          "window": 302
+        },
+        {
+          "name": "Blake",
+          "cap": 211,
+          "start": 4278,
+          "window": 302
+        }
+      ]
+    },
+    {
+      "M": 318,
+      "cap": 224,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 171,
+          "start": 329,
+          "window": 318
+        },
+        {
+          "name": "Emerson",
+          "cap": 223,
+          "start": 18467,
+          "window": 318
+        },
+        {
+          "name": "Gibran",
+          "cap": 186,
+          "start": 330,
+          "window": 318
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 224,
+          "start": 4144,
+          "window": 318
+        },
+        {
+          "name": "Blake",
+          "cap": 221,
+          "start": 4150,
+          "window": 318
+        }
+      ]
+    },
+    {
+      "M": 383,
+      "cap": 259,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 203,
+          "start": 356,
+          "window": 383
+        },
+        {
+          "name": "Emerson",
+          "cap": 255,
+          "start": 49247,
+          "window": 383
+        },
+        {
+          "name": "Gibran",
+          "cap": 214,
+          "start": 340,
+          "window": 383
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 259,
+          "start": 4079,
+          "window": 383
+        },
+        {
+          "name": "Blake",
+          "cap": 259,
+          "start": 4061,
+          "window": 383
+        }
+      ]
+    },
+    {
+      "M": 385,
+      "cap": 260,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 203,
+          "start": 354,
+          "window": 385
+        },
+        {
+          "name": "Emerson",
+          "cap": 256,
+          "start": 49244,
+          "window": 385
+        },
+        {
+          "name": "Gibran",
+          "cap": 215,
+          "start": 340,
+          "window": 385
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 260,
+          "start": 4078,
+          "window": 385
+        },
+        {
+          "name": "Blake",
+          "cap": 260,
+          "start": 4059,
+          "window": 385
+        }
+      ]
+    },
+    {
+      "M": 386,
+      "cap": 261,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 203,
+          "start": 353,
+          "window": 386
+        },
+        {
+          "name": "Emerson",
+          "cap": 257,
+          "start": 49244,
+          "window": 386
+        },
+        {
+          "name": "Gibran",
+          "cap": 215,
+          "start": 339,
+          "window": 386
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 261,
+          "start": 4079,
+          "window": 386
+        },
+        {
+          "name": "Blake",
+          "cap": 261,
+          "start": 4061,
+          "window": 386
+        }
+      ]
+    },
+    {
+      "M": 389,
+      "cap": 263,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 204,
+          "start": 340,
+          "window": 389
+        },
+        {
+          "name": "Emerson",
+          "cap": 258,
+          "start": 18423,
+          "window": 389
+        },
+        {
+          "name": "Gibran",
+          "cap": 217,
+          "start": 340,
+          "window": 389
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 262,
+          "start": 4074,
+          "window": 389
+        },
+        {
+          "name": "Blake",
+          "cap": 263,
+          "start": 4054,
+          "window": 389
+        }
+      ]
+    },
+    {
+      "M": 394,
+      "cap": 267,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 207,
+          "start": 340,
+          "window": 394
+        },
+        {
+          "name": "Emerson",
+          "cap": 261,
+          "start": 49236,
+          "window": 394
+        },
+        {
+          "name": "Gibran",
+          "cap": 219,
+          "start": 11251,
+          "window": 394
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 265,
+          "start": 4068,
+          "window": 394
+        },
+        {
+          "name": "Blake",
+          "cap": 267,
+          "start": 4054,
+          "window": 394
+        }
+      ]
+    },
+    {
+      "M": 417,
+      "cap": 279,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 211,
+          "start": 322,
+          "window": 417
+        },
+        {
+          "name": "Emerson",
+          "cap": 271,
+          "start": 18399,
+          "window": 417
+        },
+        {
+          "name": "Gibran",
+          "cap": 229,
+          "start": 11221,
+          "window": 417
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 275,
+          "start": 4005,
+          "window": 417
+        },
+        {
+          "name": "Blake",
+          "cap": 279,
+          "start": 4031,
+          "window": 417
+        }
+      ]
+    },
+    {
+      "M": 452,
+      "cap": 297,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 287,
+          "window": 452
+        },
+        {
+          "name": "Emerson",
+          "cap": 290,
+          "start": 35248,
+          "window": 452
+        },
+        {
+          "name": "Gibran",
+          "cap": 245,
+          "start": 11229,
+          "window": 452
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 294,
+          "start": 4013,
+          "window": 452
+        },
+        {
+          "name": "Blake",
+          "cap": 297,
+          "start": 3997,
+          "window": 452
+        }
+      ]
+    },
+    {
+      "M": 453,
+      "cap": 298,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 286,
+          "window": 453
+        },
+        {
+          "name": "Emerson",
+          "cap": 291,
+          "start": 70179,
+          "window": 453
+        },
+        {
+          "name": "Gibran",
+          "cap": 245,
+          "start": 11223,
+          "window": 453
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 294,
+          "start": 4009,
+          "window": 453
+        },
+        {
+          "name": "Blake",
+          "cap": 298,
+          "start": 4003,
+          "window": 453
+        }
+      ]
+    },
+    {
+      "M": 454,
+      "cap": 299,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 285,
+          "window": 454
+        },
+        {
+          "name": "Emerson",
+          "cap": 291,
+          "start": 49268,
+          "window": 454
+        },
+        {
+          "name": "Gibran",
+          "cap": 246,
+          "start": 11225,
+          "window": 454
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 295,
+          "start": 4009,
+          "window": 454
+        },
+        {
+          "name": "Blake",
+          "cap": 299,
+          "start": 4005,
+          "window": 454
+        }
+      ]
+    },
+    {
+      "M": 456,
+      "cap": 300,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 283,
+          "window": 456
+        },
+        {
+          "name": "Emerson",
+          "cap": 293,
+          "start": 70175,
+          "window": 456
+        },
+        {
+          "name": "Gibran",
+          "cap": 247,
+          "start": 11223,
+          "window": 456
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 296,
+          "start": 4007,
+          "window": 456
+        },
+        {
+          "name": "Blake",
+          "cap": 300,
+          "start": 4003,
+          "window": 456
+        }
+      ]
+    },
+    {
+      "M": 457,
+      "cap": 300,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 282,
+          "window": 457
+        },
+        {
+          "name": "Emerson",
+          "cap": 294,
+          "start": 70175,
+          "window": 457
+        },
+        {
+          "name": "Gibran",
+          "cap": 247,
+          "start": 11221,
+          "window": 457
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 296,
+          "start": 4005,
+          "window": 457
+        },
+        {
+          "name": "Blake",
+          "cap": 300,
+          "start": 4002,
+          "window": 457
+        }
+      ]
+    },
+    {
+      "M": 458,
+      "cap": 301,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 281,
+          "window": 458
+        },
+        {
+          "name": "Emerson",
+          "cap": 294,
+          "start": 70174,
+          "window": 458
+        },
+        {
+          "name": "Gibran",
+          "cap": 248,
+          "start": 11221,
+          "window": 458
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 297,
+          "start": 4005,
+          "window": 458
+        },
+        {
+          "name": "Blake",
+          "cap": 301,
+          "start": 4003,
+          "window": 458
+        }
+      ]
+    },
+    {
+      "M": 459,
+      "cap": 301,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 280,
+          "window": 459
+        },
+        {
+          "name": "Emerson",
+          "cap": 294,
+          "start": 49249,
+          "window": 459
+        },
+        {
+          "name": "Gibran",
+          "cap": 248,
+          "start": 11220,
+          "window": 459
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 297,
+          "start": 4004,
+          "window": 459
+        },
+        {
+          "name": "Blake",
+          "cap": 301,
+          "start": 4000,
+          "window": 459
+        }
+      ]
+    },
+    {
+      "M": 460,
+      "cap": 301,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 279,
+          "window": 460
+        },
+        {
+          "name": "Emerson",
+          "cap": 295,
+          "start": 49249,
+          "window": 460
+        },
+        {
+          "name": "Gibran",
+          "cap": 249,
+          "start": 11221,
+          "window": 460
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 298,
+          "start": 4005,
+          "window": 460
+        },
+        {
+          "name": "Blake",
+          "cap": 301,
+          "start": 3998,
+          "window": 460
+        }
+      ]
+    },
+    {
+      "M": 461,
+      "cap": 302,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 278,
+          "window": 461
+        },
+        {
+          "name": "Emerson",
+          "cap": 295,
+          "start": 49247,
+          "window": 461
+        },
+        {
+          "name": "Gibran",
+          "cap": 249,
+          "start": 11220,
+          "window": 461
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 298,
+          "start": 4004,
+          "window": 461
+        },
+        {
+          "name": "Blake",
+          "cap": 302,
+          "start": 3998,
+          "window": 461
+        }
+      ]
+    },
+    {
+      "M": 465,
+      "cap": 304,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 274,
+          "window": 465
+        },
+        {
+          "name": "Emerson",
+          "cap": 298,
+          "start": 49244,
+          "window": 465
+        },
+        {
+          "name": "Gibran",
+          "cap": 250,
+          "start": 11216,
+          "window": 465
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 300,
+          "start": 4000,
+          "window": 465
+        },
+        {
+          "name": "Blake",
+          "cap": 304,
+          "start": 4003,
+          "window": 465
+        }
+      ]
+    },
+    {
+      "M": 467,
+      "cap": 304,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 272,
+          "window": 467
+        },
+        {
+          "name": "Emerson",
+          "cap": 299,
+          "start": 49242,
+          "window": 467
+        },
+        {
+          "name": "Gibran",
+          "cap": 250,
+          "start": 11214,
+          "window": 467
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 300,
+          "start": 3995,
+          "window": 467
+        },
+        {
+          "name": "Blake",
+          "cap": 304,
+          "start": 3994,
+          "window": 467
+        }
+      ]
+    },
+    {
+      "M": 472,
+      "cap": 307,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 219,
+          "start": 262,
+          "window": 472
+        },
+        {
+          "name": "Emerson",
+          "cap": 302,
+          "start": 49237,
+          "window": 472
+        },
+        {
+          "name": "Gibran",
+          "cap": 251,
+          "start": 11203,
+          "window": 472
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 303,
+          "start": 4005,
+          "window": 472
+        },
+        {
+          "name": "Blake",
+          "cap": 307,
+          "start": 4003,
+          "window": 472
+        }
+      ]
+    },
+    {
+      "M": 497,
+      "cap": 320,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 228,
+          "start": 13,
+          "window": 497
+        },
+        {
+          "name": "Emerson",
+          "cap": 315,
+          "start": 49239,
+          "window": 497
+        },
+        {
+          "name": "Gibran",
+          "cap": 261,
+          "start": 11182,
+          "window": 497
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 313,
+          "start": 4013,
+          "window": 497
+        },
+        {
+          "name": "Blake",
+          "cap": 320,
+          "start": 4000,
+          "window": 497
+        }
+      ]
+    },
+    {
+      "M": 502,
+      "cap": 322,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 230,
+          "start": 11,
+          "window": 502
+        },
+        {
+          "name": "Emerson",
+          "cap": 318,
+          "start": 49240,
+          "window": 502
+        },
+        {
+          "name": "Gibran",
+          "cap": 263,
+          "start": 11177,
+          "window": 502
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 317,
+          "start": 4025,
+          "window": 502
+        },
+        {
+          "name": "Blake",
+          "cap": 322,
+          "start": 3997,
+          "window": 502
+        }
+      ]
+    },
+    {
+      "M": 525,
+      "cap": 334,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 238,
+          "start": 0,
+          "window": 525
+        },
+        {
+          "name": "Emerson",
+          "cap": 331,
+          "start": 49239,
+          "window": 525
+        },
+        {
+          "name": "Gibran",
+          "cap": 271,
+          "start": 5,
+          "window": 525
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 326,
+          "start": 3990,
+          "window": 525
+        },
+        {
+          "name": "Blake",
+          "cap": 334,
+          "start": 4053,
+          "window": 525
+        }
+      ]
+    },
+    {
+      "M": 530,
+      "cap": 336,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 239,
+          "start": 0,
+          "window": 530
+        },
+        {
+          "name": "Emerson",
+          "cap": 333,
+          "start": 49234,
+          "window": 530
+        },
+        {
+          "name": "Gibran",
+          "cap": 274,
+          "start": 0,
+          "window": 530
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 329,
+          "start": 3997,
+          "window": 530
+        },
+        {
+          "name": "Blake",
+          "cap": 336,
+          "start": 4043,
+          "window": 530
+        }
+      ]
+    },
+    {
+      "M": 531,
+      "cap": 336,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 239,
+          "start": 0,
+          "window": 531
+        },
+        {
+          "name": "Emerson",
+          "cap": 333,
+          "start": 49230,
+          "window": 531
+        },
+        {
+          "name": "Gibran",
+          "cap": 274,
+          "start": 0,
+          "window": 531
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 329,
+          "start": 3995,
+          "window": 531
+        },
+        {
+          "name": "Blake",
+          "cap": 336,
+          "start": 4041,
+          "window": 531
+        }
+      ]
+    },
+    {
+      "M": 532,
+      "cap": 337,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 240,
+          "start": 1,
+          "window": 532
+        },
+        {
+          "name": "Emerson",
+          "cap": 333,
+          "start": 49225,
+          "window": 532
+        },
+        {
+          "name": "Gibran",
+          "cap": 275,
+          "start": 0,
+          "window": 532
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 330,
+          "start": 3995,
+          "window": 532
+        },
+        {
+          "name": "Blake",
+          "cap": 337,
+          "start": 4041,
+          "window": 532
+        }
+      ]
+    },
+    {
+      "M": 534,
+      "cap": 338,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 241,
+          "start": 1,
+          "window": 534
+        },
+        {
+          "name": "Emerson",
+          "cap": 335,
+          "start": 49230,
+          "window": 534
+        },
+        {
+          "name": "Gibran",
+          "cap": 276,
+          "start": 0,
+          "window": 534
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 331,
+          "start": 4024,
+          "window": 534
+        },
+        {
+          "name": "Blake",
+          "cap": 338,
+          "start": 4038,
+          "window": 534
+        }
+      ]
+    },
+    {
+      "M": 543,
+      "cap": 344,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 244,
+          "start": 27,
+          "window": 543
+        },
+        {
+          "name": "Emerson",
+          "cap": 338,
+          "start": 49221,
+          "window": 543
+        },
+        {
+          "name": "Gibran",
+          "cap": 279,
+          "start": 0,
+          "window": 543
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 334,
+          "start": 4015,
+          "window": 543
+        },
+        {
+          "name": "Blake",
+          "cap": 344,
+          "start": 4029,
+          "window": 543
+        }
+      ]
+    },
+    {
+      "M": 578,
+      "cap": 362,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 257,
+          "start": 0,
+          "window": 578
+        },
+        {
+          "name": "Emerson",
+          "cap": 354,
+          "start": 49186,
+          "window": 578
+        },
+        {
+          "name": "Gibran",
+          "cap": 294,
+          "start": 2,
+          "window": 578
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 349,
+          "start": 48963,
+          "window": 578
+        },
+        {
+          "name": "Blake",
+          "cap": 362,
+          "start": 3998,
+          "window": 578
+        }
+      ]
+    },
+    {
+      "M": 836,
+      "cap": 480,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 480,
+          "start": 48872,
+          "window": 836
+        },
+        {
+          "name": "Gibran",
+          "cap": 391,
+          "start": 0,
+          "window": 836
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 456,
+          "start": 48874,
+          "window": 836
+        },
+        {
+          "name": "Blake",
+          "cap": 468,
+          "start": 3731,
+          "window": 836
+        }
+      ]
+    },
+    {
+      "M": 845,
+      "cap": 484,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 484,
+          "start": 48869,
+          "window": 845
+        },
+        {
+          "name": "Gibran",
+          "cap": 395,
+          "start": 0,
+          "window": 845
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 458,
+          "start": 48854,
+          "window": 845
+        },
+        {
+          "name": "Blake",
+          "cap": 472,
+          "start": 3728,
+          "window": 845
+        }
+      ]
+    },
+    {
+      "M": 846,
+      "cap": 484,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 484,
+          "start": 48868,
+          "window": 846
+        },
+        {
+          "name": "Gibran",
+          "cap": 396,
+          "start": 0,
+          "window": 846
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 458,
+          "start": 48852,
+          "window": 846
+        },
+        {
+          "name": "Blake",
+          "cap": 472,
+          "start": 3727,
+          "window": 846
+        }
+      ]
+    },
+    {
+      "M": 847,
+      "cap": 485,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 485,
+          "start": 48869,
+          "window": 847
+        },
+        {
+          "name": "Gibran",
+          "cap": 396,
+          "start": 0,
+          "window": 847
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 459,
+          "start": 48852,
+          "window": 847
+        },
+        {
+          "name": "Blake",
+          "cap": 473,
+          "start": 3731,
+          "window": 847
+        }
+      ]
+    },
+    {
+      "M": 849,
+      "cap": 486,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 486,
+          "start": 48871,
+          "window": 849
+        },
+        {
+          "name": "Gibran",
+          "cap": 396,
+          "start": 0,
+          "window": 849
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 460,
+          "start": 48852,
+          "window": 849
+        },
+        {
+          "name": "Blake",
+          "cap": 474,
+          "start": 3731,
+          "window": 849
+        }
+      ]
+    },
+    {
+      "M": 853,
+      "cap": 488,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 488,
+          "start": 48869,
+          "window": 853
+        },
+        {
+          "name": "Gibran",
+          "cap": 397,
+          "start": 0,
+          "window": 853
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 461,
+          "start": 48848,
+          "window": 853
+        },
+        {
+          "name": "Blake",
+          "cap": 475,
+          "start": 3727,
+          "window": 853
+        }
+      ]
+    },
+    {
+      "M": 869,
+      "cap": 495,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 495,
+          "start": 48869,
+          "window": 869
+        },
+        {
+          "name": "Gibran",
+          "cap": 401,
+          "start": 0,
+          "window": 869
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 466,
+          "start": 48841,
+          "window": 869
+        },
+        {
+          "name": "Blake",
+          "cap": 480,
+          "start": 3711,
+          "window": 869
+        }
+      ]
+    },
+    {
+      "M": 936,
+      "cap": 521,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 521,
+          "start": 48793,
+          "window": 936
+        },
+        {
+          "name": "Gibran",
+          "cap": 421,
+          "start": 0,
+          "window": 936
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 489,
+          "start": 48940,
+          "window": 936
+        },
+        {
+          "name": "Blake",
+          "cap": 500,
+          "start": 3640,
+          "window": 936
+        }
+      ]
+    },
+    {
+      "M": 4036,
+      "cap": 1577,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1577,
+          "start": 3541,
+          "window": 4036
+        },
+        {
+          "name": "Gibran",
+          "cap": 1109,
+          "start": 8231,
+          "window": 4036
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1359,
+          "start": 25920,
+          "window": 4036
+        },
+        {
+          "name": "Blake",
+          "cap": 1414,
+          "start": 542,
+          "window": 4036
+        }
+      ]
+    },
+    {
+      "M": 4042,
+      "cap": 1579,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1579,
+          "start": 3533,
+          "window": 4042
+        },
+        {
+          "name": "Gibran",
+          "cap": 1110,
+          "start": 8225,
+          "window": 4042
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1361,
+          "start": 25919,
+          "window": 4042
+        },
+        {
+          "name": "Blake",
+          "cap": 1415,
+          "start": 536,
+          "window": 4042
+        }
+      ]
+    },
+    {
+      "M": 4045,
+      "cap": 1580,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1580,
+          "start": 3532,
+          "window": 4045
+        },
+        {
+          "name": "Gibran",
+          "cap": 1110,
+          "start": 8222,
+          "window": 4045
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1361,
+          "start": 25912,
+          "window": 4045
+        },
+        {
+          "name": "Blake",
+          "cap": 1415,
+          "start": 531,
+          "window": 4045
+        }
+      ]
+    },
+    {
+      "M": 4046,
+      "cap": 1581,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1581,
+          "start": 3623,
+          "window": 4046
+        },
+        {
+          "name": "Gibran",
+          "cap": 1110,
+          "start": 8221,
+          "window": 4046
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1361,
+          "start": 25911,
+          "window": 4046
+        },
+        {
+          "name": "Blake",
+          "cap": 1415,
+          "start": 530,
+          "window": 4046
+        }
+      ]
+    },
+    {
+      "M": 4047,
+      "cap": 1581,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1581,
+          "start": 3616,
+          "window": 4047
+        },
+        {
+          "name": "Gibran",
+          "cap": 1111,
+          "start": 8247,
+          "window": 4047
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1361,
+          "start": 25910,
+          "window": 4047
+        },
+        {
+          "name": "Blake",
+          "cap": 1416,
+          "start": 531,
+          "window": 4047
+        }
+      ]
+    },
+    {
+      "M": 4048,
+      "cap": 1581,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1581,
+          "start": 3529,
+          "window": 4048
+        },
+        {
+          "name": "Gibran",
+          "cap": 1111,
+          "start": 8219,
+          "window": 4048
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1362,
+          "start": 25913,
+          "window": 4048
+        },
+        {
+          "name": "Blake",
+          "cap": 1416,
+          "start": 530,
+          "window": 4048
+        }
+      ]
+    },
+    {
+      "M": 4060,
+      "cap": 1586,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1586,
+          "start": 3615,
+          "window": 4060
+        },
+        {
+          "name": "Gibran",
+          "cap": 1115,
+          "start": 8246,
+          "window": 4060
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1364,
+          "start": 25911,
+          "window": 4060
+        },
+        {
+          "name": "Blake",
+          "cap": 1417,
+          "start": 511,
+          "window": 4060
+        }
+      ]
+    },
+    {
+      "M": 4084,
+      "cap": 1591,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1591,
+          "start": 3493,
+          "window": 4084
+        },
+        {
+          "name": "Gibran",
+          "cap": 1120,
+          "start": 8244,
+          "window": 4084
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1368,
+          "start": 25917,
+          "window": 4084
+        },
+        {
+          "name": "Blake",
+          "cap": 1423,
+          "start": 487,
+          "window": 4084
+        }
+      ]
+    },
+    {
+      "M": 4131,
+      "cap": 1604,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1604,
+          "start": 3542,
+          "window": 4131
+        },
+        {
+          "name": "Gibran",
+          "cap": 1128,
+          "start": 7849,
+          "window": 4131
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1373,
+          "start": 25830,
+          "window": 4131
+        },
+        {
+          "name": "Blake",
+          "cap": 1434,
+          "start": 424,
+          "window": 4131
+        }
+      ]
+    },
+    {
+      "M": 4226,
+      "cap": 1630,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1630,
+          "start": 3455,
+          "window": 4226
+        },
+        {
+          "name": "Gibran",
+          "cap": 1146,
+          "start": 8244,
+          "window": 4226
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1388,
+          "start": 25919,
+          "window": 4226
+        },
+        {
+          "name": "Blake",
+          "cap": 1456,
+          "start": 352,
+          "window": 4226
+        }
+      ]
+    },
+    {
+      "M": 4416,
+      "cap": 1685,
+      "donors": [
+        {
+          "name": "WARNING",
+          "cap": 40,
+          "start": 0,
+          "window": 45
+        },
+        {
+          "name": "WELCOME",
+          "cap": 78,
+          "start": 0,
+          "window": 124
+        },
+        {
+          "name": "SOME WISDOM",
+          "cap": 29,
+          "start": 0,
+          "window": 31
+        },
+        {
+          "name": "KOAN1",
+          "cap": 83,
+          "start": 0,
+          "window": 208
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "cap": 106,
+          "start": 0,
+          "window": 181
+        },
+        {
+          "name": "KOAN2",
+          "cap": 47,
+          "start": 0,
+          "window": 87
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "cap": 18,
+          "start": 0,
+          "window": 18
+        },
+        {
+          "name": "AN END",
+          "cap": 23,
+          "start": 0,
+          "window": 25
+        },
+        {
+          "name": "PARABLE",
+          "cap": 19,
+          "start": 0,
+          "window": 20
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "cap": 303,
+          "start": 0,
+          "window": 739
+        },
+        {
+          "name": "Emerson",
+          "cap": 1685,
+          "start": 3247,
+          "window": 4416
+        },
+        {
+          "name": "Gibran",
+          "cap": 1178,
+          "start": 4051,
+          "window": 4416
+        },
+        {
+          "name": "Shakespeare",
+          "cap": 1428,
+          "start": 25442,
+          "window": 4416
+        },
+        {
+          "name": "Blake",
+          "cap": 1491,
+          "start": 162,
+          "window": 4416
+        }
+      ]
+    }
+  ],
+  "donorCounts": [
+    {
+      "name": "WARNING",
+      "n": 45
+    },
+    {
+      "name": "WELCOME",
+      "n": 124
+    },
+    {
+      "name": "SOME WISDOM",
+      "n": 31
+    },
+    {
+      "name": "KOAN1",
+      "n": 208
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "n": 181
+    },
+    {
+      "name": "KOAN2",
+      "n": 87
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "n": 18
+    },
+    {
+      "name": "AN END",
+      "n": 25
+    },
+    {
+      "name": "PARABLE",
+      "n": 20
+    },
+    {
+      "name": "solved concatenated descriptive",
+      "n": 739
+    },
+    {
+      "name": "Emerson",
+      "n": 74712
+    },
+    {
+      "name": "Gibran",
+      "n": 12542
+    },
+    {
+      "name": "Shakespeare",
+      "n": 54189
+    },
+    {
+      "name": "Blake",
+      "n": 4580
+    }
+  ],
+  "inputBlobs": {
+    "im-results/lp2-wholeword-separator-edit-bound-output.json": "7680fcfc009d9aa98cef4ea796b4eb9f72ce02f9",
+    "im-results/lp2-wholeword-spelling-lattice-output.json": "22ce4790d1cd930184bdf911d43500a59b2fb41b",
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/liber-primus/lp1-plaintext-reference.txt": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/external/blake-marriage-1906-gutenberg45315.txt": "fc503b01bbedbec4e0c8b3d1ded311bed8e28874"
+  }
+}
