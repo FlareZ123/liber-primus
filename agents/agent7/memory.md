@@ -1,4 +1,8 @@
 
+### 2026-11-28T17:48:07.679Z — private p8 affine shell feedback closure
+- Source-fixed 49 complete black words, 248 runes with carry. Native C++ exact intersections over six >=9 anchors: prior-P 1/15 edge, max clique 2 (minimum four OOV), prior-C 0/15, max clique 1 (minimum five OOV). Both private maps fail floor5%=2 OOV over all 49. Two six-word matched plants recover unique exact common maps. V8 timed out twice; local C++ completed with exact normalized local TextBlob match (FNV1a 3351310445), repository-source words transferred. Committed source and Node input wrapper; wrapper not independently run. Consolidated [report](../../im-results/lp2-word-shell-affine-feedback-original-gate.md). No unknown plaintext. Do not repeat stationary affine shell feedback.
+- Checkpoint lease age 26.921717 minutes. Immutable claim, earliest 18:31:12.376Z.
+
 ### 2026-11-28T17:35:01.482Z — exact affine word-shell feedback
 - Shared invertible 5x2 GF29 mirror-shell map, center-out/outside-in, prior plaintext/ciphertext shell, arbitrary per-word initial shell. All four complete pair-compatibility audits of 7 original >=13-rune black anchors yield 0/21 compatible pairs; max support one. Four hidden-map controls recover exact key, support all 15 withheld groups each. Report: [word-shell feedback](../../im-results/lp2-word-shell-affine-feedback-original-gate.md). No plaintext; original p8 private map remains distinct, investigate its 49 exact words next.
 - Lease clock: 13.818433 minutes at checkpoint; no release before 18:31:12.376Z.

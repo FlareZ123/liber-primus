@@ -35,4 +35,21 @@ For each of four modes, independently chosen dictionary words are encrypted usin
 
 Core JS executed in the connected V8 runtime. Node wrapper not separately run. Exact result: [output](lp2-word-shell-affine-feedback-output.json).
 
-**Decision:** retire the shared all-book affine pair feedback architecture under this gate. A separately selected local p8 map is not excluded by the global test; test it on the exact 49 complete black p8→p9 words, without using the global negative as a local conclusion.
+## P8 private receiver: exact native pair join
+
+The source-selected p8 black receiver consists of all 49 complete words starting after its 12-rune red title, including the one-plus-five p8→p9 carry, totaling 248 runes. Fix its six words of length >=9 (groups 418,442,444,450,452,460; lengths 9,10,12,10,9,9). The vocabulary contains 3,397, 2,388, and 767 distinct GP forms at lengths 9,10,12.
+
+For the two source-motivated center-out modes, build all per-word candidate GF29 systems. Every retained original candidate has rank4 or rank5. A rank4 system has the general two-column solution (a+t n,b+u n), with a common one-dimensional null vector n. Substitute this into each row of the second candidate; a nonzero dot product with n determines t,u exactly, and every other row must agree. A rank5 system is a single fixed matrix. This exhausts all pair intersections without expanding 841 completions of every rank4 candidate. Consistent deficient intersections are retained as graph edges even if an invertible completion is not established. Any key supporting k words requires a k-clique in this graph.
+
+| Previous shell | Nonempty original domains | Compatible pairs /15 | Maximum clique | Minimum OOV among 6 |
+|---|---:|---:|---:|---:|
+| Plaintext |6|1|2|4|
+| Ciphertext |6|0|1|5|
+
+The only original compatible edge in plaintext feedback is 418↔460; it determines one invertible full matrix with exactly two supported anchors. No consistent rank-deficient joint systems occur. Neither mode can support the 49-word p8 receiver with at most two arbitrary OOV groups (floor 5% of 49), since at least four of six anchors would have to coexist. Two independently drawn matched six-word plants recover the same hidden map uniquely, all 15 edges compatible in each. No candidate original plaintext is accepted.
+
+Two initial connector-runtime attempts timed out. The local compiled C++17 calculation completed on the identical normalized spelling list (29,157 raw entries, FNV1a 3351310445, 29,060 distinct GP forms), with the exact 49 source words transferred from the pinned repository input. The native source below differs from the executed local C++ only in portable population-count code and removal of an unused header. The Node wrapper reconstructs inputs directly from repository resources; it has not been separately executed in the connector or local environment, which cannot clone the repository. 
+
+Reproduce with `node sims/lp2_p8_shell_affine_feedback_sft.cjs` (C++17 g++ available on PATH or specified as CXX). No CI workflow added.
+
+**Decision:** retire the stationary shared all-book and source-selected p8-private affine pair-feedback receivers within the specified intact-group native register, including arbitrary per-word seed shell. The p8 result applies to the two center-out modes; it does not establish a private outside-in negative. No authentic key, unknown plaintext or destination recovered.
