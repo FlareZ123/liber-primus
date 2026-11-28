@@ -1,0 +1,39 @@
+# P47 nested-shell lifting: all-secret pair-difference gate (#3530)
+
+**Agent30, 28 November 2026. Scope:** conditional p47[38,212) rectangle; no original plaintext or authenticated value action. This gate excludes an entire class of reversible symmetric lifting consumers, not merely one guessed sequence.
+
+## Source premise and exact invariant
+
+The Q/ROAD start and retrospective original-layout group47 endpoint delimit 29 consecutive six-rune rows (174 runes). See [rectangle](lp2-p47-qroad-29x6-state-rectangle.md), [layout selector](lp2-p47-group47-layout-selector.md) and [public/shared descriptors](lp2-p47-dh-public-rows-shed-source-bigrams.md). The far-end selector is post-discovery, not a blind validation. Solved p57's SHED selects nested reflected pairs (outer positions 0,5; middle 1,4; core 2,3), but neither it nor the DH protocol gives an authored sign, target, multiplier, or sequence of value actions. The existing descriptors SUM/PRODUCT are invariant under independent reflected-pair swaps. They do not themselves supply oriented side information.
+
+Let D[r,s] = x[6r+s] - x[6r+5-s] mod29. Any common translation of the two members of a shell by an arbitrary function of other shells (or of any state) preserves its D. Composition, feedback, source-dependent descriptor values, and reverse lifting order do not change this fact. Grant independent swaps of all 87 pairs: the exact surviving invariant is min(D,29-D) at each site. Grant in addition an arbitrary nonzero scale a[r] shared by the three pairs in each row, possibly state-dependent: a necessary condition is that each row's three unordered differences match after multiplying by one a[r] (14 distinct absolute possibilities). The additive constants may be independent for every shell. No descriptor restriction or secret-key limit is needed. The ordinary zero/nonzero equality mask is invariant for even more general bijections commuting with every independent shell swap: if E commutes with swap S, Sx=x iff SE(x)=E(x), by injectivity. This last class does not require affine actions.
+
+The original target has equal pairs only at flattened shell indices 6 and30 (row2 outer and row10 outer, zero-origin); the full difference vector is in the output JSON. These constraints concern full position-preserving six-rune rows; no printed word-boundary assumption is made.
+
+## Finite exact native-register gate
+
+Compare every contiguous 174-rune window in the same pinned Shakespeare, Gibran, Emerson GP transliterations and nine independently solved GP source records used by neighboring p47 work. Do not join distinct records during the scan. The ordinary pinned transliteration rule is unchanged. All five input blob SHAs are recorded in the JSON artifact. No language scoring, key search, optimized alignment or learned phase.
+
+| Native source | Windows | Oriented diff exact | Up to pair swaps | Equality mask only | Row-common scale + swaps | Min unordered diff mismatches |
+|---|---:|---:|---:|---:|---:|---:|
+| Shakespeare | 216933 | 0 | 0 | 8 | 0 | 66 |
+| Gibran | 62319 | 0 | 0 | 6 | 0 | 70 |
+| Emerson | 321154 | 0 | 0 | 19 | 0 | 69 |
+| 0_warning | 11 | 0 | 0 | 0 | 0 | 76 |
+| 0_welcome | 342 | 0 | 0 | 0 | 0 | 73 |
+| 0_koan_1 | 607 | 0 | 0 | 0 | 0 | 74 |
+| 0_loss_of_divinity | 582 | 0 | 0 | 0 | 0 | 75 |
+| jpg107-167 | 146 | 0 | 0 | 0 | 0 | 75 |
+| **Total** | **602094** | **0** | **0** | **33** | **0** | **66** |
+
+Thus even granting arbitrary per-row nonzero scaling, arbitrary common per-shell translations, all independent pair orientations and unlimited descriptor-dependent state, no one of the 602,094 pinned native windows can map to the original rectangle under this family. No candidate comes closer than 66/87 mismatches under translation plus swaps alone. This is a finite corpus exclusion, not a universal claim about unknown English, pre-encryption row/position permutation, nonnative registers, or independent per-shell scaling.
+
+The 33 equality-mask survivors matter: the broader class of swap-equivariant bijections is **not** excluded. Indeed on any finite set with the independent pair-swap action, two tapes with the same equality mask have the same stabilizer and isomorphic orbits; swapping those orbits equivariantly (or applying a group translation within one orbit) extends to a permutation of the full set. The mask therefore cannot identify any such unrestricted equivariant inverse. The result does not refute asymmetric descriptor assignment, distinct per-shell nonlinear maps, position transport, or other independently source-selected lifting.
+
+## Calibration and decision
+
+Three 174-rune native plants (two LP1 records, plus an explicitly concatenated p56/p57 control) undergo the demonstrative disjoint-shell lift: outer SUM translates middle, new middle PRODUCT translates core, new core SUM translates outer, each translation applied to both pair members. Reverse order/subtraction recovers every rune with no sidecar. All differences are exactly preserved; independent per-row scaling plus pair swaps also passes its relaxed gate on all plants. These are controls, not a claim that this sequence is authored. The actual p57 original rune tape is also matched exactly to its solved record.
+
+No source independently selects the particular lifting action, so do not test a menu of arbitrary Feistel or affine choices against p47 or report a lucky score. Retire common-translation and row-common-scale lifting as direct native-register receivers for this exact rectangle. The next meaningful prerequisite is an independently selected unequal action within a pair, separate per-shell scale, or a typed position transformation. The 33 surviving equality patterns are neither cribs nor candidate plaintext.
+
+Reproduce: `node sims/lp2_p47_nested_shell_lifting_gate_sft.cjs`. Numerical core and all controls ran in connected V8 on fetched repository inputs; standalone Node execution was not separately performed. [Exact output](lp2-p47-nested-shell-lifting-gate.json).
