@@ -87,6 +87,27 @@ const wholePageCenter26 = oddWholePages
 assert.equal(oddWholePages.length, 32);
 assert.deepEqual(wholePageCenter26, []);
 
+// Stronger book-wide body control: strip an initial red heading if present;
+// otherwise retain the full page. Among every odd resulting body, only p8/p27
+// land on the pre-existing DIVINITY target 26.
+const annotationByPage = new Map(annotations.pages.map((entry) => [entry.page, entry]));
+const oddEffectiveBodies = corpus.pages
+  .filter((page) => page.page <= 55)
+  .map((page) => {
+    const ann = annotationByPage.get(page.page);
+    const prefix = (ann?.red_spans ?? [])
+      .filter((span) => span.start === 0)
+      .reduce((max, span) => Math.max(max, span.length), 0);
+    const body = page.indices.slice(prefix);
+    return { page: page.page, prefix, body };
+  })
+  .filter((entry) => entry.body.length % 2 === 1);
+const effectiveBodyCenter26 = oddEffectiveBodies
+  .filter((entry) => entry.body[(entry.body.length - 1) / 2] === 26)
+  .map((entry) => entry.page);
+assert.equal(oddEffectiveBodies.length, 34);
+assert.deepEqual(effectiveBodyCenter26, [8, 27]);
+
 console.log(JSON.stringify({
   semanticTarget: {
     value: 26,
@@ -96,5 +117,9 @@ console.log(JSON.stringify({
   singleRedPrefixRows: rows,
   divineCenters,
   wholePageControl: { oddRunePages: oddWholePages.length, center26Pages: wholePageCenter26 },
-  decision: 'p8 and p27 alone have post-red body center26; both center words sum27. Semantic/navigation cross-lock only, not a key or plaintext recovery.'
+  effectiveBodyControl: {
+    oddBodies: oddEffectiveBodies.length,
+    center26Pages: effectiveBodyCenter26,
+  },
+  decision: 'Across all 34 odd visible bodies under one uniform initial-red-prefix convention, p8 and p27 alone center on26; their center words also sum27. Semantic/navigation cross-lock only, not a key or plaintext recovery.'
 }, null, 2));

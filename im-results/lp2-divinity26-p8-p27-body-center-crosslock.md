@@ -21,7 +21,7 @@ Freeze unknown p0–p55 pages with **exactly one red span beginning at rune0**. 
 
 Thus **26 is the only repeated center value** in the full six-page class, and occurs exactly on p8/p27. Their center-containing words independently share `SUM=27=-K mod29`; no other class member has `(center, center-word SUM)=(26,27)`.
 
-Whole-page midpoint is a negative control: among all **32** odd-length rune-bearing unknown pages, **none** has whole-page center26. P8's full-page center is20. The signal is specifically tied to the already-defined post-red body.
+Two controls sharpen the result. First, among all **32** odd-length whole rune-bearing unknown pages, **none** has whole-page center26; p8's full-page center is20. Second, apply one uniform visible-body convention to every unknown rune page: if an initial red span exists, strip that prefix; otherwise keep the whole page. Exactly **34** resulting bodies are odd, and **only p8 and p27** center on26. Thus the pairing survives beyond the six-page single-red-prefix class and is specifically a body-center effect.
 
 ## Independent route context
 
