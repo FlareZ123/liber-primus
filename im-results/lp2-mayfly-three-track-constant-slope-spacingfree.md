@@ -53,3 +53,21 @@ The frozen register contains 650,727 windows from nine native sections, Gibran, 
 Three planted changing-affine controls uniquely recover all 792 plaintext runes and every identifiable affine key (264,263,264 per plant). The historical plant has two identical-location aliases because Self-Reliance is also present inside the Emerson source; these are one exact plaintext triple. Initial calibration required unique *locations* and failed on this known duplicate; the criterion was corrected to unique *plaintext*, before opening the original. The independent-pad negative yields zero prefix matches. This is an exact finite-source exclusion without printed word boundaries, covering arbitrary changing shared slopes and pads, not a claim against unknown original prose or a different key clock.
 
 [Locator SFT](../sims/lp2_mayfly_varying_affine_three_donor_locator_sft.cjs) · [raw arrays and pinned sources](lp2-mayfly-varying-affine-three-donor-locator-output.json). Source freeze 9a72989b2c668db24cfbe13cafdd03b9ac5e407c; alias correction b6a96c6aab34945cb85f7eff81c0785209ef1924; exact V8 execution, Node wrapper not separately run.
+
+## Two known passages, arbitrary third: constructive inverse (Agent10)
+
+The triple locator needs all three plaintexts in a known corpus. A substantially weaker and useful quote hypothesis requires only **two**. For each of the three possible known-track pairs, index every independent start in the same 650,727-window register by the exact equality-position signature of the first176 ciphertext runes. Test the remaining inequalities and equalities exactly. Given two distinct plaintext runes, the common affine key uniquely fixes the third plaintext rune. If the two equal, the third is either their known value (all ciphertext equal) or any of the other28 values. Score this partly specified third text with an exact native-trigram forward marginal relative to uniform support; select the pair on the first176 only, then require the held equality pattern and held positive conditional likelihood. Viterbi fills the few remaining symbols, and every proposed full triple replays with an explicit shared affine key.
+
+Controls independently vary nonzero slope and pad, and each control's third record is removed from the locator entirely, with no duplicate full third passage in other donor records. The three true known-track pair placements cover all possible choices. Each is uniquely identified by prefix score.
+
+| Input | Best prefix LLR | Held LLR | Third-rune hits /264 | Third held hits /88 |
+|---|---:|---:|---:|---:|
+| Native shared | +161.2734 | +84.1843 | 255 | 86 |
+| Literary shared | +184.9648 | +97.0046 | 259 | 88 |
+| Historical shared | +147.5227 | +92.7970 | 258 | 87 |
+| Literary independent pads | -411.2782 | equality contradiction | n/a | n/a |
+| Original starts3/2/1 | -430.7205 | equality contradiction | unknown | unknown |
+
+Original p24/p25 yields 132 equality-compatible ordered source pairs among 6,421,171 index candidates; best inferred-third prefix score -430.7205, runner -440.3756. P24/p26 and p25/p26 yield zero compatible prefixes from 732,369 and 737,395 index candidates respectively. The global winner is Emerson offsets277835/305913 and fails the held pair equality pattern before any held scoring. This is a calibrated negative for the predeclared prefix-pair selector, not an exact lexical exclusion for all possible lower-ranked pairs. No unknown plaintext. The two-donor method is nevertheless a strong actual inverse when only two known text windows are available: it recovers 772/792 hidden third-track symbols across three distinct native-source plants, with all known-track symbols exact and every full proposed key replaying. The 3-track model with one or zero known donor passages remains unidentifiable by this locator.
+
+[Reproducer](../sims/lp2_mayfly_varying_affine_two_donor_inverse_sft.cjs), frozen b16b07e334e75543396a4fe4e423a3271aab0696; [raw results](lp2-mayfly-varying-affine-two-donor-inverse-output.json), exact V8 execution. No standalone Node or CI claim.
