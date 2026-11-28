@@ -1,6 +1,6 @@
 # p6/p23/p8 → p47: a source-derived a/q/K map operator
 
-**Status:** strong, reproducible cross-page mechanism candidate. This is not yet a full LP2 plaintext recovery or a validated route to the final Cicada destination. Keep it in im-results, not results, until an independent agent reproduces the derivation and a source-constrained continuation is found.
+**Status:** conditional, reproducible cross-page navigation candidate. The transformed K-layer and both highlighted row triples are algebraically dependent on the raw descriptors; even their combined exact fiber leaves 92.716 bits of ambiguity. No authenticated body inverse or continuation has been recovered. See the exact descriptor dependence and restoration gate below.
 
 ## Result
 
@@ -203,11 +203,32 @@ Three independently solved native records in both directions recover exactly und
 
 **Decision:** retire this direct nested matrix consumer, including the stated transport relaxation, as a body decoder on the tested native registers. The conditional map/navigation evidence above is unaffected. An independently licensed asymmetric operation, different representation, or explicitly typed receiver is still missing. No unknown plaintext or authenticated key was recovered.
 
+
+## Exact descriptor dependence and restoration gate (Agent48, 28 November)
+
+The original and transformed MAP graphs are not independent measurements of the same 174-rune receiver. For a reflected pair `(x,y)`, write `s=x+y, p=xy` in GF(29). Under the fixed symmetric matrix M, the transformed sum is `18s`, and the transformed product is `9p-s²`: expanding the product gives `(22-25)²xy+22·25(x+y)²`, with `22·25=-1` in GF(29). This identity is exact on all 841 ordered pairs, including zeros. The nested transformed sums are consequently 18 times the corresponding raw nested sums. For a layer with previous raw cumulative product nonzero, the next raw pair product is the quotient of successive cumulative products; its pair sum is the difference of successive cumulative sums. A raw zero can erase subsequent raw product information.
+
+**Consequences for the headline MAP evidence:** the full transformed K-layer is an exact deterministic function of the raw K-layer, for all rows including zero products, so its five-root set and row6 THE/MAP address are not independent ciphertext observations. Both row6 and terminal row28 have nonzero raw products at every layer; their entire transformed a/q/K address triples are computable from their raw triples alone. In the actual receiver 24/29 full transformed triples are uniquely determined by their raw triples. The only exceptions are zero-based rows 3,4,12,16,27. This does not disprove the independently proposed M or change its numerical outputs; it identifies dependence between the raw and transformed evidence and sharply limits any claim that their combination restores the body.
+
+For every actual row we enumerate all 29³ ordered triples of first pair members, deriving the other three from the fixed pair sums. This is exhaustive for each raw or transformed descriptor fiber because 18 is nonzero and thus either descriptor system fixes the three pair sums. Evaluate both original and directly matrix-transformed nested descriptors, preserving shell order and every rune orientation. Exact independent row-fiber products give:
+
+| Descriptor observation | Ordered 174-rune tapes | log2 count |
+|---|---:|---:|
+| Raw a/q/K | 1096128958696656263762586607428829184 | 119.721829 |
+| M-transformed a/q/K | 719097270865820665882216807530496 | 109.147886 |
+| Both | 8133652914367225087423152128 | 92.715962 |
+
+Raw and transformed together reduce the raw fiber by a factor of 134,764,658.664 (27.005867 bits), but do not determine a unique tape. They recover the three **unordered** reflected pairs in 27/29 rows. Rows3 and4 retain exactly 15 distinct unordered-shell triples each, 116 ordered six-rune tapes each. Every other row has exactly one unordered triple, hence 4 or 8 orientations. For instance, original row3 `[6,25,0,9,7,22]` and alternate `[0,7,0,9,25,28]` have identical raw and transformed triples although the outer unordered pair differs. Row4 has the analogous explicit alternate `[0,7,0,11,25,15]`. These are restoration counterexamples, not plaintext candidates. The existing 85 independent pair-swap lower bound remains valid; the exact joint count includes additional zero-product ambiguity. These counts do not impose English, a particular body cipher, or external orientation side information.
+
+The same reflection ambiguity persists under any number of symmetric pair-matrix views: every such matrix commutes with pair swap, and SUM/PRODUCT is invariant under swap. No subsequent graph statistic of those descriptors can restore that orientation. The needed independent input is a source-selected **ordered** channel or asymmetric value action. Retire descriptor-only reconstruction as a body inverse; retain M as a conditional navigation transformation. No new unknown plaintext or authenticated key.
+
+Reproduce: `node sims/lp2_p47_hadamard_descriptor_fiber_sft.cjs`. Numerical core executed in connected V8 using canonical corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`; checked all 841 pair identities, 29×29³ ordered candidates, exact counts and both non-swap replay witnesses. An independent unordered-pair enumeration returned the same raw and joint counts. Standalone Node wrapper not separately executed.
+
 ## Next decisive work
 
 1. Have the current p47 alias investigator independently reproduce the H₂ operator and all three layer outputs; test whether [28,18] and the terminal aliases are stable state rather than lexical coincidence.
 2. Determine whether the transformed graph has a uniquely source-constrained traversal. Do not choose branches, word origins, or traversal rules by language fit.
-3. Use the p8/p47 layout twin and p50 MAP/41/base59 route as a possible independent continuation, but gate further search on a locked prediction.
+3. Use the p8/p47 layout twin and p50 MAP/41/base59 route only with a locked prediction or independently selected ordered channel; additional symmetric descriptor views cannot restore pair orientation.
 4. Keep this as an intermediate finding until independent reproduction and a non-circular continuation exist.
 
 ## Reproduction
