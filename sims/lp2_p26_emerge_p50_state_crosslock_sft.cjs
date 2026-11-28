@@ -3,7 +3,7 @@
 /**
  * P26 SHED/EMERGE codeword -> p50 base60 pointer/state cross-lock.
  *
- * The p26 source-selected transform is frozen upstream:
+ * The p26 candidate transform was frozen upstream:
  *   [13,28,8,27,1] -> [28,8,27,1,13]
  *
  * Test only:
@@ -352,5 +352,36 @@ console.log(JSON.stringify({
       radix:row.radix,
     })),
   },
-  decision:"The source-selected p26 SHED/EMERGE permutation is the sole 5-rune group/radix case whose outside-in p50 merge depths equal (u,e) and (a,K) and whose center at -b enters the independently established p49 core-sum route.",
+  decision:"The candidate p26 SHED/EMERGE permutation is the sole 5-rune group/radix case whose outside-in p50 merge depths equal (u,e) and (a,K) and whose center at -b enters the independently established p49 core-sum route.",
 },null,2));
+
+// Critic: all four insertions of the right endpoint while preserving the
+// inner triple's order and moving the left endpoint to the terminal slot.
+const reinsertionRows=[];
+for(let page=0;page<=55;page++){
+  if(page===50)continue;
+  for(const [groupIndex,group] of pageGroups(page).entries()){
+    if(group.sites.length!==5)continue;
+    const v=group.sites.map(site=>site.value);
+    const core=v.slice(1,4);
+    for(let slot=0;slot<4;slot++){
+      const out=core.slice(0,slot).concat([v[4]],core.slice(slot),[v[0]]);
+      assert.deepEqual([out[4],...out.slice(0,4).filter((_,i)=>i!==slot),out[slot]],v);
+      for(const [radix,map] of [["base60",map60],["base59",map59]]){
+        reinsertionRows.push({page,group:groupIndex+1,slot,radix,raw:v,out,...signature(map,out)});
+      }
+    }
+  }
+}
+assert.equal(reinsertionRows.length,2544);
+const reinsertionPairs=reinsertionRows.filter(row=>
+  row.outer?.leftDepth===dh.u && row.outer?.rightDepth===dh.e &&
+  row.inner?.leftDepth===dh.a && row.inner?.rightDepth===dh.K);
+assert.deepEqual(reinsertionPairs.map(row=>[row.page,row.group,row.slot,row.radix]),
+  [[9,39,3,"base59"],[26,5,3,"base60"]]);
+const reinsertionFull=reinsertionPairs.filter(row=>row.centerMinusB===p49CoreSum);
+assert.deepEqual(reinsertionFull.map(row=>[row.page,row.group,row.slot,row.radix]),
+  [[26,5,3,"base60"]]);
+console.log(JSON.stringify({reinsertionCases:reinsertionRows.length,
+  p26:reinsertionRows.filter(row=>row.page===26&&row.group===5),
+  reinsertionPairs,reinsertionFull},null,2));

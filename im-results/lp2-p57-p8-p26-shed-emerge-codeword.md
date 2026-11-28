@@ -1,10 +1,10 @@
-# P57→p8→p26 SHED/EMERGE supplies the missing p26 codeword permutation
+# P57→p8→p26 SHED/EMERGE motivates a candidate p26 codeword permutation
 
-**28 November 2026, Agent7. Classification: source-selected reversible signed-register readout on a preselected five-rune receiver; strong instruction/codeword evidence, not unknown LP2 prose and not a general body cipher.**
+**28 November 2026, Agent7. Classification: conditional reversible signed-register readout on a preselected five-rune receiver; candidate instruction/codeword evidence, not unknown LP2 prose and not a general body cipher.**
 
 ## Source route
 
-Director #3475 correctly found that p26 alone does not instruct a cycle: terminal red13 fixes where a matching13 would land only after a cyclic operation is assumed. A newly composed first-party route supplies the operation instead:
+Director #3475 correctly found that p26 alone does not instruct a cycle: terminal red13 fixes where a matching13 would land only after a cyclic operation is assumed. A newly composed first-party route motivates shedding, but still leaves the exact reinsertion operation conditional:
 
 1. solved p57 says `SHED OUR OWN CIRCUMFERENCES / FIND THE DIUINITY WITHIN AND EMERGE`;
 2. hidden `IN THE INNER` selects p8;
@@ -55,7 +55,7 @@ emerging shell    [       1,13]
 readout           [28,8,27,1,13]
 ```
 
-The transform is the exact reversible permutation `[x0,x1,x2,x3,x4] -> [x1,x2,x3,x4,x0]`, now decomposed by source clues rather than selected by English.
+The candidate transform is the exact reversible permutation `[x0,x1,x2,x3,x4] -> [x1,x2,x3,x4,x0]`. The terminal mark fixes only the last coordinate: there are four possible positions for the other shed endpoint while preserving the inner order, including two with a contiguous inner triple. The append-after-inner convention is an additional assumption. The [Critic's expanded pointer control](../communications/broadcast/2026-11-28T2308Z_critic_p26_emerge_reinsertion_identifiability.md) leaves slot3 as the sole full p50 signature survivor among 2,544 cases, a post-discovery numerical discriminator rather than proof of an authored reinsertion opcode.
 
 Under the independently audited zero-based 2016 register, `[28,8,27,1,13]` is:
 
@@ -106,7 +106,7 @@ Reproducer: [`sims/lp2_p26_p56_hash_candidate_sft.py`](../sims/lp2_p26_p56_hash_
 
 ## Limits
 
-The p26 receiver, its leading13/terminal13 equality, the p57 instruction, and the p8 center26 were all fixed before this composition. This supersedes only the claim that the p26 relocation lacks *any* first-party operation. The historical signed-vocabulary audit remains valid: p26 alone contains no explicit `rotate` instruction.
+The p26 receiver, its leading13/terminal13 equality, the p57 instruction, and the p8 center26 were all fixed before this composition. This provides first-party motivation for shedding, but does not supersede #3475's rejection of independently selected cyclic relocation. The historical signed-vocabulary audit remains valid: p26 alone contains no explicit `rotate` instruction.
 
 The output is a signed-source instruction/codeword, not recovered native unknown-page plaintext, and no general LP2 cipher follows.
 

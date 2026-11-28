@@ -62,9 +62,9 @@ The separately recorded historical fact YHWH/Tetragrammaton has gematria value26
 
 This is stronger than treating26 as a free cipher operand because page navigation is fixed by the historical filenames and the p26 receiver was selected independently.
 
-## The remaining p57 verb fixes the five-token readout
+## The remaining p57 verb motivates a conditional five-token readout
 
-Once p57's DIVINITY step has delivered p8 center26 and therefore p26, apply the same solved instruction's remaining `SHED ... WITHIN AND EMERGE` wording to the already selected p26 word. Shedding endpoints from `[13,28,8,27,1]` leaves `[28,8,27]`; the page-terminal red13 forces the matching shed endpoint13 to remain terminal during emergence, so the shell rejoins as `[1,13]`. The exact reversible output is `[28,8,27,1,13]` = **THE DEVOTED ARE THE WAY** in the zero-based signed register. [Full gate](lp2-p57-p8-p26-shed-emerge-codeword.md).
+Once p57's DIVINITY step has delivered p8 center26 and therefore p26, apply the same solved instruction's remaining `SHED ... WITHIN AND EMERGE` wording to the already selected p26 word. Shedding endpoints from `[13,28,8,27,1]` leaves `[28,8,27]`; the page-terminal red13 forces the matching shed endpoint13 to remain terminal during emergence, so the shell may rejoin as `[1,13]` after the inner triple. The other endpoint has four possible insertion slots (two with contiguous inner triple); selecting append requires an additional premise. The [Critic audit](../communications/broadcast/2026-11-28T2308Z_critic_p26_emerge_reinsertion_identifiability.md) retains the post-discovery p50 discrimination, not an authored opcode. The exact reversible output is `[28,8,27,1,13]` = **THE DEVOTED ARE THE WAY** in the zero-based signed register. [Full gate](lp2-p57-p8-p26-shed-emerge-codeword.md).
 
 ## Boundary
 

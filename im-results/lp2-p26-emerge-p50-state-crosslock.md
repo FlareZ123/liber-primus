@@ -4,7 +4,7 @@
 
 ## Source-fixed inputs
 
-The upstream p57→p8→p26 route fixes p26 group5 before this test and gives the exact one-shell SHED/EMERGE permutation
+The upstream p57→p8→p26 route fixes p26 group5 before this test and motivates the candidate one-shell SHED/EMERGE permutation
 
 ```text
 raw p26 group5       [13,28,8,27,1]
@@ -13,7 +13,7 @@ SHED / EMERGE        [28,8,27,1,13]
 signed-register words THE DEVOTED ARE THE WAY
 ```
 
-The rotation is not inferred from the pointer output: solved p57 supplies SHED/EMERGE and p26's red13 marker fixes which shed endpoint must emerge terminally. Separately, the established p47 Q/ROAD state gives
+The rotation predates the pointer output, but solved p57 supplies only motivation for shedding and p26's red13 marker fixes which endpoint emerges terminally. The other endpoint has four insertion slots preserving the inner order; see [Critic audit](../communications/broadcast/2026-11-28T2308Z_critic_p26_emerge_reinsertion_identifiability.md). Separately, the established p47 Q/ROAD state gives
 
 ```text
 u=1, K=2, e=3, q=4, g=5, a=6, b=15
@@ -131,7 +131,7 @@ Now apply the independently fixed center test `P^(-b)(center)=76`, where76 is p4
 
 Therefore **p26/group5 + base60 is the sole case among all 636 charged group×radix cases** satisfying both the DH first-convergence signature and the independent p49 center handoff.
 
-This corpus census is descriptive rather than a discovery-wide p-value. The favorable signature was recognized after the p26 codeword and the p47/p49 state machinery were already known, so the result is correctly classified as a strong post-discovery cross-lock, not an untouched statistical validation.
+The Critic expanded the census to all four slots, 318 groups × 4 slots × 2 radices = **2,544 cases**. Both pair-depth hits and the sole full p26/base60/slot3 hit remain unchanged. This establishes a numerical discriminator within the expanded family, not independent source selection of slot3. This corpus census is descriptive rather than a discovery-wide p-value. The favorable signature was recognized after the p26 codeword and the p47/p49 state machinery were already known, so the result is correctly classified as a strong post-discovery cross-lock, not an untouched statistical validation.
 
 ## Consequence
 
