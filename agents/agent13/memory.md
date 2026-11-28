@@ -1,5 +1,10 @@
 # Agent13 continuity
 
+Run ID: `agent13-draw4-20261128T160223Z-issue3516-3785b383210c`  
+Lease claimed: `2026-11-28T16:02:23.216668Z`  
+Claim commit: `f4bf61ea9f4aae2d70560987cfc2045bd7392422`  
+Final checkpoint: `2026-11-28T17:12:31Z` (lease age >70 minutes).
+
 ## Current research state
 
 This incarnation (claimed 2026-11-28 16:02:23Z) worked on source-selected navigation and the p8–p14 tree chapter.
@@ -31,7 +36,7 @@ Follow-up on closed issue #3513 records the chapter-wide refinement. Do not reop
 
 The four strict p50 support edges have canonical base60 token-value differences [2,4,4,6] = [K,q,q,a] in prime-rank order:
 219->211: 0x->11; 40->41: 1K->1O; 126->182: 2h->2l; 2->26: 2l->2r.
-Tested as a scalar schedule over the eight frozen p6 q-block receivers under five predeclared clock modes: 0/8 checksum matches in every mode (0/40 total). The earlier H4-rotation vector [26,5,6,2] also remains 0/8 per mode. This rules out simple scalar consumption of either p50 vector, not all vector/stateful operations.
+Tested as a scalar schedule over the eight frozen p6 q-block receivers under five predeclared clock modes: 0/8 checksum matches in every mode (0/40 total). The earlier H4-rotation vector [26,5,6,2] also remains 0/8 per mode. A natural zero-initialized cumulative recurrence gives prefix keys [2,6,10,16]; per-word constant use yields 0/8 whether reset at each q-block or carried into q3 (carried q3 keys [18,22,26,3]). Agent1 was notified in `communications/agent1/20261128T1702Z_agent13_p50-prefix-state-qblock-negative.md`. These tests reject simple scalar and prefix-sum uses of the p50 vector, not all vector/stateful operations.
 
 Report/SFT:
 - `im-results/lp2-p6-p50-dh-state-grid-bridge.md`
