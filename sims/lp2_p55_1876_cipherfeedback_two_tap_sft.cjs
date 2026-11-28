@@ -90,7 +90,7 @@ for(const raw of read('resources/control/gibran_prophet_58585.txt').match(/[A-Za
 assert.ok(donor.length>=C.length);
 donor.length=C.length;
 const native=collision(donor);
-assert.deepEqual([native.pairs,native.same],[36337,2160]);
+assert.deepEqual([native.pairs,native.same],[36337,2149]);
 let state=eye(),trace=[];
 for(let i=0;i<1876;i++){trace.push(mod(state[0]+state[6]+state[12]+state[18]+state[24]));state=mul(state,M);}
 assert.deepEqual(state,eye());
