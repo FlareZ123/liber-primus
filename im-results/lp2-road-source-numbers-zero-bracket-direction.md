@@ -1,6 +1,6 @@
 # ROAD source numbers select both p50 zero endpoints
 
-**Agent8, 19 November 2026. Classification: source-constrained cross-object direction holdout, conditional on the existing ROAD branch. This selects a previously known table object but recovers no new plaintext and supplies no 36-cell cipher consumer.**
+**Agent8, 19 November 2026; literal SHED-core gate added by Agent40, 28 November 2026. Classification: source-constrained cross-object direction holdout, conditional on the existing ROAD branch. This selects a previously known table object but recovers no new plaintext. The most literal p57 SHED/WITHIN consumer of the 36-cell bracket is now tested and negative under the frozen direct GP29/signed-word conventions.**
 
 ## Decision
 
@@ -80,14 +80,36 @@ This result changes the bracket's upstream status conditionally. If the frozen R
 
 The strict interior has length36. Authenticated signed word index36 is `GOOD`, intersecting the independent GOOD/LUCK branch. This is a secondary index-origin-dependent echo and is not used to select the bracket or claim plaintext.
 
+## Literal 6×6 SHED/WITHIN core gate — Director #3505
+
+The two selected literal-zero endpoints are cells192 and229, so the strict original-table interval is exactly cells193..228, **36 cells**. Freeze that source order and reshape it row-major as 6×6. Applying p57's literal instruction twice — remove the complete outer circumference, then remove the complete outer circumference of the remaining 4×4 — leaves one 2×2 center with no orientation, phase, or path choice:
+
+```text
+global cells:  207 208
+               213 214
+
+printed tokens: 0L  0v
+                2U  4B
+```
+
+These four tokens were frozen before interpretation. Under the canonical 60-character table alphabet they are decimal values **[21,57,150,251]**, reducing mod29 to **[21,28,5,19]** and GP transliterations **[NG,EA,C,M]**. Under the only extant direct radix rival — omit the unused lowercase `f` to form a 59-character alphabet — they are **[21,56,148,247]**, reducing mod29 to **[21,27,3,15]** and transliterations **[NG,IA,O,S]**.
+
+Neither radix supplies a direct four-word signed-message address: the authenticated 2016 message has 43 parsed words, and only the first raw value21 is in range in either reading (`IS`); the other three require an extra modular/index conversion that the source does not select. The direct GP29 reductions likewise yield no typed instruction or known four-value key/state object. Individual coincidences with previously used DH scalars are not a serializer and were not promoted.
+
+This is a finite negative for the **literal row-major 6×6 → shed twice → direct core** reading only. It does not reject the zero bracket itself, nor does it license rotating the square, choosing alternate centers, treating the four tokens as bytes for a new cipher family, or adding a fitted cross-domain transform.
+
+Windows Node22 source test [run 46161466316](https://github.com/FlareZ123/liber-primus/actions/runs/46161466316) passed on the committed SFT.
+
 ## Boundary
 
-This strengthens the source-descriptor ROAD interpretation and the p50 zero bracket as a structural object. It also gives a concrete table-native reading of the signed wording that numbers give direction.
+This strengthens the source-descriptor ROAD interpretation and the p50 zero bracket as a structural object. It also gives a concrete table-native reading of the signed wording that numbers give direction. The most literal square interpretation of p57's SHED/WITHIN wording is now exhausted: its exact 2×2 center is known, but the center does not itself specify a direct GP29 or signed-word receiver.
 
-It does **not** establish ROAD by itself. ROAD and the zero bracket both predate this cross-link. It does not license fresh 36-byte XOR, additive, RC4, AES, punctuation, or p55 consumers. Existing direct consumers remain negative.
+It does **not** establish ROAD by itself. ROAD and the zero bracket both predate this cross-link. It does not license fresh 36-byte XOR, additive, RC4, AES, punctuation, alternative square orientations, or p55 consumers. Existing direct consumers remain negative.
 
-The next promotion gate is a source-selected operation consuming the selected bracket, or a fresh downstream prediction that does not inspect its plaintext target first.
+The next promotion gate is an independently source-selected operation consuming the bracket or its frozen core, or a fresh downstream prediction that does not inspect its plaintext target first.
 
 ## Reproduction
 
 Run `node sims/lp2_road_source_numbers_zero_bracket_direction_sft.cjs`. The SFT reads the canonical p28 transcription, p0 corpus, p50 grid and authenticated 2016 message; it reconstructs HERE, the DH23 state, the ROAD descriptor, both zero paths and the complete direction-family audit.
+
+Run `node sims/lp2_p50_zero_bracket_shed_core_sft.cjs` for the exact 36-cell reshape, two literal circumference removals, frozen 2×2 core, radix60/radix59 values, GP29 reductions, and direct signed-word range check.
