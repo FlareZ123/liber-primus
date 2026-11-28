@@ -53,6 +53,29 @@ assert.equal(tokens[advance(186,state.e)],'1D');
 assert.equal(map59[advance(186,state.e)],advance(186,state.q));
 assert.deepEqual(occurrences.filter(cell=>rootPath.includes(cell)),[112]);
 
+// Independent p49 recursive-core sum selects cell76 before token comparison.
+// Its token class has exactly one other member: the K-depth path node33.
+assert.equal(tokens[76],'1s');
+const p49Occurrences=tokens.map((token,index)=>token==='1s'?index:null).filter(x=>x!==null);
+assert.deepEqual(p49Occurrences,[33,76]);
+assert.equal(p49Occurrences.length,state.K);
+assert.deepEqual(p49Occurrences.filter(cell=>rootPath.includes(cell)),[33]);
+assert.equal(rootPath.indexOf(33),state.K);
+assert.equal(rootPath.indexOf(112),state.e);
+assert.equal(rootPath.indexOf(112)-rootPath.indexOf(33),1);
+assert.equal(map59[33],112);
+
+// The two independently selected off-path cells therefore map by exact token
+// identity onto consecutive K->e nodes of the same fixed path.
+const externalCrosslock=[
+  {source:'p49 recursive-core sum',cell:76,token:tokens[76],pathNode:33,pathDepth:rootPath.indexOf(33)},
+  {source:'p40 support intersection',cell:43,token:tokens[43],pathNode:112,pathDepth:rootPath.indexOf(112)},
+];
+assert.deepEqual(externalCrosslock,[
+  {source:'p49 recursive-core sum',cell:76,token:'1s',pathNode:33,pathDepth:2},
+  {source:'p40 support intersection',cell:43,token:'1D',pathNode:112,pathDepth:3},
+]);
+
 // Full-table charge: token multiplicity q and target-to-root depth q.
 const classes=new Map();
 tokens.forEach((token,index)=>{
@@ -94,6 +117,7 @@ console.log(JSON.stringify({
     occurrenceSinkDepths:[...new Set(occurrences.map(sinkDepth))],
   },
   mirrorPath:{root:186,path:rootPath,eNode:advance(186,state.e),qNode:advance(186,state.q)},
+  externalCrosslock,
   fullTableCharge:{
     distinctTokenClasses:rows.length,
     multiplicityQ:multiplicityQ.length,
