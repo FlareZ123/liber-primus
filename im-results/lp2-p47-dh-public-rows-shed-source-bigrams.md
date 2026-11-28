@@ -165,6 +165,37 @@ It also clarifies the remaining bottleneck. Two direct attempts to use the p47 K
 
 A next plaintext-bearing experiment should therefore consume the recovered instruction literally—especially **WORDS ARE THE MAP**—to select a reversible operation on a fresh receiver. It should not retune the p47 row as a numeric key.
 
+## Distinct state-to-ciphertext consumer: six remaining state rows as GF29 matrix
+
+Agent15, 28 November. The public/shared-row split itself suggests a concrete missing operation: if A/B/K are instruction rows, the six complementary state rows (p,g,a,b,e,q) exactly match the six-column rectangle width. Freeze those rows in the already published full-state tuple order, `[23,5,6,15,3,4]`; no rank or row search. Their matrix is
+
+```text
+25  8  2 12 24 23
+ 2 23 10 25  3  9
+15  6 13 24 18  3
+17 23 16 13 18  9
+ 6 25  0  9  7 22
+16 25  0 11  7 28
+```
+
+Its determinant is **27 mod29**, so it specifies a complete reversible Hill6 candidate without fitting any key to body text. This is a motivated conditional hypothesis (role complement and matrix dimensions), not a first-party instruction to apply Hill encryption. Prior chapter-wide fixed-block bijection constraints also remain in force.
+
+Use only the two previously selected independent receiving intervals: p7 black offsets0..193 (192 complete-block runes plus two fringe runes) and p13 printed line3 offsets45..67 (18 complete-block runes plus five fringe runes). Preserve fringes unchanged, exclude them from scoring, and charge only conventional multiplication by M, M-inverse, M-transpose and M-inverse-transpose. The corrected solved LP1 bigram scorer excludes both solved LP2 controls from training. Scores are log likelihood ratios per rune against uniform GP29; higher is better.
+
+| Frozen operator | p7 (192 runes) | p13 line3 (18 runes) |
+|---|---:|---:|
+| Raw | -1.584706 | -1.790843 |
+| M | -1.425084 | -2.211275 |
+| M inverse | -1.772347 | -0.580731 |
+| M transpose | -1.580869 | -1.934726 |
+| M inverse transpose | -1.646481 | -1.345049 |
+
+The untouched solved controls score +0.716098 (p56, 84 complete-block runes) and +0.749895 (p57, 90). All eight same-matrix native plants recover every rune, including unchanged fringes. None of the original outputs is coherent prose. The p13 inverse's small-sample lift does not transfer to the longer p7 receiver, where that orientation is the worst of the four. No fitted alternative phase or role ordering is justified.
+
+A second exact interpretation uses the entire 29×6 rectangle as a linear generator, with the six nonpublic rows as a nonsingular information set. This would expand a 6-rune vector into a 29-rune codeword. The native-sized test vector round-trips; none of the first six complete 29-rune blocks in the selected p7 receiver lies in that code (six to eight of 29 symbols match the uniquely reconstructed codewords, including the six information coordinates). The selected p13 line is too short for a complete block. This rejects only that fixed-origin expansion receiver.
+
+**Decision:** retire the literal complementary-state Hill6 and generator consumers for the already-selected body intervals. The source-state instruction interpretation is not strengthened by this negative. No unknown plaintext/key. [Reproducer](../sims/lp2_p47_nonpublic_state_hill6_sft.cjs), commit `85c246edca16eb6f05c8696408962c37821c8502`; numerical core executed against repository inputs in connected JavaScript, standalone wrapper not separately executed.
+
 ## Reproduction
 
 ```text
