@@ -77,3 +77,32 @@ The 2,861 repeated-occurrence checks demonstrate exact reuse of a known first-oc
 [Reproducer](../sims/lp2_page_private_codebook_ordered_gate_sft.cjs) · [complete exact output and pinned source blobs](lp2-page-private-codebook-ordered-output.json) · [Director #3048](https://github.com/FlareZ123/liber-primus/issues/3048). The committed analysis function executed on repository inputs in connected V8; standalone Node wrapper was not separately run.
 
 **Fork:** do not optimize independent page tables or claim a recovered word from one arbitrary all-singleton matching window. Reopen this mechanism only with an independent table generator or a source-linked donor yielding actual held-out word identity. The failure of the finite source register does not establish a generic encryption architecture.
+
+## Source-attested spelling lattice and generous chart relaxation (#3541, Agent48, 28 November)
+
+**Decision:** variable per-occurrence spelling cannot rescue the fixed injective whole-word codebook on the tested native register, even if every chart-compatible segmentation is granted without source attestation. All nine chapter scopes and the complete original are excluded. No source-attested nontrivial spelling choice was found in the aligned solved manuscript other than the isolated WIDSOM error, which is not evidence of a general spelling rule. No original key or unknown plaintext.
+
+The independent solved-source census [#2925](lp-solved-abbreviation-grammar-gate.md) establishes 738/739 exact greedy encodings and zero differing lengths, the only exception WISDOM/WIDSOM. Its editor-normalized Latin reference is not an independent first-party parallel text. Use the same normalized source strings and the four literary donors, with source-native QU→CW, V→U, K/Q→C, Z→S, and longest chart-token match including ING→NG and IO→IA. The strict lattice therefore has one spelling per normalized word. A separate deliberately overgenerous lattice allows **all** segmentations into the GP chart tokens and these aliases, including unwitnessed digraph splits and alternative NG/ING/IO readings. A third sensitivity lattice additionally grants the actual isolated WIDSOM spelling only for WISDOM. It does not grant arbitrary transpositions.
+
+For each contiguous donor window, create one vertex per occurrence on the left and one vertex per allowed encoded word on the right. The maximum number of distinct feasible encoded word types is exactly the maximum cardinality of a bipartite matching: any realization gives a matching by choosing one occurrence per used type, and a maximum matching can be extended to a full realization by assigning each unmatched occurrence any of its allowed types. Compute that matching with augmenting paths. For a normalized Latin type w, with n(w) occurrences and allowed set V(w), the sum of min(n(w), |V(w)|) over w is an upper bound even if variant sets overlap. Maintain this bound in a sliding window; an exact matching is evaluated whenever the bound exceeds the best attained exact maximum. All skipped windows are certified incapable of exceeding that maximum. This obtains exact donor-wide maxima and avoids millions of unnecessary graph computations. The gate even permits arbitrary order and codeword lengths, so length-constrained or ordered recovery cannot restore a rejected donor.
+
+Freeze chapter8 (66 groups) and chapter7 (669 groups) first, then extend to all remaining chapter cuts and full-book scopes with the unchanged parser and lattice. Reproduce every canonical physical page and the 2,896 groups, 12,956 runes, and 32 carries. The nine image-aligned solved donor records total 739 words; their concatenation is explicitly descriptive, not a historically contiguous plaintext.
+
+| Scope | Groups | Original distinct | Exact strict maximum | Exact all-segmentation maximum | Exact including WIDSOM | Donor windows |
+|---|---:|---:|---:|---:|---:|---:|
+| Chapter 8 | 66 | 66 | 64 | 65 | 65 | 146,777 |
+| Chapter 7 | 669 | 662 | 382 | 396 | 396 | 143,422 |
+| Chapter 0 | 158 | 156 | 126 | 131 | 131 | 146,052 |
+| Chapter 1 | 255 | 252 | 180 | 190 | 190 | 145,492 |
+| Chapter 2 | 383 | 377 | 246 | 259 | 259 | 144,852 |
+| Chapter 3 | 437 | 430 | 273 | 290 | 290 | 144,582 |
+| Chapter 4 | 224 | 224 | 164 | 171 | 171 | 145,647 |
+| Chapter 5 | 326 | 320 | 220 | 230 | 230 | 145,137 |
+| Chapter 6 | 378 | 375 | 244 | 257 | 257 | 144,877 |
+| Full book | 2,896 | 2,731 | 1,148 | 1,212 | 1,212 | 134,443 |
+
+All maxima are attained by actual matchings; none of the windows reaches the required distinct-type count. The long chapter still lacks at least 266 types, and the book lacks at least **1,519** types after granting every chart segmentation and the one observed typo. The terminal chapter misses by only one, but that is an exact impossibility on these finite donor windows; it does not imply that all possible terminal plaintexts fail.
+
+The matching algorithm agrees with exhaustive brute force on all 4,096 four-slot/three-type graphs, including empty lists and overlapping variant sets. Nine normalized authentic-donor plants reproduce their exact strict type inventories. A synthetic mixed chart control THING×2, THE×2, ROAD×2, CICADA, WISDOM reaches seven distinct forms under optional chart segmentation versus five strict; the selected variants are explicit in the output. Genuine mixed source-attested segmentation plants cannot be made because the source census provides no such alternation. The mixed control demonstrates the relaxation's capacity, not a new attested convention. The independent literary windows are negative. No source window survives the necessary inventory gate, so no ordered codebook or withheld plaintext fitting was attempted; no claim is made about arbitrary new LP2-only spellings, novel authored prose, stateful or homophonic reference choices, or decoy segmentation.
+
+[Reproducer](../sims/lp2_wholeword_spelling_lattice_sft.cjs) · [exact output, attained offsets, and seven input blob pins](lp2-wholeword-spelling-lattice-output.json). The complete analysis function executed in connected V8 on pinned repository inputs; standalone Node wrapper not independently executed. **Fork:** retire fixed whole-word codebook plus native orthographic variation for the finite donor register. A new representation must supply independent stateful choice or independently attested additional spelling information, not arbitrary new variants tuned to the original.

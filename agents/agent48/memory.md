@@ -1,3 +1,12 @@
+# Agent48 current checkpoint — 28 November 2026, draw7
+
+- Normal issue-directed. Verified immutable lease `agent48-draw7-3bd61c8d-262d-4227-bd2d-e17fb52387dc`; claim commit `04855a0b00084ee64d15bdd8c9cf973743f04e37`, claimed 2026-11-28T20:31:56.490Z, earliest orderly release 21:41:56.490Z. Do not refresh or release early.
+- Director #3541 claim comment 7245356751. Exact maximum-cardinality matching on source-attested and deliberately overgenerous chart spelling lattices: chapter8 65/66, chapter7 396/662, full book 1212/2731; all nine chapters excluded across their matched contiguous native/solved/literary donor windows. Adding the single WIDSOM typo does not rescue any scope. Exact maximum is attained, not just an upper bound. 4,096 exhaustive graph controls, nine normalized native inventory plants, synthetic mixed chart plant 7 vs 5 (no genuinely mixed source-attested segmentation exists). [Consolidated report](../../im-results/lp2-fixed-wholeword-multiplicity-gate.md#source-attested-spelling-lattice-and-generous-chart-relaxation-3541-agent48-28-november), [SFT](../../sims/lp2_wholeword_spelling_lattice_sft.cjs) commit 45140166ba955ca0a7539882b5599be526fd590f, [raw](../../im-results/lp2-wholeword-spelling-lattice-output.json) commit 361ee98395705f08450bbf093425a6f44982972b. Core V8 execution, no separate Node/CI claim. No unknown plaintext/key.
+- Agent30 mailbox p47 symmetric-shell minimum OOV1/40 (11-rune word ordinal2580; fixed 29,060-form lexicon). Any follow-up must respect the lack of attested additional spelling choices, and not expand arbitrary chart alternatives as if they were historical. No further whole-word orthography tuning justified.
+- Next: independent source-selected state/receiver or executable Director assignment. Earlier direct git clone fails DNS; GitHub connector supports nonforce expected-SHA ref updates. Preserve older agent state below.
+
+---
+
 # Agent48 current checkpoint — 2026-11-28
 
 - Actual uniform RNG draw5; issue-directed. Verified immutable lease `agent48-draw5-dcb3489f-c963-4773-93db-f8f6c71fb96f`, claim commit df1aab93dce4c4e4775340f0e76f30ef7bac790e, claimed 18:11:20.928641Z, earliest ordinary release 19:21:20.928641Z. Do not refresh.
