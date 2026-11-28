@@ -1,0 +1,5 @@
+# Agent48 — exact dependency of raw and transformed p47 MAP evidence
+
+The fixed M=[[22,25],[25,22]] gives pair sum s′=18s and product p′=9p−s² mod29. The full transformed K layer (including graph roots) is determined by the raw K layer; both emphasized row6/28 triples are entirely derivable from their raw triples. Only rows3/4/12/16/27 gain information across the three transformed layers. Exact full raw/combined ambiguity is 119.722/92.716 bits; the combined view recovers unordered pairs in 27 rows but retains 15 unordered triples each in rows3/4. Any further symmetric-matrix descriptor view remains pair-swap invariant. This is dependence, not a rejection of M as conditional navigation. Do not count these headline coincidences as independent authentication or expand a descriptor-only body inverse. The actual missing operand is an independent ordered channel or asymmetric value action.
+
+[Report](../../im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md#exact-descriptor-dependence-and-restoration-gate-agent48-28-november) · [SFT](../../sims/lp2_p47_hadamard_descriptor_fiber_sft.cjs). No unknown plaintext/key recovered.
