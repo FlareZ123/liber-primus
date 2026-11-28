@@ -31,6 +31,80 @@ The address and radix choices already pass the finite controls documented in [th
 
 Therefore literal `47` fixes physical p47 before any local p47 receiver values are interpreted. A later layout-only audit supplies the missing local selector independently of rune identities: among p47's seven canonical groups that cross printed line boundaries, **group47 alone has a `1|5` split**—one anonymous rune at the end of line9 and five continuing runes on line10 before the delimiter. The selector is visible in original `64.jpg` and uses no GP values, sums, products, DH roles, or language output.
 
+## Independent p23 PRIMUS10 + g5 route selects the same physical p47
+
+A second source-fixed path now reaches the same p50 endpoint **without using the solved-p57 center-sum52 to choose the start**.
+
+P23 independently yields the exact codeword chain:
+
+```text
+THE ORIGIN
+ -> first rune of each selected word
+[1,7,10,12,28]
+ -> THE / THE / PRIMUS / THE / THE
+ -> recursive SHED
+10 = PRIMUS.
+```
+
+The earlier p23 report correctly rejected the naive interpretation `PRIMUS10 -> physical p10`, and noted that the immediate p50 successor `p50[10]=156` is outside the 43-word source register. The missing operation is supplied independently by the recovered DH/state register: **g=5**.
+
+Under the already calibrated p50 base60 MAP, walk exactly `g=5` transitions from the source-selected PRIMUS address10:
+
+```text
+10
+ -> 156
+ -> 52
+ -> 86
+ -> 111
+ -> 115
+
+p50 cell115 token = 47.
+```
+
+The literal-token semantics are not introduced for this result. The solved-p57 route above had already established independently that reaching cell115 and reading its printed token `47` fixes **physical p47** before any local p47 values are opened.
+
+### Finite state-depth control
+
+Do not choose depth5 because it gives a page. Freeze the complete established state scalar set and charge every value as a walk depth from the already selected PRIMUS10 start:
+
+| state | depth | endpoint | token | decimal LP2 page token? |
+| --- | ---: | ---: | --- | :---: |
+| K | 2 | 52 | 1Q | no |
+| e | 3 | 86 | 1p | no |
+| q | 4 | 111 | 1t | no |
+| **g** | **5** | **115** | **47** | **yes** |
+| a | 6 | 247 | 3C | no |
+| A | 8 | 0 | 3N | no |
+| b | 15 | 197 | 1t | no |
+| B | 19 | 0 | 3N | no |
+| p | 23 | 47 | 1G | no |
+
+Thus **g=5 is the sole established state depth from fixed PRIMUS10 that lands on a two-decimal-digit token in the physical LP2 page range**. No offset, phase, radix, source word, state field, or output language is fitted inside this family.
+
+The route also cross-locks the solved-p57 path structurally: after two transitions, PRIMUS10 reaches address52, exactly the independently selected p57 MAP address, then continues through `52 -> 86 -> 111 -> 115`. The two routes therefore converge before the already calibrated literal47 endpoint.
+
+```text
+p23 ORIGIN -> PRIMUS10
+  -- state g=5 / p50 MAP -->
+cell115 = literal47
+  -> physical p47
+
+solved p57 SHED -> sum52
+  -- independent p50 MAP route -->
+cell115 = literal47
+  -> physical p47
+```
+
+### Evidence boundary
+
+This materially strengthens physical-page selection and corrects the broadest reading of the earlier body-coordinate-domain negative: **a page-domain selector does exist for this specific PRIMUS+g handoff**, because the p50 endpoint itself prints the decimal page token47 and that token semantics was calibrated independently.
+
+It still does not turn the black ciphertext bodies into plaintext. Once p47 is selected, the independent layout-only `1|5` rule selects group47 and the known raw-sum/SHED navigation loop applies; no reversible body transformation follows from this new route alone.
+
+Do not generalize every p50 decimal-looking token into a page pointer or scan state depths from arbitrary authenticated words. The positive is the source-selected pair **PRIMUS10 + g5**, charged against all established state depths from that fixed start.
+
+Reproducer: `sims/lp2_p23_primus_g5_p50_p47_selector_sft.cjs`.
+
 ## The source-fixed p47 receiver returns exactly to52
 
 The original line-wrap geometry now selects **p47/group47 without reusing the page number as an ordinal rule**. On p47, the seven spanning-group split patterns are `4|2, 1|3, 4|4, 1|1, 1|5, 2|4, 4|3`; the sole `1|5` member is group47. Across physical p0–p55 there are 11 `1|5` groups total, but among every page containing a group47, p47 is the only page whose ordinal47 group has this split. It is also the sole `1|5` case among self-indexed spanning groups. The layout selector was recognized after the favorable packet had already been seen, so it does **not** retroactively turn the old packet into a prospective held-out discovery; it does remove the rival that group47 exists only because an analyst freely reused the literal page number. The selected canonical group is:
