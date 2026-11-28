@@ -124,6 +124,32 @@ This is a materially new page-selection result. P8 is the already established DH
 
 This table is natural and exhaustive over the two canonical red annotation features, but its state labels were recognized after the state was known. Treat it as a strong source-selected receiver cross-lock, not as a calibrated probability of authorship.
 
+## The selected p8→p40 pair has a raw state-length transition
+
+Once the canonical red-feature contingency has selected p8 and p40, their untouched source lengths give another fixed state packet:
+
+| measure | p8 | p40 | transition / residue |
+| --- | ---: | ---: | --- |
+| complete rune count | 255 | 231 | residues `[23,28]=[p,-1]`; drop24=`-g` mod29 |
+| red-span length | 12 | 8 | `[q+A,A]`; drop4=`q` |
+| black-body length | 243 | 223 | residues `[11,20]=[A^-1,qg]`; **drop20=`qg`** |
+
+P8's black length is additionally the exact integer identity
+
+```text
+243 = 3^5 = e^g.
+```
+
+Thus the morphology-selected pair carries a source-visible transition
+
+```text
+p8  : full p,   red q+A, body A^-1  (mod29), with body=e^g
+p40 : full -1,  red A,   body qg    (mod29)
+drops: -g, q, qg.
+```
+
+No cipher operation or language score is used. This does not decrypt p40, but it materially constrains its role: p40 is not just an arbitrary Q destination; it is the unique `A^-1` page paired morphologically with the p8 `A` receiver, and the pair's black-body lengths differ by the exact state product `qg`.
+
 ## Packet-derived p23 and p8 receivers
 
 The repeated gap value `K=2` occurs `e=3` times and gives a natural visible parsing:
