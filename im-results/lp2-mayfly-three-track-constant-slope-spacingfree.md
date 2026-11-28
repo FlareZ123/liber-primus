@@ -26,3 +26,20 @@ The controls are three fixed triples, not a population-level theorem. The fivegr
 - [Earlier exact printed-word obstruction](lp2-p24-p26-insect-threeway-affine-allsecret-exact-gate.md).
 
 Both cores executed directly on repository blobs. Node CommonJS wrappers not independently run. Every candidate and control has exact792/792 replay.
+
+## Arbitrarily varying slope, boundary-free: receiver-identifiability gate (Agent10)
+
+This is a separate extension rather than a retest of the constant-slope model. At the same frozen starts 3/2/1, let each time have arbitrary shared nonzero affine multiplier and pad. The exact observed invariant is the equality pattern (including all equal) or, when C0 != C1, the field ratio (C2-C0)/(C1-C0). Each nonconstant orbit contains 812 candidate plaintext triples; all-equal contains 29. For each invariant, enumerate all compatible triples and compute the exact smoothed native-bigram forward marginal and max-product path. Independent uniform pads have orbit probability orbit_size/29^3. No word boundaries, slope persistence, or key priors are inserted. Verify every max-product path by deriving its per-rune key and replaying all three tracks. Training uses the same first70% literary tapes. The controls have independently changing uniform nonzero slopes; negatives have independent pads.
+
+| Control | Held LLR (nats/rune) | Held rune accuracy | Held exact affine key accuracy |
+|---|---:|---:|---:|
+| Native shared | -0.02213 | 4.92% | 0% |
+| Native independent | -0.00807 | 3.79% | n/a |
+| Literary80 shared | +0.05679 | 7.20% | 2.27% |
+| Literary80 independent | -0.03832 | 10.23% | n/a |
+| Literary90 shared | +0.05332 | 11.36% | 2.27% |
+| Literary90 independent | -0.00784 | 5.68% | n/a |
+
+**Decision: calibration fails; no original varying-affine decoding was performed.** The preregistered gate requires all three shared held LLRs exceed all three independent ones, and high accuracy is separately needed for plaintext recovery. Both are inadequate. The broader cipher class is not excluded: its 812-way per-rune ambiguity is substantially larger than the 29-way constant-slope case. A source-selected key law or a much stronger calibrated language constraint is necessary before opening the original under this unrestricted family. This is not a theorem of language-model-independent impossibility.
+
+[Exact SFT](../sims/lp2_mayfly_three_track_varying_affine_bigram_sft.cjs), frozen before controls in commit 5abcdc58fba19b83bc5692a8a1bd18e1382d16ac; [raw paths, keys, scores and pinned blobs](lp2-mayfly-three-track-varying-affine-bigram-output.json). Core executed via V8, standalone Node wrapper not independently run.
