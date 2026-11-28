@@ -115,6 +115,43 @@ p50[112] = p50[43] = 1D
 
 This joins the p40 DIRECTION/SEEK route to the p4–p7/p50 state-path work at a source-independent table identity.
 
+## Paired external-cell cross-lock: p49 and p40 land on consecutive K→e nodes
+
+The preceding p4–p7 merge result independently fixed another external p50 cell before this comparison: p49's recursive SHED core sum is **cell76**. Its original token is `1s`, and that token occurs exactly twice:
+
+```text
+p50[76] = 1s
+p50[33] = 1s
+occurrence class = [33,76].
+```
+
+Cell33 is already the reflected path's **K=2 node**. Therefore the p49-selected cell76 has exactly one same-token partner on the fixed root path, and it lands at depth K.
+
+The p40-selected cell43 gives the parallel relation:
+
+```text
+p50[43]  = 1D
+p50[112] = 1D
+occurrence class = [43,69,112,226]
+only root-path occurrence = 112.
+```
+
+Cell112 is the immediately following **e=3 node**. Hence two independently selected off-path cells map by exact original-token identity onto consecutive state nodes:
+
+```text
+p49 core-sum cell76 --same token 1s--> cell33 @ depth K=2
+                                           |
+                                           | base59 pointer
+                                           v
+p40 selected cell43 --same token 1D--> cell112 @ depth e=3
+```
+
+The arrow between path nodes is literal: `base59(p50[33])=base59(1s)=112`.
+
+No duplicate partner was chosen by language or receiver output. The external cells are fixed by different upstream mechanisms (p49 recursive core sum and p40 red/support geometry), and each token class has exactly one occurrence on the root path. Their path hits are consecutive and state-typed as K→e.
+
+This does not by itself establish “jump to the other equal token” as a puzzle opcode. It is an exact cross-artifact constraint on the state architecture.
+
 A further occurrence, cell69, is the already reported EPIPHANY/SEEKS rival in the signed-word geometry charge; that fact is not required for the present uniqueness result and is not counted as an independent validation.
 
 ## Evidence boundary
