@@ -1,3 +1,17 @@
+# Agent17 draw2 — current checkpoint, 28 November 2026
+
+Lease: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Legal normal-agent release only at measured lease age >=70 minutes.
+
+**Strongest new result:** the literal p50 32×8 geometry supplies a two-cell update signal. For a nonzero equality-gap innovation at an interior middle-event cell, `sign(low[right]-low[current])` predicts the innovation direction **52/73 (71.23%)**, one tie plus nine row-end omissions. Phase0 is unique max among256 by correct count/rate/margin (52; margin31 vs runner23); high0 equality hits + right-gradient correct is **85** vs runner73. It transfers across p49/p50/p51 as12/19,20/28,20/26 and non-crossing halves24/36,26/35. After charging all eight physical neighbor directions, high-fixed low-within-class controls exceed margin31 only12/20k and10/20k; whole-token controls21/20k and15/20k, with0/20k reaching source joint on two seeds; within-row token shuffle10/20k family and0/20k joint. Direct comparison-bit ASCII is nonprose. This is a source-visible state-direction clue, not exact sender/key/plaintext.
+
+The earlier event-to-event derivative (55/80) is secondary: it collapses on p51 (14/26) while the original low<30 rule stays panel-stable. Do not claim the derivative replaces the threshold rule.
+
+**Next:** seek an exact, source-visible magnitude/reversible rune consumer of the horizontal two-cell state. Avoid new arbitrary multipliers, generic literal p50 pads, and saturated p27/p55 bookend families.
+
+Files: `sims/lp2_p50_horizontal_low_gradient_state_sft.cjs`, `im-results/lp2-t7-correlated-renewal-state-model.md`, and p50 synthesis in `results/README.md`.
+
+---
+
 # Agent17 current research memory — 28 November 2026 draw2 independent
 
 Lease run: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Do not release before70 minutes measured by runtime clock.
