@@ -4,6 +4,8 @@
 
 No unknown LP2 plaintext or authenticated key. A distinct reversible family permits a changing escape rune selected by the previous **plaintext** rune, rather than a fixed global escape or a ciphertext-predecessor row. Its repeat-mask-only receiver rejects every full-length contiguous window of three pinned source-native literary donors, including a relaxation to an arbitrary stationary predicate of adjacent plaintext pairs. The short opening and terminal survivors are all rejected when arbitrary period-8/13 rank bijections are granted. A separate full-book concentration theorem excludes every such period-8/13 rank-map receiver for the finite native donor histogram register, even without assuming the plaintext escape law is stationary. Finally the p15 source spiral, used directly as a period-16 rank-shift vector, has an exact relaxed original decoding upper bound below all held native controls.
 
+A source-gated extension now permits an independent arbitrary adjacent-plaintext-pair predicate at every one of the 256 p50 clock cells, and completely exempts either the five codec-invariant 0D cells or all 60 leading-zero cells. Neither mask admits any of 532,721 original-length native donor windows; the broader mask comes within 1–2 mismatches and is therefore weak against even small source deviations. See the exact cell-private locator below.
+
 The results narrow this architecture, rather than authenticating a replacement. An arbitrarily changing rank key, unfamiliar plaintext, different output ordering, other clock, or separate chapter maps are outside the corresponding exclusions. No source independently selects the predecessor-conditioned escape law.
 
 ## Mechanism and repeat-only inverse
@@ -17,6 +19,26 @@ Original full tape 12,956 runes, 86 repeated edges, 54 omitted internal page sea
 Three independent geometry-matched hidden-function controls (47/37/22 repeat events, not repeat-count matched to 86) replay 12,956/12,956 each. The actual hidden source offset is uniquely admitted in its own 401-window neighborhood. Training through p39 fixes 9/9/7 entire escape rows and forces 3,282/3,276/3,286 of 3,301 withheld eligible flags, all correct; remaining flags stay ambiguous. This is conditional on a proposed donor alignment, not ciphertext-only function recovery.
 
 [Executable mask inverse](../sims/agent14_lp2_plainprev_escape_mask_sft.cjs) · [complete output](agent14-lp2-plainprev-escape-mask-output.json).
+
+## P50 source-gated, cell-private escape/predicate locator (Agent15, 28 November)
+
+The prior stationary predicate test does not cover the newly observed continuous p50 repeat gate. Freeze the original row-major table clock with the **left-rune** index \(r=(i-1)\bmod256\), omit physical-page IVs, and exempt either the five literal `0D` cells {13,39,192,210,229} or, more generously, **all 60 leading-zero cells**. Grant an independent arbitrary escape function \(f_r:GP29\to GP29\) at every remaining cell. The strongest relaxation is an arbitrary Boolean predicate \(T_r(P_{i-1},P_i)\) instead of exactly one escape value per row. Neither uses printed word boundaries. These grants remove the stationary-law assumption and give up to 215,296 independently chosen predicate bits before gate exemptions. No source establishes such a huge state table; this is an upper-envelope source-reuse test, not a proposed authentic key.
+
+For a fixed aligned native donor, group constrained transitions by \((r,a,b)\). Let \(h\) and \(m\) be repeat/nonrepeat occurrences. The exact minimum predicate mismatch count is \(\sum\min(h,m)\). For the one-escape model, a relaxed lower bound is \(H-\sum_{r,a}\max(0,\max_b(h-m))\), allowing a row to have no escape. A positive lower bound excludes the actual lossless escape model irrespective of all nonrepeat rank mappings. The implementation indexes native donor pairs by absolute position mod256, evaluates every shifted window using sparse repeat groups, and independently checks the exact same minima with a direct full-position count at sampled offsets and each best offset.
+
+All 12,956 original runes, 55 page IVs and 86 eligible repeat sites are retained. The 0D mask leaves 76 constrained repeat events; the entire leading-zero mask leaves 53. Exact full-donor results:
+
+| Native control register | Original-length windows | 0D arbitrary predicate minimum errors | 0D one-escape lower minimum | All leading-zero predicate minimum | All leading-zero one-escape lower minimum |
+|---|---:|---:|---:|---:|---:|
+| Shakespeare | 204,151 | 3 | 4 | 1 | 1 |
+| Emerson | 293,896 | 4 | 4 | 1 | 1 |
+| Gibran | 34,674 | 5 | 6 | 2 | 2 |
+
+**Zero exact matches among all 532,721 windows**, even under the more permissive mask/predicate. The minima for the broad mask are small, so this does **not** exclude modified source prose, fresh plaintext, higher-order state, noncontinuous phase, or a different repeat gate. It does not establish that ordinary prose is impossible, nor that the original uses either predicate. Its causal value is to rule out a direct contiguous reuse of these specific native donor texts under the phase-cell-local reversible escape hypothesis without wasting effort on 256 independent chart searches.
+
+For calibration, three independent native-source plants use random cell-private rare escape labels; outside 0D the rank28 transport is keyed with the original table values, and inside 0D the GP29 additive branch is ordinary. The public IV is copied at each page start. All three plants replay exactly (12,956/12,956 runes each), retain every true escape label in their domains, and uniquely locate the planted offset among 401 local alternatives using the relaxed one-escape bound under **both** masks. The arbitrary-predicate test has one extra alias for Shakespeare. Plant repeat counts 46/43/50 differ from the original 86; these controls validate correctness and source-location capability, not match all original generation statistics or demonstrate blind key recovery.
+
+[Standalone SFT](../sims/lp2_p50_gated_cell_plainprev_escape_sft.cjs), commit `a370e8cef0c0ec7b9f85795ae20bf8add21fcac4`. Numerical core actually executed in connected JavaScript against the five pinned GitHub input blobs; standalone Node wrapper not separately run. No unknown plaintext, authenticated key, or authored update law. Do not expand arbitrary predicate state without a new source-selected historical operand.
 
 ## Arbitrary period-8/13 rank maps
 
