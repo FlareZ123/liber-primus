@@ -1,0 +1,195 @@
+{
+  "dictionary": 29058,
+  "sourceWords": 2896,
+  "sourceRunes": 12956,
+  "eligibleLongWords": 187,
+  "controls": {
+    "tested": 258,
+    "stats": {
+      "filler": 128,
+      "F": 51,
+      "L5": 79,
+      "L6": 85,
+      "skip": 56,
+      "maxSkip": 4
+    }
+  },
+  "periodic": [
+    {
+      "kw": "DIUINITY",
+      "sign": -1,
+      "frule": false,
+      "visits": 23064,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "DIUINITY",
+      "sign": -1,
+      "frule": true,
+      "visits": 23306,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "DIUINITY",
+      "sign": 1,
+      "frule": false,
+      "visits": 22911,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "DIUINITY",
+      "sign": 1,
+      "frule": true,
+      "visits": 23045,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "FIRFUMFERENFE",
+      "sign": -1,
+      "frule": false,
+      "visits": 37056,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "FIRFUMFERENFE",
+      "sign": -1,
+      "frule": true,
+      "visits": 37278,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "FIRFUMFERENFE",
+      "sign": 1,
+      "frule": false,
+      "visits": 37196,
+      "n": 187,
+      "hits": []
+    },
+    {
+      "kw": "FIRFUMFERENFE",
+      "sign": 1,
+      "frule": true,
+      "visits": 37342,
+      "n": 187,
+      "hits": []
+    }
+  ],
+  "prime5000": {
+    "sign": 1,
+    "frule": true,
+    "visits": 14442245,
+    "n": 187,
+    "hits": []
+  },
+  "primeFullLongest": {
+    "n": 7,
+    "sign": 1,
+    "frule": true,
+    "reset": true,
+    "starts": 1034588,
+    "visits": 8139793,
+    "hits": []
+  },
+  "primeFull": [
+    {
+      "shard": 0,
+      "of": 8,
+      "n": 24,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 3042516,
+      "visits": 23445981,
+      "hits": []
+    },
+    {
+      "shard": 1,
+      "of": 8,
+      "n": 24,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 3073416,
+      "visits": 23650590,
+      "hits": []
+    },
+    {
+      "shard": 2,
+      "of": 8,
+      "n": 24,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 3109716,
+      "visits": 23127668,
+      "hits": []
+    },
+    {
+      "shard": 3,
+      "of": 8,
+      "n": 23,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 2882712,
+      "visits": 22061426,
+      "hits": []
+    },
+    {
+      "shard": 4,
+      "of": 8,
+      "n": 23,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 2919052,
+      "visits": 22652945,
+      "hits": []
+    },
+    {
+      "shard": 5,
+      "of": 8,
+      "n": 23,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 2938032,
+      "visits": 22979851,
+      "hits": []
+    },
+    {
+      "shard": 6,
+      "of": 8,
+      "n": 23,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 2976852,
+      "visits": 22432766,
+      "hits": []
+    },
+    {
+      "shard": 7,
+      "of": 8,
+      "n": 23,
+      "sign": 1,
+      "frule": true,
+      "reset": true,
+      "starts": 3007072,
+      "visits": 23031961,
+      "hits": []
+    }
+  ],
+  "totals": {
+    "n": 187,
+    "starts": 23949368,
+    "visits": 183383188,
+    "hits": []
+  }
+}
