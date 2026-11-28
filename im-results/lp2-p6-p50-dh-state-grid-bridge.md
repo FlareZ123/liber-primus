@@ -480,6 +480,33 @@ This is a deterministic reconstruction of original **ciphertext structure**, not
 
 Reproducer: `sims/lp2_p6_title_ending_p50_masked_reconstruction_sft.cjs`.
 
+### Exact reverse feasibility: DH state selects the p6 inner ending without reading the title
+
+The preceding masked reconstruction consumes three p6 endings. Reverse its fixed grammar instead, using the independently older DH23 worked example for (b=15,B=19), and the previously observed repeated separator (s=-1=28). Write (T_{r,c}(j)) for the radix-(r) table value at row (j), column (c), reduced mod29. If the outer endings are (x,z) and the third-word ending is (y), the exact constraints are
+
+```text
+T(x-z)=s, T(x+z)=B,
+T(B-y)=b, T(B+y)=s.
+```
+
+All arithmetic is GF29. For the inner pair, its two row addresses must sum to (2B), and (y=(h-d)/2) for difference/sum addresses (d,h). The outer pair is the inverse H map of any rows with outputs (s,B). This gives an exhaustive inverse by preimage lists, not a fitted search over title runes.
+
+Across both live radices and all eight columns, **only base59 column2 is feasible**. There, the preimages of (b,B,s) are respectively `[2,20]`, `[0,23]`, and `[5,7,9]`. The inner address sum forces ((d,h)=(2,7)), hence **(y=17) uniquely**. The outer pair remains sixfold ambiguous:
+
+```text
+(W1.last,W3.last,W4.last):
+(14,17,9), (15,17,8), (16,17,7),
+(17,17,12), (18,17,11), (19,17,10).
+```
+
+The original p6 triple is ((17,17,12)). With only W1.last=17 revealed, the other two endings become unique; the one-rune W2 and W3 penultimate are already fixed by (B,b). Crucially, the **third-word ending17 requires no p6 rune value** as input. This is a conditional reverse-state reconstruction; it does not independently authenticate the H grammar or predict that equal-length words must have equal endings.
+
+Charge the separator as well: allowing any shared (s) gives 19 radix/column/separator configurations across 13 radix/column pairs and 60 labeled ending triples. Thus the unique radix/column decision depends critically on the previously observed separator28. Across every nonzero DH23 exponent (1\ldots22) with its actual public (5^b\bmod23), 11 of 22 pairs admit a solution in the 16 configurations (13 passing pair/configuration combinations). In the selected base59 column2, only ((14,13)) and ((15,19)) pass; Alice's ((6,8)) passes nowhere. The historical worked example fixes which pair to use, but the underlying grammar was recognized retrospectively. These are exact conditional counts, not discovery-wide probabilities.
+
+**Consequence for the p40 local PATHS candidate:** the previous p6 title-rune ordinal route used the printed W3 ending17 to address p40 word17. The inverse above derives the same ordinal from the historical Bob state and p50 alone. In the pre-existing p40 routing/key grammar, word17 starts at71; subtracting the already frozen source/layout key ([20,20,12,6]) from ([4,15,14,21]) again gives ([13,24,2,15]) = PATHS. The relaxed-separator test has three labels for the same ordinal17/receiver, including two base60 labels, so the plaintext candidate cannot itself authenticate the radix. This is a new upstream dependency reduction for the existing local plaintext candidate, not a new independent plaintext hit or a general cipher.
+
+Reproducer: [exact reverse-state gate](../sims/lp2_p6_p50_bob_query_reverse_feasibility_sft.cjs).
+
 ## Interpretation
 
 This is a compact typed bridge between two independently important artifacts:
