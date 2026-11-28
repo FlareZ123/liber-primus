@@ -338,6 +338,117 @@ assert.deepEqual(consecutiveLocks, [{
   penultimate_coordinate: [22, 23],
 }]);
 
+// Deterministic red-length walk: each red span supplies its own number of
+// applications of the already frozen Q/table direction map. Charge all 17
+// nonzero red spans under all eight navigation variants before interpreting
+// any landing.
+const redByExponent = new Map();
+for (const span of red) {
+  if (!redByExponent.has(span.exponent)) redByExponent.set(span.exponent, []);
+  redByExponent.get(span.exponent).push(span);
+}
+const redLengthEdges = [];
+const redLengthChains = [];
+for (const [radix, alphabet] of [[60, alphabet60], [59, alphabet59]]) {
+  for (const addressOrigin of /** @type {const} */ ([0, 1])) {
+    for (const sign of /** @type {const} */ ([1, -1])) {
+      for (const source of red) {
+        let destination = source.exponent;
+        for (let step = 0; step < source.length; step += 1) {
+          destination = nextState(
+            radix,
+            alphabet,
+            addressOrigin,
+            sign,
+            destination,
+          );
+        }
+        const landed = redByExponent.get(destination) || [];
+        for (const via of landed) {
+          const edge = {
+            radix,
+            addressOrigin,
+            direction: sign === 1 ? "forward" : "backward",
+            from: [source.page, source.start, source.length, source.exponent],
+            to: [via.page, via.start, via.length, via.exponent],
+          };
+          redLengthEdges.push(edge);
+
+          let afterViaLength = destination;
+          for (let step = 0; step < via.length; step += 1) {
+            afterViaLength = nextState(
+              radix,
+              alphabet,
+              addressOrigin,
+              sign,
+              afterViaLength,
+            );
+          }
+          const afterOneMore = nextState(
+            radix,
+            alphabet,
+            addressOrigin,
+            sign,
+            afterViaLength,
+          );
+          redLengthChains.push({
+            ...edge,
+            after_via_length: afterViaLength,
+            after_via_coordinate: [
+              Math.floor(afterViaLength / MOD),
+              afterViaLength % MOD,
+            ],
+            after_one_more: afterOneMore,
+            after_one_more_red: (redByExponent.get(afterOneMore) || [])
+              .map((span) => [span.page, span.start, span.length, span.exponent]),
+          });
+        }
+      }
+    }
+  }
+}
+assert.deepEqual(redLengthEdges, [
+  {
+    radix: 60,
+    addressOrigin: 0,
+    direction: "forward",
+    from: [15, 0, 9, 236],
+    to: [6, 71, 11, 456],
+  },
+  {
+    radix: 60,
+    addressOrigin: 0,
+    direction: "backward",
+    from: [7, 194, 14, 603],
+    to: [39, 119, 3, 516],
+  },
+  {
+    radix: 59,
+    addressOrigin: 1,
+    direction: "backward",
+    from: [33, 0, 10, 810],
+    to: [39, 119, 3, 516],
+  },
+]);
+const coherentRedLengthChains = redLengthChains.filter((chain) =>
+  chain.after_via_coordinate[0] === 22 &&
+  chain.after_via_coordinate[1] === 23 &&
+  chain.after_one_more_red.length > 0);
+assert.deepEqual(coherentRedLengthChains, [{
+  radix: 60,
+  addressOrigin: 0,
+  direction: "forward",
+  from: [15, 0, 9, 236],
+  to: [6, 71, 11, 456],
+  after_via_length: 661,
+  after_via_coordinate: [22, 23],
+  after_one_more: 748,
+  after_one_more_red: [
+    [15, 9, 11, 748],
+    [57, 0, 7, 748],
+  ],
+}]);
+
 // Independent length-segmentation charge over every ordered pair of the 17
 // nonzero red spans and the same eight navigation variants. Use the source
 // lengths only: advance by the first span length, then by the candidate target
@@ -460,6 +571,12 @@ const output = {
     phrase_indices: phraseIndices,
     phrase: phraseIndices.map((index) => words[index]).join(" "),
     boundary_states: boundaryStates,
+  },
+  red_length_walk: {
+    charged_source_variants: red.length * 8,
+    red_to_red_edges: redLengthEdges,
+    chains: redLengthChains,
+    coherent_chains: coherentRedLengthChains,
   },
   complete_red_pair_charge: {
     reachable_ordered_variant_hits: allRedReachable.length,
