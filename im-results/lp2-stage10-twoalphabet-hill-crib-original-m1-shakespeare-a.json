@@ -1,0 +1,24 @@
+{
+  "matrix": 1,
+  "d": 7,
+  "rowSum": 21,
+  "receiver": "original p33–39",
+  "N": 1680,
+  "F": 840,
+  "neq": 4,
+  "eq": 0,
+  "counts": [
+    {
+      "source": "Shakespeare",
+      "length": 217106,
+      "lo": 0,
+      "hi": 100000,
+      "pair": 21202,
+      "rank": 78798,
+      "unresolved": 0,
+      "hit": 0
+    }
+  ],
+  "hits": [],
+  "truth": null
+}
