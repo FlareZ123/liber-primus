@@ -490,6 +490,26 @@ These are natural-log probabilities per within-word GP29 bigram from 20K GP rune
 
 **Complete printed-word receiver (independent body interpretation):** treating each exactly printed whole word as a separate source polynomial, reducing modulo the same p3 quadratic and multiplying by frozen Q yields two indices in the authenticated signed-2016 register. Exact original parsing gives **50 p54 + 17 p55 = 67 complete words**. Nine outputs are actual consecutive lexical bigrams in the signed message, including isolated `THE MAP`, `THE PATH`, and `THE ROAD`; under the same parser and bigram set, however, **155 of the other 839 field multipliers outperform Q**, 105 including Q tie at nine, and Q ranks **235/840** after the specified adjacent-index tie-break (null mean **7.2583**). This disqualifies those isolated labels as a reliable body decryption. The additional source-fixed primitive-Q discrete-log interpretation of the whole words yields **zero** exact signed punctuation-clause interval hits, so it offers no body decoder. [Executable 840-multiplier comparison](../sims/agent47_p3q_wordpair_signed_gate_sft.cjs).
 
-The next causal step is therefore not additional constant/additive/multiplicative Q- or T-seed tuning. Require a first-party instruction fixing a *different* emission law and receiver, or derive a real prefix from the canonical semilinear red-span navigation chain above. The fixed second-order recurrence `v[n+2]=Bv[n+1]-Av[n]` remains an exact algebraic property, not by itself a body-cipher construction.
+## Source-selected p40–53 Q/p50 body-consumer gate
+
+The navigation route independently selects p40, whose own red-state register is `[5,8]), giving exponent (k=5\cdot29+8=153). Its eight-rune red opening fixes the receiver boundary. The untouched rune receiver is p40 offsets 8 onward, followed continuously by pages 41–49 and 51–53; page50 is the numeric table supplying the direction bytes, not part of the rune stream. This framing contains exactly **3,000 runes / 1,500 pairs**.
+
+I tested the most literal changing-state field consumer using the already-established (GF(29^2)) element (Q=[17,24]), (u^2=3u+8), and the source-derived p50 base-60 table. For each pair, use (Q^k) as a field key, then advance
+
+[
+k'=(k+T[k\bmod29])\bmod840,
+]
+
+where (T) is the p50 base-60 byte table. The state starts at the source-fixed (k=153); no seed, phase, alignment, or parameter search is performed. Both additive readouts (C\mp Q^k) and multiplicative readouts (Q^{\pm k}C) were tested. The final state after 1,500 pairs is 393.
+
+| Direct consumer | Additive (C-Q^k) | Additive (C+Q^k) | Multiplicative (Q^{-k}C) | Multiplicative (Q^kC) |
+| --- | ---: | ---: | ---: | ---: |
+| p50-direction stateful stream, p40–53 | 0.0345311 | 0.0344050 | 0.0345786 | 0.0345082 |
+
+For controls, the same receiver was tested under constant (Q) and constant (Q^{153}), in both additive and multiplicative directions. Their IoCs also remain between **0.0343650 and 0.0346773**. The uniform-GP29 reference is (1/29=0.0344828). None of the outputs contains credible plaintext; the first-rune outputs are available in the reproducer.
+
+This is a useful receiver-specific negative, not a general proof against every possible use of (Q): it rejects the direct field-power stream and constant-field interpretations on this source-selected p40–53 framing. It does not reject word-level ciphers, different nonlinear feedback, another independently selected receiver, or a different operation. Reproduction: [`sims/lp2_p40_53_qfield_receiver_gate_sft.cjs`](../sims/lp2_p40_53_qfield_receiver_gate_sft.cjs).
+
+The next causal step is therefore not additional constant/additive/multiplicative Q- or T-seed tuning, nor another p50-direction Q-power stream on p40–53. The source-fixed p40 receiver gate above rejects that direct consumer. Require a first-party instruction fixing a *different* emission law and receiver, or derive a real prefix from the canonical semilinear red-span navigation chain above. The fixed second-order recurrence `v[n+2]=Bv[n+1]-Av[n]` remains an exact algebraic property, not by itself a body-cipher construction.
 
 Reproducers: [`sims/lp2_p3_q_frobenius_dh_sft.cjs`](../sims/lp2_p3_q_frobenius_dh_sft.cjs) (field identities), [`sims/agent47_p3q_allstate_stream_sft.cjs`](../sims/agent47_p3q_allstate_stream_sft.cjs) (all-state original/positive-control gate).
