@@ -214,6 +214,45 @@ function terminalCycleSet(descriptors, start) {
   return sequence.slice(seen.get(row)).sort((a, b) => a - b);
 }
 
+/**
+ * Functional-graph topology as sorted (cycle length, basin size) pairs.
+ * @param {Array<{product:number}>} descriptors
+ * @returns {Array<{cycle:number, basin:number}>}
+ */
+function topologySignature(descriptors) {
+  const assigned = Array(descriptors.length).fill(-1);
+  const cycles = [];
+  for (let start = 0; start < descriptors.length; start += 1) {
+    if (assigned[start] >= 0) continue;
+    const seen = new Map();
+    const path = [];
+    let row = start;
+    while (assigned[row] < 0 && !seen.has(row)) {
+      seen.set(row, path.length);
+      path.push(row);
+      row = descriptors[row].product;
+    }
+    let cycleId;
+    if (assigned[row] >= 0) {
+      cycleId = assigned[row];
+    } else {
+      const cycle = path.slice(seen.get(row));
+      cycleId = cycles.length;
+      cycles.push(cycle);
+      for (const node of cycle) assigned[node] = cycleId;
+    }
+    for (let index = path.length - 1; index >= 0; index -= 1) {
+      if (assigned[path[index]] < 0) assigned[path[index]] = cycleId;
+    }
+  }
+  const basinSizes = Array(cycles.length).fill(0);
+  for (const cycleId of assigned) basinSizes[cycleId] += 1;
+  return cycles.map((cycle, index) => ({
+    cycle: cycle.length,
+    basin: basinSizes[index],
+  })).sort((left, right) => left.cycle - right.cycle || left.basin - right.basin);
+}
+
 const threeCycleBasin = [];
 const twoCycleBasin = [];
 for (let row = 0; row < 29; row += 1) {
@@ -241,6 +280,26 @@ assert.deepEqual(terminalCycleSet(kLayerDescriptors, state.p), [21,23,24]);
 for (const field of ["g","a","b","A","B","K","e","q"]) {
   assert.deepEqual(terminalCycleSet(kLayerDescriptors, state[field]), [0,2,4,25], `K-layer ${field}`);
 }
+
+const targetTopologies = [
+  [{ cycle: 1, basin: 20 }, { cycle: 3, basin: 9 }],
+  [{ cycle: 2, basin: 12 }, { cycle: 3, basin: 17 }],
+  [{ cycle: 3, basin: 4 }, { cycle: 4, basin: 25 }],
+];
+assert.deepEqual(topologySignature(fullLayerDescriptors), targetTopologies[0]);
+assert.deepEqual(topologySignature(qLayerDescriptors), targetTopologies[1]);
+assert.deepEqual(topologySignature(kLayerDescriptors), targetTopologies[2]);
+
+// Topology-only state identities. These were not used to select the window.
+assert.equal(1 + state.e, state.q);
+assert.equal(MOD - (1 + state.e), mod(state.p + state.K));
+assert.deepEqual([20, 9], [state.q * state.g, state.q + state.g]);
+assert.equal(state.K + state.e, state.g);
+assert.equal(MOD - (state.K + state.e), mod(-state.g));
+assert.deepEqual([12, 17], [state.q + state.A, state.b + state.K]);
+assert.equal(state.e + state.q, state.g + state.K);
+assert.equal(MOD - (state.e + state.q), state.p - 1);
+assert.deepEqual([4, 25], [state.q, state.p + state.K]);
 
 // Numbers-as-direction sends the PRODUCT cycle to physical p2->p13->p7.
 // Their full-page rune-count residues are a held-out state packet [-K,A^-1,g].
@@ -284,6 +343,8 @@ const roleSplitHits = [];
 const fullLayerCycleSignatureHits = [];
 const kLayerCycleSignatureHits = [];
 const allLayerCycleSignatureHits = [];
+const topologyHits = [[], [], []];
+const jointTopologyHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -309,6 +370,19 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
       q[row] = descriptor(values.slice(1, -1));
       k[row] = descriptor(values.slice(2, -2));
     }
+
+    const topologies = [
+      topologySignature(full),
+      topologySignature(q),
+      topologySignature(k),
+    ];
+    const topologyMatch = topologies.map(
+      (value, layer) => JSON.stringify(value) === JSON.stringify(targetTopologies[layer]),
+    );
+    topologyMatch.forEach((matches, layer) => {
+      if (matches) topologyHits[layer].push({ page: page.page, start });
+    });
+    if (topologyMatch.every(Boolean)) jointTopologyHits.push({ page: page.page, start });
 
     const fullLayerCycleSignature =
       full[26].product === 26
@@ -379,6 +453,26 @@ assert.deepEqual(fullLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
 assert.deepEqual(kLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
 assert.deepEqual(allLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
 
+assert.deepEqual(topologyHits, [
+  [
+    { page: 24, start: 95 },
+    { page: 34, start: 25 },
+    { page: 41, start: 52 },
+    { page: 47, start: 38 },
+  ],
+  [
+    { page: 11, start: 81 },
+    { page: 31, start: 79 },
+    { page: 47, start: 38 },
+  ],
+  [
+    { page: 5, start: 51 },
+    { page: 31, start: 93 },
+    { page: 47, start: 38 },
+  ],
+]);
+assert.deepEqual(jointTopologyHits, [{ page: 47, start: 38 }]);
+
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
   classification: "source-selected semantic/state readout; no general body plaintext inverse",
@@ -425,6 +519,9 @@ console.log(JSON.stringify({
         q_layer_cycle_signature_hits: fullCycleHits,
         inner_K_layer_cycle_signature_hits: kLayerCycleSignatureHits,
         all_three_layer_signature_hits: allLayerCycleSignatureHits,
+        topology_signatures: targetTopologies,
+        topology_hits: topologyHits,
+        joint_topology_hits: jointTopologyHits,
       },
     },
     physical_page_receiver: {
@@ -434,6 +531,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions; each full two-attractor layer signature occurs only at p47 start38 across all 3,870 matched windows.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Even topology-only cycle/basin cardinalities reproduce state arithmetic, and the three-layer topology jointly occurs only at p47 start38 across all 3,870 matched windows.",
 }, null, 2));
-console.log("SFT PASS: p47 SHED layers -> THE WAY -> three exact two-attractor PRODUCT state graphs");
+console.log("SFT PASS: p47 SHED layers -> THE WAY -> state-valued PRODUCT graph topology");

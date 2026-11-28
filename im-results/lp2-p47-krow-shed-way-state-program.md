@@ -201,6 +201,34 @@ The recovered DH/state fields also split into attractor basins in a repeatable w
 
 These role partitions are descriptive consequences of the frozen functions; they were not used to choose the receiver.
 
+### Topology cardinalities reproduce the recovered state algebra
+
+Ignore the identities of the attractor nodes and retain only functional-graph topology. The same three frozen layer maps encode state values in their cycle and basin cardinalities:
+
+| layer | cycle lengths | attractor-node total | transient-node total | basin sizes |
+| --- | --- | ---: | ---: | --- |
+| **a=6** | `1,3 = 1,e` | `4=q` | `25=p+K` | `20,9 = qg,q+g` |
+| **q=4** | `2,3 = K,e` | `5=g` | `24=-g` | `12,17 = q+A,b+K` |
+| **K=2** | `3,4 = e,q` | `7=g+K` | `22=p-1` | `4,25 = q,p+K` |
+
+Every row belongs to exactly one basin, so each basin pair sums to29 as required. These algebraic labels were noticed **after** the topology was computed; they are supporting state consistency, not independent predictions.
+
+A weaker, value-blind matched-window control charges only these topology signatures, without requiring any particular attractor node:
+
+- a-layer topology `(cycle,basin)={(1,20),(3,9)}`: **4 / 3,870** windows;
+- q-layer topology `{(2,12),(3,17)}`: **3 / 3,870** windows;
+- K-layer topology `{(3,4),(4,25)}`: **3 / 3,870** windows;
+- all three topologies jointly: **1 / 3,870**, exactly **p47 start38**.
+
+The individual topology hits are:
+```text
+a-layer: p24:95, p34:25, p41:52, p47:38
+q-layer: p11:81, p31:79, p47:38
+K-layer: p5:51,  p31:93, p47:38
+```
+
+This is useful because it does not ask for the favorable state-numbered cycle nodes. The source-selected p47 receiver is the sole window where all three recursive SHED depths simultaneously have the same state-shaped graph cardinalities.
+
 ### Complete matched-window control
 
 Charge every one of the **3,870** page-local 174-rune windows with the same 29×6 reshape and the same recursive SHED layers.
@@ -322,6 +350,7 @@ What is established computationally:
 - every nonempty SHED depth has exactly two PRODUCT attractors composed entirely of recovered state values/one-operation expressions: a-layer `{-e}` plus `{1,p-1,b}`, q-layer `{K,b-K,g+K}` plus `{1,-g}`, and K-layer `{F,K,p+K,q}` plus `{p-K,p,-g}`;
 - each layer's exact two-attractor signature occurs only at p47 start38 among all3,870 same-sized windows; all three jointly leave the same sole hit (nested controls, not independent probabilities);
 - the DH/state fields split into deterministic basins at each layer, including q-layer `{p,g}` versus `{a,b,A,B,K,e,q}` and K-layer `{p}` versus all eight remaining recovered fields;
+- even after discarding attractor-node identities, the three layer topologies encode state-sized cycle/basin cardinalities and their joint topology occurs only at p47 start38 among all3,870 matched windows;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -340,4 +369,4 @@ This later selector fixes the same endpoint without opening group47's rune value
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all six attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions, and charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all six attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.
