@@ -228,7 +228,111 @@
           "capacity": 2081,
           "deficit": 138
         },
-        "orderedLengthConflicts": 2376
+        "orderedLengthConflicts": 2376,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1618
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1544
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 87,
+              "cap": 62,
+              "excess": 25,
+              "firstConflict": 2341
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1340
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1853
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2099
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2244
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2135
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2647
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2300
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2745
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 164
+        }
       },
       {
         "offset": 1510,
@@ -246,7 +350,111 @@
           "capacity": 2081,
           "deficit": 137
         },
-        "orderedLengthConflicts": 2324
+        "orderedLengthConflicts": 2324,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1617
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1543
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2340
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1339
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1852
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2098
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2243
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2134
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2646
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2299
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2744
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 165
+        }
       },
       {
         "offset": 1511,
@@ -264,7 +472,111 @@
           "capacity": 2081,
           "deficit": 137
         },
-        "orderedLengthConflicts": 2340
+        "orderedLengthConflicts": 2340,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1616
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1542
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2339
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1338
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1851
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2097
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 39,
+              "cap": 31,
+              "excess": 8,
+              "firstConflict": 2303
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2133
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2645
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2298
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2743
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 164
+        }
       },
       {
         "offset": 1512,
@@ -282,7 +594,111 @@
           "capacity": 2081,
           "deficit": 136
         },
-        "orderedLengthConflicts": 2359
+        "orderedLengthConflicts": 2359,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1615
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1541
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2338
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1337
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1850
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2096
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2241
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2132
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2644
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2297
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2742
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 165
+        }
       },
       {
         "offset": 1513,
@@ -300,7 +716,111 @@
           "capacity": 2081,
           "deficit": 135
         },
-        "orderedLengthConflicts": 2377
+        "orderedLengthConflicts": 2377,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1614
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1540
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2337
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1336
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1849
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2095
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2240
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2131
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2643
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2296
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2741
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 165
+        }
       },
       {
         "offset": 1514,
@@ -318,7 +838,111 @@
           "capacity": 2081,
           "deficit": 134
         },
-        "orderedLengthConflicts": 2396
+        "orderedLengthConflicts": 2396,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1613
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1539
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2336
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1335
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 49,
+              "cap": 31,
+              "excess": 18,
+              "firstConflict": 1848
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2094
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2239
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2130
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2642
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2295
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2740
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 164
+        }
       },
       {
         "offset": 1515,
@@ -336,7 +960,111 @@
           "capacity": 2081,
           "deficit": 134
         },
-        "orderedLengthConflicts": 2400
+        "orderedLengthConflicts": 2400,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1612
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 61,
+              "cap": 31,
+              "excess": 30,
+              "firstConflict": 1538
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 88,
+              "cap": 62,
+              "excess": 26,
+              "firstConflict": 2335
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 53,
+              "cap": 31,
+              "excess": 22,
+              "firstConflict": 1334
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1847
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2093
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2238
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2129
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2641
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 33,
+              "cap": 31,
+              "excess": 2,
+              "firstConflict": 2489
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2739
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 164
+        }
       },
       {
         "offset": 1516,
@@ -354,7 +1082,111 @@
           "capacity": 2081,
           "deficit": 134
         },
-        "orderedLengthConflicts": 2333
+        "orderedLengthConflicts": 2333,
+        "orderedVariableLength": {
+          "failures": [
+            {
+              "word": "AND",
+              "variants": 1,
+              "count": 63,
+              "distinct": 63,
+              "cap": 31,
+              "excess": 32,
+              "firstConflict": 1611
+            },
+            {
+              "word": "I",
+              "variants": 1,
+              "count": 61,
+              "distinct": 60,
+              "cap": 31,
+              "excess": 29,
+              "firstConflict": 1537
+            },
+            {
+              "word": "THE",
+              "variants": 2,
+              "count": 88,
+              "distinct": 87,
+              "cap": 62,
+              "excess": 25,
+              "firstConflict": 2344
+            },
+            {
+              "word": "TO",
+              "variants": 1,
+              "count": 53,
+              "distinct": 52,
+              "cap": 31,
+              "excess": 21,
+              "firstConflict": 1402
+            },
+            {
+              "word": "YOU",
+              "variants": 1,
+              "count": 50,
+              "distinct": 50,
+              "cap": 31,
+              "excess": 19,
+              "firstConflict": 1846
+            },
+            {
+              "word": "A",
+              "variants": 1,
+              "count": 43,
+              "distinct": 43,
+              "cap": 31,
+              "excess": 12,
+              "firstConflict": 2092
+            },
+            {
+              "word": "MARCIUS",
+              "variants": 1,
+              "count": 40,
+              "distinct": 40,
+              "cap": 31,
+              "excess": 9,
+              "firstConflict": 2237
+            },
+            {
+              "word": "IN",
+              "variants": 1,
+              "count": 38,
+              "distinct": 38,
+              "cap": 31,
+              "excess": 7,
+              "firstConflict": 2128
+            },
+            {
+              "word": "OF",
+              "variants": 1,
+              "count": 35,
+              "distinct": 35,
+              "cap": 31,
+              "excess": 4,
+              "firstConflict": 2640
+            },
+            {
+              "word": "HE",
+              "variants": 1,
+              "count": 34,
+              "distinct": 34,
+              "cap": 31,
+              "excess": 3,
+              "firstConflict": 2293
+            },
+            {
+              "word": "NOT",
+              "variants": 1,
+              "count": 32,
+              "distinct": 32,
+              "cap": 31,
+              "excess": 1,
+              "firstConflict": 2738
+            }
+          ],
+          "minimumIndependentWordPairDeficit": 162
+        }
       }
     ],
     "controls": 39760
