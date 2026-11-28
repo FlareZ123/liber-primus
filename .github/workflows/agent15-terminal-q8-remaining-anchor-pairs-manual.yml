@@ -1,0 +1,58 @@
+name: Agent15 terminal q8 remaining anchor partitions
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 29
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        include:
+          - first: 54
+            second: 12
+          - first: 54
+            second: 45
+          - first: 54
+            second: 13
+          - first: 47
+            second: 12
+          - first: 47
+            second: 45
+          - first: 47
+            second: 13
+          - first: 12
+            second: 45
+          - first: 12
+            second: 13
+          - first: 45
+            second: 13
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact bounded original search using verified moment sieve
+        env:
+          FIRST: ${{ matrix.first }}
+          SECOND: ${{ matrix.second }}
+        run: |
+          set -euo pipefail
+          test "$(git hash-object sims/lp2_q8_terminal_anchor_moment_sieve.cpp)" = 86f663450212a5e713c35b3133aa3bcef347b3b5
+          g++ -std=c++17 -O3 -pthread sims/lp2_q8_terminal_anchor_moment_sieve.cpp -o "$RUNNER_TEMP/solver"
+          set +e
+          "$RUNNER_TEMP/solver" resources/control/english_wordfreq_textblob.txt 0 1500 2 "$FIRST" "$SECOND" 2>&1 | tee "$RUNNER_TEMP/result.txt"
+          rc=${PIPESTATUS[0]}
+          set -e
+          test "$rc" -le 1
+          grep '^RESULT ' "$RUNNER_TEMP/result.txt" > "$RUNNER_TEMP/summary.txt"
+          cat "$RUNNER_TEMP/summary.txt"
+          # A completed negative or timeout must be separately adjudicated from the result line.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q8-partition-${{ matrix.first }}-${{ matrix.second }}
+          path: |
+            ${{ runner.temp }}/summary.txt
+            ${{ runner.temp }}/result.txt
+          retention-days: 7
