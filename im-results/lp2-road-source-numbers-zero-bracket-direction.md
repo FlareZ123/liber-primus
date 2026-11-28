@@ -96,6 +96,32 @@ These four tokens were frozen before interpretation. Under the canonical 60-char
 
 Neither radix supplies a direct four-word signed-message address: the authenticated 2016 message has 43 parsed words, and only the first raw value21 is in range in either reading (`IS`); the other three require an extra modular/index conversion that the source does not select. The direct GP29 reductions likewise yield no typed instruction or known four-value key/state object. Individual coincidences with previously used DH scalars are not a serializer and were not promoted.
 
+### Base60 → GP29 signed-word address gate — Director #3521
+
+A later bounded test grants the extra modular conversion **only for base60**, because the independent Q/ROAD work selects that radix. The frozen values remain `[21,57,150,251]`; reducing them modulo29 gives exactly:
+
+```text
+[21,28,5,19]
+```
+
+Charge only the two index origins requested by the Director issue. Under the selected zero-origin register:
+
+```text
+21 28 5 19 -> IS / THE / EPIPHANY / THEIR
+```
+
+Under the one-origin rival:
+
+```text
+21 28 5 19 -> MEANING / ARE / EMPTY / MAP
+```
+
+Neither four-word result is a contiguous phrase in the authenticated signed source. More importantly, neither selects one new typed receiver or reversible operation. The supported zero-origin reading contains **no** navigation codeword from the established PRIMUS/WAY/MAP/ROAD/DIRECTION/VERIFY/OPENPGP vocabulary. The one-origin rival contains only a terminal **MAP** at the fourth position; the four distinct numeric directions still remain `p21,p28,p5,p19`, so that isolated label does not identify one receiver or operation.
+
+This closes the exact **base60 core → mod29 → signed-word address** hypothesis without changing the raw bracket/core evidence. No base59, reversal, rotation, alternative modulus, phase, or additional cipher is licensed.
+
+Reproducer: `sims/lp2_p50_zero_bracket_core_wordmap_gate_sft.cjs`.
+
 This is a finite negative for the **literal row-major 6×6 → shed twice → direct core** reading only. It does not reject the zero bracket itself, nor does it license rotating the square, choosing alternate centers, treating the four tokens as bytes for a new cipher family, or adding a fitted cross-domain transform.
 
 Windows Node22 source test [run 46161466316](https://github.com/FlareZ123/liber-primus/actions/runs/46161466316) passed on the committed SFT.
