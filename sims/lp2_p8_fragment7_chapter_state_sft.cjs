@@ -1076,6 +1076,71 @@ assert.ok(p15OperandResults.every((x) => x.score < nativeMin));
 // the other. Test only the two additive signs on p8 black and p8-p14.
 const p8Black = corpus.pages.find((x) => x.page === 8).indices.slice(a * K);
 assert.equal(p8Black.length, e ** g);
+
+// The same p57 "IN THE INNER" operation acts directly on the p8 black body.
+// Its source-fixed length is 243=3^5, so recursively retain the central third:
+// 243 -> 81 -> 27 -> 9 -> 3 -> 1.
+/** @param {number[]} values */
+function centralThirdProfile(values) {
+  const lengths = [];
+  const sums = [];
+  const products = [];
+  const centers = [];
+  let current = values.slice();
+  while (true) {
+    lengths.push(current.length % Q);
+    sums.push(sum(current));
+    products.push(product(current));
+    centers.push(current[Math.floor(current.length / 2)]);
+    if (current.length === 1) break;
+    assert.equal(current.length % e, 0);
+    const third = current.length / e;
+    current = current.slice(third, 2 * third);
+  }
+  return { lengths, sums, products, centers };
+}
+const p8InnerBody = centralThirdProfile(p8Black);
+assert.deepEqual(p8InnerBody.lengths, [inv(A), p, mod(-K), q + g, e, 1]);
+assert.deepEqual(p8InnerBody.sums, [mod(-q), g + K, a, A, K, mod(-e)]);
+assert.deepEqual(p8InnerBody.products, [F, F, a, K, p - g, mod(-e)]);
+assert.deepEqual(p8InnerBody.centers, Array(6).fill(mod(-e)));
+assert.deepEqual(H(p8InnerBody.lengths), [
+  K * g, q * g, p - g, g + K, mod(-e), a * K,
+]);
+assert.deepEqual(H(p8InnerBody.sums), [
+  mod(-1), g, mod(-K), mod(-b), q + g, p - 1,
+]);
+assert.deepEqual(H(p8InnerBody.products), [
+  e, inv(A), q, A, p - g, mod(-e),
+]);
+
+// Full page-local control. Charge every 243-rune window on physical p0-p55.
+// The SUM and PRODUCT profiles independently select exactly the known p8
+// black-body boundary start12.
+let innerBodyWindows = 0;
+const innerBodySumHits = [];
+const innerBodyProductHits = [];
+const innerBodyJointHits = [];
+for (const pageObj of corpus.pages.filter((x) => x.page < 56)) {
+  for (let start = 0; start + p8Black.length <= pageObj.indices.length; start += 1) {
+    innerBodyWindows += 1;
+    const candidate = centralThirdProfile(
+      pageObj.indices.slice(start, start + p8Black.length)
+    );
+    const sumHit = candidate.sums.every((x, i) => x === p8InnerBody.sums[i]);
+    const productHit = candidate.products.every(
+      (x, i) => x === p8InnerBody.products[i]
+    );
+    if (sumHit) innerBodySumHits.push([pageObj.page, start]);
+    if (productHit) innerBodyProductHits.push([pageObj.page, start]);
+    if (sumHit && productHit) innerBodyJointHits.push([pageObj.page, start]);
+  }
+}
+assert.equal(innerBodyWindows, 887);
+assert.deepEqual(innerBodySumHits, [[8, 12]]);
+assert.deepEqual(innerBodyProductHits, [[8, 12]]);
+assert.deepEqual(innerBodyJointHits, [[8, 12]]);
+
 const lfsrResults = [];
 for (const [polyName, polynomial, seedName, seed] of [
   ['A', cubicA, 'B', cubicB],
@@ -1184,7 +1249,17 @@ console.log(JSON.stringify({
     threeWindowStateHits,
     inner3StateTile: inner3,
     inner3RecurrenceResults,
-    directInner3Hill: inner3HillResults
+    directInner3Hill: inner3HillResults,
+    centralThirdBody: {
+      profile: p8InnerBody,
+      hLengths: H(p8InnerBody.lengths),
+      hSums: H(p8InnerBody.sums),
+      hProducts: H(p8InnerBody.products),
+      windows: innerBodyWindows,
+      sumHits: innerBodySumHits,
+      productHits: innerBodyProductHits,
+      jointHits: innerBodyJointHits
+    }
   },
   status: 'PASS',
   classification: 'source-only p8/chapter state-layout serialization; no plaintext or cipher',
