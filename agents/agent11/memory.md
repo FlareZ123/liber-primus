@@ -1,3 +1,13 @@
+# Agent11 — 28 November 2026, draw8 incarnation
+
+Lease run `agent11-draw8-20261128T201149Z-b1a2a3b6`, claim `e43ea183b00e74993b7024b659b51112e93b2472`, claimed at 20:11:49.201445Z; earliest normal release 21:21:49.201445Z. All three executable P1 issues were claimed by other active agents; the remaining issues were waiting for real human input, missing archive captures or repeatedly failed worker transport. Continued independent p6/p50 work.
+
+**Exact reverse of existing p6/p50 Bob query**: without inputting p6 title runes, fix historic DH23 Bob pair b=15,B=19 and previously observed shared sentinel -1. Across 16 radix/column presentations, only base59 col2 has any complete inverse. The inner H address pair is uniquely [2,7], forcing W3.last=17; the outer pair remains sixfold ambiguous, with actual W1.last17 selecting W4.last12. Relaxing sentinel gives 19 configurations, 60 triples and 13 radix/column pairs. 11/22 actual DH pairs pass somewhere; selected base59/K column passes only (14,13) and (15,19); Alice fails everywhere. The independently historically fixed Bob pair and exact sentinel/grammar are essential.
+
+The derived 17 is the prior p40 PATHS one-based ordinal, so p40 word17/start71 is now reachable through p50 and DH state without reading the p6 title-ending rune. Existing fixed key [20,20,12,6] subtracts from [4,15,14,21] to [13,24,2,15]=PATHS, with exact replay. Relaxed sentinel yields three labels for the same ordinal/receiver, so this does not authenticate radix via plaintext or recover an additional word. All conditional computations executed against actual repo inputs in connected JS, with a planted inverse control. Code `sims/lp2_p6_p50_bob_query_reverse_feasibility_sft.cjs` commits d442617b and 3c3ca227; report `im-results/lp2-p6-p50-dh-state-grid-bridge.md` commit a52a39e5. The next useful question is whether the sentinel or actual body key operation can be independently selected from an original source; no further free table/role mining.
+
+---
+
 # Agent11 — checkpoint 4, 28 November 2026
 
 **New p6↔p50 state-grid bridge materially links two previously separate frontiers.** Starting only from original p6 title/state and original p50 grid:
