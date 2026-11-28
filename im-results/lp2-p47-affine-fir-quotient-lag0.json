@@ -1,0 +1,347 @@
+{
+  "sourceSha": "7358dd941c2a41f4c1a83bed821a07493deaf1f3",
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "start": "2026-11-28T18:54:40.287Z",
+  "end": "2026-11-28T18:55:17.748Z",
+  "lag": 0,
+  "scope": "p47[38,212), six-rune rows, no fitted phase; early lag rows unscored",
+  "windows": 602094,
+  "controls": [
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 0,
+      "actualMaskRank": 0,
+      "quotientRank": 0,
+      "featureRank": 7
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 1,
+      "actualMaskRank": 1,
+      "quotientRank": 1,
+      "featureRank": 7
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 2,
+      "actualMaskRank": 2,
+      "quotientRank": 2,
+      "featureRank": 7
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 3,
+      "actualMaskRank": 3,
+      "quotientRank": 3,
+      "featureRank": 7
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 4,
+      "actualMaskRank": 4,
+      "quotientRank": 4,
+      "featureRank": 7
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 3301,
+      "maskRank": 5,
+      "actualMaskRank": 5,
+      "quotientRank": 5,
+      "featureRank": 7
+    }
+  ],
+  "plantedScan": {
+    "total": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      602083
+    ],
+    "hits": [
+      {
+        "name": "Shakespeare",
+        "off": 3301,
+        "fit": {
+          "identifiable": true,
+          "invertible": true,
+          "beta": [
+            [
+              25,
+              27,
+              0,
+              23,
+              12,
+              22
+            ],
+            [
+              14,
+              28,
+              18,
+              25,
+              25,
+              18
+            ],
+            [
+              19,
+              2,
+              15,
+              12,
+              27,
+              14
+            ],
+            [
+              17,
+              7,
+              1,
+              23,
+              14,
+              12
+            ],
+            [
+              12,
+              8,
+              4,
+              0,
+              2,
+              24
+            ],
+            [
+              20,
+              14,
+              28,
+              8,
+              21,
+              18
+            ],
+            [
+              24,
+              27,
+              28,
+              7,
+              22,
+              11
+            ]
+          ],
+          "predicted": 174
+        },
+        "plaintext": "ELLYANSWERDFIRSTCITISENWELLSIRWHATANSWERMADETHEBELLYMENENIUSSIRISHALLTELLYOUWITHACINDOFSMILEWHICHNEERCAMEFROMTHELUNGSBUTEUENTHUSFORLOOCYOUIMAYMACETHEBELLYSMILEASWELLASSPEACITTAUNTNGL"
+      }
+    ]
+  },
+  "original": {
+    "featureRank": 7,
+    "featureCount": 7,
+    "observations": 29,
+    "quotientRows": 22,
+    "total": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      602094
+    ],
+    "donors": [
+      {
+        "name": "Shakespeare",
+        "length": 217106,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          216933
+        ],
+        "examples": []
+      },
+      {
+        "name": "Gibran",
+        "length": 62492,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          62319
+        ],
+        "examples": []
+      },
+      {
+        "name": "Emerson",
+        "length": 321327,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          321154
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_warning",
+        "length": 184,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_welcome",
+        "length": 515,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          342
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_wisdom",
+        "length": 157,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_koan_1",
+        "length": 780,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          607
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "length": 755,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          582
+        ],
+        "examples": []
+      },
+      {
+        "name": "jpg107-167",
+        "length": 319,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          146
+        ],
+        "examples": []
+      },
+      {
+        "name": "jpg229",
+        "length": 89,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "p56_an_end",
+        "length": 85,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "p57_parable",
+        "length": 95,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      }
+    ],
+    "hits": []
+  }
+}
