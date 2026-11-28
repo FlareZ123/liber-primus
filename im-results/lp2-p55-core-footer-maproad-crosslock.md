@@ -113,6 +113,34 @@ This is the first bounded consumer in the current route that uses the p55 footer
 
 The endpoint pages are already typed by the corridor's frozen self-index receiver grammar. MAP-depth q selects physical **p47**, hence page-local **group47** before its values are opened; that group is the existing six-rune line-wrap object at offsets206..211. MAP-depth K selects physical **p46**, hence **group46**; its raw `(length,sum,product)=(5,22,4)` signature is unique across all **2,928** page-local groups. Those raw/framing properties are the receiver evidence. Their DH-role annotations remain retrospective and are not upgraded by this cross-lock.
 
+## Solved p57 positive control for the base60/K map primitive
+
+The same recursive word-shedding operation can be charged on the **solved instruction page itself**, with no unknown plaintext target. Canonical physical p57 has recursive centers
+
+```text
+[24,9,0,1,7,2,9]
+core GP0 = 52
+```
+
+Those are also the centers of the known solved p57 plaintext word segmentation. Original p50 cell52 is `1Q`; base60 gives start86. Applying the already reused K=2 pointer depth gives
+
+```text
+86 -> 111 -> 115
+```
+
+and **115 is exactly GP-prime(WITHIN)**. Among the 20 solved p57 words, WITHIN is the sole word with GP-prime sum115. Continuing to the locally known q=4 depth gives192.
+
+Extend the unchanged recursive-core→p50→(K,q) calculation to every physical p0–p57 page whose core sum can address p50. There are **14** such pages. The only duplicated base60 `(K,q)` endpoint pair is:
+
+```text
+p49 -> (115,192)
+p57 -> (115,192)
+```
+
+No other two addressable pages share their pair. Under the matched base59 pointer map there are **zero duplicated endpoint pairs**; solved p57 gives `(148,41)`, and 148 is not a GP-prime sum of any solved p57 word.
+
+This supplies a native solved-page control for the exact **base60 + K-depth pointer primitive** already active in the p49 branch before the new p55 test. It also strengthens cell115 as the WITHIN node without using p55 ciphertext values. P55 is then a held-out divergence of the same primitive: its K/q pair is the unique forward-consecutive physical-page pair `46→47`.
+
 The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. Do not turn K/q or the footer into a periodic pad. The next decisive test is whether the already fixed p47/p46 downstream machinery yields a fresh consequence from this p55 entry without adding another receiver choice or changing its descriptor grammar.
 
 ## Reproduction

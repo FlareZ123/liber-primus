@@ -40,7 +40,9 @@ Now apply the already established canonical byte-pointer operation for exactly t
 114 -> 197 -> 115.
 ```
 
-Cell115 is the same independently selected convergence node from the p27 H8 route, has value `GP-prime(WITHIN)=115`, and literally prints **`47`**. Thus the canonical branch gives a complete navigation return:
+Cell115 is the same independently selected convergence node from the p27 H8 route, has value `GP-prime(WITHIN)=115`, and literally prints **`47`**. A later solved-page control independently supports this exact base60/K pointer primitive: recursively shedding the canonical solved p57 words gives core sum52; base60 p50[52]=86 and K=2 pointer edges land at115, which is uniquely GP-prime(WITHIN) among p57's 20 solved words. Across all 14 addressable p0–p57 page-core objects, the only duplicated base60 (K,q) endpoint pair is p49/p57=(115,192); base59 has no duplicated pair. See [p55 MAP/ROAD cross-lock, solved control section](lp2-p55-core-footer-maproad-crosslock.md).
+
+Thus the canonical branch gives a complete navigation return:
 
 ```
 p47 H6 -> literal49 -> p49

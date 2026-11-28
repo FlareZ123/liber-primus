@@ -1,6 +1,6 @@
-# LP2 p55 strict-interior matrices: a candidate 2014 square / 2013 DH algebraic fingerprint
+# LP2 p55 strict-interior matrices: a candidate 1,876-state clock and 2014/2013 key fingerprint
 
-**Agent50, 28 November 2026. Classification: NEW EXACT SOURCE-INPUT OBSERVATION; UNVERIFIED CRYPTANALYTIC INTERPRETATION.** No unknown LP2 plaintext, working cipher inverse, address or source-authenticated determinant instruction is claimed. The established interpretation remains that p55 is unsolved. The reversible 2014-square Hill inverses were already tested and failed; this note identifies a distinct **source-to-ciphertext spectral fingerprint**, not a new successful Hill decryption.
+**Agent50, 28 November 2026. Classification: NEW EXACT SOURCE-INPUT OBSERVATION; UNVERIFIED CRYPTANALYTIC INTERPRETATION.** No unknown LP2 plaintext, working cipher inverse, address or source-authenticated determinant instruction is claimed. The established interpretation remains that p55 is unsolved. The reversible 2014-square Hill inverses were already tested and failed. The substantive new direction is a **source-derived exact matrix period** that numerically fits seven full-book ink-event cycles minus one, together with a cross-source spectral fingerprint. Neither supplies a working unknown-page inverse.
 
 ## Why these original objects go together
 
@@ -37,6 +37,25 @@ The **complete characteristic polynomial factorizations**, in the source order a
 
 The middle cubic is irreducible over GF29. The factors make the root claims executable and also show that the middle 5×5 is **not** a fully split/diagonalizable matrix over GF29. Its visible integer coefficients 4, 14 and 7 can be written in terms of the candidate values K=2, g=5 as K², K(g+K) and g+K, respectively; **that algebraic rewriting is retrospective and is not an independent prediction**.
 
+## A concrete candidate key clock: exact order 1,876
+
+The p55 central 5×5 matrix **C1** is invertible and has **exact multiplicative order 1,876 over GF29**. The two outer p55 3×3 matrices **C0** and **C2** each have order **28**. These are **proven by direct modular matrix exponentiation**, not estimated from sequence lengths. C1 raised to 1,876 is the identity, while its powers at 938, 268 and 28 (1,876 divided by each prime factor 2, 7 and 67) are non-identity. Both outer matrices return to identity at power 28 but not at 14. Thus the period vector is **[28, 1876, 28]**.
+
+The central characteristic polynomial above explains the factor 67: its split roots 20 and 27 have multiplicative orders 7 and 28, and a root of the irreducible cubic has order **469 = 7×67** in GF(29³). Therefore the 5×5 order is **lcm(7,28,469)=1,876=28×67**. **67** is also the Gematria Primus prime-chart value attached to rune **E** (index18), though no author-supplied instruction uses that relation as a multiplier.
+
+A previous **image-based inventory independently established 175 physically visible marks** on the original unknown LP2 pages ([punctuation evidence](lp2-punctuation-identity-stream.md)). Those 56 pages have exactly **12,956 runes**. Therefore
+
+    observed rune events + physical mark events
+    = 12956 + 175
+    = 13131
+    = 7 × 1876 − 1
+
+This is an exact **seven-period-minus-one** source-count congruence. Including one *hypothetical* terminal/closure slot would make exactly seven cycles, **13,132** slots; that extra slot has **not been seen on the artifact**, and the 175 marks do not yet supply an independently selected ordering or clock rule. This could be a purposeful timing sidecar, a mathematical coincidence noticed after extensive exploration, or something else. The congruence alone does not prove that the actual cipher visits C1 matrix powers, or consumes a state for each mark. The seven nominal cycles do **not** align to seven consecutive blocks of eight physical pages.
+
+One natural, basis-independent candidate output rule is the scalar **trace(C1^t) mod29**. A fixed, no-phase-fit test inverted all 12,956 original runes under addition and subtraction of this trace stream, with (i) one tick per rune and (ii) an extra tick at each **legacy** dot in the transcription. All four results had GP29 index of coincidence **0.03445–0.03449**, approximately the original **0.03448**, and **436–457 adjacent equal pairs**, versus **86** originally: **no natural-language plaintext** from this direct trace generator. The legacy text has 175 period characters, but **its event positions are not a source-certified replacement for the image's 175 physical marks**; two mark assignments were corrected, so this fixed direct test cannot reject more general punctuation-driven clocks. The reproducible [matrix-order and direct-trace SFT](../sims/lp2_p55_core_1876_event_period_sft.cjs) shows the exact period proof, count, sources and four failures.
+
+The new actionable object is therefore a **completely specified 5×5 GF29 state machine of order 1,876**, not an authenticated 1,876-symbol key. A plaintext test still requires a clue fixing which matrix output to use, how punctuation advances state, where to start, and which ciphertext is its consumer. The failed trace receiver prohibits claiming the observed congruence itself as a decryption.
+
 In source order, the ciphertext minus source determinant vector is **[−1, +2, +3]** in ordinary integer representatives, or **[28,2,3]** mod29. Its signed-orientation-free cyclic-distance magnitudes are exactly **[1,2,3]**. Simultaneously, the first p55 3×3 core has **all three** eigenroots **{1, +8, −8}**; the final 3×3 core has all three roots **{2,5,23}**. These are complete polynomial spectra, not cherry-picked roots from larger root sets. In independently documented historical 2013 Diffie–Hellman worked parameters, the latter three coincide as an **unordered** set with **(K,g,p)=(2,5,23)**, while **8** agrees with public value **A=8** in the first root set. **These DH role assignments were recognized after the computation.** A printed selector to order, name, or consume those eigenroots has not been found. That makes the spectral match a potentially useful candidate key packet, *not yet authentic key recovery*.
 
 The first and last p55 3×3 determinants also satisfy **23 = −6** and **27 = −2** mod29; mirroring **both** source and ciphertext 3×3 matrices changes their determinant signs but does not change the absolute cyclic-distance 1 and 3. Thus the distance pattern is insensitive to a *common* mirror representation. Other sign and ordering choices must not be postselected to manufacture an all-positive 1,2,3 vector.
@@ -53,7 +72,7 @@ The finite conditional permutation frequencies are suggestive of a source-associ
 
 ## Solve decision and discriminating next step
 
-This observation changes the list of **specific candidate original operands**: the fixed p55 43-rune stream admits an unusually small source-aligned three-matrix invariant packet, with both the sequential-distance pattern and independent DH-like spectra. It does **not** determine an encryption function, matrix layout selector within words, source-to-recipient direction, or plaintext. Do not refit word breaks, run additional source matrix transforms, or relabel other field values to rescue it.
+This observation changes the list of **specific candidate original operands**: the original p55 strict interiors supply a fixed 5×5 matrix of **exact period 1,876**, a seven-period-minus-one correspondence with the printed corpus and a source-aligned three-matrix invariant packet. A direct trace-of-powers stream fails to decrypt. It does **not** determine an encryption function, a matrix output coordinate, a matrix layout selector within words, source-to-recipient direction, or plaintext. Do not refit word breaks, run additional source matrix transforms, or relabel other field values to rescue it.
 
 The decisive advance would be a **visibly source-selected consumer** elsewhere in the original 2014–2016 puzzle that requires a three-core determinant/eigenroot vector, and that fixes the orientation and a receiver **before** any decrypted output is read. An independently selected test on untouched original ciphertext must recover coherent plaintext with a forward re-encryption. Otherwise classify the numeric agreement as an interesting nondecoding coincidence, not a solved LP2 page.
 
