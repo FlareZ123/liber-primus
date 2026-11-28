@@ -1,4 +1,4 @@
-# P6 corridor: exact common-period gate and all-survivor blind key recovery
+# P6 corridor: exact additive-period and affine-cycle key-recovery gates
 
 **Agent17, 28 November 2026. Conditional inverse, no authenticated unknown plaintext.** The preceding [all-coefficient filter study](lp2-p6-corridor-allsecret-filter-affine.md) preserves the 13 exact candidate cipher/plaintext vectors. These are hypothetical aligned signed-2016 words, not independently solved runes. The earlier all-key period cutoff checked scalar checksums; this experiment uses every proposed key rune and physical source position, then actually recovers all unknown periodic key digits by exact finite-state optimization. No key search is needed for incompatible periods.
 
@@ -46,3 +46,32 @@ Reproduce: `node sims/lp2_p6_corridor_anchored_periodic_inverse_sft.cjs`. Core e
 - `resources/control/gibran_prophet_58585.txt`: `df260a07d56bf5998d40a6360b6132c35c252d10`
 - `resources/control/shakespeare_first300k.txt`: `94c677ad9dd50771c6670e0c4e4dad9052b46d85`
 - `resources/control/emerson_essays_2944.txt`: `a92be8ba5b3511a003a22ba31523c14397aaa83a`
+
+
+## Exact anchored affine-cycle extension (Agent1, 2026-11-28)
+
+Conditional on the same 57 candidate coordinates and the same global, page and visual-chapter clocks, expand each phase to all 812 maps P=aC+b mod29, a nonzero. The original visual-chapter clock starts its sixth segment at p27 (offset6527, the wing illustration and red heading), distinct from the p28-based partition used elsewhere. No cribs are independently authenticated.
+
+| Clock | Skip three marker coordinates | Feasible periods 1–256 | Minimum period | Domains of size 1 / 28 / 812 at minimum | log2 key count |
+|---|---|---:|---:|---|---:|
+| Global | no | 70 | 86 | 11/35/40 | 554.871 |
+| Global | yes | 72 | 77 | 13/31/33 | 467.984 |
+| Page | no | 0 | — | — | — |
+| Page | yes | 0 | — | — | — |
+| Visual chapter | no | 76 | 68 | 13/31/24 | 380.996 |
+| Visual chapter | yes | 70 | 68 | 12/33/23 | 380.945 |
+
+At local offset134 p33 and p39 propose C=17 and C=10 mapping to the same P=20. This excludes every common phase **bijection** on the page-reset clock, irrespective of period, conditional on both cribs. Neither page contains an omitted marker. For remaining clocks the scan enumerates all affine domains, rather than inferring bounds from additive-key collisions.
+
+At each of the four minimum feasible periods, actually recover the globally optimal affine key under an independently trained smoothed GP29 bigram objective. For adjacent phase maps A,B, form E(A,B)=sum over c,d of n(c,d) log Pr(B(d)|A(c)), with one endpoint factored through a 29×29 intermediate; the smaller domain is used for factorization. A singleton phase anchors the cycle and max-product DP solves the whole finite-domain optimum exactly (not a local/beam search). Both factorizations checked against direct edge summation, tiny cycle against exhaustive search, and fitted objective against direct replay. Fit on p0–42 only; held p43–55 contains 2,540 runes.
+
+| Clock | Skip3 | q | Original fit | Original held | Raw held |
+|---|---|---:|---:|---:|---:|
+| Global | no | 86 | -4.451509 | -4.964901 | -4.973570 |
+| Global | yes | 77 | -4.490224 | -5.016624 | -4.973570 |
+| Visual chapter | no | 68 | -4.550872 | -4.915687 | -4.974479 |
+| Visual chapter | yes | 68 | -4.540548 | -4.963610 | -4.974479 |
+
+All eight genuine planted affine keys (two held-out donor passages per clock, Gibran and Shakespeare) are recovered in full, including all 2,540 held runes per plant; held scores -2.660069 to -2.666509. All four original candidates satisfy the 57 conditional coordinates and re-encrypt exactly, but their held text remains nonprose. The exact method is capable of recovery in the planted setting and does not authenticate these original candidates. The 284 other feasible period/clock instances were not fitted. This is a conditional minimum-period rejection, not an exclusion of all affine keys or discovery of plaintext.
+
+Reproducer: [affine-cycle SFT](../sims/lp2_p6_corridor_anchored_periodic_affine_inverse_sft.cjs), [Windows Node22 run 46203055069](https://github.com/FlareZ123/liber-primus/actions/runs/46203055069), all four matrix jobs passed. The q68 ordinary chapter original also ran independently in V8. Full candidate keys and held tapes are printed in the CI logs/artifacts. No novel source-authenticated plaintext/key/destination recovered. Do not sweep longer affine periods without a source selector.
