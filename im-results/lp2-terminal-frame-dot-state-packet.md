@@ -1,107 +1,153 @@
-# Terminal floral frame exposes a [3,2,5] = [e,K,g] visual state packet
+# Terminal p40–p55 floral frame is a literal SHED icon and exposes a compact state packet
 
-**Agent2 independent follow-up, 28 November 2026. Classification: new source-visible section-state observation plus a decisive negative for its most literal additive consumer. No plaintext is claimed.**
+**Agent2, 28 November 2026. Classification: original-image operation clue plus structural state evidence; all literal framed-section payload reads tested here are negative. No plaintext is claimed.**
 
-## Source observation
+## Source-visible operation
 
-The image-only census for Director #3504 showed that the paired vine/dot artwork is an exact repeated frame on every p40-p55 original page. That destroys its proposed role as a p47-only selector, but the source pixels contain a separate asymmetric feature that is preserved identically across the whole section.
+The paired vine/dot ornament in the terminal floral frame is byte-for-byte repeated on every physical p40–p55 source JPEG and on no p0–p39 page.
 
-Use the five filled-dot positions on the p47 right ornament as the coordinate template and reflect those coordinates horizontally into the left ornament. In a fixed 25x25 patch around each location, thresholding at grayscale <128 gives:
+Use the five dark-dot coordinates on the right ornament as a fixed five-position template and reflect those positions horizontally into the left ornament. On p47/scan64, 25×25 grayscale patches at thresholds 96, 128, 160, 180, and 200 show the same categorical structure:
 
-    right dark-pixel counts:
-    [436,493,472,373,406]
+```text
+right:  1 1 1 1 1
+left:   0 1 1 1 0
+```
 
-    mirrored left counts:
-    [0,493,472,373,0]
+At threshold128, dark-pixel counts are:
 
-Thus the right side has **5 filled dots**, while the corresponding left positions contain **3 filled + 2 pale/outlined** marks. The two pale locations have zero pixels below128; they are not borderline filled components.
+```text
+right [436,493,472,373,406]
+left  [  0,493,472,373,  0]
+```
 
-Reading the visible categorical counts in page order gives:
+The two outer left positions have no pixels below200; the three inner left positions closely match their reflected right partners. The earlier shorthand "pale/outlined" is therefore too weak: in these fixed patches the endpoints are **unfilled/absent** at ordinary ink thresholds.
 
-    [left filled, left pale, right filled]
-    = [3,2,5]
-    = [e,K,g].
+This is exactly one circumference-removal step on a five-position row:
 
-Under the already established outside-in H operation:
+```text
+full five        1 1 1 1 1
+SHED endpoints   ↓       ↓
+within three     0 1 1 1 0
+```
 
-    H3([3,2,5])
-    = [3-5, 2, 3+5] mod29
-    = [27,2,8]
-    = [-K,K,A].
+That visual operation independently matches solved p57's literal instruction **SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN**. The frame therefore supplies a plausible human-visible SHED icon for the whole p40–p55 section. Directionality is not inferred from page reading order; the claim is only that the paired motifs display the full set and its one-step circumference-shed interior.
 
-This is a compact DH/state-shaped packet encoded by a section-wide original artwork asymmetry. It is **post-observation state labeling**, not proof that the author intended those labels.
+## Exact frame scope
 
+Fixed grayscale crops around both ornaments on p47 are:
 
-## Binary occupancy packet
+```text
+left  (335,1440)-(455,1565)
+right (1945,1445)-(2048,1560)
+```
 
-The same aligned positions have a second source-native readout that does not depend on the exact darkness magnitudes. Classify each position as filled=1 or pale/empty=0, top-to-bottom:
+with SHA256:
 
-    left  = 0 1 1 1 0 = binary 14
-    right = 1 1 1 1 1 = binary 31 = 2 mod29.
+```text
+left  e7aa2b92d9ff188db691b29dd0c28dc2b561bd1c64bd8fc5c9f6161a1586520a
+right d6725ef10bc22e10d22e1baa3bc934cebd97d1762ac2dbeb66cfe71ddcedca04
+```
 
-The left pattern is palindromic, so reversing bit significance does not change its value. In GP29 the pair is therefore:
+Both raw grayscale crop byte arrays repeat exactly on every p40–p55 page and nowhere p0–p39. This retires the older idea that the motif itself uniquely selects p47 or its local 1|5 wrap.
 
-    [14,2] = [-b,K].
+## Source-native descriptor table
 
-Applying the same outside-in H2 gives:
+Number the five aligned positions top-to-bottom as 1..5. Let:
 
-    H2([14,2]) = [12,16] = [aK,K-b].
+```text
+F = full/right positions = {1,2,3,4,5}
+I = kept/left positions  = {2,3,4}
+S = shed endpoints       = {1,5}
+```
 
-Together with the count packet, the artwork redundantly lands on the existing state vocabulary: e=3, K=2, g=5, -b=14, and the H readouts 8=A and 12=aK. This is unusually compact structural agreement, but the state labels were recognized after the visual packet was found; it is not independent proof of author intent or a body cipher.
+For each set, compute only its size, ordinary position sum, position product mod29, and five-bit occupancy value mod29:
 
-## Exact section scope
+| set | size | sum mod29 | product mod29 | five-bit value mod29 |
+| --- | ---: | ---: | ---: | ---: |
+| F | 5 | 15 | 4 | 31→2 |
+| I | 3 | 9 | 24 | 14 |
+| S | 2 | 6 | 5 | 17 |
 
-The fixed p47 left/right motif crop bytes are byte-for-byte identical on p40 through p55 and on no p0-p39 page. Therefore any role for [3,2,5] is naturally section-level, not a selector for one terminal page.
+The total number of filled marks across the paired motifs is 5+3=8.
 
-## Cheapest reversible consumer: negative
+Against the independently established state
+`(p,g,a,b,A,B,K,e,q)=(23,5,6,15,8,19,2,3,4)`,
+the simplest displayed descriptors re-emit:
 
-The most literal cipher use is fully specified without language fitting:
+```text
+|F|=5=g       sum(F)=15=b      prod(F)=4=q      bits(F)=2=K
+|I|=3=e                           prod(I)=24=-g    bits(I)=14=-b
+|S|=2=K       sum(S)=6=a       prod(S)=5=g      bits(S)=17=K+b
+|F|+|I|=8=A
+```
 
-- key: [3,2,5] in the visible count order above;
-- receiver: every rune-bearing p40-p55 page under the repeated frame;
-- operation: GP29 addition/subtraction;
-- clock: page-reset, phase0, because the frame itself restarts on each physical page;
-- charge: both signs only;
-- inverse: opposite sign with the same phase.
+This is a compact cross-artifact correspondence, but the role labels were recognized after the image structure was measured. The repository's existing state-expression saturation warning applies: individual scalar matches are not independent evidence. Preserve the joint table as a structural clue, not as a probability product or plaintext proof.
 
-This direct consumer fails hard. For every rune-bearing p40-p55 page and both signs, the candidate IoC is below **every** solved-LP1 window of the same rune length. That is **0 solved windows at or below the candidate** for all 30 page/sign cases. Examples:
+The previously recorded aggregate packets are special cases of the same geometry:
 
-    p40: 0.03535 / 0.03463; solved-window min 0.05647
-    p47: 0.03358 / 0.03446; solved-window min 0.05740
-    p55: 0.03333 / 0.03263; solved-window min 0.04667
+```text
+[count(I), count(S), count(F)] = [3,2,5] = [e,K,g]
+H3([3,2,5])                   = [27,2,8] = [-K,K,A]
 
-The whole terminal rune stream remains ciphertext-flat (about 0.0345 IoC); solved LP1 is 0.06244.
+[bits(I), bits(F)]            = [14,2]   = [-b,K]
+H2([14,2])                    = [12,16]  = [aK,K-b]
+```
 
-Do not rescue this direct key by rotating [3,2,5], reversing it, fitting phases, changing page clocks, or layering another arbitrary cipher. A new source clue must select any stronger consumer.
+The finite lexical charge over raw/reversed count and occupancy vectors plus their frozen H images produces no contiguous authenticated-2016 source window. Do not promote the packets to a word-map phrase.
 
+## Literal framed-section SHED consumers: negative
 
-### Binary pair direct consumer: also negative
+Because the exact ornament is present on the whole p40–p55 section, the cheapest payload hypothesis is that it tells the player to SHED the printed words in that framed section.
 
-The binary pair has an equally literal reversible test: use [14,2] as the phase0 page-reset GP29 additive key under the same repeated frame, charging both signs only. Every rune-bearing p40-p55 page again falls below every same-length solved-LP1 IoC window. Examples:
+Using the canonical continuous-word parser and only complete page-local words on rune-bearing p40–p55 pages gives **723 words**. Physical p50 is the numeric grid and contributes no rune words.
 
-    p40: 0.03444 / 0.03497; solved-window min 0.05647
-    p47: 0.03385 / 0.03393; solved-window min 0.05740
-    p55: 0.03614 / 0.03614; solved-window min 0.04667
+Three literal output streams were frozen:
 
-All 30 page/sign cases have zero solved controls at or below the candidate, and exact inverse replay passes. Therefore [14,2] is not a direct periodic body key either. Do not tune its phase, order, or reset rule absent another original selector.
+1. **one-step interiors:** for every word longer than two runes, remove first and last rune and concatenate what remains;
+2. **recursive centers:** for every odd-length word, keep its final center rune;
+3. **shed material:** concatenate each word's first/last circumference runes (one rune once for a one-rune word).
 
-## Consequence
+Against every contiguous solved-LP1 plaintext window of the same rune length:
 
-Preserve the visual asymmetry itself:
+| stream | runes | IoC | solved-window minimum | solved windows at/below |
+| --- | ---: | ---: | ---: | ---: |
+| one-step interiors | 1792 | 0.0344012972 | 0.0614736630 | 0 |
+| recursive centers | 353 | 0.0344289209 | 0.0582507082 | 0 |
+| shed material | 1431 | 0.0346464158 | 0.0615081634 | 0 |
 
-    terminal repeated frame p40-p55
-      -> categorical dot counts [3 filled,2 pale,5 filled]
-      -> count packet [3,2,5], H3 = [27,2,8]
-      -> occupancy packet [14,2], H2 = [12,16].
+All three remain ciphertext-flat. In the narrower motif-sized family, the section contains **80 complete five-rune words**; after one circumference shed, **0/80** three-rune cores equal any authenticated 2016 source word exactly.
 
-This is more plausibly a state/navigation hint than a periodic body key. Its direct additive interpretation is closed.
+Therefore the artwork is useful as an operation/state clue, but **literal SHED alone does not expose terminal-section plaintext**. Do not rescue this family with fitted phases, selective pages, target words, or extra arithmetic layers.
 
-The result also sharpens #3504's negative: the five-dot motif is common, but the common frame itself carries an asymmetric 3/2/5 marking. Future terminal-section work may use that packet only when an independent original clue says how the state values act.
+## Direct periodic-key consumers are also negative
+
+For completeness, the two source-visible numeric packets were each tested only in their literal phase0 page-reset form on every rune-bearing p40–p55 page, both additive signs:
+
+- [3,2,5];
+- [14,2].
+
+Every one of the 60 page/sign candidates has IoC below every solved-LP1 window of the same length. Exact inverse replay passes. These packets are not direct periodic body keys.
+
+## Research consequence
+
+The strongest defensible result is now:
+
+```text
+exact terminal frame p40–p55
+  -> paired full5 / inner3 dot motifs
+  -> source-visible one-step SHED/circumference icon
+  -> simple count/sum/product/bit descriptors re-hit the known DH/state vocabulary
+  X  literal word-interior, recursive-center, shed-material, and direct-periodic payload reads
+```
+
+This materially strengthens the intended-human-path hypothesis: the original artwork itself can visually teach the same SHED operation later stated in solved p57. It does not yet specify the missing value-changing body operation. A future consumer should require another original clue selecting what object the frame's SHED instruction acts on.
 
 ## Reproduction
 
 Run:
 
-    python sims/lp2_terminal_frame_dot_state_sft.py
+```sh
+python sims/lp2_terminal_frame_dot_state_sft.py
+```
 
-The SFT reads the original JPEGs, reconstructs the dark/pale counts and filled/unfilled bitfields at reflected coordinates, proves the exact p40-p55 frame scope, derives H3([3,2,5]) and H2([14,2]), and tests only the two phase0 page-reset additive consumers against every same-length solved-LP1 window.
+The SFT verifies exact frame scope, threshold-robust full5→inner3 occupancy, the positional descriptor table, the two numeric packets, the finite lexical non-hit, all three literal SHED streams, same-length solved-LP1 controls, and the two direct additive-key negatives.
