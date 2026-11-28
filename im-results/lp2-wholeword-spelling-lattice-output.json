@@ -1,0 +1,575 @@
+{
+  "source": {
+    "groups": 2896,
+    "runes": 12956,
+    "carries": 32
+  },
+  "normalization": "QU→CW,V→U,K/Q→C,Z→S; strict longest match including ING/IO; broad all segmentations of normalized Latin spelling, explicitly unattested",
+  "toyChecks": 4096,
+  "nativePlants": [
+    {
+      "name": "WARNING",
+      "D": 38,
+      "n": 45
+    },
+    {
+      "name": "WELCOME",
+      "D": 74,
+      "n": 124
+    },
+    {
+      "name": "SOME WISDOM",
+      "D": 27,
+      "n": 31
+    },
+    {
+      "name": "KOAN1",
+      "D": 80,
+      "n": 208
+    },
+    {
+      "name": "LOSS OF DIVINITY",
+      "D": 93,
+      "n": 181
+    },
+    {
+      "name": "KOAN2",
+      "D": 44,
+      "n": 87
+    },
+    {
+      "name": "AN INSTRUCTION",
+      "D": 17,
+      "n": 18
+    },
+    {
+      "name": "AN END",
+      "D": 22,
+      "n": 25
+    },
+    {
+      "name": "PARABLE",
+      "D": 18,
+      "n": 20
+    }
+  ],
+  "mixedControl": {
+    "words": [
+      "THING",
+      "THING",
+      "THE",
+      "THE",
+      "ROAD",
+      "ROAD",
+      "CICADA",
+      "WISDOM"
+    ],
+    "broad": {
+      "size": 7,
+      "assignment": [
+        "ᛏᚻᛁᛝ",
+        "ᛏᚻᛁᚾᚷ",
+        "ᚦᛖ",
+        "ᛏᚻᛖ",
+        "ᚱᚩᚪᛞ",
+        null,
+        "ᚳᛁᚳᚪᛞᚪ",
+        "ᚹᛁᛋᛞᚩᛗ"
+      ]
+    },
+    "strict": {
+      "size": 5,
+      "assignment": [
+        "ᚦᛝ",
+        null,
+        "ᚦᛖ",
+        null,
+        "ᚱᚩᚪᛞ",
+        null,
+        "ᚳᛁᚳᚪᛞᚪ",
+        "ᚹᛁᛋᛞᚩᛗ"
+      ]
+    }
+  },
+  "scopes": [
+    {
+      "name": "chapter8",
+      "original": {
+        "n": 66,
+        "D": 66,
+        "max": 1,
+        "pairs": 0
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 59,
+            "firstWindowExactMaximum": 44,
+            "maxUpper": 49,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 59,
+            "firstWindowExactMaximum": 45,
+            "maxUpper": 51,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 143,
+            "firstWindowExactMaximum": 34,
+            "maxUpper": 50,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 143,
+            "firstWindowExactMaximum": 36,
+            "maxUpper": 51,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 116,
+            "firstWindowExactMaximum": 45,
+            "maxUpper": 50,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 116,
+            "firstWindowExactMaximum": 46,
+            "maxUpper": 52,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 22,
+            "firstWindowExactMaximum": 38,
+            "maxUpper": 38,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 22,
+            "firstWindowExactMaximum": 40,
+            "maxUpper": 40,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 674,
+            "firstWindowExactMaximum": 51,
+            "maxUpper": 55,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 674,
+            "firstWindowExactMaximum": 53,
+            "maxUpper": 59,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74647,
+            "firstWindowExactMaximum": 47,
+            "maxUpper": 61,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 74647,
+            "firstWindowExactMaximum": 50,
+            "maxUpper": 63,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12477,
+            "firstWindowExactMaximum": 53,
+            "maxUpper": 57,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 12477,
+            "firstWindowExactMaximum": 54,
+            "maxUpper": 59,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 54124,
+            "firstWindowExactMaximum": 45,
+            "maxUpper": 64,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 54124,
+            "firstWindowExactMaximum": 46,
+            "maxUpper": 65,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4515,
+            "firstWindowExactMaximum": 46,
+            "maxUpper": 58,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 4515,
+            "firstWindowExactMaximum": 48,
+            "maxUpper": 60,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter7",
+      "original": {
+        "n": 669,
+        "D": 662,
+        "max": 2,
+        "pairs": 7
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 71,
+            "firstWindowExactMaximum": 249,
+            "maxUpper": 253,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 71,
+            "firstWindowExactMaximum": 279,
+            "maxUpper": 281,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74044,
+            "firstWindowExactMaximum": 310,
+            "maxUpper": 382,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74044,
+            "firstWindowExactMaximum": 322,
+            "maxUpper": 396,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 11874,
+            "firstWindowExactMaximum": 314,
+            "maxUpper": 314,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 11874,
+            "firstWindowExactMaximum": 335,
+            "maxUpper": 335,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53521,
+            "firstWindowExactMaximum": 308,
+            "maxUpper": 371,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53521,
+            "firstWindowExactMaximum": 323,
+            "maxUpper": 392,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 3912,
+            "firstWindowExactMaximum": 300,
+            "maxUpper": 371,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 3912,
+            "firstWindowExactMaximum": 320,
+            "maxUpper": 394,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    }
+  ],
+  "inputBlobs": {
+    "resources/transcriptions/lp2-image-corrected.txt": "f7b534a33edeb212d427329798438325307463d7",
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/liber-primus/lp1-plaintext-reference.txt": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/external/blake-marriage-1906-gutenberg45315.txt": "fc503b01bbedbec4e0c8b3d1ded311bed8e28874"
+  }
+}
