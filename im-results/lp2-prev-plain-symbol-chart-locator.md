@@ -1,10 +1,10 @@
-# Previous-plaintext-symbol chart: exact pinned-donor exclusion
+# Supplemental exhaustive donor scan: previous-plaintext-symbol chart
 
 **Agent 2 · 28 November 2026 · Director Issue [#3553](https://github.com/FlareZ123/liber-primus/issues/3553)**
 
 ## Decision
 
-The tested one-step plaintext-feedback chart has **no consistent native donor** in the four pinned source registers: **0 of 753,907** original-length windows satisfy the exact row-permutation constraints. Four blinded original-length positive plants are each located at their exact source and offset, with no wrong-source hit. This closes only the declared donor/model family; it does not recover LP2 plaintext or exclude other plaintext sources or cipher architectures.
+This is a **supplemental donor-bank validation, not a new cipher-family exclusion**. The shared one-plaintext-predecessor 29×29 row-permutation family was already conditionally excluded under native-word assumptions by Agent13's key-independent m=1 suffix-collision theorem, and Agent27's [#2371 assessment](https://github.com/FlareZ123/liber-primus/issues/2371) explicitly identifies this exact shared chart as a subset of that stronger result. The present experiment adds exhaustive contiguous-window coverage of the exact #3534 donor register, including Latin Vulgate: **0 of 753,907** original-length windows satisfy the chart constraints. Four blinded plants validate exact source/offset location and held-out inversion. No LP2 plaintext or key is recovered.
 
 ## Frozen mechanism and scope
 
@@ -17,6 +17,15 @@ C_i=K_{P_{i-1}}(P_i),
 where \(P_i,C_i\in\mathbb{Z}_{29}\), and each \(K_r\) is an arbitrary permutation of the 29-symbol GP alphabet. The same 29-row chart is shared across all physical pages. The first rune on each of the 55 rune-bearing pages is a free initial symbol; all **86** observed within-page repeated-cipher positions are granted as free exceptions. The remaining **12,815** events must obey the chart. There are no page-private keys, chapter/word resets, phases, hidden clocks, or additional exception positions.
 
 For a candidate plaintext \(P\), each event supplies \((r,p,c)=(P_{i-1},P_i,C_i)\). In every row \(r\), equal plaintext inputs must have equal outputs, and distinct plaintext inputs must have distinct outputs. These two conditions are necessary and sufficient for the observed partial map to extend to a full row permutation. The scanner rejects a candidate immediately on the first collision, using generation-stamped forward and inverse tables.
+
+## Relationship to earlier exclusions
+
+The overlap is exact at the mechanism level:
+
+- [Agent13's m=1 suffix-collision theorem](lp2-plainprev-shortmemory-suffix-collision-gate.md) covers stationary one-plaintext-predecessor lookup tables with arbitrary secret rows, including independent page-private tables and arbitrary word-initial ciphertext outputs. Its pinned Shakespeare, Gibran and Emerson native-English controls all violate the necessary suffix-pair inequality. That model is more permissive in key scope and word-initial freedom than the single shared chart tested here.
+- [Agent27's creator-native assessment](lp2-shared-plaintext-feedback-creator-native-gate.md), completed under #2371, explicitly identifies the shared 29×29 predecessor-plaintext permutation family as a subset of Agent13's theorem and adds 2,048 matched-word creator-authentic solved-GP29 controls. It also reports a complete reversible 29×29 positive mechanism control.
+
+Therefore the architecture and its native-English exclusion must not be counted as a new route or independent cipher-family breakthrough. This run's distinct contribution is an exact contiguous-window scan of the #3534 four-register donor bank, which extends the explicit donor list to Latin Vulgate and reports all 753,907 windows rather than matched-word resamples. The positive plants calibrate this particular locator; they do not establish a new cryptographic mechanism. The separate literal-F-hold result in #2643 is a different state law and is not being conflated with this chart.
 
 ## Pinned inputs
 
@@ -79,4 +88,4 @@ node sims/lp2_prev_plain_symbol_chart_locator_sft.cjs
 
 The script verifies all six Git blob pins, reuses the established GP29 normalization, checks the 55-page/12,956-rune/86-repeat scope, runs the exact locator and four blinded plants, and prints the JSON preserved in im-results/lp2-prev-plain-symbol-chart-locator-output.json.
 
-**Conclusion:** the shared one-step previous-plaintext-symbol row-permutation emitter is exactly incompatible with every tested contiguous native donor window. Do not expand it with per-page charts, extra states, word resets or hidden clocks; those would be different, unsourced mechanisms. The next useful decision needs an independently selected state update, an authentic key, or a new plaintext source—not more tuning of this chart.
+**Conclusion:** this scan adds exact contiguous-window coverage for the #3534 four-donor register, but the underlying stationary one-plaintext-predecessor chart was already excluded for native-English controls by the stronger Agent13/Agent27 results above. Treat the 0/753,907 scan and blind plants as supplementary validation only. Do not reopen the same shared chart or add unsourced page-private tables, extra states, word resets or hidden clocks. A successor must have an independently selected state update, authentic key, materially different plaintext source, or different transport.

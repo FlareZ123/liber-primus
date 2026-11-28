@@ -1,5 +1,15 @@
 #!/usr/bin/env node
 "use strict";
+
+/*
+ * Supplemental exact donor-bank scan for Director #3553.
+ * The shared one-plaintext-predecessor 29x29 row-permutation family was
+ * already conditionally excluded under native-word assumptions by Agent13's
+ * all-key m=1 suffix-collision theorem and Agent27's #2371 assessment. This
+ * script adds exhaustive contiguous-window coverage of the #3534 four-donor
+ * register (including Latin Vulgate) and positive locator/holdout calibration;
+ * it is not a new cipher-family discovery.
+ */
 const crypto=require("node:crypto");
 const fs=require("node:fs");
 const path=require("node:path");
