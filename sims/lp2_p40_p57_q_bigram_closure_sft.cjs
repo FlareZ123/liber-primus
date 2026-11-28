@@ -15,6 +15,10 @@ const signed = fs.readFileSync(
   path.join(ROOT, "resources/historical/cicada2016-4gq25-outguess.asc"),
   "utf8",
 );
+const transcription = fs.readFileSync(
+  path.join(ROOT, "resources/lp2-transcription.txt"),
+  "utf8",
+);
 
 /** @param {[number, number]} left @param {[number, number]} right @returns {[number, number]} */
 function fieldMultiply(left, right) {
@@ -198,6 +202,33 @@ assert.deepEqual(registerControls.filter((row) => row.exactSelectedSet).map((row
 const p40 = corpus.pages.find((page) => page.page === 40);
 assert(p40);
 assert.equal(p40.runic_count, 231);
+
+// The independently selected p40 red span is two printed words of lengths [3,5].
+const transcriptionPages = transcription.split("%");
+const p40Transcription = transcriptionPages[40] || "";
+const runeToIndex = new Map(corpus.runes.map((rune, index) => [rune, index]));
+const p40WordSpans = [];
+let p40BufferLength = 0;
+let p40RuneOffset = 0;
+const flushP40Word = () => {
+  if (p40BufferLength === 0) return;
+  p40WordSpans.push({start: p40RuneOffset - p40BufferLength, length: p40BufferLength});
+  p40BufferLength = 0;
+};
+for (const character of Array.from(p40Transcription)) {
+  if (runeToIndex.has(character)) {
+    p40BufferLength += 1;
+    p40RuneOffset += 1;
+  } else if ("-.const p40 = corpus.pages.find((page) => page.page === 40);
+assert(p40);
+assert.equal(p40.runic_count, 231);
+§".includes(character)) {
+    flushP40Word();
+  }
+}
+flushP40Word();
+const p40RedWords = p40WordSpans.filter((word) => word.start + word.length <= 8);
+assert.deepEqual(p40RedWords.map((word) => word.length), [3, 5]);
 const p40Residue = p40.runic_count % MOD;
 assert.equal(p40Residue, 28);
 const p57 = ink.pages.find((page) => page.page === 57);
@@ -242,6 +273,12 @@ assert.equal(
 assert.equal(sourceWords[14], "ITS");
 const centralInstructionInterval = sourceWords.slice(11, 19).join(" ");
 assert.equal(centralInstructionInterval, "IS THE WAY ITS WORDS ARE THE MAP");
+const signedClauseWordLengths = [
+  sourceWords.slice(11, 14).length,
+  sourceWords.slice(14, 19).length,
+];
+assert.deepEqual(signedClauseWordLengths, [3, 5]);
+assert.equal(signedClauseWordLengths.reduce((a, b) => a + b, 0), 8);
 
 console.log(JSON.stringify({
   status: "PASS",
@@ -264,7 +301,10 @@ console.log(JSON.stringify({
       start: 11,
       endInclusive: 18,
       text: centralInstructionInterval,
+      punctuatedWordBlockLengths: signedClauseWordLengths,
     },
+    p40RedWordLengths: p40RedWords.map((word) => word.length),
+    p40RedSpanLength: 8,
   },
   finiteControl: {
     testedExponents: "1..28 inclusive",
