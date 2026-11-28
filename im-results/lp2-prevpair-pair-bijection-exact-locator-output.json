@@ -1,0 +1,1348 @@
+{
+  "pins": [
+    [
+      "resources/liber-primus/lp2-corpus.json",
+      "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    ],
+    [
+      "resources/transcriptions/lp2-image-corrected.txt",
+      "f7b534a33edeb212d427329798438325307463d7"
+    ],
+    [
+      "resources/control/shakespeare_first300k.txt",
+      "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    ],
+    [
+      "resources/control/gibran_prophet_58585.txt",
+      "df260a07d56bf5998d40a6360b6132c35c252d10"
+    ],
+    [
+      "resources/control/emerson_essays_2944.txt",
+      "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    ]
+  ],
+  "out": [
+    {
+      "g": "adj-left",
+      "n": 5753,
+      "eq": 34,
+      "ne": 20128,
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "adj-right",
+      "n": 5753,
+      "eq": 20,
+      "ne": 19989,
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "outer",
+      "n": 5753,
+      "eq": 19,
+      "ne": 19494,
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "stream0",
+      "n": 6478,
+      "eq": 28,
+      "ne": 25457,
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102076,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102075,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 24769,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 24768,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154186,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154186,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "stream1",
+      "n": 6477,
+      "eq": 31,
+      "ne": 25205,
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102077,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102076,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 24770,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 24769,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154187,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154187,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    }
+  ],
+  "plants": [
+    {
+      "g": "adj-left",
+      "donor": "shakespeare_first300k.txt",
+      "o": 1000,
+      "train": 4602,
+      "trainEq": 127,
+      "trainNe": 11750,
+      "coverage": {
+        "known": 49,
+        "total": 1151
+      },
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 1,
+          "full": 1,
+          "offsets": [
+            1000
+          ]
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "adj-right",
+      "donor": "shakespeare_first300k.txt",
+      "o": 1100,
+      "train": 4602,
+      "trainEq": 128,
+      "trainNe": 11723,
+      "coverage": {
+        "known": 47,
+        "total": 1151
+      },
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 1,
+          "full": 1,
+          "offsets": [
+            1100
+          ]
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "outer",
+      "donor": "shakespeare_first300k.txt",
+      "o": 1200,
+      "train": 4602,
+      "trainEq": 88,
+      "trainNe": 12078,
+      "coverage": {
+        "known": 46,
+        "total": 1151
+      },
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89791,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89791,
+          "equal": 1,
+          "full": 1,
+          "offsets": [
+            1200
+          ]
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102801,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102800,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21797,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 25494,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 25493,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 137573,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154911,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "stream0",
+      "donor": "shakespeare_first300k.txt",
+      "o": 1300,
+      "train": 5182,
+      "trainEq": 111,
+      "trainNe": 15325,
+      "coverage": {
+        "known": 53,
+        "total": 1296
+      },
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89066,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102076,
+          "equal": 1,
+          "full": 1,
+          "offsets": [
+            1300
+          ]
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102075,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21072,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 24769,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 24768,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 136848,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154186,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154186,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    },
+    {
+      "g": "stream1",
+      "donor": "shakespeare_first300k.txt",
+      "o": 1400,
+      "train": 5181,
+      "trainEq": 92,
+      "trainNe": 15332,
+      "coverage": {
+        "known": 59,
+        "total": 1296
+      },
+      "scans": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-left",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "adj-right",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "outer",
+          "windows": 89067,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream0",
+          "windows": 102077,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "shakespeare_first300k.txt",
+          "g": "stream1",
+          "windows": 102076,
+          "equal": 1,
+          "full": 1,
+          "offsets": [
+            1400
+          ]
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-left",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "adj-right",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "outer",
+          "windows": 21073,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream0",
+          "windows": 24770,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "g": "stream1",
+          "windows": 24769,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-left",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "adj-right",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "outer",
+          "windows": 136849,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream0",
+          "windows": 154187,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "g": "stream1",
+          "windows": 154187,
+          "equal": 0,
+          "full": 0,
+          "offsets": []
+        }
+      ]
+    }
+  ]
+}
