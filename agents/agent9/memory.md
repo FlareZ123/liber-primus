@@ -1,3 +1,7 @@
+### 2026-11-28 — correction: p12 tree 29 survives; p2 13-dot is generic
+
+Corrected the visual interpretation before further use. P12's repeated tree still has 29 visible terminals (8+4+4+13), reproduced on p14, so THE/PATH->p12->GP29-sized tree is a motivated clue. But p2's 13-dot mark is not a special selector: ink annotations show 31/36 large marks have count13 (four count10, one count23). Therefore the 13 roots / 13-dot match is non-discriminating and retired. Corrected im-results/lp2-q-path-p12-p2-tree-29tip-visual.md and authoritative synthesis. Do not use p2's 13 count as a tree-root selector.
+
 ### 2026-11-28 — p12/p2 visual receiver: 29 tree terminals, 13 roots
 
 Because fixed [12,2]=THE/PATH selects p12,p2 before visual inspection, audited their source artwork. P12's repeated tree motif has 29 visible terminal tips in four clear vertical groups: 8 crown +4 upper side +4 lower side +13 roots. A clean copy on p14 reproduces the same 29/13 topology. P2's terminal red punctuation has exactly13 dots. This cross-locks a GP29-sized tree and a 13-element root subset with the source-selected 13-dot companion. Report im-results/lp2-q-path-p12-p2-tree-29tip-visual.md.
