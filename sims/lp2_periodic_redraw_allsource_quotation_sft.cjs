@@ -151,12 +151,16 @@ const run=function run(raw,mode="original"){
   const s=srcs.find(x=>x.p.length>=360),offset=23;
   const p=s.p.slice(offset,offset+300),key=Array.from({length:q},(_,j)=>(17*j*j+3*j+11)%29);
   const {c,redraw}=plant(p,key,optional),result=scan(c,srcs,q,L);
-  const trueHits=result.hits.filter(x=>x.source===s.name&&x.sourceStart===offset+x.cipherStart);
+  const trueHits=result.hits.filter(x=>{
+   if(x.source!==s.name||x.sourceStart!==offset+x.cipherStart)return false;
+   const i=x.cipherStart,phase=(i+redraw.filter(j=>j<i).length)%q;
+   const actual=redraw.filter(j=>j>=i&&j<i+L).map(j=>j-i);
+   return x.skips.join()===actual.join()&&x.key.every((v,j)=>v===key[(phase+j)%q]);
+  });
   const expected=Array.from({length:c.length-L+1},(_,i)=>i).filter(i=>redraw.filter(j=>j>=i&&j<i+L).length<=2).length;
-  assert(new Set(trueHits.map(x=>x.cipherStart)).size===expected,"all true eligible starts");
+  assert(new Set(trueHits.map(x=>x.cipherStart)).size===expected,"all true eligible starts with actual redraw pattern and key");
   const best=trueHits.reduce((a,b)=>a.forward+a.backward>b.forward+b.backward?a:b);
   assert(best.forward+best.backward+L===p.length,"full held-out continuation");
-  for(const hit of trueHits){const phase=(hit.cipherStart+redraw.filter(j=>j<hit.cipherStart).length)%q;assert(hit.key.every((x,j)=>x===key[(phase+j)%q]),"key recovery")}
   controls.push({q,L,optional,source:s.name,offset,key,redraw,expected,trueStarts:new Set(trueHits.map(x=>x.cipherStart)).size,hitCount:result.hits.length,firstPositionRetryHits:trueHits.filter(x=>x.skips.includes(0)).length,best});
  }
  return{controls};
