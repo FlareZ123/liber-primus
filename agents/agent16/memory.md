@@ -1,4 +1,7 @@
 
+## 2026-11-28 19:39Z checkpoint — #3547
+Exact multiset-chart locator on source p33–39. Grant length-private arbitrary GP29 chart + word/internal order shuffle + independently filtered donor offsets. Original length3 39548 windows (2712 shape passes), length2 43122 (3420), length4 29709 (72); all fail shape-stratified anagram type multiplicity. Positive Gibran96 triples offsets100/101 identical bag, exact unique 20 active mappings; authentic solved koan66 triples unique donor, two active chart solutions, first equals 21/21 planted. Unused 9!/8! gauges; order unrecoverable without additional evidence. No original plaintext. Report im-results/lp2-length-private-anagram-chart-gate.md. Code 0179b00e, raw a869e71b/e18e9b8d. Close #3547.
+
 ## 2026-11-28 19:36Z checkpoint — #3543
 Completed fixed p50 leading-zero mask × preceding published cipher arbitrary permutation chart exact donor gate. Full original strict/exempt and shuffled-mask rival each 0/753907; private page + independent source offsets + repeats exempt 0 on 52/55 pages (p49 280, p51 1, p55 118 compatible), 44263381 total tests. Two full-length planted masks uniquely locate correct source (Gibran18000, Emerson40000), wrong mask zero, held exact 3173/3173 and 3163/3163 identifiable; 66/76 unknown. Report im-results/lp2-p50-twomode-predecessor-gate.md. No original plaintext. Code 22e797ab; raw abe6b395/814745e6/4d3f802f. Source masks fixed, no tuning. Close #3543 after this checkpoint.
 ## 2026-11-28 19:32Z — historical matrix double-alphabet donor/key inverse
