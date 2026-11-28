@@ -210,6 +210,57 @@ assert.deepEqual(
   'center-out inverse'
 );
 
+/**
+ * Recursively peel the two outer thirds while retaining the central third.
+ * Returns source-order shells from outermost to center1.
+ * @param {number} length
+ * @returns {number[][]}
+ */
+function centralThirdShells(length) {
+  assert.equal(length, 243, 'frozen p8 black-body length');
+  const shells = [];
+  let low = 0;
+  let high = length;
+  while (high - low > 1) {
+    const span = high - low;
+    assert.equal(span % 3, 0, 'nested central-third span');
+    const third = span / 3;
+    const innerLow = low + third;
+    const innerHigh = high - third;
+    const shell = [];
+    for (let i = low; i < innerLow; i += 1) shell.push(i);
+    for (let i = innerHigh; i < high; i += 1) shell.push(i);
+    shells.push(shell);
+    low = innerLow;
+    high = innerHigh;
+  }
+  shells.push([low]);
+  return shells;
+}
+
+/** @param {number[]} values @param {number[]} order */
+function applyRuneOrder(values, order) {
+  return order.map((index) => values[index]);
+}
+
+/** @param {number[]} transformed @param {number[]} order */
+function invertRuneOrder(transformed, order) {
+  const restored = Array(order.length);
+  for (let i = 0; i < order.length; i += 1) restored[order[i]] = transformed[i];
+  return restored;
+}
+
+const thirdShells = centralThirdShells(raw.length);
+assert.deepEqual(thirdShells.map((shell) => shell.length), [162, 54, 18, 6, 2, 1]);
+const bodyOuterInOrder = thirdShells.flat();
+const bodyCenterOutOrder = thirdShells.slice().reverse().flat();
+assert.equal(new Set(bodyOuterInOrder).size, 243);
+assert.equal(new Set(bodyCenterOutOrder).size, 243);
+const bodyOuterIn = applyRuneOrder(raw, bodyOuterInOrder);
+const bodyCenterOut = applyRuneOrder(raw, bodyCenterOutOrder);
+assert.deepEqual(invertRuneOrder(bodyOuterIn, bodyOuterInOrder), raw, 'body outer-in inverse');
+assert.deepEqual(invertRuneOrder(bodyCenterOut, bodyCenterOutOrder), raw, 'body center-out inverse');
+
 const nativeScores = nativeSections.map(score);
 const nativeMin = Math.min(...nativeScores);
 const results = {
@@ -217,17 +268,25 @@ const results = {
   raw: { score: score(raw), ioc: ioc(raw) },
   outerInRowMajorRings: { score: score(outerIn), ioc: ioc(outerIn) },
   centerOutRowMajorRings: { score: score(centerOut), ioc: ioc(centerOut) },
+  outerInCentralThirdShells: { score: score(bodyOuterIn), ioc: ioc(bodyOuterIn) },
+  centerOutCentralThirdShells: { score: score(bodyCenterOut), ioc: ioc(bodyCenterOut) },
   outerInOrder,
   centerOutOrder,
+  bodyOuterInOrder,
+  bodyCenterOutOrder,
 };
 
 assert.ok(results.outerInRowMajorRings.score < nativeMin);
 assert.ok(results.centerOutRowMajorRings.score < nativeMin);
+assert.ok(results.outerInCentralThirdShells.score < nativeMin);
+assert.ok(results.centerOutCentralThirdShells.score < nativeMin);
 assert.ok(Math.abs(results.raw.score - (-1.5222689860738736)) < 1e-12);
 assert.ok(Math.abs(results.outerInRowMajorRings.score - (-1.5163443866639603)) < 1e-12);
 assert.ok(Math.abs(results.centerOutRowMajorRings.score - (-1.5030612294284147)) < 1e-12);
+assert.ok(Math.abs(results.outerInCentralThirdShells.score - (-1.5072637232247366)) < 1e-12);
+assert.ok(Math.abs(results.centerOutCentralThirdShells.score - (-1.5003713245070125)) < 1e-12);
 
 console.log(JSON.stringify(results, null, 2));
 console.log(
-  'PASS: the literal reversible p8 7x7 ring-content transposition is exact but nonlinguistic.'
+  'PASS: both literal reversible p8 inner/emerge transpositions are exact but nonlinguistic.'
 );

@@ -83,6 +83,32 @@ Only the **length** projection produces the independently established state pair
 
 Token `39` occurs twice in the 256-cell table and token `1M` also occurs twice; glyph rarity is not the evidence. The evidence is the independently fixed raster coordinate selecting these physical occurrences.
 
+### Dual-radix values are themselves state edges
+
+Treat each dual-radix integer as a row-major address in the same 32×8 table, rather than immediately choosing a codec:
+
+```text
+cell163 = 1M:
+  base59 81 -> (row10,col1)
+  base60 82 -> (row10,col2)
+  = (A+K, 1 -> K)
+
+cell254 = 39:
+  base59 186 -> (row23,col2)
+  base60 189 -> (row23,col5)
+  = (p, K -> g)
+```
+
+So the two selected tokens form a linked column chain
+
+```text
+1 -> K -> g = 1 -> 2 -> 5
+```
+
+on rows `A+K=10` and `p=23`, with codec deltas `[1,e]=[1,3]`. This interpretation uses both live radices symmetrically and is stronger than treating base60 merely as a failed pointer codec.
+
+For the two fixed rows 20 and31 there are 64 possible column pairs. Exactly one pair produces the exact dual packets `81/82` and `186/189`: columns `[3,6]=[e,a]`, the pair selected by the red lengths. Token multiplicity still leaves two copies of each glyph globally; the fixed source rows distinguish these occurrences.
+
 ## One global codec is selected by both cells
 
 Use ordinary pointer semantics with one codec for both selected cells.

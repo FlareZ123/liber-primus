@@ -118,6 +118,21 @@ assert.deepEqual(fixedRowColumnPairCharge.filter(x=>x.match),[
 assert.equal(selected[0].v59,e**q);
 assert.equal(selected[0].v60,e**q+1);
 
+const dualRadixEdges=selected.map(cell=>({
+ source:cell.index,
+ row59:Math.floor(cell.v59/A),col59:cell.v59%A,
+ row60:Math.floor(cell.v60/A),col60:cell.v60%A,
+ delta:cell.v60-cell.v59,
+}));
+assert.deepEqual(dualRadixEdges,[
+ {source:163,row59:A+K,col59:1,row60:A+K,col60:K,delta:1},
+ {source:254,row59:p,col59:K,row60:p,col60:g,delta:e},
+]);
+assert.deepEqual(
+ [dualRadixEdges[0].col59,dualRadixEdges[0].col60,dualRadixEdges[1].col60],
+ [1,K,g]
+);
+
 // Token 39 is the established local-codec bifurcation to p50 mirror roots.
 assert.deepEqual([selected[1].v59,selected[1].v60],[186,189]);
 assert.equal(tokens.filter(x=>x==='39').length,2);
@@ -156,6 +171,6 @@ console.log(JSON.stringify({
  state:{p,g,a,b,A,K,e,q},
  stableRunCharge:{stableRuns,runStats,onlyGp29Multiple:[4,7]},
  raster:{shape:[32,29],reds,stateEquations:['rows=2^g','common col=b','p6 row=p-e','p7 row=p+A','p6 len=A+e','p7 len=A+a']},
- p50:{shape:[32,8],selected,projectionCharge,fixedRowColumnPairCharge:{tested:64,matches:fixedRowColumnPairCharge.filter(x=>x.match)},globalCodecSinkDistances:distances,fullTableSinkReach},
- decision:'P4-p7 is a state-address raster selecting p50 cells163/254. Their base59 distances are 2^q/e^2 and cell254 dual values are the established 186/189 mirror roots. Full-table control shows sink189 convergence is universal under base59, so do not count convergence itself as selector-specific evidence.'
+ p50:{shape:[32,8],selected,dualRadixEdges,projectionCharge,fixedRowColumnPairCharge:{tested:64,matches:fixedRowColumnPairCharge.filter(x=>x.match)},globalCodecSinkDistances:distances,fullTableSinkReach},
+ decision:'P4-p7 is a state-address raster selecting p50 cells163/254. Their dual-radix values themselves encode same-row state edges (A+K,1->K) and (p,K->g), linking columns 1->K->g with deltas 1,e. Base59 distances are 2^q/e^2. Full-table control shows sink189 convergence is universal, so do not count convergence itself as selector-specific evidence.'
 },null,2));

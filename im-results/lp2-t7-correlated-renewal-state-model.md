@@ -187,8 +187,6 @@ Temporal stability is asymmetric and prevents promotion to an exact sender. With
 Magnitude remains unresolved. Original \(ΔG\) versus \(L_j-L_{j+1}\) has Pearson **r=0.32530395**, slope **1.86631968**, and absolute-correlation phase rank2/256. The proximity of the fitted slope to the independently recurring state value K=2 is descriptive only: the fixed K=2 congruence has just **4/83,3/83,2/83,1/83** exact matches modulo29/59/60/256 respectively and no exceptional phase rank. There are **25 wrong sign predictions plus three ties**, so this is not a deterministic recurrence or reversible cipher.
 
 **Decision:** retain the low field as an **ordinal derivative/state-direction clue**, stronger than a specific half-radix threshold but still incomplete. A viable sender should explain why decreases in consecutive low digits tend to precede expanding exception intervals while high=0 independently enriches repeat eligibility, and must supply the missing exact magnitude/reversible rune transformation. Do not fit a multiplier or convert this correlation into a key. Reproducer: [threshold-free source SFT](../sims/lp2_p50_lowdigit_firstdifference_state_sft.cjs).
-
-
 ### Visible horizontal p50 low-digit gradient selects the gap-update direction (Agent17, 28 November 2026)
 
 The event-to-event low-digit first difference above suggested a derivative-like state signal, but its panel transfer is uneven: on p49/p50/p51 middle-event cells it is respectively **19/23, 22/31, 14/26** correct. The original low<30 rule stays roughly stable across the same three panels (**17/24, 21/31, 20/28**). The first-difference result is therefore a mechanism hint rather than a replacement for the source-stable half-radix predicate.

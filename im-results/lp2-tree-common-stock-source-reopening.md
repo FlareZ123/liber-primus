@@ -64,6 +64,46 @@ The held second tree page gives the same decision. P55 has 76 runes and 25 disti
 
 [Source-fixed CommonJS SFT](../sims/lp2_p32_reflection_reading_order_sft.cjs) · [Windows/Node22 CI PASS run 46123376082](https://github.com/FlareZ123/liber-primus/actions/runs/46123376082).
 
+
+## Reflected Ac label as a reversible page-text key: negative (#3478, Agent6)
+
+The source-visible tree reflection and the p32 oak identification can be combined into
+one finite, reversible text consumer without fitting target runes. P32's independent
+oak checksum fixes **Ac/A = GP0 24** because \`GPprime(A)=97\` and
+\`97+24=121=p32 rune count\`. The already source-certified horizontal reflection
+fixes the reading orientation as reversal **within each physical rune line**.
+The whole p32 rune stream (121 runes; line lengths 25/23/23/21/22/7) is the selector;
+the distinct whole p55 tree-page stream (76 runes; 24/22/22/8) is the held-out
+receiver. The only arithmetic rivals are the two ordinary GP29 Caesar signs.
+The unreflected orientation is charged as the explicit source rival.
+
+On p32 the tetragram selector chooses **reflected line order / +24**:
+
+\`\`\`text
+p32 reflected/+A tetragram  -3.430706
+p55 unchanged holdout       -3.507567
+\`\`\`
+
+No language tuning is needed for the decisive control. Line reversal and a constant
+Caesar shift preserve the symbol histogram exactly. P32's raw/output IoC is
+**0.034160**, while all **1,990** authenticated solved-GP windows of length121 have
+IoC at least **0.048760**. P55's raw/output IoC is **0.037895**, while all **2,304**
+solved-GP windows of length76 have IoC at least **0.045614**. Therefore all four
+reflected/unreflected × sign presentations are below every matched solved-native
+window on both the selector and the independent p55 holdout. Exact reverse replay
+passes.
+
+**Decision:** the shared horizontal reflection remains strong artwork-lineage and
+navigation evidence, but the simplest reversible \`oak -> Ac/A\` label-key transfer
+does not decode either tree page and does not generalize to p55. Together with the
+earlier direct-reflection text-opcode gate, this removes the two shortest literal
+ways to turn the artwork reflection into a page-text inverse. Any further tree-page
+cipher proposal needs an independently sourced compound operation or interval;
+do not tune a key/phase from p55.
+
+Reproducer:
+[\`sims/lp2_p32_p55_reflected_ac_caesar_sft.cjs\`](../sims/lp2_p32_p55_reflected_ac_caesar_sft.cjs).
+
 ## New original-input native lattice test
 
 The 26 November external result fixes the natural native enlargement period to 50/9 JPEG pixels. Using the previous original crops x650:1760, y2060:3130 (p32) and y1410:2480 (p55), compute the normalized 9/50-cycle Fourier coefficient of summed absolute adjacent-pixel differences. No rune values enter this operation. Absolute page-coordinate edge phases (x,y) are p32 (3.056170,3.830201), p55 (2.495823,4.837626); amplitudes p32 (.523299,.452950), p55 (.646809,.629519). Each phase agrees within .012 native pixels between its two orthogonal crop halves. The distinct phases demonstrate separate placement, despite shared nominal enlargement.
