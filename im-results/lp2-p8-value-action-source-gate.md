@@ -132,6 +132,12 @@ LP1 p5 contains the word MOBIUS in its recovered square, and an original-art p23
 
 Both directions are negative. The C3^5 Möbius output has IoC 0.034996 and Latin-Vulgate GP trigram score −11.735297; its 10,000 matched unigram shuffles give upper-tail p=0.2341. The zeta inverse has IoC 0.033942, score −11.762078, and p=0.5465. Neither is coherent plaintext. Exact round-trip controls pass. Retire this fixed product-poset transform and inverse; do not tune phase, axes, or alphabet mapping. This does not close the broader missing value-action gate. [Report](lp2-p8-mobius-c3-5-body-gate.md) · [reproducer](../sims/lp2_p8_mobius_c3_5_body_gate_sft.cjs).
 
+## LP1 p05 central 3×3 → p8 Hill-3: bounded cross-scope negative
+
+The p05 5×5 square has a fixed central 3×3 core after removing its perimeter; p05 names totient and contains the word MOBIUS. The p23→p5→p8 art route selects p8 as a page, while solved p57 selects p8's black nested receiver. This motivated a deliberately bounded cross-scope test: raw, elementwise-φ, and elementwise-μ versions of the p05 core as Hill-3 keys on p8's 243 black runes (81 continuous triples), each in direct and inverse direction. The source bridge is not authenticated: the p23 route does not itself select p8's black body as an operand.
+
+All six candidates are negative. The best is φ(core), direct K, with IoC 0.035575 and GP trigram score −11.665383. A 10,000-trial matched null that shuffles the original p8 body and takes the best of the same six transforms gives p=0.3656. No output is coherent plaintext; all exact inverse controls pass. Retire only these six fixed constructions. [Report](lp2-p8-p05-inner3-hill-gate.md) · [reproducer](../sims/lp2_p8_p05_inner3_hill_gate_sft.cjs).
+
 ## Why GP29 cubing is not yet licensed
 
 P8 makes `3` conspicuous:
