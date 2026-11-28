@@ -72,6 +72,49 @@ solved p57 SHED -> 52
 
 This is a checksum/navigation loop, not a decryption. Its value is that the downstream p47 consumer is now a plain source-framing statistic—**receiving-fragment raw sum**—rather than the un-authenticated H serializer.
 
+## The same receiver has a deterministic forward SHED direction
+
+The five-rune receiving fragment is odd-length. Apply the exact recursive circumference operation that selected the p57 route in the first place:
+
+```text
+[1,10,27,11,3]
+ -> shed 1 and3
+[10,27,11]
+ -> shed10 and11
+[27]
+```
+
+The sole divinity **within** is raw **27**. The authenticated 2016 instruction says that the numbers are the direction; the repository already uses this source rule for page-address navigation. So the selected p47 receiver deterministically points to **physical p27** without H, a key search, or an output word.
+
+P27 is not an arbitrary target introduced by this result. The independently established p8 projective-fan route had already selected p27 fragment6 `[17,18,10]` before its contents were opened; that three-rune fragment has exactly one other unknown-manuscript occurrence, terminal p55. Opening untouched context then gives the exact six-rune marker
+
+```text
+p27[28..33] = [23,11,1,17,18,10] = DJU BEI
+p55[-6..]   = [23,11,1,17,18,10] = DJU BEI
+```
+
+The revised MAP work supplies the next two independent edges: p55 at source-fixed depth5 lands on **76=p49 recursive-core sum**, and the frozen solved-p57 MAP opcode makes p49 the sole unknown page that reaches **115=GP-prime(WITHIN)**, whose stored token is literal47.
+
+That closes a four-page navigation cycle:
+
+```text
+p47/group47 receiving fragment
+  --SHED to center27 / numbers-direction-->
+p27
+  --independently selected exact terminal marker-->
+p55
+  --base60 MAP depth5, unique core-to-core handoff-->
+p49
+  --solved-p57-calibrated depth2-->
+cell115 = GP-prime(WITHIN), token47
+  --literal receiver-->
+p47/group47
+```
+
+The receiving raw sum52 simultaneously returns to the solved p57 instruction address and therefore acts as an internal checksum/control on the same p47 object. The isolated prefix `M=19` remains outside both the center27 direction and the suffix-sum52 checksum; it is a **payload/state candidate**, not yet plaintext or a key.
+
+This cycle materially weakens the need for the provisional H-based p47→p46 route: a complete source-visible forward direction now exists on the selected p47 receiver using only the solved SHED operation and the authenticated numbers-as-direction rule.
+
 ## Exhaustive framing controls
 
 The SFT enumerates every line-spanning page-local group in physical p0–p55 (excluding the p50 table). There are **388**.
