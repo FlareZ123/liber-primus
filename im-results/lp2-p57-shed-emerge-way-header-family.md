@@ -46,6 +46,12 @@ All five receivers contain the header value13 exactly once, at the printed start
 
 The signed-2016 lookup is the already audited zero-origin source register, in which `13=WAY`, `23=ROAD`, `2=PATH`, `15=WORDS`, `27=ARE`, `6=SEEKS`, `17=THE`, `28=THE`, `8=DEVOTED`, `1=THE`, and `9=LIBER`.
 
+## Manuscript-wide direct-boundary calibration
+
+Charge the strictest local physical relation across every unknown complete word with length at least2, a unique leading13, and the canonical source boundaries. Exactly two such words **end** at a large red13 mark: p3:119 `[13,23,2]` and p53:177 `[13,9]`. Exactly two **start** at a large red13 mark: p3:119 and p39:122 `[13,23,15,27]`.
+
+The intersection is **p3:119 alone**: it starts at red13 and ends at red13. Thus **ROAD PATH WAY** is the unique doubly anchored local calibration for the SHED/WITHIN/EMERGE presentation; p39 and p53 are independent one-sided transfers rather than equivalent duplicates.
+
 ## Finite terminal-red13 control
 
 A matched source-visible control broadens only the receiver set. The physical pages ending at a large red13 mark are exactly `p2,p7,p14,p22,p26,p32,p39,p53,p55`. Across every complete page-local word on those pages, exactly **9** words begin with a unique GP0=13 and have length at least2.
