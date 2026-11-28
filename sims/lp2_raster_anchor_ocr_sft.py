@@ -37,7 +37,7 @@ ANCHORS = (
     (16,673,719),(16,673,757),(16,861,1347),(16,1050,950),
     (16,673,887))
 assert len(GP)==len(ANCHORS)==29
-SHIFTS=(-106,-105,-104,-1,0,1,104,105,106)
+SHIFTS=(-241,-240,-239,-1,0,1,239,240,241)
 
 def segments(v):
     if len(v)==0:return
@@ -68,12 +68,12 @@ def components(jpeg,p):
         cols=np.flatnonzero(ink[y0:y1+1,590:1810].sum(0)>0)+590
         for x0,x1 in segments(cols):
             w=x1-x0+1
-            if not 8<=w<=95:continue
+            if not 8<=w<=230:continue
             glyph=ink[y0:y1+1,x0:x1+1]
             if w<=12:
                 ys=np.flatnonzero(glyph.sum(1)>0)
                 if len(ys)==0 or int(ys[-1]-ys[0])<80:continue
-            canvas=np.zeros((118,105),dtype=np.uint8)
+            canvas=np.zeros((118,240),dtype=np.uint8)
             canvas[1:1+h,2:2+w]=glyph
             hsh=hashlib.sha1(canvas.tobytes()).hexdigest()
             yield dict(page=p,x=x0,y=y0,width=w,hash=hsh,
@@ -140,14 +140,14 @@ def glyph_with_attached_dot(item, templates):
     The retained ink is 114px-tall; this does not delete a GP rune.
     """
     if item['width']<20:return None
-    nbits=118*105
+    nbits=118*240
     source=np.unpackbits(np.frombuffer(
         item['bits'].to_bytes((nbits+7)//8,'big'),dtype=np.uint8))[-nbits:]
-    source=source.reshape(118,105).astype(np.uint8)
-    visited=np.zeros((118,105),dtype=np.uint8)
+    source=source.reshape(118,240).astype(np.uint8)
+    visited=np.zeros((118,240),dtype=np.uint8)
     tiny=[]
     for y in range(118):
-        for x in range(105):
+        for x in range(240):
             if not source[y,x] or visited[y,x]:continue
             stack=[(y,x)]
             visited[y,x]=1
@@ -162,7 +162,7 @@ def glyph_with_attached_dot(item, templates):
                 for v in (yy-1,yy,yy+1):
                     if not 0<=v<118:continue
                     for u in (xx-1,xx,xx+1):
-                        if not 0<=u<105 or visited[v,u] or not source[v,u]:continue
+                        if not 0<=u<240 or visited[v,u] or not source[v,u]:continue
                         visited[v,u]=1
                         stack.append((v,u))
             if len(cells)<=250 and xmax-xmin+1<=20 and ymax-ymin+1<=20:
