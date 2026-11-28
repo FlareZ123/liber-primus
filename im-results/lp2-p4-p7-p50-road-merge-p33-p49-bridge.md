@@ -68,6 +68,26 @@ The state readout is direct:
 
 No path depth or merge target was used to select the starting columns.
 
+### Cell33 is the K-quarterpoint of the pre-existing root/sink path
+
+The significance of node33 is not only its numeric address. Cell254's already-established base59 value is **186**, the reflected root, and the fixed base59 return path is
+
+```text
+186 -> 19 -> 33 -> 112 -> 72 -> 161 -> 214 -> 247 -> 189.
+```
+
+Its complete root-to-sink length is exactly **8=A** edges. The independently fixed state depths subdivide this same path without tuning:
+
+```text
+P59^K(186) = P59^2(186) = 33
+P59^q(186) = P59^4(186) = 72
+P59^A(186) = P59^8(186) = 189.
+```
+
+So cell33 is the **K=2 quarterpoint**, cell72 is the **q=4 midpoint**, and cell189 is the **A=8 endpoint** of the pre-existing selected root path. The selected cell254 reaches root186 in one edge and therefore reaches cell33 in `1+K=3=e` edges, exactly its independently observed merge depth. The other selected arm, cell163, reaches the same K-quarterpoint in `A+K=10` edges.
+
+This state subdivision gives cell33 a graph-defined role independent of reading address33 as a page number. It also aligns with the separately selected p40 cell43 route, whose base59 value is72, the q-midpoint; that concurrent result is supporting context rather than an input to this test.
+
 ## Bounded projection and row controls
 
 The p4–p7 report charged the three immediate ways to project each red span onto the eight-column p50 table while preserving its independently fixed row: start column, end column, or span length. Continuing each resulting pair to its first shared base59 node gives:
