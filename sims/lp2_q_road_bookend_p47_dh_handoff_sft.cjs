@@ -199,6 +199,38 @@ const continuationToEdgeStart = [...continuationStates]
   .sort((a, b) => a - b);
 assert.deepEqual(continuationToEdgeStart, [690]);
 
+// Exactly two distinct edge types (three physical copies because the
+// p27/p55 bookend is duplicated) have a second-word continuation that stays
+// in one column and advances the row by that word's own length.
+const constantLengthStepEdges = edges.filter((edge) => {
+  const states = [edge.second_state];
+  let state = edge.second_state;
+  for (let step = 0; step < edge.second.values.length; step += 1) {
+    state = nextRoad(state);
+    states.push(state);
+  }
+  const coords = states.map((x) => [Math.floor(x / 29), x % 29]);
+  const sameColumn = coords.every((x) => x[1] === coords[0][1]);
+  const rowStep = coords.slice(1).every(
+    (x, i) => mod(x[0] - coords[i][0]) === edge.second.values.length,
+  );
+  return sameColumn && rowStep;
+});
+assert.deepEqual(
+  constantLengthStepEdges.map((x) => x.first.first.page),
+  [12,27,55],
+);
+const p12Ladder = constantLengthStepEdges.find((x) => x.first.first.page === 12);
+assert.ok(p12Ladder);
+let p12State = p12Ladder.second_state;
+const p12Rows = [Math.floor(p12State / 29)];
+for (let step = 0; step < p12Ladder.second.values.length; step += 1) {
+  p12State = nextRoad(p12State);
+  p12Rows.push(Math.floor(p12State / 29));
+}
+assert.deepEqual(p12Rows, [12,15,18,21]);
+assert.deepEqual(p12Rows, [4 + 8, 15, 23 - 5, 23 - 2]);
+
 const bookendEdges = edges.filter(
   (x) => x.first.values.join(",") === "23,11,1" &&
     x.second.values.join(",") === "17,18,10",
@@ -208,6 +240,29 @@ assert.deepEqual(bookendEdges.map((x) => x.first.first.page), [27, 55]);
 assert.ok(bookendEdges.every((x) => x.first_state === 70));
 assert.ok(bookendEdges.every((x) => x.second_state === 429));
 assert.ok(bookendEdges.every((x) => x.continuation === 690));
+
+// The second bookend word is length e=3 and remains in ROAD column23.
+// Cell23 is 1R=87=3*29, so every step increments the row by e.
+const eRoadPath = (() => {
+  const out = [429];
+  let state = 429;
+  for (let step = 0; step < 3; step += 1) {
+    state = nextRoad(state);
+    out.push(state);
+  }
+  return out;
+})();
+assert.equal(tokens[23], "1R");
+assert.equal(tokenValue60(tokens[23]), 87);
+assert.deepEqual(eRoadPath, [429, 516, 603, 690]);
+assert.deepEqual(
+  eRoadPath.map((x) => [Math.floor(x / 29), x % 29]),
+  [[14,23],[17,23],[20,23],[23,23]],
+);
+assert.deepEqual(
+  eRoadPath.map((x) => Math.floor(x / 29)),
+  [mod(-15), mod(-6 * 2), mod(4 * 5), 23],
+);
 
 const state690Words = allWords.filter((w) => exponentOf(w.values) === 690);
 assert.deepEqual(
