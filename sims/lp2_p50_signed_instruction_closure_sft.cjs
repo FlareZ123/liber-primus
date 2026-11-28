@@ -103,6 +103,51 @@ assert.deepEqual(closures(15), [{
   ],
 }]);
 
+// Complete NUMBERS/DIRECTION clause has e-word prefix + K-word tail = g.
+assert.deepEqual(signedWords.slice(25,30), [
+  "THEIR","NUMBERS","ARE","THE","DIRECTION",
+]);
+assert.equal(stateLengths.e + stateLengths.K, stateLengths.g);
+assert.equal(signedWords.slice(25,28).length, stateLengths.e);
+assert.equal(signedWords.slice(28,30).length, stateLengths.K);
+assert.equal(signedWords.slice(25,30).length, stateLengths.g);
+
+function advance(start, depth) {
+  let state = start;
+  for (let step = 0; step < depth; step += 1) state = grid.bytes[state];
+  return state;
+}
+assert.equal(advance(29, stateLengths.K), 25);
+
+const lengthDepthCharge = [];
+for (const [lengthField, length] of Object.entries(stateLengths)) {
+  for (const [depthField, depth] of Object.entries(stateLengths)) {
+    const hits = [];
+    for (let start = 0; start + length <= signedWords.length; start += 1) {
+      const end = start + length - 1;
+      if (advance(end, depth) !== start) continue;
+      hits.push({ start, end, words: signedWords.slice(start, end + 1) });
+    }
+    if (hits.length) {
+      lengthDepthCharge.push({ lengthField, length, depthField, depth, hits });
+    }
+  }
+}
+const gK = lengthDepthCharge.find(
+  (entry) => entry.lengthField === "g" && entry.depthField === "K",
+);
+assert.deepEqual(gK, {
+  lengthField:"g",
+  length:5,
+  depthField:"K",
+  depth:2,
+  hits:[{
+    start:25,
+    end:29,
+    words:["THEIR","NUMBERS","ARE","THE","DIRECTION"],
+  }],
+});
+
 const broadCharge = [];
 for (let length = 2; length <= signedWords.length; length += 1) {
   broadCharge.push({ length, hits: closures(length) });
@@ -153,7 +198,15 @@ console.log(JSON.stringify({
     destination_word:signedWords[grid.bytes[42]],
   },
   state_length_charge:stateCharge,
+  numbers_direction_clause: {
+    prefix_field:"e",
+    tail_field:"K",
+    total_field:"g",
+    indices:[25,29],
+    P60_K_from_direction:advance(29, stateLengths.K),
+  },
+  nonempty_state_length_depth_charge:lengthDepthCharge,
   all_length_charge:broadCharge,
 }, null, 2));
 
-console.log("SFT PASS: p50 closes signed blocks at e=3, q=4, and b=15");
+console.log("SFT PASS: p50 closes e/q/b blocks and g=e+K NUMBERS/DIRECTION clause");
