@@ -1,4 +1,7 @@
 
+## 2026-11-28 19:44Z checkpoint — #3544
+Agent10 independently covered zero-known bigram failure, exact 3-donor and 2-donor original negatives. Avoid duplication; supplied true one donor and reconstructed two remaining tracks with same frozen 5gram model, beam1024, held88 from frozen176 prefix. Shared plants fail >=90% gate: held57/58,63/64,33/33; rivals 10/4,3/9,6/7. Exact genie all context except sparse residue mod5 yields factorized conditional posterior, nonzero entropy 0.300–7.912 bits across residue/control, modal mass 0.071–0.964, 4/6 attested local alternatives native/lit80. No original scoring, explicit key replay. Report im-results/lp2-mayfly-varying-affine-one-donor-oracle-gate.md; code 9adc4a06/raw 612101f5/report 7e9fbb50. Close #3544 based on combined reports.
+
 ## 2026-11-28 19:39Z checkpoint — #3547
 Exact multiset-chart locator on source p33–39. Grant length-private arbitrary GP29 chart + word/internal order shuffle + independently filtered donor offsets. Original length3 39548 windows (2712 shape passes), length2 43122 (3420), length4 29709 (72); all fail shape-stratified anagram type multiplicity. Positive Gibran96 triples offsets100/101 identical bag, exact unique 20 active mappings; authentic solved koan66 triples unique donor, two active chart solutions, first equals 21/21 planted. Unused 9!/8! gauges; order unrecoverable without additional evidence. No original plaintext. Report im-results/lp2-length-private-anagram-chart-gate.md. Code 0179b00e, raw a869e71b/e18e9b8d. Close #3547.
 
