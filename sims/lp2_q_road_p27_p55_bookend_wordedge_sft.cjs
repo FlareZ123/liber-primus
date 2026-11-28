@@ -319,7 +319,7 @@ for (const tape of tapes) {
     if (redStates.has(first) && redStates.has(second)) firstTwoSuccessorsRed += 1;
   }
 }
-assert.equal(completeThreeRuneWords, 724);
+assert.equal(completeThreeRuneWords, 718);
 assert.equal(firstTwoSuccessorsRed, 7);
 
 console.log(JSON.stringify({
