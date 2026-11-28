@@ -296,6 +296,77 @@ const controls = {
   complex: compactControl([[22, 4], [25, 22]]),
 };
 
+function orbit(F, start) {
+  const seen = new Map();
+  const path = [];
+  let x = start;
+  while (!seen.has(x)) {
+    seen.set(x, path.length);
+    path.push(x);
+    x = F[x];
+  }
+  return { path, prefix: path.slice(0, seen.get(x)), cycle: path.slice(seen.get(x)) };
+}
+
+function lcsLength(a, b) {
+  const dp = Array(b.length + 1).fill(0);
+  for (const x of a) {
+    let previous = 0;
+    for (let j = 1; j <= b.length; j++) {
+      const old = dp[j];
+      dp[j] = x === b[j - 1] ? previous + 1 : Math.max(dp[j], dp[j - 1]);
+      previous = old;
+    }
+  }
+  return dp[b.length];
+}
+
+function longestContiguousMatch(a, b) {
+  let best = { length: 0, atA: -1, atB: -1 };
+  for (let i = 0; i < a.length; i++) {
+    for (let j = 0; j < b.length; j++) {
+      let n = 0;
+      while (i + n < a.length && j + n < b.length && a[i + n] === b[j + n]) n++;
+      if (n > best.length) best = { length: n, atA: i, atB: j };
+    }
+  }
+  return best;
+}
+
+function stronglyConnectedComponents(adj) {
+  const reachable = adj.map((_, start) => {
+    const seen = new Set();
+    const stack = [start];
+    while (stack.length) {
+      const x = stack.pop();
+      if (seen.has(x)) continue;
+      seen.add(x);
+      stack.push(...adj[x]);
+    }
+    return seen;
+  });
+  const unseen = new Set(Array.from({ length: adj.length }, (_, i) => i));
+  const components = [];
+  while (unseen.size) {
+    const start = unseen.values().next().value;
+    const component = [...unseen].filter((x) => reachable[start].has(x) && reachable[x].has(start));
+    component.forEach((x) => unseen.delete(x));
+    components.push(component.sort((a, b) => a - b));
+  }
+  return components.sort((a, b) => b.length - a.length);
+}
+
+const sumMap = selected.desc.map((d) => d[0]);
+const productMap = selected.desc.map((d) => d[1]);
+const flatAddresses = selected.desc.flat();
+const sourceOrder = Array.from({ length: 29 }, (_, i) => i);
+const row6LiesPath = [
+  { node: 3, word: sourceWords[3], chosenEdge: 1, next: 6 },
+  { node: 6, word: sourceWords[6], chosenEdge: 1, next: 18 },
+  { node: 18, word: sourceWords[18], chosenEdge: 0, next: 23 },
+];
+const graphComponents = stronglyConnectedComponents(selected.desc);
+
 const output = {
   field: "GF(29)",
   p6: {
@@ -357,6 +428,16 @@ const output = {
     selectedWindowMatches: selectedMatrixMatches,
   },
   controls,
+  traversalDiagnostics: {
+    sccs: graphComponents,
+    sccSizes: graphComponents.map((x) => x.length),
+    sumOrbitFromRow6: orbit(sumMap, 6),
+    productOrbitFromRow6: orbit(productMap, 6),
+    rowMajorAddressLcsWithSourceOrder: lcsLength(flatAddresses, sourceOrder),
+    longestContiguousSourceOrderMatch: longestContiguousMatch(flatAddresses, sourceOrder),
+    illustrativeLiesToRoadWalk: row6LiesPath,
+    warning: "The branch choices in the illustrative LIES→SEEKS→MAP→ROAD walk are not source-selected; do not treat it as a decipherment.",
+  },
   caveats: [
     "The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29x6 reshape depend on the conditional local group47 self-index hypothesis.",
     "The paired five-dot/vine artwork is an exact repeated frame on p40-p55; it does not uniquely select p47 or the 1|5 split.",
