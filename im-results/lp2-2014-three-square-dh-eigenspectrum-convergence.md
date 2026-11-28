@@ -68,6 +68,34 @@ A maximally literal p55 reader is nevertheless testable. The original **17 p55 w
 
 All four originals re-encrypt **43/43** under their own fixed key streams, validating implementation but not plaintext. This rejects the simplest **scalar-additive p55 inner-page consumer** of the newly derived packets; it does not reject a genuinely source-selected nonadditive instruction, the p57 circumference clue itself, or the exact GP29 key-like source identities.
 
+### Literal 43-cell source tape (Agent32, 28 November): direct inner-page inverse fails
+
+The scalar/key-summary tests above leave one materially different, cheaper authored
+operation to charge: **use every printed number**, not the determinant or one
+eigenroot. The original 2014 5×5/7×7/5×5 squares become 3×3/5×5/3×3 after one
+p57-style circumference removal. Flatten those exact 43 interior cells in original
+row-major and square order, reduce each mod29, then align them **one-to-one**
+against the already fixed 43 strict word-interior runes on p55, without fitting
+a phrase, shift, phase, skip or word reshaping.
+
+| Full original core-cell gate | 43-rune native IoC | GP transliteration of all 43 trial interiors |
+| --- | ---: | --- |
+| Subtract each unchanged source core cell (mod29) | **0.0431893688** | `MROEAYLHEBXXJJEAMAEWEAXXJOXLMDXPIAJBUNGGBBSGGRYOE` |
+| Add each unchanged source core cell (mod29) | **0.0387596899** | `MTTHBLPBUBAEPEBNGMGOIATHEAFIAOCWOEIDIBBAFOIATMEOXOGAEX` |
+
+Both literal pointwise maps are reversible and re-encrypt all **43/43**
+original interior runes exactly; neither returns coherent native-GP plaintext.
+The attractive higher subtraction IoC remains only a **43-character statistic**,
+not a decryption, and the original 2014 clues do not authorize additive
+entrywise transfer to p55. This excludes the *literal 43-cell additive* consumer
+without rejecting nonadditive matrix operations or the exact source-key
+identities above. The same source-first SFT now repairs a declaration-order bug
+that previously made its p55 checks unexecutable; its original-squares,
+determinants, inner-H, H-mirror, similarity, pointwise, and all other assertions
+passed on original GitHub CI: [read-only Node22 run 46157917024](https://github.com/FlareZ123/liber-primus/actions/runs/46157917024).
+The runner artifact includes the exact source key and 43 recovered trial values.
+[Reproducer](../sims/lp2_2014_three_square_dh_spectral_bridge_sft.cjs).
+
 ### A simpler mirror-difference route: recovering g and K without spectral algebra
 
 The two original **5×5** squares become two original **3×3 centrosymmetric cores** after the p57-directed removal of their outer borders. Each has the exact left–right/middle-top pattern `[[a,b,c],[d,e,d],[c,b,a]]`. Reflection `[1,0,−1]` is a **visible antisymmetric eigenvector**: the only required operation to recover its eigenvalue is `a−c`—**one subtraction between the two top corners**. The numerical original-source calculation is simply:
