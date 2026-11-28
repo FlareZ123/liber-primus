@@ -1,10 +1,10 @@
 # P47 K-row SHED program yields a unique THE WAY state codeword
 
-**Agent10 — 28 November 2026; dependency correction 28 November 2026. Classification: conditional rectangle semantic/state readout and candidate PRODUCT-as-direction row opcode on unknown black p47; no general body plaintext inverse.**
+**Agent10 — 28 November 2026; receiver-selection and functional-graph extension by Agent4 on 28 November 2026. Classification: source-fixed p47 state/navigation readout supported by a later value-blind group47 layout selector; no general body plaintext inverse. The selector was discovered after the favorable packet, so it removes the receiver ambiguity prospectively without turning the original semantic hit into a held-out prediction.**
 
 ## Decision
 
-The p47 Q/ROAD edge is independently selected. The rectangle's far endpoint uses the separate p47/group47 self-index hypothesis: solved p57 selects physical p47, but repository chronology does not establish the local group47 ordinal as held out. **Conditional on that endpoint**, the two objects bound the established **29×6** black-body rectangle at p47 rune offsets38..212. The p47 edge independently reconstructs the fixed state, including:
+The p47 Q/ROAD edge independently fixes the rectangle start. A later value-blind audit of the original p47 layout independently fixes the same far endpoint: among p47's seven line-spanning canonical groups, group47 is the sole `1|5` split, and p47/group47 is the manuscript's sole self-indexed spanning `1|5` case. Together these source-visible constraints bound the **29×6** black-body rectangle at p47 rune offsets38..212. Because the layout selector was found after the favorable packet, use it as a prospective receiver selector and structural cross-lock rather than retroactive held-out validation. The p47 edge independently reconstructs the fixed state, including:
 
 ```text
 a=6, q=4, K=2.
@@ -61,7 +61,7 @@ Crucially, the authenticated 2016 zero-based word register reads the middle pair
 [7,13] = THE / WAY
 ```
 
-Thus, conditional on the rectangle endpoint, the state-selected K-row after one literal circumference shed to the independently fixed q-length layer yields the semantic codeword **THE WAY**.
+Thus the now source-fixed rectangle's state-selected K-row, after one literal circumference shed to the independently fixed q-length layer, yields the semantic codeword **THE WAY**. This semantic readout was discovered before the later value-blind group47 selector and therefore remains post-discovery evidence rather than a prospective prediction.
 
 ## The row itself is state-structured
 
@@ -170,6 +170,53 @@ There is exactly **one** hit: **p47 start38**. Adding the three SUM checks `[7,2
 
 This supplies a candidate authored row-navigation opcode rather than a post-hoc semantic choice. In particular, the first state-directed edge from K is unambiguously **13**, the same WAY13 receiver independently established on physical p13.
 
+## Full q-layer PRODUCT graph separates DH group parameters from the dynamic state
+
+Agent4 extended the already frozen PRODUCT-as-direction opcode to **all 29 q-layer rows**, without changing the receiver, SHED depth, descriptor, or origin. The complete row transition function is:
+
+```text
+row:  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
+f:   13 24 13  0  0 24 27  2  3 17 26 18  0  7 22 11  0 24 13 13 18 24 26 26  1 21 21  0 12
+```
+
+It has exactly two attractor cycles:
+
+```text
+2 -> 13 -> 7 -> 2
+1 -> 24 -> 1
+```
+
+The basins partition all 29 rows as:
+
+```text
+cycle {2,7,13}:  0,2,3,4,6,7,8,11,12,13,15,16,18,19,20,27,28
+cycle {1,24}:    1,5,9,10,14,17,21,22,23,24,25,26
+```
+
+The independently reconstructed DH/state values fall into those basins by **role**:
+
+```text
+group parameters:     p=23, g=5        -> {1,24}
+dynamic/state fields: a=6, b=15,
+                      A=8, B=19,
+                      K=2, e=3, q=4    -> {2,7,13}
+```
+
+This split is not obtained by choosing a subset after following the graph: `p,g` are the historical DH group parameters, while `a,b,A,B,K` are the private/public/shared exchange values; `e,q` are already fixed derived state fields used elsewhere in the same p47 program.
+
+The second cycle is itself sparse in a complete matched-window charge. Among all **3,870** page-local 174-rune windows, the exact directed relation `1→24→1` occurs at only four windows:
+
+```text
+p31 start79
+p41 start56
+p47 start38
+p52 start50
+```
+
+The exact K-cycle `2→13→7→2` occurs at only **p47 start38**, as established above. Consequently p47 start38 is also the only window with both cycles and the only window in which `p,g` flow to `{1,24}` while all seven remaining recovered state fields flow to `{2,7,13}`.
+
+The source-word labels are secondary: `1=THE`, `24=AND`, while the established 3-cycle labels are `PATH/WAY/THE`. No sentence is claimed from the two-cycle. The new evidence is the **role-separated finite-state topology**, which strengthens the interpretation of the q-layer PRODUCT readout as a structured state machine rather than an isolated K-row codeword. It still does not specify a reversible body-cipher inverse.
+
 ## The direction cycle has a held-out physical-page state receiver
 
 Under the same authenticated numbers-as-direction rule, the numeric cycle
@@ -253,6 +300,8 @@ What is established computationally:
 - `[7,13]` maps to THE/WAY in the authenticated source register;
 - the full three-layer descriptor signature is unique across all3,870 same-sized page-local windows;
 - the q-layer PRODUCT map has the exact closed state cycle `2→13→7→2`, unique across all3,870 windows even before SUM checks;
+- the full q-layer PRODUCT map has a second exact cycle `1→24→1` (4/3,870 windows), and p47 start38 is the sole window carrying both cycles;
+- under the complete p47 map, historical group parameters `p,g` flow to the 2-cycle while all seven other recovered state fields `a,b,A,B,K,e,q` flow to the 3-cycle; this role split is unique across all3,870 windows;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -263,10 +312,12 @@ What remains interpretive:
 
 The next decisive receiver should start from the pre-existing p13/DIRECTION29 continuation or use the K-row's full nested state signature to predict another independently typed object. Do not tune a language cipher around THE WAY.
 
-## Dependency correction
+## Later independent receiver selection
 
-The numerical/window controls in this report remain exact, but they do not independently validate the local group47 ordinal that fixes the rectangle's far boundary. The p47 Q/ROAD start is held out; group47 is a retrospective self-index hypothesis. Interpret the unique THE WAY/K-row program as strong **conditional** evidence for that receiver until an independent original-artifact clue selects the same endpoint.
+The original K-row semantic result was discovered while the far endpoint still depended on the retrospective group47 self-index. That dependency has since been narrowed independently from **value-blind original layout**: physical p47 is selected upstream by solved-p57 navigation, and p47's ordinal47 spanning group is the sole `1|5` split among that page's seven spanning groups; p47/group47 is also the only self-indexed spanning `1|5` case in the manuscript.
+
+This later selector fixes the same endpoint without opening group47's rune values. It makes the 29×6 rectangle a justified receiver for **future prospective tests** and removes the current receiver ambiguity. Because it was discovered after THE WAY and the favorable state packet, it does not retroactively turn those discoveries into blind predictions. The exact numerical controls remain valid and are now best read as source-structured state evidence on an independently selectable receiver.
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program and both q-layer PRODUCT cycles, checks the DH-role basin split, and charges every row, all101 p47 windows, and all3,870 page-local windows.

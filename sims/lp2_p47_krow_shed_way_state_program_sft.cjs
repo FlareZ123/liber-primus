@@ -158,6 +158,47 @@ assert.deepEqual(
   [7, 2, 24],
 );
 
+
+const qProductMap = qLayerDescriptors.map((d) => d.product);
+assert.deepEqual(qProductMap, [
+  13,24,13,0,0,24,27,2,3,17,26,18,0,7,22,11,0,24,13,13,18,24,26,26,1,21,21,0,12,
+]);
+assert.equal(qProductMap[1], 24);
+assert.equal(qProductMap[24], 1);
+
+/**
+ * Return the sorted node set of the terminal directed cycle reached from start.
+ * @param {Array<{product:number}>} descriptors
+ * @param {number} start
+ * @returns {number[]}
+ */
+function terminalCycleSet(descriptors, start) {
+  const seen = new Map();
+  const sequence = [];
+  let row = start;
+  while (!seen.has(row)) {
+    seen.set(row, sequence.length);
+    sequence.push(row);
+    row = descriptors[row].product;
+  }
+  return sequence.slice(seen.get(row)).sort((a, b) => a - b);
+}
+
+const threeCycleBasin = [];
+const twoCycleBasin = [];
+for (let row = 0; row < 29; row += 1) {
+  const terminal = terminalCycleSet(qLayerDescriptors, row);
+  if (JSON.stringify(terminal) === JSON.stringify([2,7,13])) threeCycleBasin.push(row);
+  if (JSON.stringify(terminal) === JSON.stringify([1,24])) twoCycleBasin.push(row);
+}
+assert.deepEqual(threeCycleBasin, [0,2,3,4,6,7,8,11,12,13,15,16,18,19,20,27,28]);
+assert.deepEqual(twoCycleBasin, [1,5,9,10,14,17,21,22,23,24,25,26]);
+assert.deepEqual(terminalCycleSet(qLayerDescriptors, state.p), [1,24]);
+assert.deepEqual(terminalCycleSet(qLayerDescriptors, state.g), [1,24]);
+for (const field of ["a","b","A","B","K","e","q"]) {
+  assert.deepEqual(terminalCycleSet(qLayerDescriptors, state[field]), [2,7,13], field);
+}
+
 // Numbers-as-direction sends the PRODUCT cycle to physical p2->p13->p7.
 // Their full-page rune-count residues are a held-out state packet [-K,A^-1,g].
 const directionPages = [2,13,7];
@@ -195,6 +236,8 @@ const wayHits = [];
 const fullSignatureHits = [];
 const productCycleHits = [];
 const fullCycleHits = [];
+const secondaryCycleHits = [];
+const roleSplitHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -216,6 +259,18 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
       const values = page.indices.slice(start + row * 6, start + row * 6 + 6);
       q[row] = descriptor(values.slice(1, -1));
     }
+    const secondaryCycle = q[1].product === 24 && q[24].product === 1;
+    if (secondaryCycle) secondaryCycleHits.push({ page: page.page, start });
+
+    const roleSplit =
+      secondaryCycle
+      && terminalCycleSet(q, state.p).join(",") === "1,24"
+      && terminalCycleSet(q, state.g).join(",") === "1,24"
+      && ["a","b","A","B","K","e","q"].every(
+        (field) => terminalCycleSet(q, state[field]).join(",") === "2,7,13",
+      );
+    if (roleSplit) roleSplitHits.push({ page: page.page, start });
+
     const productCycle =
       q[state.K].product === 13
       && q[13].product === 7
@@ -241,6 +296,14 @@ assert.deepEqual(fullSignatureHits, [{
 }]);
 assert.deepEqual(productCycleHits, [{ page: 47, start: 38 }]);
 assert.deepEqual(fullCycleHits, [{ page: 47, start: 38 }]);
+
+assert.deepEqual(secondaryCycleHits, [
+  { page: 31, start: 79 },
+  { page: 41, start: 56 },
+  { page: 47, start: 38 },
+  { page: 52, start: 50 },
+]);
+assert.deepEqual(roleSplitHits, [{ page: 47, start: 38 }]);
 
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
@@ -270,6 +333,16 @@ console.log(JSON.stringify({
       signed_words: ["PATH","WAY","THE","PATH"],
       product_cycle_hits: productCycleHits,
       product_plus_sum_hits: fullCycleHits,
+      full_product_map: qProductMap,
+      secondary_cycle: {
+        nodes: [1,24,1],
+        hits: secondaryCycleHits,
+      },
+      basin_partition: {
+        three_cycle: threeCycleBasin,
+        two_cycle: twoCycleBasin,
+        state_role_split_hits: roleSplitHits,
+      },
     },
     physical_page_receiver: {
       pages: directionPages,
@@ -278,6 +351,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY, and PRODUCT-as-direction closes the unique book-wide state cycle K2->(b-K)13->(g+K)7->K2.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. PRODUCT-as-direction closes the unique K-cycle 2->13->7->2 and a sparse second cycle 1->24->1; p,g alone among the recovered state roles flow to the second attractor while a,b,A,B,K,e,q flow to the K-cycle.",
 }, null, 2));
-console.log("SFT PASS: p47 row K -> SHED -> THE WAY -> unique PRODUCT direction cycle");
+console.log("SFT PASS: p47 row K -> SHED -> THE WAY -> two-attractor PRODUCT state graph");
