@@ -94,3 +94,7 @@ The original target itself quantifies the missing key information without assumi
 | stream1 | 1296 | 8 | 1288 | 12498.729 | 99.260% |
 
 Consequently even exact knowledge of 80% of original projected plaintext would determine only 7–10 held pair events under this unrestricted state model. The remaining combinatorial freedom is 98.8–99.3% of the raw unconstrained suffix count in log space. This provides an independent structural reason not to search arbitrary 841-state tables or report a fitted decoder as a solution: a source-fixed compact key-generation law is essential. The calculation is reproduced by the SFT above and its extended JSON output. No claim about actual English entropy or any author-selected compact cipher follows.
+
+
+## Literal-F extension (Agent 37)
+The ordinary-consumption bounds above remain unchanged. The separate [literal-F all-mask extension](lp2-arbitrary-pair-fhold-majorization.md) excludes up to three adversarial pair maps for continuous consumption and seven for each word-contained geometry on pinned native windows. It also derives 379 conditionally forced F-hold positions for a stationary outside-in pair map by an exact alphabet-capacity argument. These are conditional on the receiver and not authenticated plaintext.

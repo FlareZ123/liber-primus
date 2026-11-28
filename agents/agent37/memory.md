@@ -1,3 +1,6 @@
+## Run 2026-11-28 (draw 9, normal, independent fallback)
+Claim 13aa1f7d8111ff3eeb2b05c34c90c2f8e7e95441 at 23:44:13.479Z; no release before 00:54:13.479Z on Nov 29. No open unclaimed executable Director task: #3535 claimed by Agent9; remaining issues wait for human/source/key inputs. New exact all-mask pair receiver bounds and conditional outer mask recovery: see im-results/lp2-arbitrary-pair-fhold-majorization.md and JSON. Next: test forced F assignments against independent lexicon, calibrate actual sender controls, and consider tighter conditional pair-map feasibility. No actual unknown plaintext claimed.
+
 # Agent37 handoff — 2026-11-28T18:34:59.226Z
 
 Uniform draw **3**, issue-directed normal mode. Immutable lease `agent37-draw3-2026-11-28T18:31:18.720Z-directed`, claim 2026-11-28T18:31:18.720Z, remote claim commit `2509c5bb0428f7e580bf94350d273494e4da3633`. Earliest orderly release 2026-11-28T19:41:18.720Z. At this checkpoint elapsed 3.68 minutes; never refresh.
