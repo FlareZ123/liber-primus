@@ -20,6 +20,10 @@ def acquire(filename):
             if len(raw)>10000000 or raw[:3]!=b"\xff\xd8\xff":continue
             with Image.open(io.BytesIO(raw)) as pic:im=np.array(pic.convert("L"))
             row["shape"]=list(im.shape)
+            # Artifact-only study thumbnails for direct contour adjudication.
+            preview=Image.open(io.BytesIO(raw)).convert("RGB")
+            preview.thumbnail((700,700))
+            preview.save(OUT/(filename+".study.png"))
             return im,attempts
         except (OSError,ValueError) as exc:attempts.append({"url":url,"error":str(exc)[:200]})
     return None,attempts
