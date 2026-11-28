@@ -38,6 +38,17 @@ Example: the canonical phase-zero field output at relative offset2 = physical p4
 
 The complete unknown rune tape is also impossible at either alignment even with arbitrary sign and orientation choices: field 242/6478 and 228/6477 forbidden, coordinate 162/6478 and 181/6477 forbidden. On physical p55 phase0, field output remains impossible (one forbidden pair at offset58 [2,2]); the maximally permissive coordinate branch survives this necessary-condition gate and is not claimed impossible. Canonical forward normal orientation fails p55 in both charts and phases.
 
+## Whole-word generalization: quotient side information cannot repair the remainder
+
+For each complete printed word, evaluate the full source polynomial in GF(29²), using the existing low-to-high rune coefficient convention. The same last-step theorem applies if the ciphertext's polynomial remainder is a nonempty ROAD endpoint, **regardless of how the sender encodes the polynomial quotient or chooses other coefficients**. The word itself need not be a two-rune block. Grant either coefficient orientation independently per word, an arbitrary nonempty sequence of signs, and a free bypass for zero field residue in either orientation. Parsing follows the existing source-aware seam rule, checking every rune against the canonical physical tape.
+
+| Receiver | Complete words | Nonzero natural residue | Forward forbidden | Mixed-sign forbidden | Forbidden even with mixed signs and per-word reversal |
+|---|---:|---:|---:|---:|---:|
+| Entire unknown corpus |2896|2891|1117|488|96|
+| p47 rectangle (fully contained words) |40|40|12|7|3|
+
+For example, p47:94 contains [17,13,13]; the natural/reversed polynomial exponents are656/515 and both lie outside im(F)∪im(G). This is a complete source word of length3, so the obstruction survives an arbitrarily informative polynomial quotient. The whole-word census excludes even models with arbitrary group-length-dependent ROAD depth; it presumes the output word boundaries and a final ROAD update on every nonzero residue. It does not exclude a selective bypass of nonzero words, a different residue chart or a subsequent remainder-changing operation. The SFT now includes the complete per-length counts and counterexamples. The canonical transcription blob is 43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7.
+
 ## Consequence for a solution
 
 Reject any direct fixed-chart pair sender whose final step is nonempty ROAD, with arbitrary state-dependent depth or sign. A side register that merely disambiguates incoming branches cannot repair an endpoint outside the image. This eliminates a broad direct interpretation of the source navigation state as ciphertext rather than selecting another period or fitting a key. The theorem does **not** reject ROAD as a key schedule, a pre-final intermediate operation followed by a distinct value-changing opcode, or a navigation/receiver selector; these are materially different and need a source-selected reversible action. Nor does it exclude arbitrary unknown bypass positions, variable-length coding, or pair-specific chart switching. No actual LP2 plaintext claim follows.
