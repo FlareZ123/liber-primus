@@ -304,6 +304,80 @@ assert.deepEqual(
   [["WAY", 57, 219, "0x", 59, 59]],
 );
 
+
+// Stronger symmetric charge: permit either official Gematria coordinate as
+// the p50 address, require the other coordinate as the landing, allow either
+// live radix, both signs, and only the three already decoded p3 route-word
+// magnitudes ROAD23/PATH2/WAY13. The sole semantic bridge is WAY, prime->GP0,
+// using PATH2 backward. Base59/base60 duplicate only because token0x is
+// radix-invariant; the ROAD/base59 branch alone is therefore one exact hit.
+const p3RouteDirections = [
+  { label: "ROAD", value: signedWords.indexOf("ROAD") },
+  { label: "PATH", value: signedWords.indexOf("PATH") },
+  { label: "WAY", value: signedWords.indexOf("WAY") },
+];
+assert.deepEqual(
+  p3RouteDirections.map((entry) => [entry.label, entry.value]),
+  [["ROAD", 23], ["PATH", 2], ["WAY", 13]],
+);
+const coordinateBridgeCharge = [];
+for (const word of uniqueSignedWords) {
+  const values = gpValues(word);
+  const gp0 = ordinal(values);
+  const gpPrime = prime(values);
+  for (const [addressKind, address, targetKind, target] of [
+    ["gp0", gp0, "gpPrime", gpPrime],
+    ["gpPrime", gpPrime, "gp0", gp0],
+  ]) {
+    if (address >= grid.bytes.length) continue;
+    const token = gridTokens[address];
+    for (const [radix, mapped] of [
+      ["ROAD/base59", base59Value(token)],
+      ["MAP/base60", grid.bytes[address]],
+    ]) {
+      for (const direction of p3RouteDirections) {
+        for (const sign of [-1, 1]) {
+          if (mapped + sign * direction.value !== target) continue;
+          coordinateBridgeCharge.push({
+            word,
+            addressKind,
+            address,
+            targetKind,
+            target,
+            token,
+            radix,
+            mapped,
+            direction: direction.label,
+            directionValue: direction.value,
+            sign,
+          });
+        }
+      }
+    }
+  }
+}
+assert.deepEqual(
+  coordinateBridgeCharge.map((entry) => [
+    entry.word,
+    entry.addressKind,
+    entry.address,
+    entry.targetKind,
+    entry.target,
+    entry.token,
+    entry.radix,
+    entry.mapped,
+    entry.direction,
+    entry.directionValue,
+    entry.sign,
+  ]),
+  [
+    ["WAY", "gpPrime", 219, "gp0", 57, "0x",
+      "ROAD/base59", 59, "PATH", 2, -1],
+    ["WAY", "gpPrime", 219, "gp0", 57, "0x",
+      "MAP/base60", 59, "PATH", 2, -1],
+  ],
+);
+
 const dualWayTwins = shared.words
   .map((word) => ({ word, values: wordValues(word.runes) }))
   .filter(({ values }) =>
@@ -453,13 +527,14 @@ console.log(JSON.stringify({
     equation: "P50[GP-prime(WAY)=219]=59=GP0(WAY)57+PATH2",
     sourceWordChargeHits: primeMapPathCharge
       .filter((entry) => entry.delta60 === 2 && entry.delta59 === 2),
+    p3RouteCoordinateBridgeCharge: coordinateBridgeCharge,
     center57Control: center57,
     physicalTarget: 57,
     targetStatus: page(57).status,
     targetOperatorWords: ["SHED", "CIRCUMFERENCES", "WITHIN", "EMERGE"],
   },
   decision:
-    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; signed PATH2 then closes the original map equation P50[GP-prime(WAY)=219]=59=GP0(WAY)57+2, uniquely among distinct signed words. That typed value57 selects solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
+    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; the p3 ROAD/PATH/WAY vocabulary then uniquely closes the full symmetric coordinate bridge ROAD59[GP-prime(WAY)=219]-PATH2=GP0(WAY)57 (the MAP60 duplicate is identical only because token0x has zero high digit). That typed value57 selects solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
 }, null, 2));
 
 console.log("SFT PASS: p39 EPIPHANY -> p5 WAY57 -> solved-p57 operator handoff");
