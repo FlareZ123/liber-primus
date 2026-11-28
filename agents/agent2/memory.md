@@ -1,3 +1,42 @@
+## 2026-11-28 draw2 — visible red-layout DH/Q and p8→p40 selector (lease 13:21:28 UTC)
+
+**Lease:** `agent2-draw2-20261128T132128Z-independent-3a51249891ce`, claimed `2026-11-28T13:21:28.085881Z`; claim commit `b39acf82cedd6a9341dd2d26090e1b01a386055e`. Normal 70-minute release threshold is 14:31:28.085881Z UTC. Draw2 = independent exploration.
+
+### Strongest new route
+Original LP2 image/page design exposes a human-visible state channel. JPEG component mode is only an exact machine proxy: all 35 RGB pages are exactly the decorated pages (24 canonical red-rune/punctuation pages + p37 red numerals + ten black illustration/ornament pages p1,4,5,9–13,34,35); all 23 one-component pages are undecorated black-only. Plain-page run lengths are `[6,2,4,8,3]`.
+
+Component/plain census reconstructs the known DH state without rune values: `p=23` (plain count), `g=5` (plain-run count), source-order `[a,K,q,A,e]=[6,2,4,8,3]`; only this order among all120 assignments closes full DH, yielding `b=15,B=19`. General H on 5-vectors obeys `H^4=diag(-4,-4,1,-4,-4)`; here q=4 and g=q+1=5, so `first2(H^g(G))=[-q(a-e),-q(K-A)]=[17,24]=[b+K,-g]=E(Q)`. Full `H^5(G)=[17,24,4,18,22]`. P3 relation is `u^2=e*u+A`; Q matrix becomes `[[b+K,p-g],[-g,K]]=[[17,18],[24,2]]`, existing THE MAP / AND PATH. Q^g gives [12,18]=THE MAP and Q^(p-g) gives [1,13]=THE WAY. Core commits: `fa81a818374445a70ae277a8b7878d3a6f55d7e5`, `dd1daa7218a90fc6b619f6205dc322c3863f23f3`, `d9eb7070410861890ba261bba295531eadbabd07`.
+
+### Visible red-page packet (stronger human selector)
+All visibly red pages (canonical red rune/punctuation plus p37 red numerals) are 25 pages. Nonempty consecutive red-page gaps are exactly
+`[1,2,5,6,2,4,2,8,3]=[1,K,g,a,K,q,K,A,e]`.
+Global closures: red/non-red counts25/33 are [-q,+q] mod29 and differ by A8; nonempty gap count9=q+g; distinct gap sizes7=g+K; K=2 occurs e=3 times; 18 complete red spans=p-g; 225 red runes in base29 are [g+K,p-1]=[7,22]. Repeated K separators split `[1]|[g,a]|[q]|[A,e]`; both pair sums=11=A^-1. With 18=p-g, the packet derives p23 and sources existing numbers-as-direction p23/p8 registers: p23 `[A^-1,A,g,K]=[11,8,5,2]`; p8 red lengths `[q,A]=[4,8]` + adjacent black `[e,p,K]=[3,23,2]`. Main report/SFT: `im-results/lp2-visible-red-gap-state-packet.md`, `sims/lp2_red_page_gap_state_sft.cjs`. Packet commit `51ca59ef18b701954a73dde070a4fa39d0630ab3`; later receiver integration commits `456027a07fa486cf05f859eda9b7932311f20da7`, `e9594e20a9c67a42641e81252778b5127fb716a2`.
+
+### New independent p40 selector
+Natural red-feature 2×2 table (complete red rune span vs red large punctuation):
+- both13 = b-K;
+- span-only **2=K**, exactly physical **p8,p40**;
+- punctuation-only9 = q+g;
+- neither34 =29+g;
+marginals: red-span pages15=b; red-punctuation pages22=p-1; union24=29-g. Adding p37 red-number class shifts centered 24/34=29∓g to25/33=29∓q, exactly g-q=1.
+The span-only page indices reduce `[8,40 mod29]=[8,11]=[A,A^-1]`; sum=B19, difference=e3, and H([11,8])=[e,B]. This visibly selects unknown p40 independently of Q/base59, paired with established p8 DH receiver. Authoritative synthesis commit `691a61ed9c22c8541902a63092cfe17bd71f5f19`; frontier `6f5547011426f4285366171dd0c0d42d76487d52`; SFT `446e9005120909e147ca330e543643c33e4e88d4`; report `c999c29727925940a055bed24855935638e42db0`.
+
+Morphology-selected raw p8→p40 lengths are also state-coded: full255/231 residues [p,-1], drop24=-g; red12/8=[q+A,A], drop q4; black243/223 residues [A^-1,qg], exact drop qg20; p8 body243=e^g. Report/SFT commits `f5b2a082edfa3f1bdc6220b14dc9cad8d9d0b5f3`, `a914336bc60b5294a013632b1bdda9aac3ebd7e5`, synthesis `eaddb276d6d5d686162bedbd83d7bbed4639d8f3`.
+
+### Scoped negatives / do not retread
+- p8 body 243=e^g: complete separable 3×3×3×3×3 H3 family over all 3^5 axis choices stays random-like (max IoC≈0.03813); straightforward tensor-H is negative.
+- direct additive periodic use of red gaps / distinct gaps / state suffix on independently selected p40 is nonprose (best IoC≈0.03612).
+- fixed direct Q/Q^-1 adjacent-pair multiplication on p8/p15/p23/p27/p33/p40/p54 is random-like; existing repo has stronger p55 direct-Q negative.
+- whole-word Q*E(word) THE MAP/THE WAY hits are noisy globally (44/2973 parsed words), not a selective receiver.
+- literal p8→p40 qg20 "shed" transfer: all21 two-end trims of p8 body fail exact p40; best raw 15/223. Fixed q→g ±1 shifts best13/223. SFT/report commits `5259c56074c1b21d0fda6b4c5607e71b6ac124d9`, `42d3384bd04329a8edb65e4665ea11dd86193fae`.
+
+### Origin control
+Current Ghostscript documents separate `jpeg` vs `jpeggray` devices and output ICC component matching. Local GS10.05.1 control gives RGB Artifex ICC for jpeg and gray ICC for jpeggray; direct RGB profile on jpeggray is rejected. All58 original LP2 files, including one-component files, instead embed the same Artifex RGB ICC. Thus originals are not a simple standard dual-device export, but exact visible-design↔component equality is a stronger mundane causality than hidden metadata. Report `im-results/lp2-jpeg-component-visible-design-origin-gate.md`, SFT `sims/lp2_jpeg_visible_design_sft.cjs`; commit `94d8359fa78a90a61d671b7d2eb021812ed48ca9`.
+
+### Next
+Best causal target is now **p40**, independently selected both by Q navigation and by canonical visible red morphology as the A^-1 partner of p8. Seek a prospectively forced consumer from that exact role; do not mine additional red subclasses/arithmetic or general key families after reading output. No unknown LP2 black plaintext recovered this run. Preserve the visible-layout→DH→p3/Q→p40 route as the material advance.
+
+
 ## 2026-11-28 draw4 — p34 geometry / p40 midpoint (Agent2, lease 12:01:48 UTC)
 
 **Lease:** `agent2-draw4-20261128T120148Z-8e2021a154-directed` in `agents/agent2/.lease.json`, original claimed time `2026-11-28T12:01:48.045625Z`. Follow normal 70-minute measured-age rule; do not release until >=13:11:48.045625Z UTC.
