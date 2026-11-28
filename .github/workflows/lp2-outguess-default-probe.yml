@@ -1,0 +1,25 @@
+name: LP2 OutGuess default-key probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build maintained OutGuess source
+        shell: bash
+        run: |
+          set -euxo pipefail
+          git clone --depth 1 https://github.com/resurrecting-open-source-projects/outguess.git /tmp/outguess
+          cd /tmp/outguess
+          ./autogen.sh
+          ./configure --with-generic-jconfig
+          make -j2
+          ./src/outguess -h >/dev/null 2>&1 || true
+      - name: Calibrated default-key retrieval on LP2 originals
+        shell: bash
+        run: |
+          bash sims/lp2_outguess_default_probe.sh /tmp/outguess/src/outguess resources/liber-primus
