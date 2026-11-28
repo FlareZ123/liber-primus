@@ -1,0 +1,549 @@
+{
+  "schema": "lp2-p47-stationary-shell-orbit-v1",
+  "target": [
+    54,
+    94,
+    131,
+    336,
+    225,
+    549,
+    810,
+    548,
+    105,
+    196,
+    228,
+    9,
+    492,
+    228,
+    11,
+    67,
+    110,
+    315,
+    102,
+    192,
+    401,
+    782,
+    64,
+    212,
+    455,
+    108,
+    364,
+    193,
+    400,
+    394,
+    300,
+    488,
+    542,
+    25,
+    272,
+    511,
+    721,
+    15,
+    191,
+    7,
+    781,
+    35,
+    173,
+    542,
+    458,
+    278,
+    545,
+    393,
+    402,
+    258,
+    4,
+    636,
+    515,
+    575,
+    223,
+    50,
+    131,
+    143,
+    229,
+    211,
+    129,
+    242,
+    241,
+    160,
+    105,
+    489,
+    635,
+    462,
+    634,
+    692,
+    256,
+    70,
+    363,
+    394,
+    155,
+    511,
+    631,
+    753,
+    427,
+    782,
+    519,
+    211,
+    52,
+    2,
+    106,
+    40,
+    317
+  ],
+  "original": {
+    "totals": {
+      "windows": 602094,
+      "mask": 33,
+      "sharedPrefix": 0,
+      "privatePrefix": 0,
+      "sharedFull": 0,
+      "privateFull": 0
+    },
+    "stats": [
+      {
+        "name": "Shakespeare",
+        "windows": 216933,
+        "mask": 8,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "Gibran",
+        "windows": 62319,
+        "mask": 6,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "Emerson",
+        "windows": 321154,
+        "mask": 19,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "0_warning",
+        "windows": 11,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "0_welcome",
+        "windows": 342,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "0_wisdom",
+        "windows": 0,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "0_koan_1",
+        "windows": 607,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "windows": 582,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "jpg107-167",
+        "windows": 146,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "jpg229",
+        "windows": 0,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "p56_an_end",
+        "windows": 0,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      },
+      {
+        "name": "p57_parable",
+        "windows": 0,
+        "mask": 0,
+        "sharedPrefix": 0,
+        "privatePrefix": 0,
+        "sharedFull": 0,
+        "privateFull": 0,
+        "witnesses": {
+          "shared": [],
+          "private": []
+        }
+      }
+    ]
+  },
+  "heldOriginal": {
+    "shared": {
+      "knownHeldOrbits": 5,
+      "heldSites": 27,
+      "trainDistinct": [
+        [
+          55,
+          2
+        ]
+      ],
+      "novelDistinct": [
+        [
+          22,
+          0
+        ]
+      ],
+      "log2HeldAssignmentCount": 185.047730687668
+    },
+    "private": {
+      "knownHeldOrbits": 0,
+      "heldSites": 27,
+      "trainDistinct": [
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          19,
+          0
+        ]
+      ],
+      "novelDistinct": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "log2HeldAssignmentCount": 231.725389325032
+    }
+  },
+  "controls": [
+    {
+      "name": "Shakespeare",
+      "off": 12345,
+      "mode": "shared",
+      "totals": {
+        "windows": 602094,
+        "mask": 3,
+        "sharedPrefix": 1,
+        "privatePrefix": 1,
+        "sharedFull": 1,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 7,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            50,
+            2
+          ]
+        ],
+        "novelDistinct": [
+          [
+            17,
+            1
+          ]
+        ],
+        "log2HeldAssignmentCount": 148.28249627651184
+      }
+    },
+    {
+      "name": "Shakespeare",
+      "off": 12345,
+      "mode": "private",
+      "totals": {
+        "windows": 602094,
+        "mask": 3,
+        "sharedPrefix": 0,
+        "privatePrefix": 1,
+        "sharedFull": 0,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 3,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            19,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "novelDistinct": [
+          [
+            8,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "log2HeldAssignmentCount": 185.12856119881857
+      }
+    },
+    {
+      "name": "Gibran",
+      "off": 2345,
+      "mode": "shared",
+      "totals": {
+        "windows": 602094,
+        "mask": 1,
+        "sharedPrefix": 1,
+        "privatePrefix": 1,
+        "sharedFull": 1,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 11,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            48,
+            3
+          ]
+        ],
+        "novelDistinct": [
+          [
+            14,
+            2
+          ]
+        ],
+        "log2HeldAssignmentCount": 127.74629982263487
+      }
+    },
+    {
+      "name": "Gibran",
+      "off": 2345,
+      "mode": "private",
+      "totals": {
+        "windows": 602094,
+        "mask": 1,
+        "sharedPrefix": 0,
+        "privatePrefix": 1,
+        "sharedFull": 0,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 7,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            18,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            2
+          ]
+        ],
+        "novelDistinct": [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "log2HeldAssignmentCount": 164.263361293791
+      }
+    },
+    {
+      "name": "Emerson",
+      "off": 45678,
+      "mode": "shared",
+      "totals": {
+        "windows": 602094,
+        "mask": 1,
+        "sharedPrefix": 1,
+        "privatePrefix": 1,
+        "sharedFull": 1,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 9,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            47,
+            1
+          ]
+        ],
+        "novelDistinct": [
+          [
+            14,
+            2
+          ]
+        ],
+        "log2HeldAssignmentCount": 128.02163382109765
+      }
+    },
+    {
+      "name": "Emerson",
+      "off": 45678,
+      "mode": "private",
+      "totals": {
+        "windows": 602094,
+        "mask": 1,
+        "sharedPrefix": 0,
+        "privatePrefix": 1,
+        "sharedFull": 0,
+        "privateFull": 1
+      },
+      "held": {
+        "knownHeldOrbits": 6,
+        "heldSites": 27,
+        "trainDistinct": [
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            17,
+            0
+          ]
+        ],
+        "novelDistinct": [
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "log2HeldAssignmentCount": 169.05047722974248
+      }
+    }
+  ],
+  "inputBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+  }
+}
