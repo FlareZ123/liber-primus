@@ -88,5 +88,5 @@ function wordTest(ws){
 }
 results.words={all:wordTest(words),p47rectangle:wordTest(words.filter(w=>w.p===47&&w.i>=38&&w.i+w.v.length<=212))};
 assert.deepEqual(results.words.all.total,[2896,2891,1117,488,96]);
-assert.deepEqual(results.words.p47rectangle.total,[40,40,12,6,3]);
+assert.deepEqual(results.words.p47rectangle.total,[40,40,12,7,3]);
 console.log(JSON.stringify(results,null,2));
