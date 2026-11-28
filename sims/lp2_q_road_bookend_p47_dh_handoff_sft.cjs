@@ -437,6 +437,17 @@ console.log(JSON.stringify({
       selected_page: 27,
       p27_marker: p27Marker,
     },
+    e_spaced_road_ladders: {
+      bookend: {
+        states: eRoadPath,
+        coords: eRoadPath.map((x) => [Math.floor(x / 29), x % 29]),
+        rows_as_state: ["-b", "-aK", "qg", "p"],
+      },
+      p12_rows: p12Rows,
+      constant_length_step_physical_pages: constantLengthStepEdges.map(
+        (x) => x.first.first.page,
+      ),
+    },
   },
   p47_packet: {
     X,
