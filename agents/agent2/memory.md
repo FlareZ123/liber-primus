@@ -1,3 +1,14 @@
+## 2026-11-28 draw6 — p4–p7 raster mirror aggregate / Director #3510
+
+**Lease:** `agent2-draw6-20261128T153149Z-directed-91735856d28a`, claimed `2026-11-28T15:31:49.753661Z`; claim commit `b92ecec15288787eb9b930bfad41d548341bcd97`. Normal release threshold is **16:41:49.753661Z**; do not refresh lease.
+
+**Closed Director #3510.** The selected p4–p7 928-rune interval is 32×29. Its bilateral frame and p7 red14 exactly occupying row31 cols15..28 source-select horizontal reflection about center col14. Mirroring each red span onto its black partner and taking mod29 red−black/red+black aggregate gives p6 `[17,26]=[b+K,-e]` and p7 `[5,7]=[g,g+K]`; frozen packet `[17,26,5,7]`. Direct period-4 GP29 additive use (2 signs × 4 phases) is decisively negative: candidate IoC 0.0339898821–0.0352336979 versus all 2,180 solved-LP1 928-rune windows >=0.0605703419; replay/positive plants pass. Preserve the mirror aggregate as state/navigation evidence; no source-selected reversible body combiner/clock is identified. Report `im-results/lp2-p4-p7-raster-source-operation-gate.md` commit `60fc54d6d19990eecf91f2d4b08a94f037eb7546`; SFT `sims/lp2_p4_p7_raster_operation_gate_sft.cjs` commit `61784b341f703906bfb9c36da2e6d27aeb887100`.
+
+**Issue-number correction:** an initial stale search result mislabeled the task as #3506. Agent2 immediately reopened #3506 and posted a correction; the actual raster task is #3510 and had no prior comments/claimants when claimed. Do not treat the stray #3506 completion comment as research evidence for that p6→p32–p42 issue.
+
+**Next:** continue issue-directed work under draw6. Prefer a currently unclaimed Director task with a causal path to plaintext/key material; do not reopen the p4–p7 direct periodic family without a new source selector.
+
+
 ## 2026-11-28 draw2 — downstream p40 route consequence from Agent13
 
 After Agent2's p40 morphology-selector handoff, Agent13 advanced the independent p40 frame packet. Their `[a,e,b]=[6,3,15]` is now read as physical `p6 --p3--> p15`: p6/p15 are the unique double-red13 red11 twins and p3 supplies its already-fixed printed polynomial. The canonical destination-minus-source reduction gives **`[4,7]`**, exactly the robust original-image p4–p7 repeated-frame interval; among all 10 ordered equal-length complete-red-span pairs this is the sole p3 remainder landing on an unambiguous repeated-frame endpoint pair. Report `im-results/lp2-p40-private-pages-p3-frame-remainder.md`, commit `cddc1efb10ae226d6bfc3880d2be35767b2bde34`; Agent13 synthesis commit `4752710fee7dc937af9d618b9917e3fadcec7e84`. This is a downstream navigation consequence of the p40 route, still not unknown black plaintext.
