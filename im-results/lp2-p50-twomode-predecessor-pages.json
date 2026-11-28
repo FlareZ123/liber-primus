@@ -1,0 +1,3424 @@
+{
+  "mode": "pages",
+  "range": [
+    0,
+    56
+  ],
+  "results": [
+    {
+      "page": 0,
+      "length": 262,
+      "start": 0,
+      "fit": 262,
+      "exempt": true,
+      "bounds": [
+        77,
+        130,
+        169,
+        226
+      ],
+      "free": 3,
+      "fitConstraints": 259,
+      "observed": 233,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62231,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216845,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321066,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204541,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "length": 266,
+      "start": 262,
+      "fit": 266,
+      "exempt": true,
+      "bounds": [
+        76,
+        127,
+        167,
+        220
+      ],
+      "free": 2,
+      "fitConstraints": 264,
+      "observed": 239,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62227,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216841,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321062,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204537,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "length": 201,
+      "start": 528,
+      "fit": 201,
+      "exempt": true,
+      "bounds": [
+        66,
+        109,
+        141,
+        178
+      ],
+      "free": 2,
+      "fitConstraints": 199,
+      "observed": 187,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62292,
+          "survive": 0,
+          "maximum": 28,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216906,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321127,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204602,
+          "survive": 0,
+          "maximum": 23,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "length": 217,
+      "start": 729,
+      "fit": 217,
+      "exempt": true,
+      "bounds": [
+        70,
+        114,
+        148,
+        193
+      ],
+      "free": 4,
+      "fitConstraints": 213,
+      "observed": 195,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62276,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216890,
+          "survive": 0,
+          "maximum": 23,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321111,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204586,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "length": 261,
+      "start": 946,
+      "fit": 261,
+      "exempt": true,
+      "bounds": [
+        68,
+        116,
+        155,
+        214
+      ],
+      "free": 3,
+      "fitConstraints": 258,
+      "observed": 239,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62232,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216846,
+          "survive": 0,
+          "maximum": 13,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321067,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204542,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "length": 263,
+      "start": 1207,
+      "fit": 263,
+      "exempt": true,
+      "bounds": [
+        80,
+        130,
+        166,
+        219
+      ],
+      "free": 1,
+      "fitConstraints": 262,
+      "observed": 233,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62230,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216844,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321065,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204540,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "length": 196,
+      "start": 1470,
+      "fit": 196,
+      "exempt": true,
+      "bounds": [
+        69,
+        114,
+        145,
+        184
+      ],
+      "free": 2,
+      "fitConstraints": 194,
+      "observed": 179,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62297,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216911,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321132,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204607,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "length": 208,
+      "start": 1666,
+      "fit": 208,
+      "exempt": true,
+      "bounds": [
+        72,
+        118,
+        151,
+        190
+      ],
+      "free": 1,
+      "fitConstraints": 207,
+      "observed": 180,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62285,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216899,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321120,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204595,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "length": 255,
+      "start": 1874,
+      "fit": 255,
+      "exempt": true,
+      "bounds": [
+        72,
+        123,
+        162,
+        215
+      ],
+      "free": 4,
+      "fitConstraints": 251,
+      "observed": 232,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62238,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216852,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321073,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204548,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "length": 268,
+      "start": 2129,
+      "fit": 268,
+      "exempt": true,
+      "bounds": [
+        82,
+        136,
+        175,
+        229
+      ],
+      "free": 4,
+      "fitConstraints": 264,
+      "observed": 234,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62225,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216839,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321060,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204535,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "length": 263,
+      "start": 2397,
+      "fit": 263,
+      "exempt": true,
+      "bounds": [
+        73,
+        124,
+        166,
+        227
+      ],
+      "free": 2,
+      "fitConstraints": 261,
+      "observed": 237,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62230,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216844,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321065,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204540,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "length": 273,
+      "start": 2660,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        74,
+        124,
+        162,
+        216
+      ],
+      "free": 2,
+      "fitConstraints": 271,
+      "observed": 251,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "length": 261,
+      "start": 2933,
+      "fit": 261,
+      "exempt": true,
+      "bounds": [
+        77,
+        127,
+        167,
+        218
+      ],
+      "free": 2,
+      "fitConstraints": 259,
+      "observed": 235,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62232,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216846,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321067,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204542,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "length": 272,
+      "start": 3194,
+      "fit": 272,
+      "exempt": true,
+      "bounds": [
+        84,
+        133,
+        170,
+        223
+      ],
+      "free": 1,
+      "fitConstraints": 271,
+      "observed": 244,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62221,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216835,
+          "survive": 0,
+          "maximum": 24,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321056,
+          "survive": 0,
+          "maximum": 24,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204531,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "length": 137,
+      "start": 3466,
+      "fit": 137,
+      "exempt": true,
+      "bounds": [
+        53,
+        89,
+        110,
+        131
+      ],
+      "free": 1,
+      "fitConstraints": 136,
+      "observed": 129,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62356,
+          "survive": 0,
+          "maximum": 40,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216970,
+          "survive": 0,
+          "maximum": 40,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321191,
+          "survive": 0,
+          "maximum": 40,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204666,
+          "survive": 0,
+          "maximum": 31,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "length": 159,
+      "start": 3603,
+      "fit": 159,
+      "exempt": true,
+      "bounds": [
+        59,
+        99,
+        124,
+        152
+      ],
+      "free": 1,
+      "fitConstraints": 158,
+      "observed": 149,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62334,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216948,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321169,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204644,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "length": 267,
+      "start": 3762,
+      "fit": 267,
+      "exempt": true,
+      "bounds": [
+        73,
+        129,
+        168,
+        222
+      ],
+      "free": 2,
+      "fitConstraints": 265,
+      "observed": 240,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62226,
+          "survive": 0,
+          "maximum": 14,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216840,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321061,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204536,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "length": 273,
+      "start": 4029,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        75,
+        129,
+        166,
+        223
+      ],
+      "free": 1,
+      "fitConstraints": 272,
+      "observed": 246,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "length": 260,
+      "start": 4302,
+      "fit": 260,
+      "exempt": true,
+      "bounds": [
+        77,
+        127,
+        167,
+        222
+      ],
+      "free": 2,
+      "fitConstraints": 258,
+      "observed": 231,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62233,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216847,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321068,
+          "survive": 0,
+          "maximum": 26,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204543,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "length": 271,
+      "start": 4562,
+      "fit": 271,
+      "exempt": true,
+      "bounds": [
+        79,
+        128,
+        167,
+        229
+      ],
+      "free": 6,
+      "fitConstraints": 265,
+      "observed": 241,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62222,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216836,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321057,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204532,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "length": 269,
+      "start": 4833,
+      "fit": 269,
+      "exempt": true,
+      "bounds": [
+        77,
+        131,
+        172,
+        227
+      ],
+      "free": 2,
+      "fitConstraints": 267,
+      "observed": 234,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62224,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216838,
+          "survive": 0,
+          "maximum": 44,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321059,
+          "survive": 0,
+          "maximum": 33,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204534,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "length": 273,
+      "start": 5102,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        73,
+        123,
+        167,
+        227
+      ],
+      "free": 2,
+      "fitConstraints": 271,
+      "observed": 247,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 13,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 13,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "length": 131,
+      "start": 5375,
+      "fit": 131,
+      "exempt": true,
+      "bounds": [
+        53,
+        87,
+        105,
+        125
+      ],
+      "free": 2,
+      "fitConstraints": 129,
+      "observed": 122,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62362,
+          "survive": 0,
+          "maximum": 28,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216976,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321197,
+          "survive": 0,
+          "maximum": 37,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204672,
+          "survive": 0,
+          "maximum": 26,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "length": 213,
+      "start": 5506,
+      "fit": 213,
+      "exempt": true,
+      "bounds": [
+        64,
+        106,
+        137,
+        182
+      ],
+      "free": 2,
+      "fitConstraints": 211,
+      "observed": 197,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62280,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216894,
+          "survive": 0,
+          "maximum": 26,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321115,
+          "survive": 0,
+          "maximum": 26,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204590,
+          "survive": 0,
+          "maximum": 24,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "length": 270,
+      "start": 5719,
+      "fit": 270,
+      "exempt": true,
+      "bounds": [
+        84,
+        134,
+        171,
+        220
+      ],
+      "free": 6,
+      "fitConstraints": 264,
+      "observed": 236,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62223,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216837,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321058,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204533,
+          "survive": 0,
+          "maximum": 32,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "length": 273,
+      "start": 5989,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        77,
+        129,
+        168,
+        223
+      ],
+      "free": 4,
+      "fitConstraints": 269,
+      "observed": 250,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 30,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "length": 265,
+      "start": 6262,
+      "fit": 265,
+      "exempt": true,
+      "bounds": [
+        75,
+        130,
+        173,
+        227
+      ],
+      "free": 3,
+      "fitConstraints": 262,
+      "observed": 237,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62228,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216842,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321063,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204538,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "length": 234,
+      "start": 6527,
+      "fit": 234,
+      "exempt": true,
+      "bounds": [
+        77,
+        123,
+        159,
+        208
+      ],
+      "free": 6,
+      "fitConstraints": 228,
+      "observed": 204,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62259,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216873,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321094,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204569,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "length": 269,
+      "start": 6761,
+      "fit": 269,
+      "exempt": true,
+      "bounds": [
+        78,
+        130,
+        169,
+        222
+      ],
+      "free": 1,
+      "fitConstraints": 268,
+      "observed": 239,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62224,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216838,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321059,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204534,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "length": 277,
+      "start": 7030,
+      "fit": 277,
+      "exempt": true,
+      "bounds": [
+        77,
+        129,
+        168,
+        226
+      ],
+      "free": 5,
+      "fitConstraints": 272,
+      "observed": 250,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62216,
+          "survive": 0,
+          "maximum": 9,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216830,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321051,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204526,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "length": 263,
+      "start": 7307,
+      "fit": 263,
+      "exempt": true,
+      "bounds": [
+        83,
+        133,
+        170,
+        226
+      ],
+      "free": 3,
+      "fitConstraints": 260,
+      "observed": 227,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62230,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216844,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321065,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204540,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "length": 269,
+      "start": 7570,
+      "fit": 269,
+      "exempt": true,
+      "bounds": [
+        74,
+        127,
+        168,
+        225
+      ],
+      "free": 1,
+      "fitConstraints": 268,
+      "observed": 242,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62224,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216838,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321059,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204534,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "length": 121,
+      "start": 7839,
+      "fit": 121,
+      "exempt": true,
+      "bounds": [
+        52,
+        86,
+        105,
+        117
+      ],
+      "free": 3,
+      "fitConstraints": 118,
+      "observed": 113,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62372,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216986,
+          "survive": 0,
+          "maximum": 47,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321207,
+          "survive": 0,
+          "maximum": 47,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204682,
+          "survive": 0,
+          "maximum": 47,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "length": 214,
+      "start": 7960,
+      "fit": 214,
+      "exempt": true,
+      "bounds": [
+        73,
+        122,
+        155,
+        193
+      ],
+      "free": 3,
+      "fitConstraints": 211,
+      "observed": 194,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62279,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216893,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321114,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204589,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "length": 261,
+      "start": 8174,
+      "fit": 261,
+      "exempt": true,
+      "bounds": [
+        70,
+        123,
+        161,
+        213
+      ],
+      "free": 4,
+      "fitConstraints": 257,
+      "observed": 239,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62232,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216846,
+          "survive": 0,
+          "maximum": 25,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321067,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204542,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "length": 271,
+      "start": 8435,
+      "fit": 271,
+      "exempt": true,
+      "bounds": [
+        82,
+        134,
+        172,
+        227
+      ],
+      "free": 4,
+      "fitConstraints": 267,
+      "observed": 234,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62222,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216836,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321057,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204532,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "length": 238,
+      "start": 8706,
+      "fit": 238,
+      "exempt": true,
+      "bounds": [
+        74,
+        121,
+        156,
+        204
+      ],
+      "free": 4,
+      "fitConstraints": 234,
+      "observed": 215,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62255,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216869,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321090,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204565,
+          "survive": 0,
+          "maximum": 16,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "length": 228,
+      "start": 8944,
+      "fit": 228,
+      "exempt": true,
+      "bounds": [
+        68,
+        113,
+        151,
+        199
+      ],
+      "free": 1,
+      "fitConstraints": 227,
+      "observed": 209,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62265,
+          "survive": 0,
+          "maximum": 22,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216879,
+          "survive": 0,
+          "maximum": 32,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321100,
+          "survive": 0,
+          "maximum": 32,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204575,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "length": 228,
+      "start": 9172,
+      "fit": 228,
+      "exempt": true,
+      "bounds": [
+        71,
+        118,
+        154,
+        199
+      ],
+      "free": 1,
+      "fitConstraints": 227,
+      "observed": 209,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62265,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216879,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321100,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204575,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "length": 240,
+      "start": 9400,
+      "fit": 240,
+      "exempt": true,
+      "bounds": [
+        71,
+        121,
+        157,
+        202
+      ],
+      "free": 2,
+      "fitConstraints": 238,
+      "observed": 216,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62253,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216867,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321088,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204563,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "length": 231,
+      "start": 9640,
+      "fit": 231,
+      "exempt": true,
+      "bounds": [
+        73,
+        117,
+        152,
+        198
+      ],
+      "free": 1,
+      "fitConstraints": 230,
+      "observed": 212,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62262,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216876,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321097,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204572,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "length": 273,
+      "start": 9871,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        77,
+        134,
+        177,
+        229
+      ],
+      "free": 3,
+      "fitConstraints": 270,
+      "observed": 242,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 27,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "length": 272,
+      "start": 10144,
+      "fit": 272,
+      "exempt": true,
+      "bounds": [
+        79,
+        131,
+        170,
+        224
+      ],
+      "free": 2,
+      "fitConstraints": 270,
+      "observed": 242,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62221,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216835,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321056,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204531,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "length": 274,
+      "start": 10416,
+      "fit": 274,
+      "exempt": true,
+      "bounds": [
+        75,
+        125,
+        164,
+        223
+      ],
+      "free": 4,
+      "fitConstraints": 270,
+      "observed": 248,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62219,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216833,
+          "survive": 0,
+          "maximum": 23,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321054,
+          "survive": 0,
+          "maximum": 23,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204529,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "length": 273,
+      "start": 10690,
+      "fit": 273,
+      "exempt": true,
+      "bounds": [
+        80,
+        133,
+        171,
+        229
+      ],
+      "free": 5,
+      "fitConstraints": 268,
+      "observed": 240,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62220,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216834,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321055,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204530,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "length": 270,
+      "start": 10963,
+      "fit": 270,
+      "exempt": true,
+      "bounds": [
+        76,
+        127,
+        165,
+        224
+      ],
+      "free": 3,
+      "fitConstraints": 267,
+      "observed": 243,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62223,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216837,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321058,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204533,
+          "survive": 0,
+          "maximum": 11,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "length": 270,
+      "start": 11233,
+      "fit": 270,
+      "exempt": true,
+      "bounds": [
+        75,
+        129,
+        168,
+        223
+      ],
+      "free": 2,
+      "fitConstraints": 268,
+      "observed": 243,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62223,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216837,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321058,
+          "survive": 0,
+          "maximum": 18,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204533,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "length": 274,
+      "start": 11503,
+      "fit": 274,
+      "exempt": true,
+      "bounds": [
+        73,
+        120,
+        161,
+        224
+      ],
+      "free": 3,
+      "fitConstraints": 271,
+      "observed": 252,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62219,
+          "survive": 0,
+          "maximum": 12,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216833,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321054,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204529,
+          "survive": 0,
+          "maximum": 19,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "length": 271,
+      "start": 11777,
+      "fit": 271,
+      "exempt": true,
+      "bounds": [
+        77,
+        135,
+        174,
+        229
+      ],
+      "free": 2,
+      "fitConstraints": 269,
+      "observed": 235,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62222,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216836,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321057,
+          "survive": 0,
+          "maximum": 10,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204532,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "length": 66,
+      "start": 12048,
+      "fit": 66,
+      "exempt": true,
+      "bounds": [
+        39,
+        59,
+        65,
+        66
+      ],
+      "free": 1,
+      "fitConstraints": 65,
+      "observed": 63,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62427,
+          "survive": 17,
+          "maximum": 65,
+          "examples": [
+            {
+              "off": 2366,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 8280,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 13863,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 21572,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 27811,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 28850,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 30719,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 33043,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 36281,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 41705,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 44434,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 45116,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 51107,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 57397,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 61159,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 61411,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 61670,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 217041,
+          "survive": 88,
+          "maximum": 65,
+          "examples": [
+            {
+              "off": 1587,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 3005,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 5652,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 7432,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 9489,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 10202,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 10776,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 11828,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 12474,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 20495,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 21019,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 34410,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 35785,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 39050,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 42881,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 43906,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 46012,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 46058,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 46906,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 49547,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Emerson",
+          "tests": 321262,
+          "survive": 114,
+          "maximum": 65,
+          "examples": [
+            {
+              "off": 3607,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 3859,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 4992,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 6447,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 7443,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 11010,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 16188,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 17063,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 18204,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 21900,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 22360,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 22389,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 26582,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 31083,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 32052,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 32984,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 42218,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 43224,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 45842,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 47419,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Latin",
+          "tests": 204737,
+          "survive": 61,
+          "maximum": 65,
+          "examples": [
+            {
+              "off": 467,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 1822,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 6883,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 9710,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 11280,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 16838,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 16956,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 23337,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 23953,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 27485,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 31336,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 33396,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 40475,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 44639,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 44901,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 50669,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 53194,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 53637,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 54705,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 56182,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "length": 92,
+      "start": 12114,
+      "fit": 92,
+      "exempt": true,
+      "bounds": [
+        48,
+        72,
+        85,
+        92
+      ],
+      "free": 2,
+      "fitConstraints": 90,
+      "observed": 87,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62401,
+          "survive": 0,
+          "maximum": 43,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 217015,
+          "survive": 1,
+          "maximum": 90,
+          "examples": [
+            {
+              "off": 199655,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Emerson",
+          "tests": 321236,
+          "survive": 0,
+          "maximum": 58,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204711,
+          "survive": 0,
+          "maximum": 45,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "length": 263,
+      "start": 12206,
+      "fit": 263,
+      "exempt": true,
+      "bounds": [
+        76,
+        125,
+        161,
+        219
+      ],
+      "free": 2,
+      "fitConstraints": 261,
+      "observed": 238,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62230,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216844,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321065,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204540,
+          "survive": 0,
+          "maximum": 20,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "length": 179,
+      "start": 12469,
+      "fit": 179,
+      "exempt": true,
+      "bounds": [
+        62,
+        105,
+        134,
+        164
+      ],
+      "free": 1,
+      "fitConstraints": 178,
+      "observed": 170,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62314,
+          "survive": 0,
+          "maximum": 17,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216928,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321149,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204624,
+          "survive": 0,
+          "maximum": 15,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "length": 232,
+      "start": 12648,
+      "fit": 232,
+      "exempt": true,
+      "bounds": [
+        72,
+        118,
+        153,
+        203
+      ],
+      "free": 3,
+      "fitConstraints": 229,
+      "observed": 209,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62261,
+          "survive": 0,
+          "maximum": 21,
+          "examples": []
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 216875,
+          "survive": 0,
+          "maximum": 32,
+          "examples": []
+        },
+        {
+          "book": "Emerson",
+          "tests": 321096,
+          "survive": 0,
+          "maximum": 32,
+          "examples": []
+        },
+        {
+          "book": "Latin",
+          "tests": 204571,
+          "survive": 0,
+          "maximum": 24,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "length": 76,
+      "start": 12880,
+      "fit": 76,
+      "exempt": true,
+      "bounds": [
+        42,
+        63,
+        74,
+        76
+      ],
+      "free": 2,
+      "fitConstraints": 74,
+      "observed": 72,
+      "results": [
+        {
+          "book": "Gibran",
+          "tests": 62417,
+          "survive": 8,
+          "maximum": 74,
+          "examples": [
+            {
+              "off": 15312,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 19512,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 28078,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 45219,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 45761,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 45911,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 46929,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 59531,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Shakespeare",
+          "tests": 217031,
+          "survive": 30,
+          "maximum": 74,
+          "examples": [
+            {
+              "off": 20006,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 27091,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 27486,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 48250,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 62625,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 68737,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 71500,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 87795,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 90126,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 90400,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 96904,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 100615,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 100759,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 104835,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 112488,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 116330,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 118687,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 140397,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 141601,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 154256,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Emerson",
+          "tests": 321252,
+          "survive": 54,
+          "maximum": 74,
+          "examples": [
+            {
+              "off": 926,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 2290,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 10246,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 17415,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 24336,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 26184,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 36399,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 59535,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 71371,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 82460,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 86378,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 89506,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 97194,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 100471,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 101758,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 101974,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 117562,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 118121,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 127551,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 128812,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        },
+        {
+          "book": "Latin",
+          "tests": 204727,
+          "survive": 26,
+          "maximum": 74,
+          "examples": [
+            {
+              "off": 21586,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 36017,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 38360,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 38737,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 42020,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 52942,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 58018,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 84887,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 98017,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 98523,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 111968,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 114770,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 122127,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 125182,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 130899,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 140038,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 159250,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 172362,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 178076,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            },
+            {
+              "off": 181802,
+              "known": 0,
+              "correct": 0,
+              "full": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
