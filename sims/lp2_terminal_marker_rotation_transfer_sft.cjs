@@ -226,6 +226,35 @@ assert.deepEqual(descriptor(p39Core), [2, 23, 15]);
 const DH = { p: 23, g: 5, a: 6, b: 15, A: 8, B: 19, K: 2, e: 3, q: 4 };
 assert.deepEqual(descriptor(p39Core), [DH.K, DH.p, DH.b]);
 
+const dhAtoms = new Set(Object.values(DH));
+const languageFreeLeadingChecks = leadingMarkerCandidates.map((row) => {
+  const core = row.rotated.slice(0, -1);
+  const coreDescriptor = descriptor(core);
+  return {
+    page: row.page,
+    start: row.start,
+    core,
+    coreDescriptor,
+    startResidue: mod(row.start),
+    coreSum: coreDescriptor[1],
+    startEqualsCoreSum: mod(row.start) === coreDescriptor[1],
+    descriptorAllDhAtoms: coreDescriptor.every((value) => dhAtoms.has(value)),
+  };
+});
+
+assert.deepEqual(
+  languageFreeLeadingChecks
+    .filter((row) => row.startEqualsCoreSum)
+    .map((row) => [row.page, row.start, row.startResidue, row.coreSum]),
+  [[39, 110, 23, 23]],
+);
+assert.deepEqual(
+  languageFreeLeadingChecks
+    .filter((row) => row.descriptorAllDhAtoms)
+    .map((row) => [row.page, row.start, row.coreDescriptor]),
+  [[39, 110, [2, 23, 15]]],
+);
+
 const allCompleteWords = [
   ...seamWords(Array.from({ length: 50 }, (_, index) => index)),
   ...seamWords([51, 52, 53, 54, 55]),
@@ -329,9 +358,25 @@ console.log(JSON.stringify({
       start: word.first.local,
       values: word.values,
     })),
+    languageFreeLeadingChecks: {
+      startEqualsCoreSum: languageFreeLeadingChecks
+        .filter((row) => row.startEqualsCoreSum)
+        .map((row) => ({
+          page: row.page,
+          start: row.start,
+          residue: row.startResidue,
+        })),
+      descriptorAllDhAtoms: languageFreeLeadingChecks
+        .filter((row) => row.descriptorAllDhAtoms)
+        .map((row) => ({
+          page: row.page,
+          start: row.start,
+          descriptor: row.coreDescriptor,
+        })),
+    },
     priorTwoPageH: H(...incoming),
     independentlyAddressedByP26StyleH: false,
   },
   decision:
-    'The exact forward marker-to-terminal rule transfers from p26 to a second terminal-mark page: p39:110 is the sole perfect authenticated-2016 bigram chain among all 49 uniquely marker-bearing terminal-page words, and its stripped core uniquely serializes [K,p,b]=[2,23,15] over all 2,896 complete words. This strengthens transfer but does not authenticate zero-based source-word origin or independently address p39; keep both plaintext phrases conditional.',
+    'The exact forward marker-to-terminal rule transfers from p26 to a second terminal-mark page: p39:110 is the sole perfect authenticated-2016 bigram chain among all 49 uniquely marker-bearing terminal-page words. Within the stricter 11 marker-leading candidates it is also uniquely selected by the language-free checksum start mod29 = stripped-core sum =23 and is the only stripped core whose full (length,sum,product) descriptor consists entirely of established DH atoms, [K,p,b]=[2,23,15]. Across all 2,896 complete words, that trailing-core descriptor occurs only at p39:110. This strengthens transfer but does not authenticate zero-based source-word origin; the p39 page is independently route-selected elsewhere, while this exact local checksum was recognized post-discovery, so keep both plaintext phrases conditional.',
 }, null, 2));
