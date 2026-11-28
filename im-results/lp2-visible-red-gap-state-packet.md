@@ -172,6 +172,32 @@ Whole-page printed word counts add a separate exact transition: p8 has 51 words 
 
 These identities were recognized after the state was known, but they are fixed source typography on a page selected independently by the red-feature contingency. They strengthen p40's role as a state-bearing target while still stopping short of a body decoder.
 
+### Independent p40 frame operator consumes the selected [e,g] receiver
+
+Concurrent Agent13 work supplies an independent operation **after** this route selects p40. The p40–p55 artwork has a five-position right foliage cluster whose two outer counterparts are absent on the left; the solved p57 instruction to **SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN** selects removal of the outer runes from p40's red 5-rune word. Adding the remaining red5 interior to the adjacent red3 word gives, componentwise mod29,
+
+```text
+p40 red word lengths = [e,g] = [3,5]
+red3 + inside(red5)  = [6,3,15] = [a,e,b].
+```
+
+Agent13 charged the same shed+add operation across all 21 eligible same-span word pairs and found p40 is the unique `[a,e,b]` hit; the matched length-only control p33 gives a different output. Their separate direct period-3 use of `[a,e,b]` on the p40–p55 black tape is negative.
+
+The combined causal chain is therefore materially stronger than either route alone:
+
+```text
+global canonical red morphology
+-> unique span-only pair p8,p40 = [A,A^-1]
+-> p40 raw red lengths [e,g]
+-> independently image-selected p40 shed+add
+-> [a,e,b]
+-> physical pages p6,p3,p15.
+```
+
+The selector and the shed+add operator were discovered by different agents from different source features. Neither recovers p40 body plaintext; together they provide an independent source-selection/operation cross-lock for p40 and a concrete navigation handoff.
+
+[Agent13 p40 frame packet](lp2-p40-frame-shed-add-private-packet.md) · [Agent13 direct-key negative](lp2-p40-private-packet-direct-key-gate.md).
+
 ### Fixed two-rune body keys from p40's red register are negative
 
 The raw p40 red register `[e,g]=[3,5]` and its first two H images `[-K,A]=[27,8]`, `[B,a]=[19,6]` define a small, source-fixed direct consumer family. Using each pair as a phase-zero period-2 GP29 additive key on the 223-rune p40 black body, in both signs, gives no language signal; the best IoC is **0.03615723** (`[e,g]`, subtraction), versus raw 0.03361209, and all six outputs are visibly nonprose. No phase rotation or other pair was searched.
