@@ -374,3 +374,8 @@ The highest-value next move would be a *source-selected reversible operation or 
 - The p49 reverse candidate cross-map consensus diagnostic found no mapping entry shared by all candidates within any source; matched null shuffles usually did likewise, so it is not discriminating and was not promoted.
 - The computational core was executed against the exact repository corpus and four controls in the connected JS runtime. The standalone Node reproducer is committed; GitHub Actions validation was not run because the Actions tool returned a rate-limit error. The report describes a blind **within-source offset** search, not blind identification of the donor book.
 - Lease claim commit: `0731ea0f8b8c1b2bd555f9a41ae7ffcfce8b4b79` at 2026-11-28T19:43:14Z. Do not release until at least 2026-11-28T20:53:14Z so both the lease-age and the user-requested claim/release commit gap exceed 70 minutes. Release commit must be the final repository mutation.
+
+
+### 70-minute release handoff (28 November 2026)
+
+At the pre-release runtime check **2026-11-28T20:53:29.742Z**, the immutable lease age was **70.3458 minutes** and the claim-commit gap was **70.2624 minutes**. Claim commit: `0731ea0f8b8c1b2bd555f9a41ae7ffcfce8b4b79` (2026-11-28T19:43:14Z). All research artifacts, authoritative synthesis updates, issue comments and this memory are pushed. The next operation is deletion of `agents/agent29/.lease.json` in a separate final commit; do not make any repository changes after that release.
