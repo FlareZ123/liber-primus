@@ -197,25 +197,26 @@ assert.deepEqual(
   [],
 );
 
-// Target-blind form of the same gate: q=4=2K is fixed before endpoints are
-// opened. Ask only whether the K- and q-depth outputs are both physical pages
-// and form a forward consecutive pair. P55 is the sole page-derived hit.
-const consecutivePageHits = eligible.filter((row) =>
+// Secondary address-only observation: q=4=2K is fixed before endpoints are
+// opened. Ask only whether the K- and q-depth addresses lie in the physical
+// page-number range and form a forward consecutive pair. This does NOT by
+// itself license interpreting those addresses as page receivers.
+const consecutiveAddressHits = eligible.filter((row) =>
   row.base60.K <= 57
   && row.base60.q <= 57
   && row.base60.q === row.base60.K + 1
 );
 assert.deepEqual(
-  consecutivePageHits.map((row) => ({ page: row.page, endpoints: [row.base60.K, row.base60.q] })),
+  consecutiveAddressHits.map((row) => ({ page: row.page, endpoints: [row.base60.K, row.base60.q] })),
   [{ page: 55, endpoints: [46, 47] }],
 );
 
-const consecutiveBase59Hits = eligible.filter((row) =>
+const consecutiveBase59AddressHits = eligible.filter((row) =>
   row.base59.K <= 57
   && row.base59.q <= 57
   && row.base59.q === row.base59.K + 1
 );
-assert.deepEqual(consecutiveBase59Hits, []);
+assert.deepEqual(consecutiveBase59AddressHits, []);
 
 // Background census over every possible p50 start address. Three base60
 // starts produce a forward-consecutive physical-page pair at K/q depths, all
@@ -241,6 +242,46 @@ assert.deepEqual(globalConsecutiveStarts60, [
   { start: 241, endpoints: [46, 47] },
 ]);
 assert.deepEqual(globalConsecutiveStarts59, []);
+
+// Stronger source-typed MAP consequence. The solved p57 23-dot morphology
+// independently exposes g=5 (five columns), and p55 itself also has five
+// recursive SHED centers. At depth5 from each page's sum-selected base60 MAP
+// start, ask target-blindly whether the landing address equals any eligible
+// page's independently computed recursive-core sum.
+const coreSumPages = new Map();
+for (const row of eligible) {
+  if (!coreSumPages.has(row.coreGp0)) coreSumPages.set(row.coreGp0, []);
+  coreSumPages.get(row.coreGp0).push(row.page);
+}
+
+const depth5CoreLinks60 = [];
+const depth5CoreLinks59 = [];
+for (const row of eligible) {
+  const landing60 = advance(grid.bytes, grid.bytes[row.coreGp0], 5);
+  const landing59 = advance(bytes59, bytes59[row.coreGp0], 5);
+  for (const target of coreSumPages.get(landing60) || []) {
+    depth5CoreLinks60.push({ source: row.page, target, landing: landing60 });
+  }
+  for (const target of coreSumPages.get(landing59) || []) {
+    depth5CoreLinks59.push({ source: row.page, target, landing: landing59 });
+  }
+}
+assert.deepEqual(depth5CoreLinks60, [
+  { source: 55, target: 49, landing: 76 },
+]);
+assert.deepEqual(depth5CoreLinks59, []);
+
+// Once depth5 lands on p49's core sum76, the next MAP states are forced:
+// one edge -> p49's own start114; two more -> p49's depth2 endpoint115.
+assert.equal(advance(grid.bytes, start60, 4), 47);
+assert.equal(advance(grid.bytes, start60, 5), 76);
+assert.equal(advance(grid.bytes, start60, 6), 114);
+assert.equal(advance(grid.bytes, start60, 8), 115);
+const p49Signature = signature(completeWords.get(49));
+assert.equal(p49Signature.coreGp0, 76);
+const p49Start60 = grid.bytes[p49Signature.coreGp0];
+assert.equal(p49Start60, 114);
+assert.equal(advance(grid.bytes, p49Start60, 2), 115);
 
 assert.deepEqual(
   Array.from({ length: 56 }, (_, page) => ({
@@ -524,9 +565,19 @@ console.log(JSON.stringify({
     exactBase60KqPages: [55],
     exactBase59KqPages: [],
     fiveCorePages: [49, 55],
-    targetBlindConsecutivePageHits: consecutivePageHits,
+    secondaryConsecutiveAddressHits: consecutiveAddressHits,
     globalConsecutiveStarts60,
     globalConsecutiveStarts59,
+    sourceTypedDepth5CoreLinks: {
+      base60: depth5CoreLinks60,
+      base59: depth5CoreLinks59,
+      p55Orbit: {
+        depth4Address: advance(grid.bytes, start60, 4),
+        depth5P49CoreSum: advance(grid.bytes, start60, 5),
+        depth6P49MapStart: advance(grid.bytes, start60, 6),
+        depth8WithinNode: advance(grid.bytes, start60, 8),
+      },
+    },
     solvedP57Control: {
       coreGp0: p57.coreGp0,
       base60Endpoints: [115, 192],
