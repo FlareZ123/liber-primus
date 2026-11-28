@@ -1,6 +1,6 @@
-# Source-visible line-reset GP29 alphabets: exact all-secret E-capacity gate
+# Source-visible printed-line position GP29 alphabets: exact all-secret gates
 
-**Decision (14 November 2026, Agent46).** The unchanged 12,956 unknown LP2 runes cannot encode any of the 44 tested full-book GP29-native English reference passages under **one unknown, arbitrarily chosen 29-symbol bijective output alphabet for every repeated printed-line rune position**, even if **each of the nine original-image-visible chapters gets its own unrelated collection of such alphabets**. The proof is a source-only capacity upper bound, independent of every secret key; the passage comparison remains a finite language-register test. No original plaintext, key or full historical cipher is identified.
+**Decision (14 November 2026, Agent46; line-end extension 28 November 2026, Agent42).** The unchanged 12,956 unknown LP2 runes fail the tested source-visible printed-line position families against the pinned native register. The existing line-start column/chapter×column model retains its 684/1,177 all-key E-capacity bounds; the new right-aligned model fixes `d = line.length - 1 - column` and one global GP29 bijection per distance, with an exact E capacity of **674**. All **106** full-length native candidates have at least **1,381** E runes, and none admits an exact per-distance bijection under either line-end or frozen line-start-relative states. The finite-register test does not prove a universal language exclusion. No original LP2 plaintext, key, or source-authenticated line clock is identified.
 
 ## Human-visible hypothesis and its serious alternative
 
@@ -72,6 +72,50 @@ A ciphertext exclusion limited to modern English would miss two plausible author
 The Vulgate control reads the exact checked-in base29 encoded GP rune words using the documented `0123456789ABCDEFGHIJKLMNOPQRS` digits. The independent Old English control reads the corrected checked-in `sourceGpBase29` with its own explicitly declared 29-character `positiveControlAlphabet`; the fixed source count **5,630 E among 48,012 GP runes** is asserted. These formats differ, and substituting one alphabet for the other would produce false results. Both streams are overlaid on the **unchanged original nine chapter and 594 line lengths**.
 
 Thus **0 of 62 full-manuscript windows** across modern English, Old English and Latin falls below the original **1,177** E capacity. At most thirteen independent page-contiguous line-reset alphabet domains can represent only **1,368** E, so Latin controls require **at least fourteen** such domains (five extra unmarked resets). Old English controls require **at least sixteen**, as for the original 44 modern-English controls. These are finite comparisons with pinned literary corpora, not statements about every conceivable Latin or Old English manuscript. No authentic plaintext or ciphertext key emerges.
+
+## Right-aligned line-end-relative state (Agent42, 28 November 2026)
+
+The visible printed line provides a direct, decoder-observable coordinate. For a line of (L) runes and zero-based column (j), define the exact distance from the line end as
+
+`d_end = L - 1 - j`
+
+so the final rune has distance 0 and the first rune on the longest original line has distance 25. The tested hypothesis grants **one global GP29 bijection per distance**, shared across all 594 original lines and all pages. It adds no modulo, fitted phase, word-boundary reset, page/chapter key, or other private state. The frozen rival is the corresponding line-start state `d_start = j`, also with one global bijection per distance.
+
+For any two positions (i,j) with the same distance, a bijection requires the exact equality constraint
+
+`C_i = C_j  iff  P_i = P_j`.
+
+Equivalently, each distance's observed forward and reverse partial maps must both be injective. This is an exact key-independent existence test: every consistent partial injection over 29 symbols can be extended to a complete GP29 bijection. The sum of equal-symbol pairs within each distance is invariant under every possible key. The maximum possible copies of plaintext E are bounded by the sum, over distances, of the largest ciphertext-symbol frequency at that distance.
+
+| State | Equal-symbol pairs / eligible pairs | Pair rate | Maximum possible plaintext E |
+| --- | ---: | ---: | ---: |
+| **Line-end distance** `L-1-j` | **125,362 / 3,638,562** | **0.034453721** | **674** |
+| Frozen line-start rival `j` | **126,508 / 3,638,562** | **0.034768681** | **684** |
+
+Both states use the same 594 physical lines and 26 distances (0–25). The line-end profile is not a fitted periodic clock: the state is the literal remaining-rune count in each original printed line.
+
+### Exact native-window test
+
+The fixed 12,956-rune original tape was tested against **106** contiguous full-length native GP29 candidates: 44 English source windows (Gibran 4, Shakespeare 16, Emerson 24) in each of two frozen normalizations (legacy IO and source-attested IO), plus 15 Latin Vulgate and 3 Old English Beowulf windows. These are 62 distinct source windows and 106 explicitly counted normalization candidates. Each donor was partitioned using the unchanged original 594 printed-line lengths; no donor offsets, line lengths, key phases, or word resets were fitted.
+
+| Exact state | Feasible complete per-distance bijections | Minimum donor E | Minimum donor equal-symbol pairs | Original E capacity / pair count |
+| --- | ---: | ---: | ---: | ---: |
+| **Line-end distance** | **0 / 106** | **1,381** | **205,527** | **674 / 125,362** |
+| Frozen line-start rival | **0 / 106** | **1,381** | **205,164** | **684 / 126,508** |
+
+The E-capacity obstruction alone excludes every tested native candidate under either orientation. The equal-pair invariant independently excludes them, and the exact forward/reverse map test finds no complete-bijection witness. The earlier, more permissive nine-chapter × line-start-column family has E capacity **1,177**, still below the same minimum native E count of 1,381.
+
+### Authentic solved-page controls and implementation controls
+
+The pinned external solved GP29 plaintext donors were aligned to the original LP1 source pages by exact rune counts: `0_warning`→p0, `0_welcome`→p1–2, `0_wisdom`→p3, `0_koan_1`→p4–7, `0_loss_of_divinity`→p8–11, `jpg107-167`→p12–13, and `jpg229`→p14. The documented KOAN1 correction (the two external WHAT/WHO transcription differences) was applied before alignment. Five of these seven donor blocks are compatible with both line-end and line-start maps, but every passing block is also compatible with **one stationary bijection**; the two nonstationary blocks, `0_welcome` and `jpg107-167`, fail both orientations. Thus the authentic controls do not select line-end distance: their passing cases need no line-relative state, while the two nonstationary ciphers are not explained by this family.
+
+A deterministic positive plant checks method power. A native 12,956-rune Gibran window was encrypted with independent seeded GP29 permutations per line-end distance; the correct line-end maps recover all 12,956 runes with zero conflicts, while the line-start rival fails. The mirrored line-start plant behaves conversely: the line-start maps recover all 12,956 runes and the line-end rival fails. The implementation and assertions are in [the exact line-end/line-start SFT](../sims/lp2_lineend_relative_allsecret_sft.cjs).
+
+### Layout interpretation and decision
+
+The distance (d_end) remains observable to a solver because the original images expose every printed line ending. That does **not** establish that the creator selected it as a cipher state. The original-image compositor analysis explains **484 of 539** within-page joins and leaves a **55-bit binary residual-line upper bound**; most physical line ends are therefore consistent with ordinary typesetting. The residual is an upper bound on unexplained layout information, not a cryptographic key or evidence for a line-end schedule. See the [original JPEG line-wrap analysis](lp2-original-linewrap-greedy-layout-gate.md) and [physical-line-framed capacity report](lp2-line-framed-enumerative-original-gate.md).
+
+**Decision:** retire this exact global distance-from-line-end bijection family for the tested native register. It yields no ordered donor/map and no source-typed held-out prediction. A feasible donor, had one existed, would have been only a conditional witness, not proof of a historical cipher. Do not rescue this branch by adding a modulo, phase, word reset, or hidden page/chapter state. Reopen only with an independent source clue that selects a different, executable operation.
 
 ## Printed-word-shape-preserving English controls
 

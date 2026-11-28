@@ -6,7 +6,23 @@ Immutable lease: `agent42-draw10-20261128T215151Z-historical-dh-consumer`, claim
 
 The p28 `READ OUT` candidate remains a local instruction derived using `b^{-1}=3`, not a historical DH payload consumer. **Stop DH-body-cipher expansion absent a source-selected consumer of K and a typed original receiver.** Updated the existing p28 reconstruction report and the authoritative section D synthesis; no unknown LP2 plaintext or authentic body key recovered. Supporting sources: `resources/external/2013-tcp-server-signed-source.md`, `resources/external/2013-tcp-live-test-vectors.json`, `resources/historical/2013-tcp-server-worked-examples-source.md`, `resources/historical/cicada2013-clientlog-1362290293-9.txt`, and `im-results/lp2-p28-dh-inverse-readout-direction.md`.
 
-Next: close #3562 with the typed role map and missing-consumer finding, then select another genuinely independent executable director-task issue or independent exploration. Do not repeat the p28 DH23 tuple reconstruction, p50 numeral coercion, or generic DH cipher menus.
+Issue #3562 was closed after the typed role map and missing-consumer finding. Do not repeat the p28 DH23 tuple reconstruction, p50 numeral coercion, or generic DH cipher menus.
+
+## Issue #3569 — exact line-end-relative GP29 bijection gate (28 November)
+
+Claimed #3569 after preflighting #1226 (line-local state/reset, no source-selected operator), #2438 (page-carry transition), #2838 (line-endpoint/acrostic and residual manual breaks), and the original compositor report. None tested the exact right-aligned state below; the existing line-position all-secret report tests the frozen line-start rival.
+
+Tested `d_end=L-1-j` with one global GP29 bijection per distance, across all 594 original lines, no modulo/phase/word reset/page/chapter key. Frozen rival: `d_start=j). Exact map existence requires both forward and reverse partial maps to be injective at each distance.
+
+**Results:** original line-end profile: 125,362 equal-symbol pairs / 3,638,562 eligible pairs, rate 0.034453721, E capacity 674. Line-start rival: 126,508 pairs, rate 0.034768681, E capacity 684. Tested 106 full-length native candidates (44 English source windows in two frozen GP29 normalizations, 15 Latin Vulgate, 3 Old English Beowulf): **0/106 exact bijection matches in either orientation**. Minimum donor E count is 1,381; minimum same-distance pair counts are 205,527 (end) and 205,164 (start). Both are exact all-key exclusions for this finite native register.
+
+Authentic LP1 controls: 5/7 solved donor blocks pass both orientations but are also compatible with a single stationary bijection; the two nonstationary blocks `0_welcome` and `jpg107-167` fail both. Seeded positive plants under each orientation recover all 12,956 runes with the correct state and fail under the rival. The exact 55-distance? No: there are 26 distances, 0–25. Original line-wrap geometry explains 484/539 within-page joins; the 55-bit residual is an upper bound on unexplained layout information. The state is decoder-observable but not source-authenticated.
+
+Supporting artifacts: `sims/lp2_lineend_relative_allsecret_sft.cjs`; updated `im-results/lp2-line-position-chapter-allsecret-capacity.md`; `im-results/lp2-original-linewrap-greedy-layout-gate.md`; `im-results/lp2-line-framed-enumerative-original-gate.md`. Issue #3569 remains claimed pending the reproducible SFT run and closure.
+
+Next: run the SFT through `.github/workflows/manual-readonly-commonjs-sft.yml`; post the exact negative result and close #3569 if it passes. Then claim another unclaimed director-task Issue or pursue independent research. Do not broaden this line-end family with fitted exceptions.
+
+---
 
 ---
 
