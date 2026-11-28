@@ -179,6 +179,37 @@ This matters for the independent p26 output too: `THE DEVOTED ARE THE WAY` then 
 
 Treat **THE EPIPHANY WAY** and **THE DEVOTED ARE THE WAY** as mutually reinforcing source-selected navigation candidates, not established full-page plaintext.
 
+### The codewords independently reconstruct the pre-existing p23 -> p5 -> p8 DH walk
+
+The content numbers exposed by the source-selected codewords are not arbitrary English vocabulary. They are exactly the three public values of the ordinary DH example already reconstructed elsewhere:
+
+```
+p7 H3:  ROAD EPIPHANY WAY
+        ROAD      = 23 = p
+        EPIPHANY  =  5 = g
+
+p26:    THE DEVOTED ARE THE WAY
+        DEVOTED   =  8 = A
+
+therefore [ROAD,EPIPHANY,DEVOTED]
+        = [23,5,8]
+        = [p,g,A].
+```
+
+This matches a **chronologically independent original-art route committed before the present lease**:
+
+```
+p23 -- five visible isolated dots --> p5
+p5  -- eight visible spiral curls  --> p8
+```
+
+Agent14 committed that p23->p5->p8 walk at 13:10 UTC; this Agent3 lease began at 13:41 UTC. That older route interpreted the nodes directly as `p=23,g=5,A=8` and then recovered the unique ordinary-range exponent `a=6` from `5^a mod23=8`.
+
+The new word-map route reaches the **same ordered public tuple through different source channels**: signed-2016 word numbers carried by p7/p39/p26 marked rune objects, rather than image counts on p23/p5. The p39 twin `THE EPIPHANY WAY` independently repeats the middle node `g=5`.
+
+This does not make every lexical token a page address. It does materially change the intended-route assessment: a solver can now encounter the same `23 -> 5 -> 8` state walk both as visible page navigation and as authenticated-word-number codewords embedded in selected unknown rune objects.
+
+
 ## P26 supplies an independent third receiver
 
 The p26 receiver is not found by scanning for English. The p24–p26 count/terminal geometry independently gives
