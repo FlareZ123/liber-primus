@@ -1,0 +1,348 @@
+{
+  "anchors": [
+    [
+      631,
+      13
+    ],
+    [
+      754,
+      14
+    ],
+    [
+      833,
+      13
+    ],
+    [
+      1353,
+      14
+    ],
+    [
+      2341,
+      14
+    ],
+    [
+      2752,
+      13
+    ],
+    [
+      2886,
+      13
+    ]
+  ],
+  "report": [
+    {
+      "m": 0,
+      "sourcePairCounts": [
+        29,
+        28,
+        28
+      ],
+      "calibration": {
+        "per": [
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          }
+        ],
+        "hist": [
+          811,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "original": {
+        "per": [
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          }
+        ],
+        "hist": [
+          812,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    },
+    {
+      "m": 1,
+      "sourcePairCounts": [
+        28,
+        28,
+        28
+      ],
+      "calibration": {
+        "per": [
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          },
+          {
+            "words": 1,
+            "charts": 1
+          }
+        ],
+        "hist": [
+          811,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "original": {
+        "per": [
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          },
+          {
+            "words": 0,
+            "charts": 0
+          }
+        ],
+        "hist": [
+          812,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": 0,
+        "bestCount": 0,
+        "best": []
+      }
+    },
+    {
+      "m": 2,
+      "sourcePairCounts": [
+        268,
+        268,
+        268
+      ],
+      "calibration": {
+        "per": [
+          {
+            "words": 200,
+            "charts": 252
+          },
+          {
+            "words": 24,
+            "charts": 27
+          },
+          {
+            "words": 194,
+            "charts": 232
+          },
+          {
+            "words": 50,
+            "charts": 56
+          },
+          {
+            "words": 41,
+            "charts": 44
+          },
+          {
+            "words": 217,
+            "charts": 258
+          },
+          {
+            "words": 210,
+            "charts": 258
+          }
+        ],
+        "hist": [
+          168,
+          283,
+          262,
+          80,
+          17,
+          1,
+          0,
+          1
+        ],
+        "max": 7,
+        "bestCount": 1,
+        "best": [
+          [
+            17,
+            6
+          ]
+        ]
+      },
+      "original": {
+        "per": [
+          {
+            "words": 209,
+            "charts": 260
+          },
+          {
+            "words": 23,
+            "charts": 25
+          },
+          {
+            "words": 212,
+            "charts": 262
+          },
+          {
+            "words": 31,
+            "charts": 35
+          },
+          {
+            "words": 34,
+            "charts": 40
+          },
+          {
+            "words": 214,
+            "charts": 263
+          },
+          {
+            "words": 193,
+            "charts": 245
+          }
+        ],
+        "hist": [
+          158,
+          306,
+          247,
+          75,
+          25,
+          1,
+          0,
+          0
+        ],
+        "max": 5,
+        "bestCount": 1,
+        "best": [
+          [
+            3,
+            21
+          ]
+        ]
+      }
+    }
+  ]
+}
