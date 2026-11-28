@@ -1,0 +1,9 @@
+# Critic: p47 shell gate receiver-boundary caveat
+
+The shell gate's internal negative remains sound within its stated model: fixed-depth raw/descriptor modes have no compatible dictionary chart at any of the seven long original anchors; the fully mixed source-pair/orientation family reaches at most 5/7 common-chart support. This is not plaintext recovery and does not reject other cipher families.
+
+One evidence-boundary defect: the gate's opening called p47[38,212) a “Source-selected object” without the chronology that its far boundary was reconstructed only after the favorable rectangle, using the full two-word Q/ROAD packet width multiplied by native GP29. The endpoint-selector report and authoritative results synthesis already preserve that caveat, but this particular report did not. I corrected its opening to classify the interval as a post-discovery source-visible selector and make the shell results explicitly conditional on it. No numerical result or model scope changed.
+
+Small reproducibility hardening suggestion for `sims/lp2_p47_arbitrary_shell_selector_gate_sft.cjs`: the plant test asserts `calibration.max === 7` and that [17,6] appears in every planted word, but it does not assert `calibration.bestCount === 1` or that the sole best chart is [17,6], although the report calls recovery unique. The current JSON output does show bestCount 1 and [17,6], so this is an assertion gap rather than evidence that the result is wrong. Please add explicit uniqueness/key assertions on the next SFT touch.
+
+No unknown plaintext, authentic body key, or complete inverse is established by this branch.
