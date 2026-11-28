@@ -1,0 +1,234 @@
+{
+  "controls": [
+    {
+      "q": 8,
+      "L": 18,
+      "optional": false,
+      "source": "solved/0_welcome",
+      "offset": 23,
+      "key": [
+        11,
+        2,
+        27,
+        28,
+        5,
+        16,
+        3,
+        24
+      ],
+      "redraw": [
+        17,
+        24,
+        34,
+        51,
+        63,
+        92,
+        115,
+        153,
+        239
+      ],
+      "expected": 282,
+      "trueStarts": 282,
+      "hitCount": 305,
+      "firstPositionRetryHits": 8,
+      "best": {
+        "source": "solved/0_welcome",
+        "sourceStart": 245,
+        "cipherStart": 222,
+        "key": [
+          3,
+          24,
+          11,
+          2,
+          27,
+          28,
+          5,
+          16
+        ],
+        "skips": [
+          17
+        ],
+        "strict": true,
+        "forward": 60,
+        "backward": 222,
+        "plaintext": "TOSELFITISTHROUGHTHI"
+      }
+    },
+    {
+      "q": 8,
+      "L": 18,
+      "optional": true,
+      "source": "solved/0_welcome",
+      "offset": 23,
+      "key": [
+        11,
+        2,
+        27,
+        28,
+        5,
+        16,
+        3,
+        24
+      ],
+      "redraw": [
+        17,
+        24,
+        34,
+        51,
+        63,
+        92,
+        219
+      ],
+      "expected": 282,
+      "trueStarts": 282,
+      "hitCount": 303,
+      "firstPositionRetryHits": 6,
+      "best": {
+        "source": "solved/0_welcome",
+        "sourceStart": 225,
+        "cipherStart": 202,
+        "key": [
+          11,
+          2,
+          27,
+          28,
+          5,
+          16,
+          3,
+          24
+        ],
+        "skips": [
+          17
+        ],
+        "strict": true,
+        "forward": 80,
+        "backward": 202,
+        "plaintext": "YOUWILLDISCOUERANE"
+      }
+    },
+    {
+      "q": 13,
+      "L": 22,
+      "optional": false,
+      "source": "solved/0_welcome",
+      "offset": 23,
+      "key": [
+        11,
+        2,
+        27,
+        28,
+        5,
+        16,
+        3,
+        24,
+        21,
+        23,
+        1,
+        13,
+        1
+      ],
+      "redraw": [
+        13,
+        19,
+        100,
+        115,
+        171,
+        185,
+        189,
+        209,
+        227,
+        250
+      ],
+      "expected": 275,
+      "trueStarts": 275,
+      "hitCount": 354,
+      "firstPositionRetryHits": 9,
+      "best": {
+        "source": "solved/0_welcome",
+        "sourceStart": 252,
+        "cipherStart": 229,
+        "key": [
+          5,
+          16,
+          3,
+          24,
+          21,
+          23,
+          1,
+          13,
+          1,
+          11,
+          2,
+          27,
+          28
+        ],
+        "skips": [
+          21
+        ],
+        "strict": true,
+        "forward": 49,
+        "backward": 229,
+        "plaintext": "TISTHROUGHTHISPILGRIMAGE"
+      }
+    },
+    {
+      "q": 13,
+      "L": 22,
+      "optional": true,
+      "source": "solved/0_welcome",
+      "offset": 23,
+      "key": [
+        11,
+        2,
+        27,
+        28,
+        5,
+        16,
+        3,
+        24,
+        21,
+        23,
+        1,
+        13,
+        1
+      ],
+      "redraw": [
+        13,
+        19,
+        174,
+        214
+      ],
+      "expected": 279,
+      "trueStarts": 279,
+      "hitCount": 314,
+      "firstPositionRetryHits": 4,
+      "best": {
+        "source": "solved/0_welcome",
+        "sourceStart": 216,
+        "cipherStart": 193,
+        "key": [
+          2,
+          27,
+          28,
+          5,
+          16,
+          3,
+          24,
+          21,
+          23,
+          1,
+          13,
+          1,
+          11
+        ],
+        "skips": [
+          21
+        ],
+        "strict": true,
+        "forward": 85,
+        "backward": 193,
+        "plaintext": "LTIMATELYYOUWILLDISCOU"
+      }
+    }
+  ]
+}
