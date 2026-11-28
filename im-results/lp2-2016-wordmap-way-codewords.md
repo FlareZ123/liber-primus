@@ -378,6 +378,24 @@ Detailed charge: [p8 WAY13 self-index gate](lp2-p8-way13-self-index-codeword.md)
 
 The same selected cell is the first non-corner position down the right edge of the p8 7x7 circumference. Preserving that boundary role under the already source-selected 7->5->3->1 shedding gives fragment indices **13->19->25->24**. Across fixed first/terminal/length/sum/product channels, only the terminal-rune channel has source endpoints WAY13->ROAD23, and it reads **WAY IS ITS ROAD**. ROAD23 therefore supplies a candidate numbers-as-direction handoff to the independently state-bearing p23. This continuation was also recognized post-discovery; keep it as a strong source-shaped navigation candidate, not a blind plaintext recovery.
 
+## P57 supplies one shared SHED/WITHIN/EMERGE presentation operator
+
+A later independent p57→p8→p26 route now supplies first-party operation vocabulary for the WAY-terminal presentation used above. The preserved 2013 carrier is titled **The Instar Emergence** and says `SHED OUR OWN CIRCUMFERENCES / FIND THE DIUINITY WITHIN AND EMERGE`. Literal word circumference is the endpoint pair.
+
+Charge the same fixed rule on the independently selected receivers: shed the two endpoints, preserve the strict interior in printed order, then emerge through the shed shell with the marker-matched `13=WAY` endpoint at the visible red13 closing/terminal anchor. This gives exactly:
+
+```text
+p3:119   [13,23,2]       -> [23,2,13]       ROAD PATH WAY
+p39:122  [13,23,15,27]   -> [23,15,27,13]   ROAD WORDS ARE WAY
+p39:110  [13,6,17]       -> [6,17,13]        SEEKS THE WAY
+p26:16   [13,28,8,27,1]  -> [28,8,27,1,13]  THE DEVOTED ARE THE WAY
+p53:177  [13,9]           -> [9,13]           LIBER WAY
+```
+
+The permutation is exactly reversible and no language score selects a rotation. P3 has a red13 closing mark at the word end; p26/p53 have terminal red13; p39 has its independently established red13 boundary/terminal structure, with p39:110 retained as the least-local transfer control. Thus the earlier terminal-WAY convention is no longer merely an inferred cyclic rule: one authentic Cicada instruction explains all five pre-existing presentations. The separate question of why these GP0 values are read through the zero-based 2016 word register retains the evidence boundary below.
+
+[Shared SHED/EMERGE family gate](lp2-p57-shed-emerge-way-header-family.md) · [reproducer](../sims/lp2_p57_shed_emerge_way_header_family_sft.cjs).
+
 ## Evidence boundary
 
 What is established by direct source/computation:
