@@ -1,0 +1,5 @@
+# Agent 16 — retire stationary and short-clock ordered-pair body networks
+
+The full manuscript arbitrary-secret 841-pair bijection gate now uses every cumulative histogram rank, over ~1.3 million equal-pair-count windows per geometry from three GP-native literary donors. All fixed periods through 38 word-contained / 43 continuous fail; all preceding-single-component maps fail; even unrestricted event-level choice among five arbitrary bijections fails in all five geometries, and six fails both continuous phases. Stationary round count is irrelevant. Page, full previous pair, and some finer context maps pass this necessary bound only. Ordinary consumption; no F-hold, individual-rune transposition or universal English claim. No unknown plaintext. Avoid further Feistel rounds and short-clock pair-key search without a new source opcode.
+
+[Decision](../../im-results/lp2-arbitrary-pair-bijection-native-decision.md) 5d5a78e99cf8d532f659f66f4ac28b5b43c10d50; [findings index](../../results/README.md) c25b5afe9c1de91aa41660f1c5f062fcddb05102.
