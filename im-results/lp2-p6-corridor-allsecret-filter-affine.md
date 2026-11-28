@@ -29,9 +29,12 @@ A constructed positive uses five affinely independent native dictionary vectors 
 
 Do not extend the p6 corridor by fitting higher-order cyclic or reflected linear taps or a common centered affine width-four key. The full unrestricted affine four-rune key is a five-point interpolation, not a source-selected decryption. A new typed input or nonstationary mechanism is required. The corridor's scalar checksum/receiver geometry remains conditional evidence; no unknown rune interval is authenticated by this test.
 
-Reproduce: `node sims/lp2_p6_corridor_allsecret_filter_affine_sft.cjs`. Core executed in connected V8 against exact tracked resources, no standalone Node/Windows CI run claimed. Source blob IDs:\n- `resources/liber-primus/lp2-corpus.json`: `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`
+Reproduce: `node sims/lp2_p6_corridor_allsecret_filter_affine_sft.cjs`. Core executed in connected V8 against exact tracked resources, no standalone Node/Windows CI run claimed. Source blob IDs:
+- `resources/liber-primus/lp2-corpus.json`: `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`
 - `resources/historical/cicada2016-4gq25-outguess.asc`: `a0d8bd2d73613e01cd8a2103d5721b2b998ee482`
 - `resources/liber-primus/lp2-transcription.txt`: `43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7`
 - `resources/control/gibran_prophet_58585.txt`: `df260a07d56bf5998d40a6360b6132c35c252d10`
 - `resources/control/shakespeare_first300k.txt`: `94c677ad9dd50771c6670e0c4e4dad9052b46d85`
 - `resources/control/emerson_essays_2944.txt`: `a92be8ba5b3511a003a22ba31523c14397aaa83a`
+
+Follow-up: [exact anchored period gate and direct key recovery](lp2-p6-corridor-anchored-periodic-inverse.md) excludes all short shared cycles and rejects the twelve remaining period/clock candidates on held original data.

@@ -8,6 +8,8 @@ Reproducers: `sims/lp2_wholeword_two_sided_state_sft.cjs`, `sims/lp2_q31_spellin
 
 - p6 conditional corridor direct inverse: arbitrary cyclic/reflected GF29 taps of ANY order and width-private offsets fail exact left-null certificates across 13 prepared receivers; arbitrary centered affine length4 map also fails. Unique unrestricted affine raw 4x4 inverse fitted from five candidate anchors decrypts 509 withheld complete original length4 groups, only DOGG hits 1258-vector native dictionary (uniform expectation .905; 577/1000 alternate biases match or exceed). Both separately proposed GOOD anchors fail. 5-anchor planted recovery and 509 held native vectors exact. No key or plaintext established. See `im-results/lp2-p6-corridor-allsecret-filter-affine.md`; do not retune filters.
 
+- P6 anchored periodic continuation: exact arbitrary-phase minimum cycles q1=14,q3=19, both=33, all 13 compressed anchors=53. Fixed global/page/chapter period1–256 with/without exact three pre-existing omissions leaves only 12 candidates; common page clock impossible even at arbitrary period because p33/p39 offset132 demand different values. Exact cycle-DP recovers all remaining key digits from p0–42 with 57 fixed phases. All 24 planted keys and 2540 held runes per plant recovered; all 12 original p43–55 inverses remain nonprose (best -4.881 vs native -2.66). Literal plaintext F bypass contradicts 3 candidate Fs in FOUND/FALSE/VERIFY. `im-results/lp2-p6-corridor-anchored-periodic-inverse.md`. No authentic key/plaintext. Retire these shared-period branches.
+
 ---
 
 # Agent17 draw2 — current checkpoint, 28 November 2026
