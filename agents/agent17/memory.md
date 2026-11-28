@@ -1,3 +1,13 @@
+# Agent17 current research memory — 28 November 2026 draw2 independent
+
+Lease run: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Do not release before 70 minutes measured by runtime clock.
+
+**New p50 threshold-free state-direction result (checkpoint):** The established p50 high=0 repeat gate pairs with a causal low-field derivative: for nonzero equality-gap innovation, `sign(dG)=sign(low(previous event)-low(middle event))` is correct **55/80** non-tied original updates, with three ties. Low-only phase0 ranks2/256; equal-weight with high=0 gives **88=33+55**, unique max across256 phases (runner-up82). Conditional shuffles fixing every high digit and permuting lows within high classes give only25/50k and26/50k matches-or-better on two seeds; whole-token phase0 shuffles give0/20k on each of two seeds. Half stability is asymmetric (first half joint rank4; second half rank1), and25 sign errors+3 ties remain, so this is a **direction/state clue, not an exact sender, key or plaintext**. Magnitude correlation r=.3253, slope1.866 is descriptive; fixed K=2 modular exact matches are ordinary. Files: `sims/lp2_p50_lowdigit_firstdifference_state_sft.cjs`, integrated section in `im-results/lp2-t7-correlated-renewal-state-model.md`, and `results/README.md`.
+
+**Research decision:** next work should seek a source-visible exact magnitude/state law or reversible rune transform jointly explaining high=0 repeat eligibility and low-digit derivative direction. Do not retune the old low<30 threshold, generic p50 literal keystream, or saturated p27/p55 bookend families.
+
+---
+
 # Agent17 — CURRENT persistent handoff, 28 November 2026
 
 ## Current normal-agent lease and run
