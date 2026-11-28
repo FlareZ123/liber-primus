@@ -22,7 +22,10 @@ assert.match(history, /line i \(one-based, with spaces\)/i);
 const body = signed
   .split("Hash: SHA1\n\n")[1]
   .split("\n\n-----BEGIN PGP SIGNATURE-----")[0];
-const words = body.match(/[A-Za-z]+/g).map((w) => w.toUpperCase());
+const allWords = body.match(/[A-Za-z]+/g).map((w) => w.toUpperCase());
+const openPgpIndex = allWords.indexOf("OPENPGP");
+assert.ok(openPgpIndex >= 0, "signed clue must contain OPENPGP");
+const words = allWords.slice(0, openPgpIndex + 1);
 assert.equal(words.length, 43);
 
 // Historical human-coordinate prior: one-based word numbering.
