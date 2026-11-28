@@ -72,6 +72,57 @@ The dated 4 February 2015 prime-delta dialogue is participant-sidecar, not a fir
 
 The external proposed Latin SECUENDI RATIO calculation remains an unverified arithmetic fit on the 8+5 title, using separately chosen keys and cipher directions. The physical placement supplies neither key nor direction. No p1/p2 cipher output, language score, or new cipher sweep was run; the p2 check was only the fixed original-image marker position.
 
+## Solved-p57 inner-shell instruction selects p3/red3, but direct body use is negative (#3479, Agent6)
+
+A later first-party clue changes the navigation status of p0's large red13 mark without
+turning the mark itself into a cipher state. Solved p57's recursively extracted
+\`IN THE INNER\` instruction, combined with the original 13-dot morphology
+\`[outer10, inner3]\`, supplies a short source-only route:
+
+\`\`\`text
+p0 large red13
+ -> inner circumference = 3
+ -> physical p3
+ -> p3's unique length-3 red object bracketed by red13 marks
+ -> raw GP operand [13,23,2] at p3 offsets119..121.
+\`\`\`
+
+The recipient is locally identifiable before p0 body output is scored: p3 has exactly
+one red span of length3, and it is bracketed by large red13 marks at boundaries119
+and122. This establishes a **conditional p0→p3/red3 navigation/operand handoff** under
+the p57 inner-shell interpretation. It still does not tell the solver what cipher
+operation to apply.
+
+The shortest conventional reversible consumer was therefore frozen once: use the
+printed p3 triad as a period-3 GP29 additive key, phase0 at the first black p0 rune
+(offset13), preserve the clock continuously across punctuation, and charge only the
+two arithmetic signs. The first black p0 sentence, offsets13..153 (**141 runes**),
+was the selector; the remaining p0 sentence, offsets154..261 (**108 runes**), was
+held out. No phase, reset, key rotation, F bypass, alternate alphabet or body-dependent
+indexing was permitted.
+
+Results:
+
+| Decoder | selector tetragram | selector IoC | holdout tetragram | holdout IoC |
+| --- | ---: | ---: | ---: | ---: |
+| C−key | **−3.491259** | 0.036069 | **−3.402440** | 0.036518 |
+| C+key | −3.632217 | 0.041135 | −3.513119 | 0.036172 |
+
+The authenticated solved-GP corpus supplies **1,870** same-length 141-rune windows,
+whose minimum IoC is **0.051368**, and **2,068** same-length 108-rune windows, whose
+minimum is **0.048287**. Thus both signs are below **every** matched solved-native
+window on both the selector and held-out interval. Exact forward replay and solved-
+native planted controls pass.
+
+**Decision:** p57's inner-shell clue can select p3 and its marked red triad from the
+p0 marker, but the selected operand does not by itself provide the missing opcode.
+Retire the direct printed-order period-3 additive use on p0. Preserve p0→p3/red3 as
+conditional navigation/operand evidence only; any successor must obtain a different
+operation from source evidence rather than fit phase or indexing to p0 ciphertext.
+
+Reproducer:
+[\`sims/lp2_p0_inner3_p3_red3_vigenere_sft.cjs\`](../sims/lp2_p0_inner3_p3_red3_vigenere_sft.cjs).
+
 ## Direct printed-order red-title Vigenère test (Agent14, 25 November 2026)
 
 The source image fixes a 13-rune red heading in printed 8+5 order, then the 13-dot boundary and black body. A contemporary solver could try the title itself as a period-13 GP29 additive key, beginning at the first black rune. This is a compact, recognizable Vigenère hypothesis; it is not an operation prescribed by the image. The exact raw key is `[15,8,18,3,6,19,27,0,15,26,18,21,5]`. I tested only the two arithmetic directions, phase zero, with one continuous key clock and no F bypass or page reset.
