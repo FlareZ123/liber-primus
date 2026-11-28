@@ -35,6 +35,40 @@ The same contract explicitly concludes that no earlier-round source examined the
 
 This matters because historical precedent alone cannot choose a p8 body operation.
 
+## Adjacent p7 quartic is source-selected but fails the body domain gate
+
+The immediately preceding p7 page supplies one genuinely executable GF29 value function:
+
+```text
+P(x)=11+26x+8x^2+15x^3+2x^4 mod29.
+```
+
+Its source-fixed orbit already participates in a p7→p8 fragment-matrix checksum, so this is materially better motivated than importing an arbitrary cipher family.
+
+It nevertheless cannot be the standalone symbolwise p8 body cipher.
+
+Across all 29 GP symbols, `P` has only **19 distinct outputs**:
+
+```text
+{2,3,4,5,7,9,10,11,12,15,17,18,19,20,21,22,23,24,28}.
+```
+
+Thus `P` is not invertible on GP29. More decisively, the 243-rune p8 black body uses **all 29 symbols**. Ten observed ciphertext values lie outside the image of `P`:
+
+```text
+[0,1,6,8,13,14,16,25,26,27],
+```
+
+accounting for **81 / 243** black runes.
+
+Therefore:
+- applying `P` to ciphertext cannot be a reversible decoder;
+- if `P` were the symbolwise encryption map, those 81 ciphertext symbols could not have been produced at all.
+
+This retires the closest adjacent source-selected value function as a standalone p8 symbolwise action before language scoring. It does not reject p7's established orbit-weighted **fragment-length** role.
+
+Reproducer: `sims/lp2_p7_polynomial_p8_body_domain_gate_sft.cjs`.
+
 ## Why GP29 cubing is not yet licensed
 
 P8 makes `3` conspicuous:
