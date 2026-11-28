@@ -223,6 +223,54 @@ L=35: EPIPHANY ... FALSE
 
 Within the recovered state-size range `2..p=23`, these are the only four. Three are exact base fields `e,q,b`; length10 is state-arithmetic compatible (`gK=A+K=10`) but is retained only as an auxiliary observation.
 
+## Source-first state fingerprint independent of unknown LP2 body ciphertext
+
+The closure construction never reads an unknown LP2 body word. It uses only:
+
+- the authenticated 2016 signed text;
+- the original p50 table;
+- fixed zero-origin word numbers.
+
+Therefore the numeric structure can be recovered before opening any p47 rectangle output.
+
+The directly source-selected sizes are:
+
+```text
+THEIR NUMBERS ARE                         length3
+WORDS ARE THE MAP                         length4
+THE DIRECTION ... VERIFY OPENPGP          length15
+THE DIRECTION                             length2
+THEIR NUMBERS ARE THE DIRECTION           length5
+```
+
+and p50 supplies the closure relations described above.
+
+Against the independently established state model, these values are exactly:
+
+```text
+3  = e
+4  = q
+15 = b
+2  = K
+5  = g
+```
+
+with the source-internal relation:
+
+```text
+g = e + K.
+```
+
+The **numeric values and phrase partitions are source/table facts**. The algebraic role names `e,q,b,K,g` are assigned by the existing DH/state model; they are not printed by the signed message.
+
+This distinction matters. The result is an independent state fingerprint rather than a fresh derivation of the variable names. It gives later p47 state readouts a source-first cross-check on five fixed values without consulting unknown plaintext:
+
+```text
+(e,q,b,K,g) = (3,4,15,2,5).
+```
+
+In particular, the p47 black edge independently reconstructs the same `e=3,b=15,K=2,g=5,q=4` values from original ciphertext descriptors and standard DH relations. The two routes meet on the state before any body-text inverse is chosen.
+
 ## Why this matters to the p47 instruction transducer
 
 The p47 29×6 table now recovers, under a fixed SHED/descriptor program:
