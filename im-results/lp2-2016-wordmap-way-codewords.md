@@ -284,6 +284,14 @@ p24-p26 artwork/count/terminal geometry
 
 This is chronological cross-validation rather than a blind holdout: the repository knew p8 before this phrase was recovered, and this invocation knew the repository frontier. The value is that the new text gives a compact human-readable reason to traverse to a recipient that independently contains the same state.
 
+## Held-out p8 self-index lock
+
+Solved p57's **IN THE INNER** selects p8, whose 49 black fragments were already fixed as its 7x7 state object. In the frozen zero-based 2016 register, **WAY=13** selects black-fragment index13, exactly **[13,21,1,13] = WAY IS THE WAY** at rune offset63.
+
+Across every p0-p55 black fragment and every index i<29, only four fragments begin and end with rune value i; three are one-rune singletons, while **p8 index13 is the sole non-singleton**. The one-based 13th-fragment control is [28,4,12] = THE EMPTY THE. Because the phrase was noticed before this index relation was formally preregistered, this is a strong post-discovery cross-lock rather than a chronology-free blind holdout.
+
+Detailed charge: [p8 WAY13 self-index gate](lp2-p8-way13-self-index-codeword.md). Reproducer: [SFT](../sims/lp2_p8_way13_selfindex_codeword_sft.cjs).
+
 ## Evidence boundary
 
 What is established by direct source/computation:
