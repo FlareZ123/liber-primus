@@ -1,0 +1,179 @@
+{
+  "classes": {
+    "ordered": 242,
+    "unordered": 50
+  },
+  "results": [
+    {
+      "name": "Shakespeare",
+      "windows": 216933,
+      "ordered": {
+        "matches": 0,
+        "nearest": 18,
+        "first": 193339,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 10,
+        "first": 90211,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "Gibran",
+      "windows": 62319,
+      "ordered": {
+        "matches": 0,
+        "nearest": 19,
+        "first": 29277,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 8,
+        "first": 45706,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "Emerson",
+      "windows": 321154,
+      "ordered": {
+        "matches": 0,
+        "nearest": 19,
+        "first": 18474,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 10,
+        "first": 108390,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "0_warning",
+      "windows": 11,
+      "ordered": {
+        "matches": 0,
+        "nearest": 24,
+        "first": 0,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 16,
+        "first": 2,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "0_welcome",
+      "windows": 342,
+      "ordered": {
+        "matches": 0,
+        "nearest": 22,
+        "first": 19,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 14,
+        "first": 8,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "windows": 607,
+      "ordered": {
+        "matches": 0,
+        "nearest": 23,
+        "first": 30,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 13,
+        "first": 321,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "windows": 582,
+      "ordered": {
+        "matches": 0,
+        "nearest": 21,
+        "first": 388,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 12,
+        "first": 138,
+        "witnesses": []
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "windows": 146,
+      "ordered": {
+        "matches": 0,
+        "nearest": 23,
+        "first": 79,
+        "witnesses": []
+      },
+      "unordered": {
+        "matches": 0,
+        "nearest": 12,
+        "first": 13,
+        "witnesses": []
+      }
+    }
+  ],
+  "plants": [
+    {
+      "name": "0_warning",
+      "exact": true
+    },
+    {
+      "name": "0_welcome",
+      "exact": true
+    },
+    {
+      "name": "0_koan_1",
+      "exact": true
+    }
+  ],
+  "totals": {
+    "windows": 602094,
+    "ordered": 0,
+    "unordered": 0,
+    "nearestOrdered": 18,
+    "nearestUnordered": 8
+  },
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ]
+}
