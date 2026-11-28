@@ -236,6 +236,14 @@ The p53 terminal-red13 observation remains supporting but is **post-recognition*
 
 **Decision for the opcode.** Preserve `THE DEVOTED ARE THE WAY` as a strong candidate codeword/instruction because the p26 coordinate, marker equality, state descriptors and downstream p8 prediction remain selective. Downgrade only the claim that the cyclic relocation itself is source-authenticated. A future upgrade requires either an explicit first-party cyclic operator or a prospectively selected second receiver whose target semantics are locked before opening its rune values. Reproducer: [`sims/lp2_p26_terminal13_rotation_source_gate_sft.cjs`](../sims/lp2_p26_terminal13_rotation_source_gate_sft.cjs).
 
+### Rotation-free center pointer returns the typed receiver to p8
+
+A separate navigation consequence survives the cyclic-opcode rejection entirely. The already source-addressed raw p26 word `[13,28,8,27,1]` has exact center **8**. The historical Stage11 source filenames are zero-based `0.jpg` through `57.jpg`, so the center points directly to physical **p8** without rotating or decoding the word.
+
+The reciprocal leg is independently supplied by p8: solved p57's inner route selects p8's 243-rune post-red body, whose exact center is **26**. The same source page numbering sends26 to **p26**. Hence the two preselected objects form the closed numeric cycle `p8 --26--> p26 --8--> p8`. See [the exact center-pointer gate](lp2-p8-p26-divinity-center-pointer-cycle.md).
+
+This strengthens p26→p8 navigation while leaving `THE DEVOTED ARE THE WAY` conditional: the raw-center route requires no marker-to-terminal cyclic opcode and no English score.
+
 ### Candidate instruction predicts the pre-existing p8 state receiver
 
 The candidate sentence also makes a concrete navigation prediction under the same signed-2016 grammar rather than requiring a new cipher. In the independently audited zero-based source register,

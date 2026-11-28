@@ -30,6 +30,14 @@ Two controls sharpen the result. First, among all **32** odd-length whole rune-b
 
 The new observation therefore does not choose p8/p27 after seeing26. Two already important DIVINITY/WITHIN receivers converge on the same historically documented divine gematria value at their body centers.
 
+## Operational cross-lock: center26 points to p26 and returns to p8
+
+The historical Stage11 index fixes source image filenames `0.jpg` through `57.jpg`. Reading the already-selected p8 body-center value26 as a physical page address therefore selects **p26** without an origin choice. Independently, the p24–p26 typed route had already selected p26 offset16 before language; its raw five-rune receiver is `[13,28,8,27,1]`, whose exact center is **8**. Reading that center under the same source numbering returns to **p8**:
+
+`p8 --26--> p26 --8--> p8`.
+
+This cycle does not use the rejected p26 marker-to-terminal rotation. Under the locally source-selected zero-based 2016 register, 26 is **NUMBERS** and8 is **DEVOTED**, while the signed source says `their numbers are the direction`; those labels are a semantic overlay, not a prerequisite for the numeric cycle. Full evidence and boundary: [p8↔p26 center-pointer cycle](lp2-p8-p26-divinity-center-pointer-cycle.md).
+
 ## Boundary detail
 
 At p8 the center26 is the **last** rune of its 10-rune center word; at p27 it is the **first** rune of its 7-rune center word. Both words sum27. This end/start opposition is recorded as artifact evidence, not interpreted as an `EMERGE` opcode.
