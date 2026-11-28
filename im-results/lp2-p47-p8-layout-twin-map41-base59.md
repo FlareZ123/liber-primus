@@ -35,7 +35,7 @@ five-rune suffix raw sum    = 41
 whole six-rune raw sum      = 59
 ```
 
-Under the already authenticated zero-origin 2016 signed-word register:
+Under the conditional zero-origin lexical convention for the authenticated 2016 signed text:
 
 ```text
 word[18] = MAP
@@ -66,7 +66,7 @@ base59(1O) = 83
 base60(1O) = 84
 ```
 
-The p8 packet's whole raw sum is exactly **59**, so its own source value selects the base59 reading. The resulting **83** has two independently established meanings:
+The p8 packet's whole raw sum is exactly **59**, so the proposed sum-as-radix interpretation selects base59. This is algebraically dependent on the other two quantities: prefix18 + suffix41 = 59. It is not a third independently observed checksum. The resulting **83** has two independently established meanings:
 
 ```text
 23rd prime  = 83
@@ -112,6 +112,16 @@ p47/g47  prefix19  suffix52   full71
 
 Only **p8/g43** has the exact `(prefix, suffix-sum, full-sum) = (18,41,59)` MAP/address/radix packet. The exact-offset geometry selector narrows the family further to p8/g43 and p47/g47 before values are inspected.
 
+## Critic broader geometry and dependence audit (28 November)
+
+The original transcription and canonical GP alphabet were parsed without restricting the initial census to the already favorable split. Across 2,928 canonical page-local groups, 388 span lines. Grouping by exact page-local start offset and entire ordered line-split vector yields 15 shared geometry classes, 31 endpoints, and 17 unordered pairs (14 size-two classes and one size-three class). P47 has two exact twin partners: p8/g43 at offset206 with split 1|5, and p32/g9 at offset44 with split 4|2 (partner p47/g10). Thus the selected 1|5 twin is genuinely unique conditional on that shape, while cross-page exact geometry twins themselves are not unique.
+
+The exact predicate prefix18 and sum(remaining five)=41 is satisfied by just 1 of the 252 six-rune groups, including 1 of 7 on p8. It is also 1 of 11 1|5 groups and 1 of the six six-rune twin endpoints. Under uniform reassignment of the 252 intact six-rune value vectors to six-rune sites with geometry fixed, the exact probability of the observed sole target landing at the already fixed p8/g43 site is 1/252; allowing either of p47's two six-rune twin partners gives 2/252, and allowing any of the six six-rune twin endpoints gives 6/252. Under a within-p8 reassignment the fixed-site probability is instead 1/7. These finite conditional calculations preserve entire group vectors but do not model all language, page, or cipher dependencies. None corrects for the historical discovery choices of page, split, target or operation.
+
+The full-sum radix59 is redundant once prefix18 and suffix41 are fixed. The signed source contains 43 lexical entries including HELLO, with 42 following words; the parser removes both 3301 and the PGP key ID. Its signature does not authenticate zero-origin ordinals. The original table has four (radix,address) presentations for value83: base59 at 41, 93, 215 and base60 at 100. These are not alternative successes of the fixed MAP41 rule, but establish that finding 83 alone is not unique authentication of cell41 or radix59. No change to the actual packet arithmetic is needed.
+
+The prior SFT would throw at `corpus.primes[22]`: the pinned corpus schema exposes `prime`, singular. The independent numerical core executed in connector V8 confirms `corpus.prime[22] === 83`; the corrected SFT includes the broad census and table controls. The standalone Node wrapper was not run in this environment. Source blob identities: transcription 43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7; corpus 054f2a0f780b7d46901acbe3d9bf4f0ac1801165; table 2550eae357442912220e05dc51147523a61dd75a; signed text a0d8bd2d73613e01cd8a2103d5721b2b998ee482.
+
 ## Secondary DH23 state consistency
 
 The p8 values also form a dense state packet under the already established DH23 register
@@ -156,7 +166,7 @@ p57 -> p50 -> literal47 -> physical p47
   -> EMERGE / terminal23
 ```
 
-This substantially strengthens the intended human navigation architecture and independently explains why **base59** is meaningful at cell41. It still does not tell us how to transform unknown body ciphertext into plaintext. Do not expand it into arbitrary pointer depths, alternate word origins, or new ciphers.
+This is a specific candidate navigation relation with a rare conditional packet. Its arithmetic is exact, but the post-discovery selector, ordinal origin, operand grammar and dependent radix do not independently authenticate the intended historical navigation architecture. It still does not tell us how to transform unknown body ciphertext into plaintext. Do not expand it into arbitrary pointer depths, alternate word origins, or new ciphers.
 
 
 ### Direct shared-body-pad fork (#3528)

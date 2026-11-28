@@ -87,6 +87,39 @@ for(let page=0;page<=55;page+=1){
 }
 assert.equal(allOneFive.length,11);
 
+// Critic: charge the geometry across every printed split, not just 1|5.
+const allGroups=[];
+for(let page=0;page<=55;page+=1){
+  if(page===50)continue;
+  pageGroups(page).forEach((group,index)=>allGroups.push(row(page,index,group)));
+}
+const wraps=allGroups.filter(g=>g.split.length>1);
+const byGeometry=new Map();
+for(const g of wraps){
+  const key=JSON.stringify([g.startOffset,g.split]);
+  if(!byGeometry.has(key))byGeometry.set(key,[]);
+  byGeometry.get(key).push(g);
+}
+const sharedGeometry=[...byGeometry.values()].filter(b=>b.length>1);
+const twinEndpoints=sharedGeometry.flat();
+const twinPairCount=sharedGeometry.reduce((s,b)=>s+b.length*(b.length-1)/2,0);
+const p47Partners=sharedGeometry.flatMap(b=>b.some(g=>g.page===47)?b.filter(g=>g.page!==47):[]);
+const sixGroups=allGroups.filter(g=>g.values.length===6);
+const sixTwinEndpoints=twinEndpoints.filter(g=>g.values.length===6);
+const isTarget=g=>g.prefix===18&&g.suffixRawSum===41;
+assert.equal(allGroups.length,2928);
+assert.equal(wraps.length,388);
+assert.equal(sharedGeometry.length,15);
+assert.equal(twinEndpoints.length,31);
+assert.equal(twinPairCount,17);
+assert.deepEqual(p47Partners.map(g=>[g.page,g.group]),[[8,43],[32,9]]);
+assert.equal(sixGroups.length,252);
+assert.equal(sixGroups.filter(isTarget).length,1);
+assert.equal(sixGroups.filter(g=>g.page===8).length,7);
+assert.equal(sixGroups.filter(g=>g.page===8&&isTarget(g)).length,1);
+assert.equal(sixTwinEndpoints.length,6);
+assert.equal(sixTwinEndpoints.filter(isTarget).length,1);
+
 const geometryTwins=allOneFive.filter(x=>
   x.startOffset===p47Selected[0].startOffset
   && x.endOffset===p47Selected[0].endOffset
@@ -136,13 +169,16 @@ const base59=tokenValue(tokens[41],alphabet59);
 const base60=tokenValue(tokens[41],alphabet60);
 assert.equal(base59,83);
 assert.equal(base60,84);
+const all83=tokens.flatMap((t,i)=>[59,60].filter(rad=>tokenValue(t,rad===59?alphabet59:alphabet60)===83).map(rad=>[i,rad]));
+assert.deepEqual(all83,[[41,59],[93,59],[100,60],[215,59]]);
+assert.equal(p8.fullRawSum,p8.prefix+p8.suffixRawSum);
 
 const translitIndex=Object.fromEntries(corpus.translit.map((name,index)=>[name,index]));
 const emerge=[translitIndex.E,translitIndex.M,translitIndex.E,translitIndex.R,translitIndex.G,translitIndex.E];
 assert.deepEqual(emerge,[18,19,18,4,6,18]);
 const emergeGp0=emerge.reduce((a,b)=>a+b,0);
 assert.equal(emergeGp0,83);
-assert.equal(corpus.primes[22],83);
+assert.equal(corpus.prime[22],83);
 
 // Existing DH23 register, used only as a secondary state consistency audit.
 const state={p:23,g:5,a:6,b:15,A:8,B:19,K:2,e:3,q:4,u:1};
@@ -191,11 +227,15 @@ console.log(JSON.stringify({
     target:{
       gp0Word:"EMERGE",
       gp0:emergeGp0,
-      primeOrdinal23:corpus.primes[22],
+      primeOrdinal23:corpus.prime[22],
     },
   },
   controls:{
     bookwideOneFiveCount:allOneFive.length,
+    broaderGeometry:{groups:allGroups.length,wraps:wraps.length,sharedClasses:sharedGeometry.length,twinEndpoints:twinEndpoints.length,twinPairs:twinPairCount,p47Partners:p47Partners.map(g=>[g.page,g.group])},
+    conditionalIntactSixGroupReassignment:{fixedSite:[1,252],eitherP47Partner:[2,252],allSixTwinEndpoints:[6,252],withinP8:[1,7],discoveryCorrected:false},
+    all83,
+    fullSumDependent:true,
     exactGeometryTwinCount:geometryTwins.length,
     exactMap41Base59PacketCount:exactPacket.length,
     exactMap41Base59Packet:exactPacket.map(x=>({page:x.page,group:x.group})),

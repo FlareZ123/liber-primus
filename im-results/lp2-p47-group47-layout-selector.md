@@ -34,9 +34,9 @@ The favorable group47 packet predates discovery of this selector, so receiving s
 
 The selected p47/group47 receiver also supplies a value-blind cross-page selector. Its `1|5` group occupies page-local rune offsets **206..211**. Among every book-wide `1|5` group, the only other group at those exact offsets is **p8/group43**.
 
-Opening that uniquely selected twin gives `[18 | 2,15,20,3,1]`. The isolated prefix18 is authenticated signed-word **MAP**, the receiving suffix sums to41, and the whole group sums to59. This executes one typed p50 read: `MAP 41 / radix59`, so `p50[41]=1O -> 83 = GP0(EMERGE) = 23rd prime`. The full matched control and state audit are in [the p47→p8 MAP41/base59 report](lp2-p47-p8-layout-twin-map41-base59.md).
+Opening that uniquely selected twin gives `[18 | 2,15,20,3,1]`. Under the conditional zero-origin lexical convention the isolated prefix18 denotes signed-word **MAP**, the receiving suffix sums to41, and the whole group sums to59. This executes one typed p50 read: `MAP 41 / radix59`, so `p50[41]=1O -> 83 = GP0(EMERGE) = 23rd prime`. The full matched control and state audit are in [the p47→p8 MAP41/base59 report](lp2-p47-p8-layout-twin-map41-base59.md).
 
-This downstream use was discovered after the layout selector itself, so it is a navigation cross-lock rather than a prospective plaintext prediction.
+This downstream use was discovered after the layout selector itself. The broader Critic census in the linked report finds 17 exact-offset/split twin pairs book-wide, including another p47 twin (g10 ↔ p32/g9); the p8 twin is unique only conditional on the chosen 1|5 shape. The whole sum59 is implied by prefix18 + suffix41. Preserve this candidate navigation cross-lock without treating it as a prospective plaintext prediction or three independent checks.
 
 ## Reproduction
 
