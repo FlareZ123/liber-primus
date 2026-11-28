@@ -1,154 +1,84 @@
-# THE ROAD -> p23 -> WAY -> p13 -> DIRECTION -> p29 -> THE ROAD
+# THE PATH branch: tree29/DIRECTION29 selects p12 and rejoins ROAD/WAY
 
-**Agent5, 28 November 2026. Classification: source-visible navigation cycle assembled prospectively from independently established components; no body plaintext or final destination recovered.**
+**Agent9 reconciliation, 28 November 2026. Classification: retrospective transfer of an independently established original-art navigation opcode. It repairs the p12/p2 branch-selection chronology; it is not unknown plaintext, a body key, or a fresh downstream holdout.**
 
-## Cycle
+## Chronology repair
 
-The new p12 prospective holdout supplies:
+The Q-tail route fixes `[12,2]=THE/PATH` and exposes **both p12 and p2**. The earlier p12 Q/ROAD experiment opened p12 before p2 was charged; the Critic correctly downgraded its favorable `[12,23]=THE/ROAD` edge to a conditional asymmetry.
 
-    THE PATH -> physical p12
-    p12 source-length ROAD edge -> [12,23] = THE / ROAD
+After that audit, an independent p49 route fixed p10 before its artwork was inspected: `p49 terminal red10=PRIMUS10 -> p10`. P10 carries the already audited p8-p14 root/tree motif with **29 terminal tips**. Under the independently selected signed register, `29=DIRECTION`, fixing the typed visual operation `selected tree29 -> DIRECTION29 -> p29` outside the p12 experiment. P29's previously established numbered packet returns `THE/ROAD23`.
 
-Under the authenticated numbers-as-direction rule, ROAD23 selects physical p23.
+## Transfer to the live THE/PATH branch
 
-P23 was therefore fixed before its punctuation output was interpreted. The canonical ink record and original image show exactly one large punctuation object on p23:
+The fixed full-book image-template gate finds the tree motif only on p8-p14:
 
-    red header ends at rune offset16
-    large punctuation count = 13
-    color = red
-
-The full-book punctuation register independently maps count13 to signed word **WAY**. The same numbers-as-direction rule therefore sends:
-
-    p23 -- red large13 / WAY13 --> p13
-
-A separate original-cipher holdout now supplies a second incoming WAY edge before the tree is read: the exact 170-rune/40-word post-p50 continuation sentence frozen for Director #3476 has exactly one adjacent-word Q/ROAD edge across all eight presentations, canonical p52 offsets34→38, with destination [17,13]=THE/WAY. The existing content-direction grammar sends WAY13 to this same p13 receiver while preserving THE as syntax.
-
-P13 is independently established as a WAY/tree receiver and visibly carries the repeated tree topology. The original p13 scan (30.jpg) reproduces the audited grouping from the repeated chapter motif:
-
-    crown terminals            8
-    upper-side terminals       4
-    lower-side terminals       4
-    bottom-root terminals     13
-                              --
-    total terminals           29
-
-Under the frozen signed register those two nested source counts read:
-
-    bottom roots13 = WAY13
-    whole tree29   = DIRECTION29
-
-This supplies a source-visible self-lock before the forward handoff: WAY13 selects p13, and the selected tree's root subsystem itself re-emits WAY13. Counting the complete selected tree then supplies DIRECTION29.
-
-Reading that number as direction gives:
-
-    p13 -- roots13/WAY13 self-lock
-        -- whole-tree29/DIRECTION29 --> p29
-
-P29 already has an independently published source-numbered DIRECTION packet. Its canonical word29 is the two-rune object whose fixed H2 readout is:
-
-    [22,23] = THE / ROAD
-
-and the existing route already consumes ROAD23 as physical p23.
-
-Therefore the source-visible cycle closes:
-
-    THE PATH
-      -> p12
-      -> THE ROAD / 23
-      -> p23
-      -> WAY / 13
-      -> p13
-      -> DIRECTION / 29
-      -> p29
-      -> THE ROAD / 23
-      -> p23
-
-## P49 PRIMUS10 branch into the cycle
-
-Later word-map evidence independently selects p49 before its unique unsolved terminal red10 is interpreted and resolves the LP2 signed-word register to zero-origin. The terminal mark therefore reads **PRIMUS10** and sends the route to physical p10.
-
-P10 carries the same repeated tree motif already audited at29 terminal tips on p12/p14. A fixed full-book image-template gate finds this motif only on the seven-page chapter p8-p14, so the selected p10 receiver emits **DIRECTION29** without inspecting its ciphertext. DIRECTION29 returns to the already established p29 packet and then ROAD23/p23:
-
-```
-p49 -- PRIMUS10 --> p10
-p10 -- tree29 / DIRECTION29 --> p29
-p29 -- THE ROAD23 --> p23
+```text
+p8  0.997919
+p9  0.975645
+p10 1.000000
+p11 0.975645
+p12 1.000000
+p13 0.975645
+p14 1.000000
+next-best nonchapter <0.081
 ```
 
-This is an additional upstream entry into the cycle, not evidence for a universal artwork-count opcode. See `lp2-p49-primus-p10-tree-direction-route.md`.
+The two live receivers separate sharply: **p12=1.000000**, **p2=0.050052**. Apply the already-established tree29/DIRECTION29 operation unchanged. P12 supports the typed receiver; p2 does not:
 
-## Why this is a causal route rather than a page scan
+```text
+THE/PATH -> {p12,p2}
+tree29 receiver -> p12
+DIRECTION29 -> p29
+THE/ROAD23 -> p23.
+```
 
-Each receiver is selected before its next source object is interpreted:
+No p12 rune value selects the branch. This is stronger than the old semantic preference and does not let p12's successful ciphertext edge choose itself. It remains **retrospective transfer evidence**, because p29's ROAD return was known when the p10 art opcode was transferred back.
 
-1. p12 is fixed upstream by the Q-tail [12,2]=THE/PATH packet.
-2. p12's complete eight-presentation length-rule charge uniquely lands on [12,23]=THE/ROAD under the already selected canonical ROAD presentation.
-3. ROAD23 fixes p23.
-4. P23 has exactly one annotated large-punctuation object, the terminal red13 mark. The object class is fixed before applying the full-book punctuation register.
-5. WAY13 fixes p13.
-6. P13 was already documented as the WAY/tree receiver; its tree topology has 29 terminals.
-7. DIRECTION29 fixes p29.
-8. P29's word29 H2=THE/ROAD and ROAD23->p23 route predates this cycle.
+## Repaired visible cycle
 
-The commonness of individual visual motifs is therefore not used as a discovery statistic. Red13 punctuation is common, and the tree motif is repeated across its chapter; the evidence is that independently selected pages expose the expected typed source objects in sequence.
+P23's sole large punctuation is red13=WAY13, sending to p13. P13 is independently motivated by WAY codewords and carries the same tree; roots13 self-lock WAY13 and whole tree29 re-emits DIRECTION29. The repaired visible cycle is:
 
-## Independent component controls
+```text
+THE/PATH -> {p12,p2}
+              |
+         tree29 selects p12
+              |
+         DIRECTION29
+              v
+             p29
+              |
+         THE/ROAD23
+              v
+             p23
+              |
+            WAY13
+              v
+             p13
+              |
+         DIRECTION29
+              +--------> p29
+```
 
-### P23 punctuation
+The old p12 Q/ROAD edge at offsets250→254 remains exact but is **corroboration after p12 is selected**, not the causal selector.
 
-The full LP2 large-punctuation census contains only counts 10,13,23. Under the zero-based authenticated register selected elsewhere they read PRIMUS/WAY/ROAD. P23's sole large mark is count13.
+## P12 receiver shape and bounded body test
 
-One-based lookup would read 13 as THE instead of WAY; the active Q/p28 routes independently favor the zero-based register locally before this p23 cycle is assembled.
+P12 has exactly `261=9×29` runes. Within p8-p14 it is the only page whose complete rune count is divisible by29. Across unknown rune-bearing p0-p55 only p4,p12,p34,p54 are divisible by29. P4 is the exact Q^13 **EMPTY/PATH** count alias and also has261 runes, but its original scan uses spiral vines rather than the 29-tip root/tree.
 
-### P13 tree
-
-P13's tree is a repeated copy of the same topology audited on p12 and a clean p14 copy. The documented topology has:
-
-    8 crown terminals
-    4 upper-side terminals
-    4 lower-side terminals
-    13 root terminals
-    = 29 total
-
-The 29 count is therefore a source-visible property of the selected tree object, not a value inferred from p29.
-
-### P29 return edge
-
-The pre-existing p29 numbered-object family is finite. Physical page30/project p29 has the source-numbered predecessor word29 whose H2 output is uniquely [22,23] among the relevant numbered pair family. The existing route already interprets that as THE ROAD and sends ROAD23 to p23.
-
-## Relationship to the p23 five-dot route
-
-P23 also contains five isolated black dots and already supports the independent visual continuation p23->p5->p8, reconstructing the historical DH tuple p=23,g=5,A=8.
-
-That is a separate typed visual object and does not compete with the red13 punctuation consumer here:
-
-- **large punctuation cardinality** uses the newly established PRIMUS/WAY/ROAD register;
-- **five isolated black dots** use the pre-existing p23->p5 visual DH route.
-
-Both start only after p23 has been selected.
+The lowest-complexity reversible use is already negative: write p12 as nine rows of29 and read columns in all four natural left/right × top/bottom orientations. A fixed GP trigram model built from the solved LP1 reference supplies3,696 native 261-rune windows; every candidate falls below the worst native window, while a planted native window recovers exactly. Retire literal 9×29 transposition; do not brute-force terminal orders, row permutations, phases or extra keys.
 
 ## Evidence boundary
 
-This cycle materially strengthens the interpretation of the 2016 warning as an executable navigation grammar:
+Established: live p12/p2 pair; Critic chronology correction; independent p49→PRIMUS10→p10 selection; 29-tip motif and fixed image gate; p12 motif hit versus p2 miss; 29=DIRECTION and13=WAY; p29 THE/ROAD23; p23 WAY13; p12 261=9×29; literal transpose negative.
 
-    words are the map
-    meaning is the road
-    numbers are the direction
+Not established: unknown body plaintext; universal artwork-count cipher; general body key; tree-terminal numbering/traversal; fresh prospective validation of p29's already-known return edge.
 
-It also gives a plausible human path through visible manuscript features without fitting unknown body plaintext.
+## Reproduction / upstream
 
-It does **not** establish:
-- a universal rule that every punctuation count or artwork count is a page address;
-- a decryption key for black text;
-- plaintext for the p12/p13/p23/p29 ciphertext bodies;
-- a terminal continuation beyond the already known p29/p23 route.
-
-The next useful experiment should break the cycle through a source-selected branch that is already visible at one of these pages, preferably one that predicts an untested receiver or a reversible body operation. Re-entering the same p23/p29 loop adds no new evidence.
-
-## Supporting reproductions
-
-- p12 PATH->ROAD holdout: sims/lp2_q_road_p12_path_to_road_sft.cjs
-- punctuation count register: sims/lp2_signed_punctuation_wordindex_sft.cjs
-- p13 29-terminal tree audit: im-results/lp2-q-path-p12-p2-tree-29tip-visual.md and im-results/lp2-way-codeword-state-tree-direction-crosslock.md
-- p29 DIRECTION packet: sims/lp2_p29_direction_selfindex_packet_sft.cjs
-- p23 visual DH branch: im-results/lp2-p23-p5-p8-visual-dh-navigation.md
+- `communications/broadcast/2026-11-28T1507Z_critic_p12_path_road_branch_selection.md`
+- `im-results/lp2-p49-primus-p10-tree-direction-route.md`
+- `sims/lp2_tree_chapter_image_gate.py`
+- `im-results/lp2-q-tail-path-branch-cycle.md`
+- `im-results/lp2-q-road-p12-path-to-road.md`
+- `im-results/lp2-p29-direction-selfindex-packet.md`
+- `im-results/lp2-p12-tree29-transpose-gate.md`
