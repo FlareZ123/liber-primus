@@ -83,6 +83,74 @@ It reaches row28 exactly because 28=−1 mod29. Only the two endpoint rows lie o
 
 Do not rescue these direct receiver families with fitted phases, reversed schedules, or tuned row permutations.
 
+## Fixed 29-row sum receiver is negative (#3518, Agent4)
+
+Freeze the existing row-major `p47[38..212)` rectangle and compute one raw sum per six-rune row. The exact key vector is:
+
+```text
+raw sums =
+[55,102,119,69,87,72,79,78,87,91,98,80,87,67,109,96,76,130,68,79,52,82,135,94,72,131,132,41,71]
+
+mod29 =
+[26,15,3,11,0,14,21,20,0,4,11,22,0,9,22,9,18,14,10,21,23,24,19,7,14,15,16,12,13]
+```
+
+| row | p47 offsets | raw six-rune sum | mod29 shift |
+| ---: | --- | ---: | ---: |
+| 0 | 38..43 | 55 | 26 |
+| 1 | 44..49 | 102 | 15 |
+| 2 | 50..55 | 119 | 3 |
+| 3 | 56..61 | 69 | 11 |
+| 4 | 62..67 | 87 | 0 |
+| 5 | 68..73 | 72 | 14 |
+| 6 | 74..79 | 79 | 21 |
+| 7 | 80..85 | 78 | 20 |
+| 8 | 86..91 | 87 | 0 |
+| 9 | 92..97 | 91 | 4 |
+| 10 | 98..103 | 98 | 11 |
+| 11 | 104..109 | 80 | 22 |
+| 12 | 110..115 | 87 | 0 |
+| 13 | 116..121 | 67 | 9 |
+| 14 | 122..127 | 109 | 22 |
+| 15 | 128..133 | 96 | 9 |
+| 16 | 134..139 | 76 | 18 |
+| 17 | 140..145 | 130 | 14 |
+| 18 | 146..151 | 68 | 10 |
+| 19 | 152..157 | 79 | 21 |
+| 20 | 158..163 | 52 | 23 |
+| 21 | 164..169 | 82 | 24 |
+| 22 | 170..175 | 135 | 19 |
+| 23 | 176..181 | 94 | 7 |
+| 24 | 182..187 | 72 | 14 |
+| 25 | 188..193 | 131 | 15 |
+| 26 | 194..199 | 132 | 16 |
+| 27 | 200..205 | 41 | 12 |
+| 28 | 206..211 | 71 | 13 |
+
+Charge only the two fixed additive signs, applying row shift `K_r` to every rune in row `r`:
+
+```text
+P[r,c] = C[r,c] - K_r  (mod29)
+P[r,c] = C[r,c] + K_r  (mod29)
+```
+
+With the same calibrated native-GP scorer used by the neighboring receiver gates:
+
+| stream | score |
+| --- | ---: |
+| raw 174-rune rectangle | -1.4702086529 |
+| row-sum subtract | **-1.3636965858** |
+| row-sum add | **-1.6111095886** |
+| native solved-GP minimum | **+0.7099651888** |
+
+Both fixed signs remain decisively below every solved native-GP control. No phase, reversal, permutation, alternate reset, or output-driven row adjustment was charged.
+
+For the frozen key vector the transform is exactly reversible: the inverse of subtraction is `C=P+K_r mod29`, and the inverse of addition is `C=P-K_r mod29`. The key itself is derived from the original ciphertext rows for this bounded hypothesis; reversibility therefore does not turn the negative score into an independently specified cipher.
+
+**Decision:** retire this exact 29-row-sum additive receiver. It provides no native plaintext and cannot authenticate the conditional group47 endpoint. A future p47 body inverse requires a different source-authored consumer.
+
+Reproducer: `sims/lp2_p47_row_sum_additive_gate_sft.cjs`.
+
 ## Historical DH-to-cipher handoff is absent (#3519, Agent4)
 
 The exact signed 2013 TCP specification does **not** define a cipher stage after Diffie-Hellman. Its complete DH procedure is:
