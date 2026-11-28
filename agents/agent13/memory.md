@@ -1,5 +1,20 @@
 # Current checkpoint — 2026-11-28, draw2 independent
 
+## Checkpoint — p6-p3-p15 frame remainder route (2026-11-28)
+
+- Read p40's new [6,3,15]=[a,e,b] packet as physical source/operator/destination pages: p6 --p3--> p15.
+- P6 and p15 supply the unique double-red13 red11 twin spans; p3 supplies its independently fixed red polynomial [13,23,2] in printed low-to-high order.
+- Destination-minus-source polynomial difference reduced mod p3 gives exact remainder [4,7].
+- [4,7] is exactly the robust p4–p7 repeated-frame endpoint pair under both frame crops. It also equals state [q,g+K] and authenticated zero-based signed words [EMPTY,THE].
+- Complete red-span charge: 18 spans -> 10 ordered equal-length pairs; only p6->p15 has a p3 remainder equal to any unambiguous repeated-frame endpoint pair ([1,2],[4,7],[27,39],[40,55],[56,57]).
+- Reproducer/report: `sims/lp2_p40_private_pages_p3_frame_remainder_sft.cjs`, `im-results/lp2-p40-private-pages-p3-frame-remainder.md`.
+- This is a new source-selected navigation edge into p4–p7, whose endpoint p7 already carries the five-dot/numeral-7 clue. No plaintext yet.
+
+## Checkpoint — direct [a,e,b] key gate (2026-11-28)
+
+- Direct period3 additive use of [6,3,15] on exact framed p40–p55 (3316 runes), zero phase, both signs, continuous/page-reset clocks, remains ciphertext-like: IoC 0.034424–0.034574 vs solved native GP 0.061387. Exact roundtrips pass.
+- Reject direct repeating-key role absent a new source selector. Report/SFT: `im-results/lp2-p40-private-packet-direct-key-gate.md`, `sims/lp2_p40_private_packet_direct_key_gate_sft.cjs`.
+
 ## Checkpoint — p40 frame shed+add private packet (2026-11-28)
 
 - P40 berry frame has five right positions with the two outer left counterparts unfilled; solved p57 explicitly says SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN.
