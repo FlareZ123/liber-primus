@@ -28,7 +28,7 @@ function constraints(words,source,lexData){
   return {i,entries:[...m],impossible:false,pairCount:m.size};
  });
 }
-function bits(m){const a=[];for(let i=0;i<N;i++)if(m&(1n<<BigInt(i)))a.push(i);return a}
+const bitCache=new Map();function bits(m){if(bitCache.has(m))return bitCache.get(m);const a=[];for(let i=0;i<N;i++)if(m&(1n<<BigInt(i)))a.push(i);bitCache.set(m,a);return a}
 function maximumMatching(domains){
  const match=new Int16Array(N).fill(-1),seen=new Int32Array(N);let time=0;
  function dfs(c){
