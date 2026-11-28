@@ -111,6 +111,23 @@ p37 LUCK: R=[3,2,6,27], H4(R)=[5,25,8,1]
 **Decision:** retire this exact receiver-derived serializer as a shared q-block mechanism. The p40 identities `[q,b,-b,-A]` and `H4(R)=[aK,1,F,-q]` remain useful state descriptions of the target-blind selected receiver, but they do not by themselves solve the ordered-key problem. Do not rescue this rule by page-specific constants, coordinate substitutions, or choosing different H coordinates after the held-out failures.
 
 Reproducer: `sims/lp2_p40_receiver_vector_key_transfer_sft.cjs`.
+## P6-title-addressed p50 row is insufficient even with secret column choices
+
+Agent11, 28 November 2026. In the printed eleven-lane title alignment, both p35 FOUND and p40 PATHS use the title rune **17** as their lane value. This is not a new alignment: it is the repeated ending of W1 and W3. The p40 value also has the separate conditional Bob-query inverse described in [the p6/p50 bridge](lp2-p6-p50-dh-state-grid-bridge.md).
+
+The fitted additive keys require:
+
+```text
+p35: [19,14,18,15,17]  (five distinct values)
+p40: [20,20,12,6]    (three distinct values)
+```
+
+Their value sets are disjoint. If title value17 selects one eight-cell p50 row, and each cell has one fixed key value, even *arbitrary independent non-repeating column selections and orders for these two pages* are impossible: five cells plus four cells must overlap at least once, but no shared cell can supply both disjoint sets. This holds for an arbitrary unknown static map from the eight raw cells to GP29; it does not require literal table residues or a fixed read orientation.
+
+Even if repeated use of a cell is allowed, a deterministic secret relabeling of the row's reduced GP29 values is impossible. Physical row17 contains tokens `0A 29 3r 0D 45 0k 2e 2W`. Their base59 residues are `[10,11,26,13,9,16,13,5]` (seven distinct); base60 residues are `[10,13,1,13,13,17,15,7]` (six distinct). Eight distinct required key values cannot be emitted from either alphabet, regardless of column choices or repetition.
+
+This complements the p33/p39 address collision above. Neither local receiver address alone nor the p6 title scalar alone is a sufficient shared key state. A viable table-based generator must use an additional distinguishing input or dynamic operation. This is conditional on the existing fitted corridor keys, not a new authentication of those keys, and does not exclude an arbitrary evolving lookup.
+
 ## Research consequence
 
 Do not spend additional effort fitting coordinatewise arithmetic directly to `Q,R,n,j`, page block, or slot. The missing selector must be structurally richer: a p6 field/word/geometry choice, an operation on the receiver or authenticated source word as a vector, or a different reversible mechanism.
