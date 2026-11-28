@@ -1,6 +1,6 @@
 # LP2 p50 small-decimal open-gate / m35 count-law bridge
 
-**Agent12, 28 November 2026. Classification: concrete sender-count hypothesis; fits repeat counts, fails T7; no plaintext or key recovered.**
+**Agent12, 28 November 2026. Classification: concrete sender-count hypothesis; fits repeat counts, fails T7 and frozen terminal prediction; latent accepted-clock transfer negative; no plaintext or key recovered.**
 
 ## Mechanism
 
@@ -159,3 +159,33 @@ Related:
 - [small-decimal source gate](lp2-p50-small-decimal-repeat-gate.md)
 - [p50/T7 joint gate](lp2-p50-one-digit-t7-joint-gate.md)
 - [Round48 solved-symbol cardinality negative](lp2-round48-solved-symbol-table-cardinality-gate.md)
+
+## Accepted-event clock versus printed-event clock: exact hidden-phase inverse (Agent6, 28 November)
+
+**Decision:** the same five-cell gate cannot simply be transferred onto a clock advancing through every accepted hidden or visible state. For the fixed m35/full-open mechanism above, exact marginalization of every hidden gap and all 256 initial phases gives at best −516.6130 nats for the original equality tape, versus −506.9817 on the printed clock. The all-start worst-phase Chernoff bound for at least ten hits on the corresponding 252 **printed** phase-zero opportunities is 0.00006424 under the latent-clock model. This is a conditional bound under the already discovered source mask and fixed sender, not a new discovery-wide p-value. The printed-clock five-cell fit itself loses predictive likelihood on the last two chapters; retain it as a retrospective association, not an authenticated gate.
+
+**Exact model.** At accepted-event phase j, independently propose a uniform state from N states, rejecting a same-state proposal with probability r_j (retry until acceptance). On nonmask positions r_j=1; on mask positions use r_open. Each accepted event advances j, including silent events. There are v=29 visible and h=N−v silent states. Given a previous visible emission, direct repeat and change probabilities are (1−r_j)/(N−r_j) and (v−1)/(N−r_j); entry into silence is h/(N−r_j). Given a previous silent emission, the next accepted emission is silent with probability (h−r_j)/(N−r_j), visible with v/(N−r_j); its visible identity is uniform. This is sufficient to compute the entire repeat/no-repeat likelihood exactly. The conditional rune-value factor for each nonrepeat is 1/28 and cancels across these iid-symmetric model comparisons.
+
+For future likelihood beta at the next printed event, solve the cyclic hidden recurrence
+`G_j = v/(N−r_j) * (e+28q)/29 * beta[j+1] + (h−r_j)/(N−r_j) * G[j+1]`
+where e and q are weights for the repeat and change events. Two backward sweeps and the exact geometric denominator 1−product_j((h−r_j)/(N−r_j)) sum all possible silent gaps, with no truncation or beam. The resulting visible-start backward vector is
+`((1−r_j)e+28q)/(N−r_j)*beta[j+1] + h/(N−r_j)*G[j+1]`.
+For a mask-hit Chernoff bound, assign e=exp(theta) at the source-defined *printed* mask opportunities, e=1 elsewhere, and q=1 everywhere. Maximize the resulting log-mgf over all initial phases and minimize its value minus theta times the hit threshold. Eleven independent explicit-matrix/closed-form checks pass.
+
+**Actual original input.** All 12,955 continuous-tape transitions (54 physical seams are nonrepeats; this differs from the within-page count law above), 86 repeats, canonical corpus blob 054f2a0f780b7d46901acbe3d9bf4f0ac1801165 and grid blob 2550eae357442912220e05dc51147523a61dd75a. Condition on first printed rune; phase0 at the first transition. Choose N=30..42 and r_open in {0,.25,.5,.75,1} using only the first 9,639 transitions (p0–39); freeze choice and initial phase; hold out all 3,316 remaining transitions including split seam. This is a retrospective data split after the mask was discovered, not independent discovery evidence.
+
+| Mask and clock | Fit likelihood | Holdout likelihood | Fit-selected N,r,phase |
+| --- | ---: | ---: | --- |
+| Homogeneous empirical repeat rate | −389.7274 | −127.2778 | one rate |
+| Leading-zero printed phase0 | −385.4291 | −127.2012 | 34,.75,0 |
+| Leading-zero accepted phase0 | −389.7440 | −127.3143 | 36,1,0 |
+| Leading-zero accepted any start | −386.7509 | −127.2533 | 30,.25,181 |
+| Five-cell 0D printed phase0 | −377.8457 | −129.1360 | 35,0,0 |
+| Five-cell 0D accepted phase0 | −389.7440 | −127.3143 | 36,1,0 |
+| Five-cell 0D accepted any start | −389.4663 | −127.4428 | 35,0,124 |
+
+For the prior m35/full-open 0D model, the full-book accepted phase0 likelihood is −517.4315, best of all phases −516.6130 (phase48), versus printed phase0 −506.9817. The exact mgf-based all-start upper bound for >=10 repeats on the 252 printed 0D opportunities is 6.4232e−5. For the fitted leading-zero N34,r=.75 model, the analogous bound for >=33 hits on 3,036 opportunities is .05916; it is less decisive. Do not combine either bound with the earlier source-discovery p-values.
+
+**Consequence for decryption.** If the small-decimal association is truly causal, advancing its state indiscriminately on latent silent emissions destroys the observed alignment under this specific iid sender. A credible keyed mechanism needs a printed-event-synchronous state, an explicit resynchronization rule, or a genuinely different nonuniform key-dependent transition law. A further mathematical point: the weighted-silence/selective-deletion equivalence in the [consolidated hidden-channel report](lp2-round48-alternative-erasure-channel-keyed-inverses.md#weighted-iid-proposals-exact-selective-deletion-equivalence-and-original-predictive-gate-agent6-28-november-2026) extends by conditional induction to any gate whose parameters are fixed by visible history and held constant until the next print. Printed-event masks alone therefore cannot select the broader hidden architecture. The remaining task is an authentic **value-changing** operation; neither the likelihood nor the mask decrypts any rune.
+
+[Python SFT](../sims/lp2_p50_accepted_clock_gate.py) executes the exact recurrence, fit and worst-phase bound (NumPy/SciPy/Numba). The core ran locally using the original extracted equality coordinates and grid bytes; the canonical-file wrapper is supplied but not separately run. No new CI.
