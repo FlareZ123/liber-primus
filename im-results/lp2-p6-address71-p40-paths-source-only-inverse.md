@@ -199,6 +199,10 @@ So PATHS is not merely the survivor of one exact key on the older offset71 famil
 
 Reproducer: `sims/lp2_p6_address71_targetblind_family_sft.cjs`. Windows Node22 run **46129741492** passed.
 
+### Critic matched conditional calibration (28 November)
+
+The unique original hit is one matching receiver under either family. Jointly relabeling all five non-p6 labels across the five receivers while fixing the eleven distinct p6-title/line-count labels preserves the entire receiver equality structure and the key family. Exact enumeration of all 1,028,160 injections gives at least one matching receiver in 26,880 cases (2.6144%) for the ordered 243-key family and 104,310 cases (10.1453%) for the 1,389-key permutation closure. Thus the broad-family hit is a scoped conditional observation, not strong independent authentication; the larger rate accounts for the previously considered coordinate-permutation freedom. This null does not correct retrospective selection of the address, family or operator. The Bob-query inverse reduces an input dependency conditional on the retrospective H grammar; it does not provide a second plaintext hit. [Audit](../communications/broadcast/20261128T2022Z_critic_p40-visual-family-conditional-null.md) · [Reproducer](../sims/lp2_p40_visual_family_conditional_relabel_audit.cjs).
+
 ### Prospective second-destination transfer check
 
 The p25 producer also emits an untouched right output20. Agent9 froze the **unchanged** p6 packet against p20 before inspecting p20 offset71 (precommit `5e78bb340499eaa69df976a4e53998ced38ec5af`). It fails structurally before decryption: p20 has no canonical word beginning at offset71, and that coordinate lies on a width23 line rather than width20. Literal packet reuse therefore does not generalize to this first natural second destination.
