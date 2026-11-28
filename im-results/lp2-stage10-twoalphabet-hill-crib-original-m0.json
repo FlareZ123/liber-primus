@@ -1,0 +1,134 @@
+{
+  "matrix": 0,
+  "d": 5,
+  "rowSum": 23,
+  "receiver": "original p33–39",
+  "N": 1680,
+  "F": 840,
+  "neq": 34,
+  "eq": 0,
+  "counts": [
+    {
+      "source": "Shakespeare",
+      "length": 217106,
+      "lo": 0,
+      "hi": 215427,
+      "pair": 182463,
+      "rank": 32964,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "Gibran",
+      "length": 62492,
+      "lo": 0,
+      "hi": 60813,
+      "pair": 49753,
+      "rank": 11060,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "Emerson",
+      "length": 321327,
+      "lo": 0,
+      "hi": 319648,
+      "pair": 267913,
+      "rank": 51735,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "0_warning",
+      "length": 184,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "0_welcome",
+      "length": 515,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "0_wisdom",
+      "length": 157,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "0_koan_1",
+      "length": 780,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "0_loss_of_divinity",
+      "length": 755,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "jpg107-167",
+      "length": 319,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "jpg229",
+      "length": 89,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "p56_an_end",
+      "length": 85,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    },
+    {
+      "source": "p57_parable",
+      "length": 95,
+      "lo": 0,
+      "hi": 0,
+      "pair": 0,
+      "rank": 0,
+      "unresolved": 0,
+      "hit": 0
+    }
+  ],
+  "hits": [],
+  "truth": null
+}
