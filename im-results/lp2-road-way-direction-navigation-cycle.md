@@ -21,6 +21,8 @@ The full-book punctuation register independently maps count13 to signed word **W
 
     p23 -- red large13 / WAY13 --> p13
 
+A separate original-cipher holdout now supplies a second incoming WAY edge before the tree is read: the exact 170-rune/40-word post-p50 continuation sentence frozen for Director #3476 has exactly one adjacent-word Q/ROAD edge across all eight presentations, canonical p52 offsets34→38, with destination [17,13]=THE/WAY. The existing content-direction grammar sends WAY13 to this same p13 receiver while preserving THE as syntax.
+
 P13 is independently established as a WAY/tree receiver and visibly carries the repeated tree topology. The original p13 scan (30.jpg) reproduces the audited grouping from the repeated chapter motif:
 
     crown terminals            8
