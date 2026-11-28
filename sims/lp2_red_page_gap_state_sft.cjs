@@ -122,6 +122,25 @@ assert.equal(p8p40Transition.redDrop,state.q);             // 4
 assert.equal(p8p40Transition.bodyDrop,state.q*state.g);    // 20
 assert.equal(p8Body,state.e**state.g);                     // 243=3^5
 
+
+// Prospectively fixed literal-shedding gate: body drop is qg=20, so compare
+// all 21 ways to remove exactly 20 runes from the two ends of p8. Also test
+// only the immediate q->g (+1) and inverse (-1) GP29 shifts.
+const shedTrimRows=[];
+for(const delta of [-1,0,1]){
+  for(let left=0;left<=state.q*state.g;left++){
+    const slice=p8.indices.slice(p8Red+left,p8.indices.length-(state.q*state.g-left));
+    assert.equal(slice.length,p40Body);
+    let matches=0;
+    for(let i=0;i<p40Body;i++) if(mod(slice[i]+delta)===p40.indices[p40Red+i]) matches++;
+    shedTrimRows.push({delta,left,right:state.q*state.g-left,matches});
+  }
+}
+shedTrimRows.sort((x,y)=>y.matches-x.matches);
+assert.equal(shedTrimRows[0].matches,15);
+assert.equal(shedTrimRows.some((row)=>row.matches===p40Body),false);
+assert.equal(shedTrimRows.filter((row)=>row.delta!==0).reduce((m,row)=>Math.max(m,row.matches),0),13);
+
 console.log(JSON.stringify({
   visibleRedPages,
   redPageCount:visibleRedPages.length,
@@ -139,5 +158,6 @@ console.log(JSON.stringify({
   completeRedRuneCountBase29:[Math.floor(redRuneCount/MOD),redRuneCount%MOD],
   redFeatureContingency:{bothPages,spanOnlyPages,punctuationOnlyPages,neitherPages,spanOnlyResidues},
   p8p40Transition,
+  literalShedGate:{best:shedTrimRows.slice(0,6),exactMatch:false},
   state,
 },null,2));
