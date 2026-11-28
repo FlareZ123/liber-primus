@@ -61,6 +61,34 @@ THE/PATH -> {p12,p2}
 
 The old p12 Q/ROAD edge at offsets250→254 remains exact but is **corroboration after p12 is selected**, not the causal selector.
 
+## ROAD23 also has a visible exit into the DH public-state walk
+
+The ROAD node is not forced to remain in the p23→WAY13→p13 loop. An independently established original-art route already starts from the same selected p23:
+
+```text
+p23 -- five isolated dots --> p5
+p5  -- eight spiral curls --> p8.
+```
+
+Those visible counts reconstruct `[23,5,8]=[p,g,A]`; p8 independently carries the complete DH-state receiver and ordinary DH arithmetic forces `a=6`.
+
+Combining the existing components gives a human-facing solve-path hypothesis:
+
+```text
+THE PATH
+ -> PATH2 -> p2
+ -> WAY13 -> p13
+ -> DIRECTION29 -> p29
+ -> ROAD23 -> p23
+ -> 5 dots -> p5
+ -> 8 curls -> p8
+ -> DH public state.
+```
+
+This is a **retrospective synthesis**, not a fresh holdout. The p5 curl count was recognized after the DH state was known, the five-dot motif is reused elsewhere, and p23 also has its red13/WAY return edge. Its value is causal organization: the ROAD node has a concrete original-art continuation into an independently reconstructed state rather than being only a navigation loop.
+
+See [THE PATH to DH human navigation synthesis](lp2-the-path-to-dh-human-navigation-synthesis.md) and [p23→p5→p8 original-art DH walk](lp2-p23-p5-p8-visual-dh-navigation.md).
+
 ## P12 receiver shape and bounded body test
 
 P12 has exactly `261=9×29` runes. Within p8-p14 it is the only page whose complete rune count is divisible by29. Across unknown rune-bearing p0-p55 only p4,p12,p34,p54 are divisible by29. P4 is the exact Q^13 **EMPTY/PATH** count alias and also has261 runes, but its original scan uses spiral vines rather than the 29-tip root/tree.
