@@ -210,6 +210,90 @@ The new word-map route reaches the **same ordered public tuple through different
 This does not make every lexical token a page address. It does materially change the intended-route assessment: a solver can now encounter the same `23 -> 5 -> 8` state walk both as visible page navigation and as authenticated-word-number codewords embedded in selected unknown rune objects.
 
 
+## P39 offset110: a pre-existing g receiver transfers the WAY codebook
+
+The broad terminal-marker control had already noticed that p39 offset110 can read `SEEKS THE WAY`; by itself that was not enough because a language scan did not select offset110. An older, unrelated p39 route now supplies the missing receiver context. Before this word-map work, the p57/p50/DIVINITY route had selected the five-rune word at **p39 offsets105..109**:
+
+```
+p39:105 [8,6,4,12,16]
+length = 5 = g.
+```
+
+That receiver ends at110, so its **next canonical word is fixed at offset110** before the present phrase is read. The two words are adjacent on the same printed line. The next word is
+
+```
+p39:110 [13,6,17].
+```
+
+P39 also supplies the same visible anchor locally: red 13-dot marks occur at the upper-block boundary119, the red-triad closing boundary122, and the physical page end240. Apply the already frozen forward WAY-header rule without changing direction or phase:
+
+```
+[13,6,17] -> [6,17,13]
+             SEEKS THE WAY.
+```
+
+This receiver is state-typed before English. With the independently reconstructed DH23 tuple,
+
+```
+[13,6,17] = [b-K, a, b+K].
+```
+
+After moving the shared `b-K=13` anchor, the stripped core is `[6,17]`; its elementary descriptor is
+
+```
+(length,sum,product mod29) = [2,23,15] = [K,p,b],
+```
+
+and its discriminant / difference-square is `5=g`. Across all **2,896** source-aware complete words, p39:110 is the **only** word whose trailing core has descriptor `[2,23,15]`. Within the strict 11 marker-leading terminal-page candidates it is also the only one with `start mod29 = core sum = 23` and the only stripped core whose full descriptor consists only of established DH atoms.
+
+The older receiver is not merely adjacent: it was typed as **g=5**. Under the already audited zero-based source register, word5 is `EPIPHANY`. Combining that pre-existing type with the fixed successor gives the continuous typed readout
+
+```
+g=5 receiver -> EPIPHANY
+p39:110      -> SEEKS THE WAY
+
+EPIPHANY SEEKS THE WAY.
+```
+
+The direct one-based control reads `EMPTY EPIPHANY ARE THE`. For calibration only, among all `29*28*27*26=570024` ordered assignments of four distinct GP values to the first29 authenticated source positions, **644** have all three token adjacencies somewhere in the authenticated source bigram set (0.1129777%). This is not an authorship p-value: the p39 cross-link was recognized after the offset110 candidate existed.
+
+The transfer is finite rather than a global language scan. Across all **49** terminal-page words containing the page-terminal mark value exactly once, p39:110 is the sole exact-forward marker-to-terminal output whose complete token chain has every adjacent pair in the authenticated source bigram set. Among the 11 strict marker-leading candidates, exactly two put a source-`THE` position immediately before terminal `WAY=13`:
+
+```
+p26:16  [13,28,8,27,1] -> THE DEVOTED ARE THE WAY
+p39:110 [13,6,17]       -> SEEKS THE WAY.
+```
+
+Those are the two independently typed/addressed receivers. P39 simultaneously retains the already established sibling at offset122,
+
+```
+[13,23,15,27] -> ROAD WORDS ARE WAY,
+```
+
+so p39 now carries two distinct WAY-header codewords under the same orientation rule.
+
+### Independent semantic/navigation cross-locks
+
+The four-token p39 readout is not semantically isolated. A pre-existing p0 route starts from `THE/WAY` and, through the frozen numbered-diagonal + one-shed/H grammar, uniquely returns `EPIPHANY SEEKS`. The p39 sequence therefore concatenates the destination and source semantics of that older p0 route. The numeric `THE` occurrences are deliberately kept distinct: p0 uses THE1 while p39 uses THE17, consistent with the authenticated warning that **meaning** and **numbers/direction** are separate channels.
+
+Using the already established content-word direction convention, the new p39 sequence gives
+
+```
+EPIPHANY = 5 -> p5
+SEEKS    = 6 -> p6
+WAY      =13 -> p13.
+```
+
+All three receivers were independently important before this transfer:
+
+- **p5** is the visual g-node in the p23 -> p5 -> p8 walk and contains the manuscript-unique midpoint word sharing both official numeric totals of signed WAY;
+- **p6** is the source-first SEEKS receiver and its H checksum is the unique authenticated WAY/MAP/ROAD navigation shell;
+- **p13** is the existing repeatedly source-addressed WAY/tree receiver with the 29-terminal tree motif.
+
+This materially upgrades p39:110 from a broad-scan curiosity to a **strong source-selected WAY-codeword continuation**. It does not yet establish unknown-page plaintext: choosing the immediate successor of the older p39 receiver as a codeword was recognized after the phrase, and the DH/state labels plus English lookup both derive from the same authenticated 2016 register, so they must not be multiplied as independent evidence.
+
+Reproducer: [`sims/lp2_terminal_marker_rotation_transfer_sft.cjs`](../sims/lp2_terminal_marker_rotation_transfer_sft.cjs). Windows Node22: **PASS 46156074496**.
+
 ## P26 supplies an independent third receiver
 
 The p26 receiver is not found by scanning for English. The p24–p26 count/terminal geometry independently gives
@@ -333,6 +417,7 @@ Together the source-selected terminal-anchor examples are now:
 ```
 p3  [13,23,2]       -> ROAD PATH WAY
 p39 [13,23,15,27]   -> ROAD WORDS ARE WAY
+p39 [13,6,17]       -> SEEKS THE WAY
 p26 [13,28,8,27,1]  -> THE DEVOTED ARE THE WAY
 p53 [13,9]           -> LIBER WAY
 ```

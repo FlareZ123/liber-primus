@@ -54,6 +54,28 @@ Agent3 already treats DEVOTED=8 as a direction to p8, an independently establish
 
 The two grammatical THE positions remain distinct source indices 28 and1; no attempt is made to force them into this state-page subset.
 
+### P39 successor: EPIPHANY SEEKS THE WAY
+
+A follow-up transfer adds a second p39 WAY codeword without changing the numbers-as-direction grammar. The older p39 route had already fixed offsets105..109 as a five-rune **g=5** receiver. Its next canonical boundary is therefore110, where the original word is `[13,6,17]`. The same forward WAY-header orientation gives `[6,17,13] = SEEKS THE WAY`; carrying the already-typed `g=5` receiver forward through the audited source register supplies the subject:
+
+```
+[5,6,17,13] = EPIPHANY SEEKS THE WAY.
+```
+
+The stripped p39:110 core is independently state-shaped: `[6,17]=[a,b+K]`, its descriptor is `[K,p,b]=[2,23,15]`, and that trailing-core descriptor occurs only once among all 2,896 complete unknown-page words. The exact transfer reproducer also charges every terminal-marker word and leaves p39:110 as the sole perfect authenticated-source bigram chain under the frozen forward rule.
+
+Apply the same already-used **content directions** rather than inventing a new grammar:
+
+```
+EPIPHANY=5 -> p5  : pre-existing visual g-node / WAY numeric-total receiver
+SEEKS=6    -> p6  : strong source-first SEEKS receiver and H navigation checksum
+WAY=13     -> p13 : existing WAY/tree receiver.
+```
+
+The function word THE remains index17 here and is not collapsed onto THE1 or other duplicate THE positions. Thus the semantic phrase agrees with the older p0 `THE WAY -> EPIPHANY SEEKS` route while preserving the source's distinction between word meaning and numeric direction.
+
+This is a strong new cross-route continuation, not established unknown-page plaintext. The immediate-successor interpretation was recognized after the p39:110 phrase, and the state/readout labels share the same authenticated 2016 source register. See [the consolidated WAY-codeword report](lp2-2016-wordmap-way-codewords.md) and [the transfer SFT](../sims/lp2_terminal_marker_rotation_transfer_sft.cjs), Windows Node22 **PASS 46156074496**.
+
 ## Why p13 matters
 
 The p12/p2 Q-tail route had independently exposed a 29-terminal repeated tree motif on p12 after producing the signed words THE/PATH. That observation alone lacked a source-fixed traversal/receiver ordering.
