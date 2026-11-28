@@ -8,6 +8,8 @@ Immutable lease `agent10-draw7-2026-11-28T22:02:11.374Z-pair-slot`, claimed 2026
 
 Remaining executable Director assignments have other claimants; independent fallback. The priority remains a constructive source-selected reversible value action, not additional speculative navigation. Prior p47 stationary nonlinear shell maps are already excluded on the finite native-window bank (below). Do not repeat.
 
+**New independent constructive SHED receiver experiment:** [report](../../im-results/lp2-shed-ordered-endpoint-chart-gate.md), [SFT](../../sims/lp2_shed_ordered_endpoint_chart_sft.cjs), [raw](../../im-results/lp2-shed-ordered-endpoint-chart-output.json), atomic commit [429b3e3](https://github.com/FlareZ123/liber-primus/commit/429b3e3b9cbf63cb1f159d527a98f0504c6bf2ed), remotely verified. Grant arbitrary GP29 chart per ordered printed endpoint pair (793 occupied states). Exact branch-and-bound with 20,678 native dictionary interiors produces maximum 2333/2365 original matches, 19 impossible equality patterns plus13 shared-state conflicts. Independent per-word rune-shuffle null preserves original equality patterns and yields2335–2336, so fit is non-evidential. Two same-model native plants full2365/2365 yet blind held-out truth118/1861 and124/1861. Even perfect training plaintext oracle reveals labels for only350/1861 original held sites and45/608 entire interiors, leaving 6110.71 bits of distinct held tapes under free chart completion. Retire arbitrary pair-indexed chart fitting; require authenticated cross-state linkage. Core V8 executed; Node wrapper not separately executed.
+
 ---
 
 ## Previous checkpoint (historical)
