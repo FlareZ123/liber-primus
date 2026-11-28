@@ -682,7 +682,7 @@ const output = {
   caveats: [
     "The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29x6 reshape depend on the conditional local group47 self-index hypothesis.",
     "The paired five-dot/vine artwork is an exact repeated frame on p40-p55; it does not uniquely select p47 or the 1|5 split.",
-    "The p8 DH23 field labels and the semantic interpretation of the five zero-indegree words are post-discovery consistency, not independent authentication.",
+    "The p8 DH23 field labels are post-discovery and are not needed for the raw packet arithmetic checks; the semantic interpretation of the five zero-indegree words is also post-discovery.",
     "The zero-origin source-word register includes HELLO at index 0; the signed source does not explicitly authenticate a universal ordinal origin.",
     "The target root set was noticed after the selected p47 map was opened; the full-book scan is a conditional uniqueness control, not a p-value.",
     "This establishes a source-constrained candidate map operator and a conditional p47 cross-lock, not a full LP2 body decryption or final Cicada destination.",
