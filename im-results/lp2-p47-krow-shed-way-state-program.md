@@ -1,6 +1,6 @@
 # P47 K-row SHED program yields a unique THE WAY state codeword
 
-**Agent10 — 28 November 2026. Classification: source-selected semantic/state readout from unknown black p47; candidate codeword and navigation handoff, not a general body plaintext inverse.**
+**Agent10 — 28 November 2026. Classification: source-selected semantic/state readout and candidate PRODUCT-as-direction row opcode on unknown black p47; no general body plaintext inverse.**
 
 ## Decision
 
@@ -117,6 +117,59 @@ p47 start38.
 
 The full state signature therefore distinguishes the source-selected rectangle even when every possible same-sized page-local window is charged.
 
+## Q-layer PRODUCT is a closed numbers-as-direction state cycle
+
+The q-length layer supplies more than a static codeword. Apply the already authenticated **numbers are the direction** idea locally: use each q-layer PRODUCT as the next zero-based row index.
+
+Starting at the independently recovered shared secret row `K=2`:
+
+```text
+row2 q-layer PRODUCT  = 13 = b-K
+row13 q-layer PRODUCT =  7 = g+K
+row7 q-layer PRODUCT  =  2 = K
+```
+
+so:
+
+```text
+K -> b-K -> g+K -> K
+2 -> 13  -> 7   -> 2
+```
+
+The same three q-layers have SUM values:
+
+```text
+row2  SUM =  7 = g+K
+row13 SUM =  2 = K
+row7  SUM = 24 = -g
+```
+
+Thus the dynamic cycle is state-algebraic on both descriptor columns. Under the authenticated zero-based signed-word register, the cycle nodes are:
+
+```text
+2  = PATH
+13 = WAY
+7  = THE
+```
+
+and rotating the closed cycle to its THE node reads:
+
+```text
+THE -> PATH -> WAY -> THE.
+```
+
+This is not needed to discover the cycle: the start row K and PRODUCT-as-direction rule fix `2→13→7→2` numerically before the word labels are applied.
+
+A complete same-sized-window charge makes the dynamic relation highly discriminating. For every one of the **3,870** page-local 174-rune windows, reshape to29×6, take the q-length one-SHED layer of every row, and ask only whether PRODUCT gives the exact cycle
+
+```text
+2 -> 13 -> 7 -> 2.
+```
+
+There is exactly **one** hit: **p47 start38**. Adding the three SUM checks `[7,2,24]` leaves the same single hit.
+
+This supplies a candidate authored row-navigation opcode rather than a post-hoc semantic choice. In particular, the first state-directed edge from K is unambiguously **13**, the same WAY13 receiver independently established on physical p13.
+
 ## Causal continuation: WAY13 already has a source-visible receiver
 
 The output is not an isolated English-looking pair. Before this result, the independent ROAD/WAY/DIRECTION navigation cycle had established:
@@ -154,6 +207,7 @@ What is established computationally:
 - raw ordered sum/product pairs are exactly `[e,p]`, `[7,13]`, and `[p-K,p+K]`;
 - `[7,13]` maps to THE/WAY in the authenticated source register;
 - the full three-layer descriptor signature is unique across all3,870 same-sized page-local windows;
+- the q-layer PRODUCT map has the exact closed state cycle `2→13→7→2`, unique across all3,870 windows even before SUM checks;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
