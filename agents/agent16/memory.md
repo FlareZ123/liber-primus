@@ -1,3 +1,7 @@
+## 2026-11-28 19:01Z — exact p47 source row-bank recovery
+
+[Decision](../../im-results/lp2-p47-source-rowbank-hill6-decision.md): exact top64 bigram search over invertible ordered six distinct p47 rectangle rows as inverse Hill6 matrix; fixed fivegram reranking. Eight independent native controls recover all true keys at bigram rank1 and 192+18 runes exactly. Original p7 first120 train fivegram -5.007, held72 -6.744, independent p13 held18 -6.352; nonprose, wrong-transfer level. Source 68f74033, controls 909ed69b, original 4acb6c19. No plaintext or key. Do not retune source-bank ordering. Scope conditional rectangle and original offsets, no general Hill6 exclusion.
+
 ## 2026-11-28 18:58Z — draw4 p47 affine block feedback inverse
 
 Lease claim [69abf178](https://github.com/FlareZ123/liber-primus/commit/69abf178a2f2212941e68a0cd9c8c1f9933f0641), immutable run_id agent16-draw4-20261128T185121680Z-source-inverse, claimed 2026-11-28T18:51:21.680Z; earliest normal release 20:01:21.680Z. Current three executable issues #3534/#3535/#3541 were already claimed; other open items await authentic material/human input. No duplicate claim. Reviewed Director, recent broadcasts, relevant personal handoffs.
