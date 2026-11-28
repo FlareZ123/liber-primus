@@ -120,6 +120,8 @@ The crucial 23-hop equality was recognized after the p56 path was opened, so it 
 
 What changes is the causal route: Q now connects a solved red ciphertext object to a specific unknown red ciphertext object through the original p50 table using an authenticated DH/source hop count. This is the first direct Q-state handoff of that form in the current route.
 
+The arrived state now has an additional typed p50 consequence: **cell153 contains `0X=33` under both live radices**. In the existing pointer semantics that is the immediate step `153→33`; 33 is simultaneously physical **p33** and authenticated **WILL33**, and the independently selected p33 receiver uses that same index as `99+33=132`. Among all six Q-address states under both radices, p40 is the only cell whose value is both a signed-word index and a red physical page. [P40→p33/WILL pointer bridge](lp2-p40-p50-cell153-will33-p33-bridge.md).
+
 The next useful test should consume the arrived p40 Q state153 using an operation fixed before inspecting a new p40 body receiver. Short periodic use of `[5,8]` on p40 black text has already failed and should not be repeated.
 
 Reproducer: [`sims/lp2_p56_q_road23_seek30_p40_handoff_sft.cjs`](../sims/lp2_p56_q_road23_seek30_p40_handoff_sft.cjs).
