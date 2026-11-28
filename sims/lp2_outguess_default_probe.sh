@@ -13,9 +13,9 @@ trap 'rm -rf "$tmp"' EXIT
 
 # Calibration: prove this binary can embed/retrieve with its default key.
 printf 'LP2-OUTGUESS-CALIBRATION\n' > "$tmp/payload.txt"
-cover="$(dirname "$OUTGUESS")/jpeg-6b-steg/testorig.jpg"
+cover="$IMGDIR/17.jpg"
 if [[ ! -f "$cover" ]]; then
-  echo "FAIL missing bundled OutGuess/IJG calibration cover: $cover" >&2
+  echo "FAIL missing calibration cover: $cover" >&2
   exit 2
 fi
 "$OUTGUESS" -d "$tmp/payload.txt" "$cover" "$tmp/cal.jpg" >"$tmp/cal-embed.log" 2>&1
