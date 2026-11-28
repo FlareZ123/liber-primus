@@ -110,6 +110,12 @@ assert.deepEqual(distances.base59,[16,9]);
 assert.deepEqual(distances.base60,[null,null]);
 assert.deepEqual(distances.base59,[2**q,e**2]);
 
+const fullTableSinkReach={
+ base59:Array.from({length:256},(_,index)=>sinkDistance(index,a59)).filter(x=>x!==null).length,
+ base60:Array.from({length:256},(_,index)=>sinkDistance(index,a60)).filter(x=>x!==null).length,
+};
+assert.deepEqual(fullTableSinkReach,{base59:256,base60:0});
+
 // First hops make the codec semantics explicit.
 assert.deepEqual(selected.map(x=>[x.v59,x.v60]),[[81,82],[186,189]]);
 
@@ -119,6 +125,6 @@ console.log(JSON.stringify({
  state:{p,g,a,b,A,K,e,q},
  stableRunCharge:{stableRuns,runStats,onlyGp29Multiple:[4,7]},
  raster:{shape:[32,29],reds,stateEquations:['rows=2^g','common col=b','p6 row=p-e','p7 row=p+A','p6 len=A+e','p7 len=A+a']},
- p50:{shape:[32,8],selected,globalCodecSinkDistances:distances},
- decision:'P4-p7 is a state-address raster that selects p50 cells163/254. Under one global codec only base59 sends both to fixed sink189, at distances 2^q and e^2; cell254 dual values are the established 186/189 mirror roots.'
+ p50:{shape:[32,8],selected,globalCodecSinkDistances:distances,fullTableSinkReach},
+ decision:'P4-p7 is a state-address raster selecting p50 cells163/254. Their base59 distances are 2^q/e^2 and cell254 dual values are the established 186/189 mirror roots. Full-table control shows sink189 convergence is universal under base59, so do not count convergence itself as selector-specific evidence.'
 },null,2));
