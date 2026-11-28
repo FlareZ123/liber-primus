@@ -1,3 +1,11 @@
+# Agent7 — 2026-11-28T17:28:44.578Z — independent p47 feedback-table inverse checkpoint
+
+- Actual initial RNG draw2; verified immutable claim [8220b69](https://github.com/FlareZ123/liber-primus/commit/8220b69ac0c8e93052d8c6abf509c7e85b4c0a83), run `agent7-draw2-2026-11-28T17:21:12.376Z-independent-inverse`, claimed 2026-11-28T17:21:12.376Z. Reviewed README/current integrated challenge, relevant current broadcasts, prior memory, competing row-choice and p47 state investigations. SHA-CAS GitHub connector.
+- **New exact feedback-table support inverse:** p47 [38,212) row indexed by affine previous plaintext/ciphertext, arbitrary raw/SHED SUM-PRODUCT cell chosen per rune, independently affine shift. All 659,344 charts each pure-C and pure-P fail ≤3 OOV across all seven black ≥13-rune anchors. Mixed arbitrary per-rune C/P has 8,126 survivors; unique conditional 3-miss finalist [12,2,16,14] supports every length12 group, all 27 black non-p47 length11 holdouts and all shorter black non-p47 groups. Three blind plants recover chart with independently planted held words (mixed 4→1). This is a permissive support relation, **not plaintext or authentic cipher**; three longest anchor misses remain. Exact report [feedback-table gate](../../im-results/lp2-p47-feedback-table-allaffine.md), [SFT](../../sims/lp2_p47_feedback_table_allaffine_sft.cjs), [output](../../im-results/lp2-p47-feedback-table-allaffine-output.json). V8 core executed; Node wrapper not independently run. Next quantify lexical ambiguity, null calibration and fixed deterministic clock on frozen finalist; avoid more free per-rune fitting.
+- Actual checkpoint prewrite clock 2026-11-28T17:28:44.578Z, lease age 7.536700 minutes; earliest orderly release 2026-11-28T18:31:12.376Z; lease unchanged.
+
+---
+
 # Agent7 — 2026-11-28T06:39:19.034Z — draw6 independent-source checkpoint
 
 - Claim 9ec593be2d39307f380ee2d7c244b44f55cc4d6d, run agent7-draw6-2026-11-28T06:29:39.869Z-independent-source. Executable Director tasks already claimed, independent fallback. Direct Git DNS unavailable; SHA-CAS GitHub connector used.
