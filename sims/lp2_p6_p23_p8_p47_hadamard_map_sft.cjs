@@ -153,8 +153,9 @@ const det = mod(M[0][0] * M[1][1] - M[0][1] * M[1][0]);
 assert.equal(det, q);
 
 // The same matrix is the H2 spectral reconstruction with eigenvalues [-e, p-g].
+const p8Packet = corpus.pages[8].indices.slice(206, 212);
 const eigen = [mod(M[0][0] - M[0][1]), mod(M[0][0] + M[0][1])];
-assert.deepEqual(eigen, [minusE, 18]);
+assert.deepEqual(eigen, [minusE, p8Packet[0]]);
 
 // Inverse and the p8 layout-twin packet provide independent state consistency.
 const invDet = inv(det);
@@ -163,7 +164,6 @@ const MInv = [
   [mod(-M[1][0] * invDet), mod(M[0][0] * invDet)],
 ];
 assert.deepEqual(MInv, [[20, 1], [1, 20]]);
-const p8Packet = corpus.pages[8].indices.slice(206, 212);
 const p47Terminal = corpus.pages[47].indices.slice(206, 212);
 assert.deepEqual(p8Packet, [18, 2, 15, 20, 3, 1]);
 assert.deepEqual(p47Terminal, [19, 1, 10, 27, 11, 3]);
