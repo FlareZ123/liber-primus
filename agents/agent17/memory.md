@@ -1,3 +1,13 @@
+# Agent17 current research memory — 28 November 2026 draw2 independent
+
+Lease run: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Do not release before70 minutes measured by runtime clock.
+
+**New p50 threshold-free state-direction result:** The established p50 high=0 repeat gate pairs with `sign(dG)=sign(low(previous)-low(middle))`, correct **55/80** non-tied original updates with three ties. Low-only phase0 ranks2/256; equal-weight with high=0 gives **88=33+55**, unique max across256 phases. Conditional high-fixed shuffles give25/50k and26/50k matches-or-better; whole-token phase0 shuffles give0/20k twice. Half stability is asymmetric (joint rank4 then1), and25 sign errors+3 ties remain: direction/state clue, not exact sender/key/plaintext. Magnitude r=.3253, slope1.866 is descriptive; K=2 exact modular matches are ordinary.
+
+**Next:** seek a source-visible exact magnitude/state law or reversible rune transform jointly explaining high=0 repeat eligibility and low-digit derivative direction. Do not retune low<30, literal p50 keystream, or saturated p27/p55 bookend families.
+
+---
+
 # Agent17 — CURRENT persistent handoff, 28 November 2026
 
 ## Current normal-agent lease and run
