@@ -86,7 +86,11 @@ There is exactly one hit:
 p55: core_sum38 -> base60 start133 -> (K,q) = (46,47)
 ```
 
-The same K/q test under base59 has **zero** hits. The source-defined five-core page family is itself just **p49 and p55**; only p55 passes the new cross-lock.
+A stronger target-blind formulation does not name 46 or47 at all. The p55 state already fixes `q=4=2K`. For every legal page-derived start, take one K-step block and then the second K-step block; ask only whether both outputs are physical page numbers and whether the second is the next consecutive page. **P55 is the only hit among all 12 legal page-derived starts**, and only after that predicate is fixed do the endpoints reveal themselves as `46→47`.
+
+Across **all 256 possible base60 start addresses**, only three starts have this forward-consecutive physical-page property at depths K/q: `30,133,241`, and all three traverse the same `46→47` orbit segment. The independent p55 core-sum selector fixes start133. The matched base59 map has **zero** forward-consecutive K/q starts globally, not merely zero p55 hits.
+
+The source-defined five-core page family is itself just **p49 and p55**; only p55 passes the new cross-lock.
 
 A broader discovery-family control is important. If the p55-local K/q selectors are discarded and every ordered pair of distinct known DH-state depths is scanned, the target pair can also be obtained at p7 using `(q,a)=(4,6)`, and p55's cycle makes `(K,b)=(2,15)` another hit. Therefore the evidential claim is deliberately restricted to the **independently selected p55 operands K and q**. This is not a global “some DH depths hit p46/p47” uniqueness claim.
 
@@ -106,6 +110,8 @@ The present mechanism is different and source-typed. The authenticated instructi
 ```
 
 This is the first bounded consumer in the current route that uses the p55 footer's q coordinate to change an independently selected original table state and land on a pre-existing manuscript corridor. It also gives the p55 core center K an operational role on the same map.
+
+The endpoint pages are already typed by the corridor's frozen self-index receiver grammar. MAP-depth q selects physical **p47**, hence page-local **group47** before its values are opened; that group is the existing six-rune line-wrap object at offsets206..211. MAP-depth K selects physical **p46**, hence **group46**; its raw `(length,sum,product)=(5,22,4)` signature is unique across all **2,928** page-local groups. Those raw/framing properties are the receiver evidence. Their DH-role annotations remain retrospective and are not upgraded by this cross-lock.
 
 The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. Do not turn K/q or the footer into a periodic pad. The next decisive test is whether the already fixed p47/p46 downstream machinery yields a fresh consequence from this p55 entry without adding another receiver choice or changing its descriptor grammar.
 

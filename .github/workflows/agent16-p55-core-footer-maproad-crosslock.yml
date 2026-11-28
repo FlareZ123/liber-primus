@@ -17,3 +17,6 @@ jobs:
       - name: Run p55 core/footer MAP/ROAD SFT
         shell: cmd
         run: node sims\lp2_p55_core_footer_maproad_crosslock_sft.cjs
+      - name: Run composed p47/p46 corridor receiver SFT
+        shell: cmd
+        run: node sims\lp2_p47_receiving_line_raw_dh_state_sft.cjs

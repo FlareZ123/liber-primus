@@ -197,6 +197,51 @@ assert.deepEqual(
   [],
 );
 
+// Target-blind form of the same gate: q=4=2K is fixed before endpoints are
+// opened. Ask only whether the K- and q-depth outputs are both physical pages
+// and form a forward consecutive pair. P55 is the sole page-derived hit.
+const consecutivePageHits = eligible.filter((row) =>
+  row.base60.K <= 57
+  && row.base60.q <= 57
+  && row.base60.q === row.base60.K + 1
+);
+assert.deepEqual(
+  consecutivePageHits.map((row) => ({ page: row.page, endpoints: [row.base60.K, row.base60.q] })),
+  [{ page: 55, endpoints: [46, 47] }],
+);
+
+const consecutiveBase59Hits = eligible.filter((row) =>
+  row.base59.K <= 57
+  && row.base59.q <= 57
+  && row.base59.q === row.base59.K + 1
+);
+assert.deepEqual(consecutiveBase59Hits, []);
+
+// Background census over every possible p50 start address. Three base60
+// starts produce a forward-consecutive physical-page pair at K/q depths, all
+// on the same 46->47 orbit segment. The page-core selector picks only start133.
+const globalConsecutiveStarts60 = [];
+const globalConsecutiveStarts59 = [];
+for (let start = 0; start < 256; start += 1) {
+  const k60 = advance(grid.bytes, start, K);
+  const q60 = advance(grid.bytes, start, q);
+  if (k60 <= 57 && q60 === k60 + 1) {
+    globalConsecutiveStarts60.push({ start, endpoints: [k60, q60] });
+  }
+
+  const k59 = advance(bytes59, start, K);
+  const q59 = advance(bytes59, start, q);
+  if (k59 <= 57 && q59 === k59 + 1) {
+    globalConsecutiveStarts59.push({ start, endpoints: [k59, q59] });
+  }
+}
+assert.deepEqual(globalConsecutiveStarts60, [
+  { start: 30, endpoints: [46, 47] },
+  { start: 133, endpoints: [46, 47] },
+  { start: 241, endpoints: [46, 47] },
+]);
+assert.deepEqual(globalConsecutiveStarts59, []);
+
 assert.deepEqual(
   Array.from({ length: 56 }, (_, page) => ({
     page,
@@ -266,6 +311,9 @@ console.log(JSON.stringify({
     exactBase60KqPages: [55],
     exactBase59KqPages: [],
     fiveCorePages: [49, 55],
+    targetBlindConsecutivePageHits: consecutivePageHits,
+    globalConsecutiveStarts60,
+    globalConsecutiveStarts59,
     broadStateDepthHits: broadHits,
   },
 }, null, 2));
