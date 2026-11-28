@@ -1,0 +1,38 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const ROOT=path.resolve(__dirname,"..");
+const read=p=>fs.readFileSync(path.join(ROOT,p),"utf8").replace(/\r/g,"");
+const corpus=JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const tx=read("resources/liber-primus/lp2-transcription.txt");
+const signed=read("resources/historical/cicada2016-4gq25-outguess.asc");
+const ri=new Map(corpus.runes.map((r,i)=>[r,i]));
+const parts=tx.split(/^\s*%\s*$/m).slice(0,55);
+const pages=parts.map((_,seg)=>({page:seg>=50?seg+1:seg,words:[],offset:0}));
+const all=[];let cur=[],ss=0,es=0,so=0;
+function flush(){if(!cur.length)return;if(ss===es){const p=pages[ss];const w={page:p.page,ordinal:p.words.length+1,start:so,values:cur.slice()};p.words.push(w);all.push(w);}cur=[];}
+for(let seg=0;seg<parts.length;seg++){for(const ch of parts[seg]){const v=ri.get(ch);if(v!==undefined){if(!cur.length){ss=seg;so=pages[seg].offset;}es=seg;cur.push(v);pages[seg].offset++;}else if(ch==="/"||/\s/u.test(ch)){}else flush();}}flush();
+const clear=signed.split("-----BEGIN PGP SIGNATURE-----")[0].slice(signed.indexOf("Hello."));
+const W=clear.split(/[^A-Za-z0-9]+/u).filter(x=>/^[A-Za-z]+$/u.test(x)).map(x=>x.toUpperCase());
+assert.equal(W.length,43);
+const mod=x=>((x%29)+29)%29;
+const H2=v=>{assert.equal(v.length,2);return[mod(v[0]-v[1]),mod(v[0]+v[1])];};
+assert.deepEqual([W[10],W[13],W[23],W[29]],["PRIMUS","WAY","ROAD","DIRECTION"]);
+const object=pages.find(p=>p.page===10).words[10];
+assert.deepEqual(object,{page:10,ordinal:11,start:38,values:[18,24]});
+const h1=H2(object.values),h2=H2(h1);
+assert.deepEqual(h1,[23,13]); assert.deepEqual(h1.map(i=>W[i]),["ROAD","WAY"]);
+assert.deepEqual(h2,[10,7]); assert.deepEqual(h2.map(i=>W[i]),["PRIMUS","THE"]);
+const twos=all.filter(w=>w.values.length===2);
+assert.equal(twos.length,448);
+assert.deepEqual(twos.filter(w=>H2(w.values).join(",")==="23,13"),[object]);
+const numbered=[];
+for(let p=0;p<=42;p++){const page=pages.find(x=>x.page===p);if(!page)continue;const w=page.words[p];if(!w||w.values.length!==2)continue;const a=H2(w.values),b=H2(a);numbered.push({page:p,source:W[p],ordinal:w.ordinal,start:w.start,values:w.values,h1:a,h2:b});}
+assert.equal(numbered.length,10);
+const vocab=new Set([10,13,23]);
+assert.deepEqual(numbered.filter(x=>x.h1.every(v=>vocab.has(v))).map(x=>x.page),[10]);
+assert.deepEqual(numbered.filter(x=>x.h2[0]===x.page).map(x=>x.page),[10]);
+assert.deepEqual(numbered.map(x=>[x.page,...x.h1.map(v=>W[v])]),[[4,"IS","THE"],[10,"ROAD","WAY"],[11,"NUMBERS","THEIR"],[16,"LIES","THE"],[21,"THE","NUMBERS"],[24,"THE","WAY"],[25,"IS","HELLO"],[33,"THE","THE"],[35,"LIBER","THEIR"],[38,"LIES","WAY"]]);
+console.log("PASS p10 PRIMUS self-index ROAD/WAY packet");
+console.log(JSON.stringify({selected:{object,h1,h1words:h1.map(i=>W[i]),h2,h2words:h2.map(i=>W[i])},controls:{canonicalTwoRuneWords:twos.length,sourceNumberedTwoRuneObjects:numbered.length,punctuationVocabularyHits:numbered.filter(x=>x.h1.every(v=>vocab.has(v))).length,selfIndexHits:numbered.filter(x=>x.h2[0]===x.page).length},tree:{roots:13,rootWord:W[13],whole:29,wholeWord:W[29]}},null,2));

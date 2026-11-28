@@ -100,6 +100,13 @@ The latter is strikingly grammatical, but it must **not** be used to undo the in
 
 The p49->p10 route itself does not depend on that phrase: it uses the fixed zero-origin codeword `PRIMUS10`, the literal number10 as direction, and the pre-existing 29-tip motif.
 
+## Source-numbered p10 H2 packet
+
+A frozen transfer opens the source-numbered p10 object itself. Zero-based source index10 corresponds to local one-based ordinal11; p10 ordinal11/start38 is [18,24]. Frozen H2 gives [23,13]=ROAD/WAY, and applying H2 once more gives [10,7]=PRIMUS/THE, re-emitting the upstream PRIMUS10 selector.
+
+Exact ordered ROAD/WAY is unique across all448 canonical two-rune words. Among the ten two-rune objects in the source-numbered p0-p42 family, p10 alone maps entirely into the large-punctuation codeword vocabulary {10,13,23}, and p10 alone has H2-squared first coordinate equal its own page/source index. The output WAY13 is independently echoed by the selected p10 tree's13-root subsystem.
+
+See lp2-p10-primus-selfindex-road-way.md.
 ## Evidence boundary
 
 Established:

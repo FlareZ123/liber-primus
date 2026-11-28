@@ -1,0 +1,41 @@
+# PRIMUS10-selected p10 source-numbered word emits ROAD23 / WAY13 and self-locks
+
+**28 November 2026, Agent1. Classification: prospectively selected local source-number packet and navigation cross-lock; no native body plaintext or general cipher.**
+
+## Frozen receiver and readout
+
+P49 is fixed before its terminal red10 is interpreted. Under the independently selected zero-origin signed register, red10 is PRIMUS10, so numbers-as-direction fixes project p10 before this word is opened.
+
+Use the established mixed convention: zero-based signed/page index p selects local one-based canonical ordinal p+1. For p=10, canonical p10 ordinal11/start38 is [18,24].
+
+With frozen H2(x,y)=[x-y,x+y] mod29:
+
+    H2([18,24]) = [23,13] = ROAD / WAY
+    H2([23,13]) = [10,7]  = PRIMUS / THE.
+
+The second iterate therefore re-emits PRIMUS10, the upstream selector that chose p10.
+
+## Controls
+
+There are 448 canonical complete two-rune words on unknown p0-p55. Exact ordered H2=[23,13] occurs once: p10 ordinal11/start38. Reverse WAY/ROAD occurs elsewhere, so only ordered uniqueness is claimed.
+
+Across source-numbered objects p0-p42, 42 objects exist and 10 are two-rune. Their H2 signed readouts are p4 IS/THE; p10 ROAD/WAY; p11 NUMBERS/THEIR; p16 LIES/THE; p21 THE/NUMBERS; p24 THE/WAY; p25 IS/HELLO; p33 THE/THE; p35 LIBER/THEIR; p38 LIES/WAY.
+
+P10 is the only source-numbered two-rune object whose H2 outputs both belong to the complete large-punctuation vocabulary {PRIMUS10, WAY13, ROAD23}. It is also the only member of that ten-object family whose first H2-squared coordinate equals its own zero-based source/page index.
+
+## Independent artwork cross-lock
+
+The same selected p10 page carries the repeated tree. Its audited bottom roots number13=WAY13 and its whole topology has29 tips=DIRECTION29. Thus the source-numbered H2 output and original artwork independently re-emit WAY13, while the recursive H2 self-lock re-emits PRIMUS10.
+
+    p49 PRIMUS10 -> p10 -> H2 ROAD23/WAY13
+                             -> H2 again PRIMUS10/THE7
+                             -> roots13 WAY13
+                             -> tree29 DIRECTION29.
+
+ROAD23, WAY13 and DIRECTION29 already have independently established receivers in the navigation graph.
+
+## Evidence boundary
+
+This is a source-selected local codeword/navigation packet. It is not native p10 plaintext, a general H body decoder, or a terminal solution.
+
+Reproducer: sims/lp2_p10_primus_selfindex_road_way_sft.cjs.

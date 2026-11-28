@@ -587,3 +587,13 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - P10 is an exact copy of the established 29-tip tree motif. Fixed left/right grayscale correlation over all p0-p55 finds the motif only on p8-p14: scores >=0.9756 for all seven, next-best <0.081. Thus p10 emits DIRECTION29 and rejoins the independent p29 THE/ROAD23 -> p23 route.
 - The p8-p14 chapter has an origin-sensitive semantic alignment: zero8..14 `DEVOTED LIBER PRIMUS IS THE WAY ITS`; one-based positions8..14 `THE DEVOTED LIBER PRIMUS IS THE WAY`. Do not use this to overturn the independently selected zero-origin codeword register; treat it as possible human-facing ordinal/mixed-convention evidence.
 - Files: `im-results/lp2-p49-primus-p10-tree-direction-route.md`, `sims/lp2_tree_chapter_image_gate.py`; updated road-way-direction cycle and results synthesis.
+
+## 2026-11-28 draw5 continuation — p10 self-index ROAD/WAY packet
+
+- P49 PRIMUS10 prospectively fixes p10. Zero source/page index10 -> one-based local ordinal11. P10 ordinal11/start38=[18,24]; frozen H2 -> [23,13]=ROAD/WAY.
+- Applying unchanged H2 again gives [10,7]=PRIMUS/THE; first coordinate exactly re-emits upstream PRIMUS10.
+- Exact ordered ROAD/WAY occurs once among all448 canonical two-rune words.
+- Across ten two-rune source-numbered p0-p42 objects, p10 uniquely maps both H2 outputs into punctuation vocabulary {10,13,23}, and uniquely has H2-squared first coordinate equal its own source/page index.
+- Artwork cross-lock: p10 roots13=WAY, whole tree29=DIRECTION.
+- Classification: strong local navigation/codeword packet, not native p10 plaintext/general H decoder.
+- Files: im-results/lp2-p10-primus-selfindex-road-way.md; sims/lp2_p10_primus_selfindex_road_way_sft.cjs.
