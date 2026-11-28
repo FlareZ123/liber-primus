@@ -215,6 +215,35 @@ assert.deepEqual(H(p39.values).map((value) => signedWords[value]), [
   'THE', 'EPIPHANY', 'WAY',
 ]);
 
+const p39H3Words = H(p39.values).map((value) => signedWords[value]);
+assert.deepEqual(p39H3Words, ['THE', 'EPIPHANY', 'WAY']);
+
+// Independent p5 WAY receiver: this fact predates the present codebook route.
+// Signed WAY's canonical GP indices are W,A,Y = [7,24,26].
+const canonicalWay = [7, 24, 26];
+assert.equal(canonicalWay.map((value) => corpus.translit[value]).join(''), 'WAY');
+const ordinalSum = (values) => values.reduce((sum, value) => sum + value, 0);
+const primeSum = (values) => values.reduce(
+  (sum, value) => sum + corpus.prime[value],
+  0,
+);
+assert.deepEqual(
+  [ordinalSum(canonicalWay), primeSum(canonicalWay)],
+  [57, 219],
+);
+
+const p5WayTwins = completeWords.filter((word) =>
+  ordinalSum(word.values) === 57
+  && primeSum(word.values) === 219
+);
+assert.deepEqual(
+  p5WayTwins.map((word) => [word.first.page, word.first.local, word.values]),
+  [[5, 130, [5, 28, 24]]],
+);
+assert.equal(corpus.pages.find((page) => page.page === 5).runic_count, 263);
+assert.equal(130 + 1, (263 - 1) / 2);
+
+
 // Third independently addressed WAY-header object from the p24-p26 packet.
 // The p26 packet and uniqueness census are fully tested in the companion SFT.
 const p26Word = pageWords(26).find((word) => word.start === 16);
@@ -253,6 +282,17 @@ console.log(JSON.stringify({
   stateChecks: {
     p3H3: H(p3.values),
     p39RedH3: H(p39.values),
+    p39RedH3Words,
+    p5WayTwin: {
+      sourceWayIndices: canonicalWay,
+      sourceWayOrdinalSum: ordinalSum(canonicalWay),
+      sourceWayPrimeSum: primeSum(canonicalWay),
+      uniqueUnknownHit: p5WayTwins.map((word) => ({
+        page: word.first.page,
+        start: word.first.local,
+        values: word.values,
+      })),
+    },
     p39EchoH4: H(p39Echo.values),
     p26OrientedH5: H(p26Oriented),
   },
