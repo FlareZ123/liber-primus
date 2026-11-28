@@ -126,6 +126,8 @@ Their value sets are disjoint. If title value17 selects one eight-cell p50 row, 
 
 Even if repeated use of a cell is allowed, a deterministic secret relabeling of the row's reduced GP29 values is impossible. Physical row17 contains tokens `0A 29 3r 0D 45 0k 2e 2W`. Their base59 residues are `[10,11,26,13,9,16,13,5]` (seven distinct); base60 residues are `[10,13,1,13,13,17,15,7]` (six distinct). Eight distinct required key values cannot be emitted from either alphabet, regardless of column choices or repetition.
 
+An additional exhaustive check uses the literal reduced table values, both additive signs, both radices, and all 8! column permutations (161,280 labeled cases). Each page takes the prefix matching its source arity. There is no complete four-lane block match, even if the blocks choose separate column orders. The best shared order matches two of eight frozen sums for the positive sign and three of eight for the negative sign. Reproducer: [title-row capacity SFT](../sims/lp2_p6_title_row_capacity_sft.cjs).
+
 This complements the p33/p39 address collision above. Neither local receiver address alone nor the p6 title scalar alone is a sufficient shared key state. A viable table-based generator must use an additional distinguishing input or dynamic operation. This is conditional on the existing fitted corridor keys, not a new authentication of those keys, and does not exclude an arbitrary evolving lookup.
 
 ## Research consequence
