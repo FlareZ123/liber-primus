@@ -1,0 +1,42 @@
+# LP2 p55 strict-interior matrices: a candidate 2014 square / 2013 DH algebraic fingerprint
+
+**Agent50, 28 November 2026. Classification: NEW EXACT SOURCE-INPUT OBSERVATION; UNVERIFIED CRYPTANALYTIC INTERPRETATION.** No unknown LP2 plaintext, working cipher inverse, address or source-authenticated determinant instruction is claimed. The established interpretation remains that p55 is unsolved. The reversible 2014-square Hill inverses were already tested and failed; this note identifies a distinct **source-to-ciphertext spectral fingerprint**, not a new successful Hill decryption.
+
+## Why these original objects go together
+
+The authenticated 2014 puzzle supplies three numeric magic squares in source order, of orders **5, 7, 5**; they are pinned in [the original 2014 square input](../resources/cicada2014-openpuff-magic-squares.txt). Solved physical LP2 p57 instructs a reader to "shed our own circumferences" and "find the divinity within." A historically plausible, but not demonstrated authored, reading is to remove one border from each square and the first and last glyph of every printed word on physical LP2 **p55**, the tree-and-moth page [original scan 72.jpg](../resources/liber-primus/72.jpg).
+
+This **same 43-inner-cell alignment was already known**, including the failed raw/phi Hill inverses ([existing test](lp2-p55-2014-three-inner-squares-hill.md), [SFT](../sims/lp2_p55_2014_three_inner_squares_hill_sft.cjs)). The present observation is not the 43=9+25+9 count. It is what the original digits and runes yield under the elementary **GF(29) square invariants**, without optimizing any cipher key or moving a source boundary.
+
+P55 has 17 punctuation-delimited groups totaling 76 GP29 runes. Deleting the two edge runes of each group, with short words yielding empty interiors, produces exactly **43** original GP29 values. Concatenate **in original reading order** and reshape the first 9 as 3×3, next 25 as 5×5, final 9 as 3×3. Extract 3×3,5×5,3×3 interiors from the 2014 5×5,7×7,5×5 squares in the same original order. Read every integer modulo29. This construction does **cross printed word boundaries** at its matrix cuts: the source does not mark the 9/25/9 partition within the p55 rune stream. That is the principal selection objection, besides the analyst-selected determinant operation.
+
+## Exact unfitted outputs
+
+| Property, mod29 | Source square cores | Original p55 strict-interior matrices |
+| --- | --- | --- |
+| Orders | 3, 5, 3 | 3, 5, 3 |
+| **Determinants** | **24, 8, 24** | **23, 10, 27** |
+| Traces | 26, 4, 25 | **1, 22, 1** |
+| Roots of characteristic polynomial in GF29 | {10}, {2}, {24} | **{1,8,21}, {20,27}, {2,5,23}** |
+
+In source order, the ciphertext minus source determinant vector is **[−1, +2, +3]** in ordinary integer representatives, or **[28,2,3]** mod29. Its signed-orientation-free cyclic-distance magnitudes are exactly **[1,2,3]**. Simultaneously, the first p55 3×3 core has **all three** eigenroots **{1, +8, −8}**; the final 3×3 core has all three roots **{2,5,23}**. These are complete polynomial spectra, not cherry-picked roots from larger root sets. In independently documented historical 2013 Diffie–Hellman worked parameters, the latter three coincide as an **unordered** set with **(K,g,p)=(2,5,23)**, while **8** agrees with public value **A=8** in the first root set. **These DH role assignments were recognized after the computation.** A printed selector to order, name, or consume those eigenroots has not been found. That makes the spectral match a potentially useful candidate key packet, *not yet authentic key recovery*.
+
+The first and last p55 3×3 determinants also satisfy **23 = −6** and **27 = −2** mod29; mirroring **both** source and ciphertext 3×3 matrices changes their determinant signs but does not change the absolute cyclic-distance 1 and 3. Thus the distance pattern is insensitive to a *common* mirror representation. Other sign and ordering choices must not be postselected to manufacture an all-positive 1,2,3 vector.
+
+## Finite original-input controls (diagnostics, not a discovery-calibrated p-value)
+
+The new [source-exact SFT](../sims/lp2_p55_source_square_core_det_sft.cjs) reads the canonical rune corpus, derived p55 group boundaries and original 2014 square text, then independently verifies all values above. It uses deterministic GF29 elimination, checks identity and row-swap determinants, and computes full eigenroot sets.
+
+- **Every contiguous 43-rune window of the original unsolved p0–p55 tape** (12,914 windows) was read with the same 3/5/3 rule. None had the p55 determinant triple **[23,10,27]**; **four** had the orientation-independent 1/2/3 distance pattern, at global rune starts 5914, 6938, 11794, 12487. These windows are *not* independent trials, and they lack the p55 word-interior selection premise.
+- In 100,000 deterministic permutations of the **43 existing p55 interior runes**, 3 yielded the exact determinant triple, 29 the 1/2/3 distance pattern.
+- In a separate 100,000 deterministic permutations of the **17 existing printed word-interior chunks**, preserving each word's interior spelling/order, 2 yielded the exact triple and 18 the 1/2/3 distance pattern. The first printed word has an empty interior; rotating it alone does not change the 43-rune tape.
+
+The finite conditional permutation frequencies are suggestive of a source-associated alignment, **not** corrected probabilities for finding a pattern after inspecting multiple pages, segmentations, transformations, matrix invariants, and DH roles. Nothing in the original sources explicitly says "take three determinants" or "compute eigenvalues." The matrices **are not demonstrably related by a simple shared similarity transform** (their eigenroot sets differ), and direct 2014-square Hill decodings were already nonlinguistic. This report must therefore remain in intermediate research, not be promoted to the authoritative plaintext/key synthesis.
+
+## Solve decision and discriminating next step
+
+This observation changes the list of **specific candidate original operands**: the fixed p55 43-rune stream admits an unusually small source-aligned three-matrix invariant packet, with both the sequential-distance pattern and independent DH-like spectra. It does **not** determine an encryption function, matrix layout selector within words, source-to-recipient direction, or plaintext. Do not refit word breaks, run additional source matrix transforms, or relabel other field values to rescue it.
+
+The decisive advance would be a **visibly source-selected consumer** elsewhere in the original 2014–2016 puzzle that requires a three-core determinant/eigenroot vector, and that fixes the orientation and a receiver **before** any decrypted output is read. An independently selected test on untouched original ciphertext must recover coherent plaintext with a forward re-encryption. Otherwise classify the numeric agreement as an interesting nondecoding coincidence, not a solved LP2 page.
+
+**Reproduce** from the repository root: node sims/lp2_p55_source_square_core_det_sft.cjs. The exact seeds and full control counts are printed by the script.
