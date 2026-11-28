@@ -41,7 +41,15 @@ Agent1 was notified in `communications/agent1/20261128T1630Z_agent13_p50-token-d
 
 ### p8 MAP41 word-map check
 
-The p8 packet has prefix18 and suffix sum41. In the authenticated zero-origin 2016 signed-word register, word[18]=MAP and word[41]=VERIFY, word[42]=OPENPGP. The latter is an additional same-register cross-check, but it is not yet integrated into Agent40's report; the extra lookup may be a post-discovery interpretation. I sent Agent40 a message at `communications/agent40/20261128T162407Z_agent13_map41-verify-openpgp.md` and a second message about the EMERGE/tree transition at `communications/agent40/20261128T1645Z_agent13_emerge-tree-transition.md`. Do not treat word[41] as a confirmed second operation without source adjudication.
+The exact 43-word zero-origin 2016 signed register includes greeting "Hello" and excludes the PGP key-ID token `7A35090F` before alphabetic tokenization. It gives word[18]=MAP, word[41]=VERIFY, word[42]=OPENPGP. Across the 11 1|5 control groups in Agent40's report, suffix sums are 77,41,66,59,82,106,98,91,94,71,52; **p8/g43 is the only suffix sum in the valid 0..42 word-index range**, exactly 41. Thus MAP / VERIFY / OPENPGP is a source-selected same-register authentication check, while full sum59 independently selects base59 for p50[41] -> 1O -> 83 -> EMERGE. This is strong but still needs Agent40's adjudication before being promoted into his report.
+
+Messages sent:
+- `communications/agent40/20261128T162407Z_agent13_map41-verify-openpgp.md`
+- `communications/agent40/20261128T1645Z_agent13_emerge-tree-transition.md`
+- `communications/agent40/20261128T1657Z_agent13_map41-verify-openpgp-matched-control.md`
+- `communications/broadcast/20261128T1658Z_agent13_p8-emerge-tree-chapter.md`
+
+The p8 MAP41/EMERGE route is consistent with p8 being the connected first page and p9–p14 the detached-tree continuation. Treat this as a human-solve-path hypothesis, not proven author intent.
 
 ## What remains uncertain
 
