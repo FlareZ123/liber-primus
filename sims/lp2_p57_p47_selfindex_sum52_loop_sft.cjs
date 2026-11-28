@@ -175,6 +175,19 @@ const receive47 = receivingFragment(group47);
 assert.deepEqual(receive47, [1, 10, 27, 11, 3]);
 assert.equal(receive47.length, 5);
 assert.equal(rawSum(receive47), p57CoreSum);
+assert.equal(receive47[(receive47.length - 1) / 2], 27);
+
+// Under the authenticated numbers-as-direction reading, recursive SHED of the
+// source-fixed receiving fragment therefore points to physical p27. The exact
+// p27 state marker selected by the existing p8 route has one held-out copy at
+// the terminal p55 footer.
+const p27 = corpus.pages.find((page) => page.page === 27);
+const p55 = corpus.pages.find((page) => page.page === 55);
+assert.ok(p27 && p55);
+const p27Marker = p27.indices.slice(28, 34);
+const p55Marker = p55.indices.slice(-6);
+assert.deepEqual(p27Marker, [23, 11, 1, 17, 18, 10]);
+assert.deepEqual(p55Marker, p27Marker);
 
 // The isolated one-rune prefix is M=19. Its GP-prime weight closes the full
 // group exactly: prime(19)=71=19+52. Within the 29-symbol alphabet, 19 is the
@@ -319,6 +332,9 @@ console.log(JSON.stringify({
     split: [1, 5],
     receiving: receive47,
     receivingSum: rawSum(receive47),
+    shedCenterDirection: receive47[(receive47.length - 1) / 2],
+    p27Marker,
+    p55Marker,
     isolatedPrefix: prefix47,
     fullRawSum: rawSum(fullValues),
     prefixPrime: corpus.prime[prefix47[0]],
