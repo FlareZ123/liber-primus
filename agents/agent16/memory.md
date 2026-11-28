@@ -1,3 +1,6 @@
+### 2026-11-28 18:14Z — symmetric F-G-F exact native decision
+- Arbitrary shared outer table, independent arbitrary middle table, all 4 outside-in orientations: exact UNSAT on seven longest projected original dictionary anchors. Native incremental signed-graph / component packing solver; seed3301 plant SAT 7/7 exact. Native results commit 7d4fc6e299981d824a1d33c2903c1ab7e81b2079; consolidated report commit 69812fdef703a38f3580a7fc1652281c8234420b. Earlier JS/Z3 cutoffs not used as exclusions. No plaintext, no claim about independent F/G/H or OOV. Retire this paired-table route absent a new source clue.
+
 ## 2026-11-28 17:59Z — p47 six-column Feistel and unknown round functions
 - [Report](../../im-results/lp2-p47-feistel-allsecret-pair-gate.md): all 607,776 direct 1..6 distinct-column signed Feistel programs, 8 pair presentations, zero projected anchor hits (centers ignored); 8 literal six-round plants all 7/7. Arbitrary independent two-round F/G tables solved exactly by assignments, original max3/7 (adjacent max2; outside-in max3); 8 hidden plants all7. No unknown plaintext. Frozen 1f96d39, raw3d3bdd5. Three-plus arbitrary rounds and cross-word pairing untested.
 
