@@ -1,0 +1,206 @@
+{
+  "anchor": 754,
+  "held": 631,
+  "wordCandidates": 532,
+  "rows": [
+    {
+      "q": 1,
+      "visits": 27772,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 2,
+      "visits": 49532,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 3,
+      "visits": 92962,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 4,
+      "visits": 179753,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 5,
+      "visits": 353561,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 6,
+      "visits": 693582,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 7,
+      "visits": 1359753,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 8,
+      "visits": 2668401,
+      "keys": 0,
+      "partial": 0,
+      "tested": 0,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 9,
+      "visits": 5238045,
+      "keys": 1,
+      "partial": 0,
+      "tested": 1,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 10,
+      "visits": 10280404,
+      "keys": 6,
+      "partial": 0,
+      "tested": 6,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 11,
+      "visits": 20175593,
+      "keys": 25,
+      "partial": 0,
+      "tested": 25,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 12,
+      "shard": 0,
+      "visits": 20119372,
+      "keys": 173,
+      "partial": 13,
+      "tested": 522,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 12,
+      "shard": 1,
+      "visits": 19490181,
+      "keys": 218,
+      "partial": 1,
+      "tested": 245,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 13,
+      "shard": 0,
+      "visits": 20965261,
+      "keys": 2540,
+      "partial": 111,
+      "tested": 5511,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 13,
+      "shard": 1,
+      "visits": 19527949,
+      "keys": 2334,
+      "partial": 31,
+      "tested": 3164,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 13,
+      "shard": 2,
+      "visits": 18539772,
+      "keys": 1868,
+      "partial": 112,
+      "tested": 4876,
+      "survivors": 0,
+      "abort": false
+    },
+    {
+      "q": 13,
+      "shard": 3,
+      "visits": 18774275,
+      "keys": 2053,
+      "partial": 57,
+      "tested": 3581,
+      "survivors": 0,
+      "abort": false
+    }
+  ],
+  "controls": [
+    {
+      "q": 8,
+      "stats": {
+        "retry": 4,
+        "echo": 1,
+        "fill": 1,
+        "F": 2
+      },
+      "consistent": true,
+      "keys": 21,
+      "partial": 4,
+      "visits": 1538289,
+      "leaves": 29,
+      "paths": 13130,
+      "abort": false,
+      "candidates": 532,
+      "shard": 0,
+      "shards": 1
+    },
+    {
+      "q": 13,
+      "stats": {
+        "retry": 4,
+        "echo": 1,
+        "fill": 1,
+        "F": 2
+      },
+      "consistent": true,
+      "keys": 3973,
+      "partial": 1102,
+      "visits": 2698494,
+      "leaves": 6404,
+      "paths": 816,
+      "abort": false,
+      "candidates": 33,
+      "shard": 5,
+      "shards": 16
+    }
+  ]
+}
