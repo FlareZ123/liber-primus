@@ -72,6 +72,31 @@ A frozen **12,956-rune native GP29 rendering** from the pinned source [Gibran's 
 
 
 
+## More specific cross-source candidate: the 2013 Cicada DH **worked example**
+
+A primary historical *operand* is independently fixed by Cicada's [2013 server-programming specification, preserved verbatim](https://gist.github.com/navinpai/7837596). Its worked network-protocol dialogue explicitly shows:
+
+    C: DH 23
+    S: 01 OK 5 8
+    C: 19
+    S: 03 DATA 2
+
+These are **p=23, generator g=5, server public A=8, client public B=19, shared value K=2**. They are not a recorded live session or private secret; the server specification itself instructs implementations to randomly choose base/secret, and its example is pedagogical. From the worked values, the *mathematically implied* smallest exponents are **a=6** and **b=15** because 5⁶ mod23=8, 5¹⁵ mod23=19, and 19⁶=8¹⁵=2 mod23. This original 2013 source predates the 2014 magic squares and LP2 and is independent of the present p55 arithmetic.
+
+Now compute the complete **GF29 characteristic polynomials** of the exact p55 C matrices, no fit of their coefficients:
+
+    C0: x³ + 28 x² + 23 x + 6
+    C1: x⁵ +  7 x⁴ + 17 x³ + 17 x² + x + 19
+    C2: x³ + 28 x² + 26 x + 2
+
+In the original 3/5/3 source order the **three constant terms are exactly [6,19,2] = [a,B,K]** in that historical worked example. Independently, C0's **complete GF29 eigenroot set {1,8,21} contains A=8**, and C2's **complete set {2,5,23} equals the unordered worked tuple {K,g,p}**. Thus a single, untouched 43-rune original p55 input can reproduce all five publicly printed historical DH operands and both mathematically implied exponents, under one fixed matrix extraction, characteristic-polynomial operation, and an explicit **retrospective** assignment of source roles. Only six distinct historical values appear explicitly in the p55 matrix readout; **b=15** is recovered by the usual DH discrete logarithm from the historical B=19 rather than visibly printed as an independent spectral constant. The match does **not** reveal unknown LP2 plaintext or previously unknown historical private keys.
+
+The independently earlier 2014 **original magic-square** spectra already contained some of the same 2013 numbers ([2014 source report](lp2-2014-three-square-dh-eigenspectrum-convergence.md)); the p55-derived matrices and their characteristic constants add a **different original operand** and a more compact literal polynomial packet. They should not be counted as independent *proofs of author intent*, because the two sources and the LP2 p55 interior operation were studied jointly.
+
+**Finite fixed-input discrimination.** With the exact predeclared p55 determinant triple **[23,10,27]** and root inclusions **A8 on C0; K2,g5,p23 on C2**, further requiring C0's two remaining roots **1,21**, the original is a complete match. Among **12,914 contiguous 43-rune windows** from the whole unsolved book **none even reproduce the determinant triple**; in **200,000** independent uniform GP29 43-rune controls, **5** reproduce the determinant triple and **zero** reproduce the additional roots; in **200,000** permuted p55 rune orders, **14** triples and **zero** full signatures; in **200,000** permutations of its **17 printed word-interior chunks**, **3** triples and **zero** full signatures. All fixed numbers and source-exact tests are in [the reproducible worked-DH polynomial fingerprint](../sims/lp2_p55_2013_server_dh_poly_fingerprint_sft.cjs). These are *conditional fixed-signature frequencies*, not discovery-corrected significance: extraction, root analysis, selecting the historical field values and assigning their roles all followed analytical exploration.
+
+**Research decision:** This source-specific **2013 protocol → 2014 three-square inner shapes → 2016 p57 circumference/p55 roots** chain is a better *clue-path candidate* than the 1,876 period by itself. Its decisive missing element is a **printed instruction that selects characteristic-polynomial extraction and a receiver** for the resulting worked DH values. Before treating it as an authored key, require that clue or a fixed, independently selected plaintext-recovery test with exact forward reencryption. Do not brute-force alternative roles or invent extra cipher layers simply to match a known historical example.
+
 In source order, the ciphertext minus source determinant vector is **[−1, +2, +3]** in ordinary integer representatives, or **[28,2,3]** mod29. Its signed-orientation-free cyclic-distance magnitudes are exactly **[1,2,3]**. Simultaneously, the first p55 3×3 core has **all three** eigenroots **{1, +8, −8}**; the final 3×3 core has all three roots **{2,5,23}**. These are complete polynomial spectra, not cherry-picked roots from larger root sets. In independently documented historical 2013 Diffie–Hellman worked parameters, the latter three coincide as an **unordered** set with **(K,g,p)=(2,5,23)**, while **8** agrees with public value **A=8** in the first root set. **These DH role assignments were recognized after the computation.** A printed selector to order, name, or consume those eigenroots has not been found. That makes the spectral match a potentially useful candidate key packet, *not yet authentic key recovery*.
 
 The first and last p55 3×3 determinants also satisfy **23 = −6** and **27 = −2** mod29; mirroring **both** source and ciphertext 3×3 matrices changes their determinant signs but does not change the absolute cyclic-distance 1 and 3. Thus the distance pattern is insensitive to a *common* mirror representation. Other sign and ordering choices must not be postselected to manufacture an all-positive 1,2,3 vector.
@@ -114,7 +139,7 @@ The finite conditional permutation frequencies are suggestive of a source-associ
 
 ## Solve decision and discriminating next step
 
-This observation changes the list of **specific candidate original operands**: the original p55 strict interiors supply a fixed 5×5 matrix of **exact period 1,876**, a seven-period-minus-one correspondence with the printed corpus and a source-aligned three-matrix invariant packet. A direct trace-of-powers stream fails to decrypt, and the correct physical 175-mark clock separately rejects any period-1,876 bijective per-symbol substitution of ordinary sequential GP29 prose. It does **not** determine an encryption function, a matrix output coordinate, a matrix layout selector within words, source-to-recipient direction, or plaintext. Do not refit word breaks, run additional source matrix transforms, or relabel other field values to rescue it.
+The more distinctive observation changes the list of **specific candidate original operands**: p55 matrix characteristic constants and outer eigenroots reproduce Cicada’s 2013 worked DH example;  the original p55 strict interiors supply a fixed 5×5 matrix of **exact period 1,876**, a seven-period-minus-one correspondence with the printed corpus and a source-aligned three-matrix invariant packet. A direct trace-of-powers stream fails to decrypt, and the correct physical 175-mark clock separately rejects any period-1,876 bijective per-symbol substitution of ordinary sequential GP29 prose. It does **not** determine an encryption function, a matrix output coordinate, a matrix layout selector within words, source-to-recipient direction, or plaintext. Do not refit word breaks, run additional source matrix transforms, or relabel other field values to rescue it.
 
 The decisive advance would be a **visibly source-selected consumer** elsewhere in the original 2014–2016 puzzle that requires a three-core determinant/eigenroot vector, and that fixes the orientation and a receiver **before** any decrypted output is read. An independently selected test on untouched original ciphertext must recover coherent plaintext with a forward re-encryption. Otherwise classify the numeric agreement as an interesting nondecoding coincidence, not a solved LP2 page.
 
