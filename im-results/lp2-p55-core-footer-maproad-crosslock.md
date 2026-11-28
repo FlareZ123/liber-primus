@@ -70,6 +70,17 @@ depth8 -> address115  = p49's depth2 endpoint
 
 The last equality is not a new fit: p49 had already used sum76→start114→depth2=115. The solved-p57 control below independently establishes address115 as **GP-prime(WITHIN)** and its stored p50 token as literal **47**. Thus p55 now joins the same calibrated route without treating raw pointer address46 or47 as a page number.
 
+The two pages also expose a state relay inside the same SHED object. Across all unknown p0–p55 rune pages, **p49 and p55 are the only pages with exactly five surviving recursive centers**:
+
+```text
+p49 cores = [20,19,19,14,4] -> middle19
+p55 cores = [ 1, 6, 2,11,18] -> middle2
+```
+
+The independently documented 2013 DH state has **B=19, K=2**. Thus the complete five-core family carries exactly `[B,K]` as its two untouched middles. This role assignment is retrospective and does not by itself authenticate a cipher, but it is independently cross-typed elsewhere in the cycle: p47/group47 isolates prefix **19=M**, while solved p57's literal WITHIN operation isolates center **2**. P49 is the **only unknown page** whose odd recursive-core object has middle19; middle2 is not globally unique (p15 also has it), so the K claim is deliberately restricted to the already selected five-core p55 member.
+
+This gives the navigation loop a coherent state interpretation without using unknown plaintext: p47's unconsumed 19 is reproduced at the p49 node reached by the loop, while the p47 checksum branch reaches solved p57's center2 and the direction branch reaches p55, whose five-core middle is independently the same2.
+
 ### Demotion of the earlier direct p46/p47 reading
 
 The arithmetic observation itself remains exact:

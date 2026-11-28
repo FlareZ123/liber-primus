@@ -283,14 +283,52 @@ const p49Start60 = grid.bytes[p49Signature.coreGp0];
 assert.equal(p49Start60, 114);
 assert.equal(advance(grid.bytes, p49Start60, 2), 115);
 
-assert.deepEqual(
-  Array.from({ length: 56 }, (_, page) => ({
+const fiveCoreRows = Array.from({ length: 56 }, (_, page) => ({
+  page,
+  ...signature(completeWords.get(page) || []),
+}))
+  .filter((row) => row.cores.length === 5)
+  .map((row) => ({
+    page: row.page,
+    cores: row.cores,
+    middle: row.cores[(row.cores.length - 1) / 2],
+    coreGp0: row.coreGp0,
+  }));
+assert.deepEqual(fiveCoreRows, [
+  {
+    page: 49,
+    cores: [20, 19, 19, 14, 4],
+    middle: 19,
+    coreGp0: 76,
+  },
+  {
+    page: 55,
+    cores: [1, 6, 2, 11, 18],
+    middle: 2,
+    coreGp0: 38,
+  },
+]);
+
+// Across all unknown rune pages, p49 is the only recursive-core object with
+// odd core-count and middle value19. Value2 also occurs at p15, so the K=2
+// statement is restricted to the independently selected five-core family.
+const oddCoreMiddleRows = Array.from({ length: 56 }, (_, page) => {
+  const sig = signature(completeWords.get(page) || []);
+  return {
     page,
-    ...signature(completeWords.get(page) || []),
-  }))
-    .filter((row) => row.cores.length === 5)
-    .map((row) => row.page),
-  [49, 55],
+    coreCount: sig.cores.length,
+    middle: sig.cores.length % 2
+      ? sig.cores[(sig.cores.length - 1) / 2]
+      : null,
+  };
+}).filter((row) => row.coreCount > 0 && row.middle !== null);
+assert.deepEqual(
+  oddCoreMiddleRows.filter((row) => row.middle === 19).map((row) => row.page),
+  [49],
+);
+assert.deepEqual(
+  oddCoreMiddleRows.filter((row) => row.middle === 2).map((row) => row.page),
+  [15, 55],
 );
 
 // Solved-page positive control. Canonical p57 has the same recursive centers
@@ -568,6 +606,13 @@ console.log(JSON.stringify({
     secondaryConsecutiveAddressHits: consecutiveAddressHits,
     globalConsecutiveStarts60,
     globalConsecutiveStarts59,
+    fiveCoreStateRelay: {
+      rows: fiveCoreRows,
+      historicalRoles: ["B", "K"],
+      historicalValues: [19, 2],
+      uniqueUnknownMiddle19Page: 49,
+      middle2Pages: [15, 55],
+    },
     sourceTypedDepth5CoreLinks: {
       base60: depth5CoreLinks60,
       base59: depth5CoreLinks59,

@@ -111,7 +111,7 @@ cell115 = GP-prime(WITHIN), token47
 p47/group47
 ```
 
-The receiving raw sum52 simultaneously returns to the solved p57 instruction address and therefore acts as an internal checksum/control on the same p47 object. The isolated prefix `M=19` remains outside both the center27 direction and the suffix-sum52 checksum; it is a **payload/state candidate**, not yet plaintext or a key.
+The receiving raw sum52 simultaneously returns to the solved p57 instruction address and therefore acts as an internal checksum/control on the same p47 object. The isolated prefix `M=19` remains outside both the center27 direction and the suffix-sum52 checksum. The revised p55/p49 SHED census now supplies a bounded state cross-lock: p49 and p55 are the only two unknown pages with five recursive cores, and their untouched middles are exactly **19 and2**. P49 is the only unknown page whose odd core-object middle is19. Therefore the cycle's isolated p47 prefix19 is reproduced at the p49 node, while both suffix-derived branches converge on2: sum52 reaches solved p57 where WITHIN sheds to center2, and center27 reaches p27→p55 where the five-core middle is2. The independently historical DH register labels these values **B=19, K=2**, but the role names remain interpretive; this is a state/payload cross-lock, not plaintext or a key.
 
 This cycle materially weakens the need for the provisional H-based p47→p46 route: a complete source-visible forward direction now exists on the selected p47 receiver using only the solved SHED operation and the authenticated numbers-as-direction rule.
 
