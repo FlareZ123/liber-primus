@@ -113,6 +113,13 @@ assert.deepEqual(shells, [
   { shape: [25, 2], length: 50, sum: 0, product: 0 },
 ]);
 
+const columnDescriptors = Array.from(
+  { length: 6 },
+  (_, column) => descriptor(rows.map((row) => row[column])),
+);
+assert.deepEqual(columnDescriptors.map((d) => d.sum), [14,11,19,26,24,9]);
+assert.deepEqual(columnDescriptors.map((d) => d.product), [14,25,0,0,0,0]);
+
 const state = {
   F: 0,
   K: 2,
@@ -159,6 +166,23 @@ assert.deepEqual(
 
 const inverseA = 11;
 assert.equal(mod(state.A * inverseA), 1);
+
+assert.deepEqual(columnDescriptors.map((d) => d.sum), [
+  state.b - 1,
+  inverseA,
+  state.B,
+  mod(-state.e),
+  mod(-state.g),
+  state.q + state.g,
+]);
+assert.deepEqual(columnDescriptors.map((d) => d.product), [
+  state.b - 1,
+  state.p + state.K,
+  state.F,
+  state.F,
+  state.F,
+  state.F,
+]);
 assert.deepEqual(selected, [
   mod(-state.K),
   mod(-state.e),
@@ -473,6 +497,9 @@ const jointSumTopologyHits = [];
 const jointSumProductLayerHits = [[], [], []];
 const jointAllDescriptorTopologyHits = [];
 const circumferenceSumHits = [];
+const columnSumHits = [];
+const columnProductHits = [];
+const columnDescriptorHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -497,6 +524,19 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
     if (JSON.stringify(windowShells.map((shell) => shell.sum)) === JSON.stringify([14,2,0])) {
       circumferenceSumHits.push({ page: page.page, start });
     }
+
+    const windowColumns = Array.from(
+      { length: 6 },
+      (_, column) => windowRows.map((row) => row[column]),
+    );
+    const windowColumnDescriptors = windowColumns.map(descriptor);
+    const columnSums = windowColumnDescriptors.map((d) => d.sum);
+    const columnProducts = windowColumnDescriptors.map((d) => d.product);
+    const sumMatch = JSON.stringify(columnSums) === JSON.stringify([14,11,19,26,24,9]);
+    const productMatch = JSON.stringify(columnProducts) === JSON.stringify([14,25,0,0,0,0]);
+    if (sumMatch) columnSumHits.push({ page: page.page, start });
+    if (productMatch) columnProductHits.push({ page: page.page, start });
+    if (sumMatch && productMatch) columnDescriptorHits.push({ page: page.page, start });
 
     const full = [];
     const q = [];
@@ -658,6 +698,9 @@ assert.deepEqual(jointSumProductLayerHits, [
 assert.deepEqual(jointAllDescriptorTopologyHits, [{ page: 47, start: 38 }]);
 
 assert.deepEqual(circumferenceSumHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(columnSumHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(columnProductHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(columnDescriptorHits, [{ page: 47, start: 38 }]);
 
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
@@ -722,6 +765,12 @@ console.log(JSON.stringify({
           shells,
           sum_hits: circumferenceSumHits,
         },
+        orthogonal_columns: {
+          descriptors: columnDescriptors,
+          sum_hits: columnSumHits,
+          product_hits: columnProductHits,
+          descriptor_hits: columnDescriptorHits,
+        },
       },
     },
     physical_page_receiver: {
@@ -731,6 +780,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Both SUM and PRODUCT define state-valued automata at every nonempty SHED depth. Literal 2D circumference peeling independently yields state-valued shell descriptors. The topology and circumference controls each select p47 start38 across all 3,870 matched windows.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Both SUM and PRODUCT define state-valued automata at every nonempty SHED depth. Literal 2D circumference peeling and the orthogonal six-column axis independently yield state-valued descriptor packets. Row topology, shell SUMs, and column SUM/PRODUCT vectors each select p47 start38 across all 3,870 matched windows.",
 }, null, 2));
-console.log("SFT PASS: p47 row-SHED automata + literal 2D circumference state packet");
+console.log("SFT PASS: p47 row-SHED automata + circumference + orthogonal column state packets");

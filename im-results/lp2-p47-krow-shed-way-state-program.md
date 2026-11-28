@@ -338,6 +338,40 @@ This is a stronger clue-to-operation link than treating SHED only as a metaphor 
 
 The direct peeled interiors also remain ciphertext-like under the repository's calibrated native-GP scorer, so literal 2D shedding is best understood as a **state extraction / validation operation**, not a raw plaintext extractor. The missing reversible body consumer remains open.
 
+## Orthogonal column descriptors are a unique six-state packet
+
+The same 29×6 geometry has six complete 29-rune columns. Without choosing a row, SHED depth, graph orbit, or word-map label, compute the canonical `(SUM,PRODUCT)` descriptor of each column in left-to-right order:
+
+```text
+column:     0       1       2       3       4       5
+SUM:       14      11      19      26      24       9
+PRODUCT:   14      25       0       0       0       0
+```
+
+Under the already recovered state:
+
+```text
+SUM     = [b-1, A^-1, B, -e, -g, q+g]
+        = [14, 11, 19, 26, 24, 9]
+
+PRODUCT = [b-1, p+K, F, F, F, F]
+        = [14, 25, 0, 0, 0, 0]
+```
+
+The number of columns is itself `a=6`; each column contains exactly 29 runes, so the orthogonal packet is determined by the already source-fixed rectangle rather than a new segmentation.
+
+### Complete matched-window control
+
+For every one of the 3,870 page-local 174-rune windows, reshape row-major to 29×6 and compute these six column descriptors. The exact ordered SUM vector has **1 / 3,870** hit, the exact ordered PRODUCT vector has **1 / 3,870** hit, and their conjunction has **1 / 3,870** hit:
+
+```text
+p47 start38
+```
+
+The state labels were recognized after the vectors were computed, so do not treat them as independent predictions. The important structural fact is orthogonal: **the same source-selected rectangle is uniquely state-valued when summarized by columns as well as by row-SHED graphs and literal circumference shells**.
+
+This still supplies state/key material rather than an operation family. The six-column vector is therefore preserved as a candidate operand for a future independently selected inverse; it is not licensed as a repeating keystream merely because it is state-rich.
+
 ## The direction cycle has a held-out physical-page state receiver
 
 Under the same authenticated numbers-as-direction rule, the numeric cycle
@@ -427,6 +461,7 @@ What is established computationally:
 - even after discarding attractor-node identities, the three PRODUCT layer topologies encode state-sized cycle/basin cardinalities and their joint topology occurs only at p47 start38 among all3,870 matched windows;
 - the companion SUM coordinate independently closes into recovered-state automata at all three SHED depths; its three topology signatures jointly occur only at p47 start38, and SUM+PRODUCT topology intersects uniquely at p47 on every layer;
 - literal 2D perimeter shedding of the same 29×6 rectangle gives widths `a→q→K`, perimeter-length residues `[A,F,p-K]`, and perimeter SUMs `[b-1,K,F]=[14,2,0]`; the SUM packet alone occurs only at p47 start38 across all3,870 windows;
+- the six orthogonal column descriptors give SUM `[b-1,A^-1,B,-e,-g,q+g]` and PRODUCT `[b-1,p+K,F,F,F,F]`; each ordered vector independently occurs only at p47 start38 across all3,870 windows;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -445,4 +480,4 @@ This later selector fixes the same endpoint without opening group47's rune value
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all PRODUCT and SUM attractor cycles across the a/q/K SHED depths, literal 2D circumference-shell descriptors, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all PRODUCT and SUM attractor cycles across the a/q/K SHED depths, literal 2D circumference-shell descriptors, orthogonal six-column descriptors, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.
