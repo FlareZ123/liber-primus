@@ -189,6 +189,61 @@ So the untouched selected black pair reproduces the complete worked state:
 
 The adjacent word also independently repeats `e=3` as its sum and `K=2` as its length. The earlier p40 frame result had already produced `[a,e,b]=[6,3,15]` from a separate original-art shed/add operation, so the private triple is not being defined here for the first time.
 
+## Recovered state depths close the black edge back through p55/p49 MAP
+
+The recovered fields are operational, not just labels. The p47 ROAD edge has exact state path
+
+```text
+690 -> 777 -> 24 -> 133 -> 335
+```
+
+and the adjacent word fixes `e=3`. Therefore the **e-th ROAD state** is exactly **133**.
+
+That number was independently fixed before this composition by the p55 SHED/MAP route:
+
+```text
+p55 recursive-core sum38
+  -> p50[38] = 2D
+  -> base60(2D) = 133
+```
+
+Among all six physical canonical own-length ROAD edges, **p47 is the only edge whose path contains state133**, and it occurs exactly at depth `e=3`.
+
+Now switch to the already established p50 base60 pointer map at that independently typed p55 state. The same recovered packet supplies the remaining depths:
+
+```text
+e = 3
+g = 5
+K = 2
+```
+
+The pre-existing p55/p49 MAP route then executes without a fitted depth:
+
+```text
+p47 Q-state690
+  -- e=3 ROAD steps -->
+133                         = p55 MAP start
+  -- g=5 MAP edges -->
+76                          = p49 recursive-core sum
+  -- read p50[76] -->
+114                         = p49 MAP start
+  -- K=2 MAP edges -->
+115                         = GP-prime(WITHIN)
+  -- read p50[115] -->
+literal token 47            = p47
+```
+
+The exact MAP traces are:
+
+```text
+133 -> 141 -> 46 -> 199 -> 47 -> 76
+114 -> 197 -> 115
+```
+
+This is a closed, typed cross-mechanism state program. The black p47 ROAD packet supplies the three depths `e,g,K`; the p55 and p49 source objects independently supply the MAP starts/receiver typing; and the final original table token returns to the same physical page47 that hosts the black packet.
+
+No plaintext interpretation is needed for the closure. It does not yet identify how the recovered DH state transforms the surrounding ciphertext.
+
 ## Why this changes the route
 
 This closes a gap between two previously separate Q/ROAD results. The duplicated p27/p55 footer no longer ends after its validated first-word edge: its second word deterministically enters the independently selected p47 black ROAD edge. The destination word is already state-bearing and now exposes a compact DH packet under ordinary source descriptors.
@@ -205,9 +260,15 @@ state690
 p47 black pair
   -- source descriptors -->
 DH23 state
+  -- e=3 ROAD steps -->
+p55 MAP start133
+  -- g=5 MAP edges -->
+p49 core sum76
+  -- cell76 -> start114; K=2 MAP edges -->
+WITHIN115 -> literal47 -> p47
 ```
 
-This gives a human-executable state/navigation route and independent key-state recovery. It still does **not** say how the DH state acts on unknown ciphertext.
+This gives a human-executable state/navigation route, independent key-state recovery, and a closed cross-mechanism state program. It still does **not** say how the DH state acts on unknown ciphertext.
 
 ## Evidence boundary
 
