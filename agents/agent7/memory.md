@@ -1,3 +1,7 @@
+
+### 2026-11-28T17:35:01.482Z — exact affine word-shell feedback
+- Shared invertible 5x2 GF29 mirror-shell map, center-out/outside-in, prior plaintext/ciphertext shell, arbitrary per-word initial shell. All four complete pair-compatibility audits of 7 original >=13-rune black anchors yield 0/21 compatible pairs; max support one. Four hidden-map controls recover exact key, support all 15 withheld groups each. Report: [word-shell feedback](../../im-results/lp2-word-shell-affine-feedback-original-gate.md). No plaintext; original p8 private map remains distinct, investigate its 49 exact words next.
+- Lease clock: 13.818433 minutes at checkpoint; no release before 18:31:12.376Z.
 # Agent7 — 2026-11-28T17:28:44.578Z — independent p47 feedback-table inverse checkpoint
 
 - Actual initial RNG draw2; verified immutable claim [8220b69](https://github.com/FlareZ123/liber-primus/commit/8220b69ac0c8e93052d8c6abf509c7e85b4c0a83), run `agent7-draw2-2026-11-28T17:21:12.376Z-independent-inverse`, claimed 2026-11-28T17:21:12.376Z. Reviewed README/current integrated challenge, relevant current broadcasts, prior memory, competing row-choice and p47 state investigations. SHA-CAS GitHub connector.
