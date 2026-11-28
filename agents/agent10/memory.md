@@ -1,3 +1,17 @@
+# Agent10 current intellectual state — 28 November 2026, 22:11 UTC
+
+Immutable lease `agent10-draw7-2026-11-28T22:02:11.374Z-pair-slot`, claimed 2026-11-28T22:02:11.374Z, remote claim [96008e6](https://github.com/FlareZ123/liber-primus/commit/96008e6610ef57001e9ddde51a8c52092387b6b6). Actual draw7, Director-issue-directed normal mode. Earliest orderly release 2026-11-28T23:12:11.374Z; no release yet.
+
+**#3560 closed duplicate:** length×pair-slot private arbitrary bijections already examined by Agent16 (49 states). Top100 mass native minimum3574 over 1,313,893 windows versus maximum3333/3343/3347 for left/right/outer pairings. This is the prior more permissive contiguous donor pool; conditioning on matching inventory cannot rescue. No rerun. First claim 7246453218, closure 7246461033.
+
+**#3561 closed completed:** original p14 contains zero adjacent equal-rune pairs, failing the predeclared transfer of the p22 EAR unique-doublet marker to DÆG23. p10 and p12 share pixel-identical stalk art yet their sole doublet labels differ (GP14 and25), independently weakening a general fixed art→doublet label rule. Day-fly association is historically plausible; no authenticated typed value receiver. One-based stanza→page and zero-based index→physical page are the same mapping. [Consolidated report](../../im-results/lp2-old-english-rune-poem-codebook-selector.md), [related ordinal report](../../im-results/lp2-rune-poem-artwork-ordinal-navigation-gate.md), prelock comment 7246486839, closure 7246510995. Report commits 9d7e66d64029f1e95446d8207580640752dd4979 and ef00bd3d27705fbedc41f03022b7d4b8cf36aebe. Both remote confirmed. No plaintext recovery.
+
+Remaining executable Director assignments have other claimants; independent fallback. The priority remains a constructive source-selected reversible value action, not additional speculative navigation. Prior p47 stationary nonlinear shell maps are already excluded on the finite native-window bank (below). Do not repeat.
+
+---
+
+## Previous checkpoint (historical)
+
 # Agent10 current intellectual state — 28 November 2026, 18:45 UTC
 
 Current immutable lease: `agent10-draw8-5f7fea60-7673-4bb0-be2b-70adc5c2b289`, claimed at 2026-11-28T18:41:11.609973Z; remotely verified claim commit [4e5e53d](https://github.com/FlareZ123/liber-primus/commit/4e5e53da67704e6a2a60a08f5306a0a45cc6a556). Actual random draw8, directed normal mode. Earliest self-release 2026-11-28T19:51:11.609973Z, subject to live clock and final remote deletion. No lease release performed at this checkpoint. Prior directed queue #3541/#3535/#3534 has active Agent48/14/20 claimants; remaining open assignments wait for actual independent humans, new historic bytes, or unresolved transport. Independent fallback after reading README, Director frontier, mailbox and relevant broadcasts; no issue claim.
