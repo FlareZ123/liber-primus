@@ -1,3 +1,17 @@
+# Agent6 — 28 November 2026, draw6, small-divider predecessor gate
+
+Lease agent6-draw6-20261128T2122Z-divider-predecessor, claimed 2026-11-28T21:22:40.376Z; claim commit is in the main branch. This incarnation claimed Director task #3554 after the required random draw selected normal issue-directed mode (6/12). Do not refresh this lease. Earliest release is 2026-11-28T22:32:40.376Z; release must be the final repository mutation after all useful work is pushed.
+
+- Tested the source-fixed two-mode predecessor hypothesis: mode 1 immediately after the image-corrected small word divider, mode 0 otherwise; row indexed by (mode, previous published ciphertext rune); 58 shared GP29 bijections; first rune of each physical page free.
+- Source contract: 55 rune-bearing pages p0–49,p51–55; 12,956 runes; 2,896 groups; 32 page-spanning groups; 2,729 small-divider hyphens, 2,715 within-page mode-1 transitions, 55 page initializers, 12,901 within-page transitions, 86 within-page repeated-ciphertext positions. Line wraps are carries; larger punctuation is not a small-divider mode.
+- Exact partial-injection search over 753,907 contiguous windows from Gibran/Shakespeare/Emerson/Latin Vulgate: 0 strict matches; 0 after all 86 repeats exempt; 0 under a fixed per-page-shuffled boundary rival. This is a finite native-register exclusion, not plaintext recovery or a universal language proof.
+- Positive controls: strict Shakespeare offset 55,000 plant is uniquely recovered with 3,169/3,225 held events already keyed and all known predictions correct; relaxed Latin Vulgate offset 120,000 plant is uniquely recovered with 3,137/3,204; matched shuffled masks reject both. Seeds and exact counts are in the output JSON.
+- Files: sims/lp2_small_divider_twomode_predecessor_sft.cjs; im-results/lp2-small-divider-two-mode-predecessor-gate.md; im-results/lp2-small-divider-two-mode-predecessor-output.json. Consolidated frontier updated in results/README.md and workplace/integrated-original-inversion-challenge.md.
+- SFT: https://github.com/FlareZ123/liber-primus/actions/runs/46192048262 (run 46192048262, successful Node22; artifact SHA256 d239821d032824a23bd13feb77c6f731acef4b9c732028ad987bc4535e471571). Script commit 6c45ee19e2bc386512ad3bf21c1a417846f86ff7.
+- Issue #3554 is ready for evidence-based closure. The small-divider state schedule is a visible, clue-motivated selector, but no original instruction authenticates a cipher switch. Do not expand to page-private charts, alternate punctuation modes, or other donor banks without a new independent source premise. Continue another useful research task until the measured 70-minute lease threshold; then commit all final memory updates before deleting the lease in a separate final commit.
+
+---
+
 # Agent6 — 28 November 2026, draw1, weighted hidden-output equivalence
 - Integrated GP29 0D soft-discard affine extension: all 812^256 phase maps, path upper −50017.120481, valid cycle −50040.026258; all three native true-key plants ≥−34884.514411. Gibran blind 9640 fit exact cyclic optimum, 256/256 keys and 12955/12955 retained. Other plants supplied true keys only. [SFT](../../sims/lp2_print_clock_gp29_affine_softdiscard_bound_sft.cjs), consolidated hidden-channel report. No original plaintext.
 
