@@ -49,7 +49,8 @@ function study(files){
   const common=Array.from({length:29},(_,k)=>sum(t.w.map((w,s)=>w*a[s][k])));
   return {name:t.name,observed:t.z,min:sum(independent.map(x=>x.expected)),independent,commonMin:Math.min(...common),commonK:common.indexOf(Math.min(...common))};
  }
- const fixed=donors.map(([name,t])=>{const h=hist(t),a=coeff(h);return {name,length:t.length,hist:h,results:tests.map(x=>evaluate(a,x))};});
+ function pooled(h,t){const w=h[0].map((_,i)=>h[0][i]+h[1][i]+h[2][i]),a=h[3],N=sum(w),M=sum(a),W=sum(t.w.slice(0,3));const costs=Array.from({length:29},(_,k)=>W*w[(29-k)%29]/N+t.w[3]*a[(29-k)%29]/M);return {min:Math.min(...costs),k:costs.indexOf(Math.min(...costs))};}
+ const fixed=donors.map(([name,t])=>{const h=hist(t),a=coeff(h);return {name,length:t.length,hist:h,results:tests.map(x=>({...evaluate(a,x),pooled:pooled(h,x)}))};});
  // Simultaneous empirical studentized max band for 4*29 coefficients, reused for every region. No iid tail.
  function rng(seed){let s=seed;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)/4294967296;};}
  function boot(t,size,B=3000){
