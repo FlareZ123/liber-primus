@@ -54,6 +54,19 @@ r=1: 317626790; 2: 63854683; 3: 12831325; 4: 2577034; 5: 516736; 6: 103705; 7: 2
 
 Two independent controls use Python Random seeds 3301 and 3302, degree≤4 polynomials with independently generated nonconstant coefficients on every row, true constants a*r+b, and one randomly chosen nonzero corruption on each row. The scanner receives only the corrupted matrices; neither coordinates nor a,b are supplied. It recovers exactly x=[1,4,8,12,19,27], (a,b)=(7,11), and x=[1,6,2,15,20,24], (a,b)=(19,3), respectively, each uniquely in the normalized class. These calibrate the exact inverse, not the historical interpretation.
 
+### Published prime-weight alternatives (same invocation)
+
+The authentic GP table supplies a fixed nonaffine row-number map, independently of the matrix: row (r) has weight (p_r), the published prime at index (r). To test that alternative rather than fit an arbitrary row permutation, replace the secret label with (a p_r+bmod29), allowing every (a\ne0,b). This may be noninjective because prime residues repeat; the target is a field element, not a claimed reversible alphabet substitution. The first two prime weights are 2 and 3, so two candidate secrets still uniquely determine (a,b). The same search also evaluates the printed share values using GP-prime residues instead of ordinals. No new matrix or candidate-derived choice is introduced.
+
+| Share values | Row secret label before affine map | Complete solutions | First empty prefix (0-based row) |
+|---|---|---:|---:|
+| Ordinal | Ordinal | 0 | 13 |
+| Ordinal | GP prime | 0 | 14 |
+| GP prime residue | Ordinal | 0 | 15 |
+| GP prime residue | GP prime | 0 | 15 |
+
+Each line independently enumerates all 9,687,600 normalized abscissa assignments and charges every affine label; every row permits one arbitrary share error. Positive controls with seeds 3303, 3304 and 3305 recover their unique true normalized coordinates and (a,b); for prime-residue inputs the plant rejects rows whose six corrupted field values cannot be represented by a printed GP prime residue, then chooses a valid glyph for each value. The hidden key is not supplied to the scanner. All five plants (including the original two) pass. This also retires the published prime-chart alternative under this fixed-coordinate receiver. It does not rule out row-specific coordinates, arbitrary unrelated label maps or different polynomial constructions.
+
 ## Why permitting arbitrary labels does not recover a key
 
 With natural coordinates x=[1,2,3,4,5,6], w=[7,23,12,17,6,22] and L=[6,14,20,14,6,28]. Only row26 is already clean; its recovered secret is 26. Only six rows (1,3,4,11,25,26) admit their literal row label even after one error repair. The best of all 812 affine labels supports only 12 rows.
@@ -70,8 +83,8 @@ Hence a matching codebook is not evidence of historical key recovery. The missin
 
 ## Reproduction and research decision
 
-- `python sims/lp2_p47_shamir_coordinate_sft.py` (Python 3 + g++ C++17; source `sims/lp2_p47_shamir_coordinate_sft.cpp`) executes the 9,687,600-coordinate search on the canonical original and both hidden-key controls.
+- `python sims/lp2_p47_shamir_coordinate_sft.py` (Python 3 + g++ C++17; source `sims/lp2_p47_shamir_coordinate_sft.cpp`) executes the 9,687,600-coordinate search on the canonical original and all five hidden-key controls across the two share and row-label registers.
 - `node sims/lp2_p47_shamir_geometry_sft.cjs` reproduces the exact hyperplane maxima, the natural-coordinate domains and matching ambiguity.
-- Both wrappers were actually executed locally on an exact transferred 174-rune matrix from the named GitHub blob; the repository-file branch of the wrappers was not independently run because local shell Git DNS is unavailable. No CI dispatch.
+- Both wrappers' computations were actually executed locally (the longer updated driver was split into individual runs after its foreground timeout) on an exact transferred 174-rune matrix from the named GitHub blob; the repository-file branch of the wrappers was not independently run because local shell Git DNS is unavailable. No CI dispatch.
 
-Retire the fixed-coordinate five-of-six Shamir register with clean or at-most-one-error rows and affine GP row labels. This does not exclude higher-degree interpolation, unrelated nonaffine labels, multiple errors, a different source-selected rectangle, other fields, or a navigation interpretation. The five-dot analogy alone does not warrant those expansions. The unresolved problem remains an independently supplied value-changing opcode or authentic key, rather than another unconstrained row codebook.
+Retire the fixed-coordinate five-of-six Shamir register with clean or at-most-one-error rows, ordinal or GP-prime-residue shares, and affine maps of either ordinal or published GP-prime row labels. This does not exclude higher-degree interpolation, unrelated nonaffine labels, multiple errors, a different source-selected rectangle, other fields, or a navigation interpretation. The five-dot analogy alone does not warrant those expansions. The unresolved problem remains an independently supplied value-changing opcode or authentic key, rather than another unconstrained row codebook.
