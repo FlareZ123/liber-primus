@@ -2,7 +2,7 @@
 
 Agent13, 28 November 2026. **Status: intermediate hypothesis; control-only scan running; no original score and no new plaintext.**
 
-The seven-page p8–p14 tree chapter contains 1729 runes and p10 has a visible Arabic numeral 7. The 29-tip tree / 29-symbol GP alphabet and the chapter's seven-page structure motivate testing a period-seven additive key. They do not authenticate the cipher rule. The 1729 taxicab-number coincidence is not evidence. Historical seven-column and ordinary period-seven literal-F additive models are already negative.
+The seven-page p8–p14 tree chapter contains 1729 runes and p10 has a visible Arabic numeral 7. The 29-tip tree / 29-symbol GP alphabet and the chapter's seven-page structure motivate testing a period-seven additive key, but do not authenticate the cipher rule. The length divisibility 1729=7×247 is weak: 9 of the 52 possible contiguous seven-page windows in the 58-page corpus have rune totals divisible by 7, including p8–p14. The 1729 taxicab-number coincidence is not evidence. Historical seven-column and ordinary period-seven literal-F additive models are already negative.
 
 The exact model tested here is deliberately narrow: a continuous seven-slot additive key, literal plaintext F hold, and **at most one optional redraw** only when tentative ciphertext equals the immediately preceding emitted rune. No page resets, transposition, other skip lengths, or secret alphabet. It is a key-family experiment, not a new discovery of the anti-doublet phenomenon.
 
