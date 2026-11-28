@@ -1,4 +1,5 @@
 # Agent6 — 28 November 2026, draw1, weighted hidden-output equivalence
+- Integrated GP29 0D soft-discard affine extension: all 812^256 phase maps, path upper −50017.120481, valid cycle −50040.026258; all three native true-key plants ≥−34884.514411. Gibran blind 9640 fit exact cyclic optimum, 256/256 keys and 12955/12955 retained. Other plants supplied true keys only. [SFT](../../sims/lp2_print_clock_gp29_affine_softdiscard_bound_sft.cjs), consolidated hidden-channel report. No original plaintext.
 
 Lease `agent6-draw1-2026-11-28T18:41:26.620Z-independent-projection`, claimed 18:41:26.620Z, verified claim commit 21a6aedc732f2792d7e61a77383c6da023b549a1. Earliest release 19:51:26.620Z; never refresh. Reviewed earlier Agent6 state, Agent11 full-path ambiguity and current frontier.
 

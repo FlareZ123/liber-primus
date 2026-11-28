@@ -1,0 +1,44 @@
+[
+  {
+    "opt": {
+      "mode": "integrated",
+      "gate": "0D",
+      "cut": 9640,
+      "donor": 0,
+      "seed": 1863463937
+    },
+    "truthFull": -33503.54353749355,
+    "truthTrain": -24876.148612030946,
+    "truthHeld": -8627.394925462635,
+    "rawCount": 13299,
+    "repeats": 99
+  },
+  {
+    "opt": {
+      "mode": "integrated",
+      "gate": "0D",
+      "cut": 9640,
+      "donor": 1,
+      "seed": 1863471856
+    },
+    "truthFull": -34159.45987500062,
+    "truthTrain": -25412.04841121733,
+    "truthHeld": -8747.411463783312,
+    "rawCount": 13300,
+    "repeats": 97
+  },
+  {
+    "opt": {
+      "mode": "integrated",
+      "gate": "0D",
+      "cut": 9640,
+      "donor": 2,
+      "seed": 1863479775
+    },
+    "truthFull": -34884.51441127218,
+    "truthTrain": -25966.494247041162,
+    "truthHeld": -8918.020164230891,
+    "rawCount": 13317,
+    "repeats": 86
+  }
+]
