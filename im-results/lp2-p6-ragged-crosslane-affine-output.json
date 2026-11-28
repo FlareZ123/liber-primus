@@ -1,0 +1,28 @@
+{
+  "hist": {
+    "tested": 2400,
+    "trainfit": 1000,
+    "trainunique": 0,
+    "jointfit": 0
+  },
+  "survivors": [],
+  "rankHist": {
+    "circulant:4": 1200,
+    "full:16": 1200
+  },
+  "plant": {
+    "key": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "recovered": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "rank": 4
+  }
+}
