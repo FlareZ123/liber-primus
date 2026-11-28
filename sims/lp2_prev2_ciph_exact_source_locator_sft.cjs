@@ -157,7 +157,7 @@ function calibrate(data,priv,ids=[0,1,2,3]){
   const hits=found.reduce((s,x)=>s+x.hits,0);
   check(compatible(g,data.refs[j].tape,offset)&&compatible(full,data.refs[j].tape,offset),"true plant excluded");
   // Full test only for surviving train starts; if too many, do the full exact scan.
-  const complete=hits<=32?found.map((x,k)=>({...x,fullHits:x.examples.filter(z=>compatible(full,data.refs[k].tape,z)).length,
+  const complete=found.every(x=>x.hits===x.examples.length)?found.map((x,k)=>({...x,fullHits:x.examples.filter(z=>compatible(full,data.refs[k].tape,z)).length,
    fullExamples:x.examples.filter(z=>compatible(full,data.refs[k].tape,z))})):scan(full,data.refs,data.N);
   const coverage=predict(train,held,p.p,priv?9*R:R);
   check(coverage.correct===coverage.known+coverage.forced,"held prediction not exact");
