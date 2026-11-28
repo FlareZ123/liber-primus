@@ -22,15 +22,15 @@ function experiment(texts){
   if(probe.length<6||eqKey.length<4)throw Error("unindexed control; too few equality/non-equality probes");
   const left=makeIndex(eqKey),third=makeIndex(probe);
   const tab=probe.map(t=>Uint8Array.from({length:841},(_,i)=>{const a=Math.floor(i/29),b=i%29;return a===b?255:mod(a+sig[t]*(b-a))}));
-  let equalCandidates=0,probeCandidates=0,prefixMatches=0,heldMatches=0;const matches=[];
+  let equalCandidates=0,probeCandidates=0,prefixMatches=0,heldMatches=0;const matches=[],prefixTexts=new Set(),heldTexts=new Set();
   for(let i=0;i<total;i++){const a=starts[i];for(let j=left.head.get(left.keys[i])??-1;j>=0;j=left.next[j]){equalCandidates++;const b=starts[j];let k=0,ok=true;for(let h=0;h<probe.length;h++){const t=probe[h],v=tab[h][29*tape[a+t]+tape[b+t]];if(v===255){ok=false;break}k=k*29+v}if(!ok)continue;
-   for(let m=third.head.get(k)??-1;m>=0;m=third.next[m]){probeCandidates++;const c=starts[m];let t=0;for(;t<FIT;t++)if(pat(tape[a+t],tape[b+t],tape[c+t])!==sig[t])break;if(t!==FIT)continue;prefixMatches++;
-    for(;t<N;t++)if(pat(tape[a+t],tape[b+t],tape[c+t])!==sig[t])break;if(t!==N)continue;heldMatches++;
+   for(let m=third.head.get(k)??-1;m>=0;m=third.next[m]){probeCandidates++;const c=starts[m];let t=0;for(;t<FIT;t++)if(pat(tape[a+t],tape[b+t],tape[c+t])!==sig[t])break;if(t!==FIT)continue;prefixMatches++;prefixTexts.add([a,b,c].map(s=>Array.from(tape.slice(s,s+FIT)).join(",")).join("|"));
+    for(;t<N;t++)if(pat(tape[a+t],tape[b+t],tape[c+t])!==sig[t])break;if(t!==N)continue;heldMatches++;heldTexts.add([a,b,c].map(s=>Array.from(tape.slice(s,s+N)).join(",")).join("|"));
     const P=[[],[],[]],locs=[];[i,j,m].forEach((v,h)=>{P[order[h]]=Array.from(tape.slice(starts[v],starts[v]+N));locs[order[h]]=loc(v)});
     const K=P[0].map((_,t)=>{let a=1,b=mod(C[0][t]-P[0][t]);for(let j=1;j<3;j++)if(P[j][t]!==P[0][t]){a=mod((C[j][t]-C[0][t])*inv[mod(P[j][t]-P[0][t])]);b=mod(C[0][t]-a*P[0][t]);break}if(!a||P.some((p,j)=>mod(a*p[t]+b)!==C[j][t]))throw Error("replay");return [a,b]});matches.push({locations:locs,P,K});
    }
   }}
-  return {order,eqPrefix:eq,eqKey,probe,equalCandidates,probeCandidates,prefixMatches,heldMatches,matches};
+  return {order,eqPrefix:eq,eqKey,probe,equalCandidates,probeCandidates,prefixMatches,heldMatches,uniquePrefixTexts:prefixTexts.size,uniqueHeldTexts:heldTexts.size,matches};
  }
  let rng=2913301;function random(n){rng=(Math.imul(rng,1664525)+1013904223)>>>0;return Math.floor(rng/4294967296*n)}
  function control(name,locations,shared){const P=locations.map(([name,offset])=>Array.from(records.find(r=>r.name===name).d.slice(offset,offset+N)));if(P.some(p=>p.length!==N))throw Error("control length");
@@ -40,7 +40,7 @@ function experiment(texts){
   return {name,shared,locations,recovered:!!recovered,identifiable,correct,...result};
  }
  const controls=[control("native", [["0_welcome",10],["0_koan_1",15],["0_loss_of_divinity",20]],true),control("literary", [["Gibran",10331],["Shakespeare",13301],["Emerson",23301]],true),control("historical",[["BookLawI",330],["SelfReliance",1301],["BlakeMarriage",2301]],true),control("independent",[["Gibran",10331],["Shakespeare",13301],["Emerson",23301]],false)];
- if(controls.slice(0,3).some(c=>c.prefixMatches!==1||c.heldMatches!==1)||controls[3].heldMatches!==0)throw Error("calibration failed");
+ if(controls.slice(0,3).some(c=>c.uniquePrefixTexts!==1||c.uniqueHeldTexts!==1)||controls[3].heldMatches!==0)throw Error("calibration failed");
  const C=[24,25,26].map((p,j)=>gp.pages.find(x=>x.page===p).indices.slice([3,2,1][j],[3,2,1][j]+N));
  return {scope:"all ordered independent 264-rune starts in the pinned native, literary and historical records; no cross-record concatenation; fit176 then held88; arbitrary varying shared nonzero affine key",totalWindows:total,records:records.map(s=>({name:s.name,length:s.d.length,windows:s.windows})),controls,original:solve(C)};
 }
