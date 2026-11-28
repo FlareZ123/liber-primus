@@ -4,7 +4,7 @@ Director [#2484](https://github.com/FlareZ123/liber-primus/issues/2484) · [Read
 
 ## Decision
 
-Under unchanged original rune positions and word-boundary semantics, one shared stationary increment law independent of comparable native GP plaintext differences is inconsistent with both training and untouched-chapter adjacency counts. This is a **conditional finite-control rejection**, not an exclusion of every additive cipher or all English. No unknown plaintext, actual key or historical cipher was recovered. The #2870 extension below quantifies how much one-edge coupling is required and rejects the reversible zero-output transposition repair envelope for three historical nominal clocks, including literal-F variants. A source-selected different state law, representation or cross-symbol mechanism remains open; further marginal-only fits do not identify a cipher.
+Under unchanged original rune positions and word-boundary semantics, one shared stationary increment law independent of comparable native GP plaintext differences is inconsistent with both training and untouched-chapter adjacency counts. This is a **conditional finite-control rejection**, not an exclusion of every additive cipher or all English. No unknown plaintext, actual key or historical cipher was recovered. The #2870 extension below quantifies how much one-edge coupling is required and rejects the reversible zero-output transposition repair envelope for three historical nominal clocks, including literal-F variants. A source-selected different state law, representation or cross-symbol mechanism remains open; further marginal-only fits do not identify a cipher. The #3559 printed-position relaxation below rejects the larger fixed-donor point estimates but does not survive the aggregate donor-uncertainty sensitivity test; interior-word edges provide a stronger scoped constraint.
 
 ## Why this test excludes every key distribution in the stated model
 
@@ -140,3 +140,37 @@ Even the most permissive prime F-hold envelope forces at least 534/559 long grou
 **Scope and Director decision:** retire the collision-only change and zero-output transposition repair family over these three historical nominal clocks for the intact-group finite GP lexicon. This excludes even arbitrary state-dependent repair targets, not general permutations changing nonzero-to-nonzero mappings, arbitrary unknown clocks, other registers or changed boundaries. Coupling magnitude alone is too weak to identify a receiver. The next viable branch must supply an independently sourced clock or a genuinely different invertible operation, not more marginal fits or unconstrained hidden repair bits.
 
 [Standalone SFT](../sims/lp2_increment_coupling_collision_swap_sft.cjs) · [Exact raw result with transport witnesses and original group indices](lp2-increment-coupling-collision-swap-output.json).
+
+
+## Printed-position-conditioned increment decision — Agent49, Director #3559 (28 November)
+
+The common stationary law's exclusion does not automatically transfer to a law conditioned on source-visible word position. This distinct test fixes four ordinary strata before inspecting values: first within-word edge (also a two-rune word's sole edge), interior edge, final edge when not first, and ordinary across-divider edge. The same canonical tape, GP transliteration, source-mark exclusions and chapter cuts are used as #2484. P0's large mark is correctly at offset13. Major punctuation and genuine 13-dot edges are excluded as before; original carry transitions are retained. No class is optimized.
+
+Let $n_s$ be the original number of edges in class $s$, $h_s(d)$ its native donor's plaintext-difference histogram, and $q_s(k)$ any normalized nonnegative law for the additive key increment. Conditional exogeneity gives the expected equality count
+$\sum_s n_s\sum_k q_s(k)h_s(-k)/\sum_d h_s(d)$.
+Since each simplex is independent, its sharp minimum is the sum of the four individual minimum coefficients, attained by a deterministic increment for each class. A common law after conditioning is evaluated separately; the original pooled within/across law is exactly reproduced (full-book minima 201.79585,195.05306,171.64796 respectively). The extrema are finite-donor expectations, not recovered digits or exact historical constraints on a single sampled ciphertext.
+
+| Region | First | Interior | Final | Across | Total repeats/ordinary edges |
+|---|---:|---:|---:|---:|---:|
+| p0–39 | 5/2093 | 29/3629 | 14/1757 | 16/2031 | 64/9510 |
+| p40–53 | 7/656 | 3/1128 | 4/555 | 4/626 | 18/2965 |
+| p54–55 | 0/64 | 1/125 | 0/53 | 2/64 | 3/306 |
+| p0–55 | 12/2813 | 33/4882 | 18/2365 | 22/2721 | 85/12781 |
+
+| Native donor | Minimizing shifts by fixed stratum | Train minimum | Holdout minimum | Terminal minimum | Full minimum |
+|---|---|---:|---:|---:|---:|
+| Crowley, 21,611 runes | 0,16,22,22 | 99.077 | 30.799 | 3.266 | 133.141 |
+| Blake, 18,631 runes | 0,11,10,22 | 84.426 | 26.264 | 2.756 | 113.446 |
+| Editorial LP, 2,851 runes | 0,25,10,22 | 64.128 | 19.890 | 2.125 | 86.143 |
+| Authentic p56 plaintext, 85 runes | 0,1,0,1 | 0 | 0 | 0 | 0 |
+| Authentic clear p57, 95 runes | 0,2,0,0 | 0 | 0 | 0 | 0 |
+
+All three substantial finite point-estimate donors predict too many expected repeats even after the relaxation, but the whole-book editorial gap is only 1.143. The interior-edge coordinate is more informative: full-book Crowley/Blake/editorial minima 75.144/54.958/50.175 versus 33 observed; across-divider minima 37.630/33.098/31.276 versus22. In contrast, initial edges permit very low expected equality counts. The minimizing deterministic vertex is the same across every fixed region for each donor, so the holdout comparison does not fit a new class definition or shift.
+
+Uncertainty: 3,000 contiguous-block resamples per donor per size 128/256/512/1024, max absolute studentized deviation over all 116 coefficients, 99th empirical percentile; the resulting simultaneous lower coefficient envelope is reused for all regions and nine chapters. Crowley full-book lower aggregate 67.519–70.225, Blake 38.770–45.170, below85. Training lower aggregates 50.239–52.261 and 28.866–33.628, below64; held-out aggregates 15.611–16.224 and 8.943–10.420, below18. **The aggregate finite-donor exclusion therefore does not survive this donor-uncertainty sensitivity test.** However, Crowley interior alone retains full-book lower floor 43.074–45.154 vs33, training 32.019–33.565 vs29, holdout 9.952–10.433 vs3. Blake held-out interior alone retains 5.450–6.616 vs3, though its full-book interior floor 23.588–28.635 falls below33. Crowley/Blake terminal and small authentic controls do not constrain the family. Chapter-level exact minima and simultaneous lower envelopes are in the JSON. These are empirical uncertainty diagnostics, not distribution-free confidence claims.
+
+Controls: all 58 transcription pages match the canonical rune arrays; p56's genuine prime-minus-one with literal plaintext-F bypass replays all85 runes. Small solved-page native histograms have absent difference bins in each class, yielding a feasible zero-floor witness, but no full-book representative donor or decoder. Two deterministic extremal per-position additive plants on 12,956-rune donor prefixes exactly replay every rune and attain their integer expected equality counts (Crowley110/12521, Blake106/12715); their separate prefix vertex shifts are in the JSON. No iid tail is applied to correlated increments. The expectation lower bound does not deterministically forbid a particular low observed count with arbitrary temporal dependence.
+
+**Decision:** reject the exact expected-count fit for the three larger empirical donors; do not retire the entire position-conditioned family under donor uncertainty and correlated increments. The interior-word condition is the most useful necessary constraint for a future actual key schedule. A small solved control or an uncertainty-relaxed aggregate is not an authenticated key. Require an independently source-selected schedule, exact original inverse and withheld plaintext before further fitting; no additional position classes, arbitrary hidden state or iid significance are justified by this result. No unknown plaintext recovered.
+
+[Read-only CommonJS SFT](../sims/lp2_position_conditioned_increment_sft.cjs) · [complete numerical evidence, source blob SHAs and chapter transfer](lp2-position-conditioned-increment-output.json). Numerical study executed in V8 against exact repository text inputs; separate Node/CI execution not performed.
