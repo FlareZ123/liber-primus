@@ -46,7 +46,7 @@ A later internal check is explicitly post-discovery: among p53 red word-start of
 
 The p53 state output is **[A,F,g]=[8,0,5]**. Apply the same authenticated numbers-as-direction rule to its middle coordinate: **F=0 selects physical p0**. This leaves the two flanking state values **[A,g]=[8,5]** as a prediction about the receiver before reading its rune values.
 
-Charge every red span in p0–p55 that contains exactly two complete words. There are seven: p0 [8,5], p8 [4,8], p15 [4,5], p33 [2,8], p33 [3,5], p40 [3,5], p54 [1,8]. P0 is therefore the **only** two-word red span with lengths [A,g]=[8,5].
+Charge every red span in p0–p55 that contains exactly two complete words. There are seven: p0 [8,5], p8 [4,8], p15 [4,5], p33 [2,8], p33 [3,5], p40 [3,5], p54 [1,8]. P0 is therefore the **only** two-word red span with lengths [A,g]=[8,5]. Stronger target-free charge: compute H(descriptor)=[x,page,y] for every one of the 513 complete four-rune LP2 words, then ask whether the addressed page has any two-word red span with visible lengths [x,y]. There is exactly **one** manuscript-wide hit: p53:137 -> [8,0,5] -> p0 [8,5].
 
 This is a direct structural receiver check, not English scoring. The same p0 title was independently analyzed before this p53 handoff: applying its frozen H-sum shell gives exactly [1,13]=THE/WAY, uniquely among all 19 adjacent 8+5 LP2 word pairs, and the existing p0 navigation route continues from THE/WAY to the unique one-SHED unit branch [5,6]=EPIPHANY/SEEKS.
 
