@@ -869,6 +869,2668 @@
           }
         }
       ]
+    },
+    {
+      "name": "chapter0",
+      "original": {
+        "n": 158,
+        "D": 156,
+        "max": 2,
+        "pairs": 2
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 51,
+            "firstWindowExactMaximum": 56,
+            "maximumExact": 70,
+            "bestOffset": 50,
+            "matchingEvaluations": 15,
+            "maxUpper": 70,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 51,
+            "firstWindowExactMaximum": 59,
+            "maximumExact": 73,
+            "bestOffset": 50,
+            "matchingEvaluations": 15,
+            "maxUpper": 73,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 51,
+            "firstWindowExactMaximum": 59,
+            "maximumExact": 73,
+            "bestOffset": 50,
+            "matchingEvaluations": 15,
+            "maxUpper": 73,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 24,
+            "firstWindowExactMaximum": 78,
+            "maximumExact": 83,
+            "bestOffset": 21,
+            "matchingEvaluations": 6,
+            "maxUpper": 83,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 24,
+            "firstWindowExactMaximum": 91,
+            "maximumExact": 95,
+            "bestOffset": 4,
+            "matchingEvaluations": 5,
+            "maxUpper": 95,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 24,
+            "firstWindowExactMaximum": 91,
+            "maximumExact": 95,
+            "bestOffset": 4,
+            "matchingEvaluations": 5,
+            "maxUpper": 95,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 582,
+            "firstWindowExactMaximum": 95,
+            "maximumExact": 100,
+            "bestOffset": 60,
+            "matchingEvaluations": 6,
+            "maxUpper": 100,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 582,
+            "firstWindowExactMaximum": 101,
+            "maximumExact": 106,
+            "bestOffset": 60,
+            "matchingEvaluations": 6,
+            "maxUpper": 106,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 582,
+            "firstWindowExactMaximum": 101,
+            "maximumExact": 107,
+            "bestOffset": 60,
+            "matchingEvaluations": 7,
+            "maxUpper": 107,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74555,
+            "firstWindowExactMaximum": 95,
+            "maximumExact": 122,
+            "bestOffset": 70414,
+            "matchingEvaluations": 28,
+            "maxUpper": 122,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74555,
+            "firstWindowExactMaximum": 100,
+            "maximumExact": 127,
+            "bestOffset": 18538,
+            "matchingEvaluations": 28,
+            "maxUpper": 127,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74555,
+            "firstWindowExactMaximum": 100,
+            "maximumExact": 127,
+            "bestOffset": 18538,
+            "matchingEvaluations": 28,
+            "maxUpper": 127,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12385,
+            "firstWindowExactMaximum": 102,
+            "maximumExact": 109,
+            "bestOffset": 12130,
+            "matchingEvaluations": 8,
+            "maxUpper": 109,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12385,
+            "firstWindowExactMaximum": 104,
+            "maximumExact": 114,
+            "bestOffset": 12130,
+            "matchingEvaluations": 11,
+            "maxUpper": 114,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12385,
+            "firstWindowExactMaximum": 104,
+            "maximumExact": 114,
+            "bestOffset": 12130,
+            "matchingEvaluations": 11,
+            "maxUpper": 114,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 54032,
+            "firstWindowExactMaximum": 101,
+            "maximumExact": 126,
+            "bestOffset": 7983,
+            "matchingEvaluations": 26,
+            "maxUpper": 126,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 54032,
+            "firstWindowExactMaximum": 104,
+            "maximumExact": 131,
+            "bestOffset": 4052,
+            "matchingEvaluations": 28,
+            "maxUpper": 131,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 54032,
+            "firstWindowExactMaximum": 104,
+            "maximumExact": 131,
+            "bestOffset": 4052,
+            "matchingEvaluations": 28,
+            "maxUpper": 131,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4423,
+            "firstWindowExactMaximum": 90,
+            "maximumExact": 124,
+            "bestOffset": 4345,
+            "matchingEvaluations": 35,
+            "maxUpper": 124,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4423,
+            "firstWindowExactMaximum": 94,
+            "maximumExact": 127,
+            "bestOffset": 4338,
+            "matchingEvaluations": 34,
+            "maxUpper": 127,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4423,
+            "firstWindowExactMaximum": 94,
+            "maximumExact": 127,
+            "bestOffset": 4338,
+            "matchingEvaluations": 34,
+            "maxUpper": 127,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter1",
+      "original": {
+        "n": 255,
+        "D": 252,
+        "max": 2,
+        "pairs": 3
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 485,
+            "firstWindowExactMaximum": 133,
+            "maximumExact": 134,
+            "bestOffset": 339,
+            "matchingEvaluations": 2,
+            "maxUpper": 134,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 485,
+            "firstWindowExactMaximum": 141,
+            "maximumExact": 149,
+            "bestOffset": 339,
+            "matchingEvaluations": 9,
+            "maxUpper": 149,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 485,
+            "firstWindowExactMaximum": 142,
+            "maximumExact": 149,
+            "bestOffset": 339,
+            "matchingEvaluations": 8,
+            "maxUpper": 149,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74458,
+            "firstWindowExactMaximum": 141,
+            "maximumExact": 180,
+            "bestOffset": 18535,
+            "matchingEvaluations": 40,
+            "maxUpper": 180,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74458,
+            "firstWindowExactMaximum": 148,
+            "maximumExact": 187,
+            "bestOffset": 18525,
+            "matchingEvaluations": 40,
+            "maxUpper": 187,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74458,
+            "firstWindowExactMaximum": 148,
+            "maximumExact": 187,
+            "bestOffset": 18525,
+            "matchingEvaluations": 40,
+            "maxUpper": 187,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12288,
+            "firstWindowExactMaximum": 150,
+            "maximumExact": 154,
+            "bestOffset": 12031,
+            "matchingEvaluations": 5,
+            "maxUpper": 154,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12288,
+            "firstWindowExactMaximum": 153,
+            "maximumExact": 164,
+            "bestOffset": 12047,
+            "matchingEvaluations": 12,
+            "maxUpper": 164,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12288,
+            "firstWindowExactMaximum": 153,
+            "maximumExact": 164,
+            "bestOffset": 12047,
+            "matchingEvaluations": 12,
+            "maxUpper": 164,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53935,
+            "firstWindowExactMaximum": 141,
+            "maximumExact": 180,
+            "bestOffset": 4128,
+            "matchingEvaluations": 40,
+            "maxUpper": 180,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53935,
+            "firstWindowExactMaximum": 148,
+            "maximumExact": 190,
+            "bestOffset": 4127,
+            "matchingEvaluations": 43,
+            "maxUpper": 190,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53935,
+            "firstWindowExactMaximum": 148,
+            "maximumExact": 190,
+            "bestOffset": 4127,
+            "matchingEvaluations": 43,
+            "maxUpper": 190,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4326,
+            "firstWindowExactMaximum": 143,
+            "maximumExact": 178,
+            "bestOffset": 4054,
+            "matchingEvaluations": 36,
+            "maxUpper": 178,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4326,
+            "firstWindowExactMaximum": 150,
+            "maximumExact": 185,
+            "bestOffset": 4320,
+            "matchingEvaluations": 36,
+            "maxUpper": 185,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4326,
+            "firstWindowExactMaximum": 150,
+            "maximumExact": 185,
+            "bestOffset": 4320,
+            "matchingEvaluations": 36,
+            "maxUpper": 185,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter2",
+      "original": {
+        "n": 383,
+        "D": 377,
+        "max": 3,
+        "pairs": 8
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 357,
+            "firstWindowExactMaximum": 162,
+            "maximumExact": 182,
+            "bestOffset": 356,
+            "matchingEvaluations": 21,
+            "maxUpper": 182,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 357,
+            "firstWindowExactMaximum": 172,
+            "maximumExact": 203,
+            "bestOffset": 356,
+            "matchingEvaluations": 32,
+            "maxUpper": 203,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 357,
+            "firstWindowExactMaximum": 173,
+            "maximumExact": 203,
+            "bestOffset": 356,
+            "matchingEvaluations": 31,
+            "maxUpper": 203,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74330,
+            "firstWindowExactMaximum": 193,
+            "maximumExact": 246,
+            "bestOffset": 70249,
+            "matchingEvaluations": 54,
+            "maxUpper": 246,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74330,
+            "firstWindowExactMaximum": 201,
+            "maximumExact": 255,
+            "bestOffset": 49247,
+            "matchingEvaluations": 55,
+            "maxUpper": 255,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74330,
+            "firstWindowExactMaximum": 201,
+            "maximumExact": 255,
+            "bestOffset": 49247,
+            "matchingEvaluations": 55,
+            "maxUpper": 255,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12160,
+            "firstWindowExactMaximum": 196,
+            "maximumExact": 204,
+            "bestOffset": 11249,
+            "matchingEvaluations": 9,
+            "maxUpper": 204,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12160,
+            "firstWindowExactMaximum": 205,
+            "maximumExact": 214,
+            "bestOffset": 340,
+            "matchingEvaluations": 10,
+            "maxUpper": 214,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12160,
+            "firstWindowExactMaximum": 205,
+            "maximumExact": 214,
+            "bestOffset": 340,
+            "matchingEvaluations": 10,
+            "maxUpper": 214,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53807,
+            "firstWindowExactMaximum": 190,
+            "maximumExact": 246,
+            "bestOffset": 49323,
+            "matchingEvaluations": 57,
+            "maxUpper": 246,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53807,
+            "firstWindowExactMaximum": 199,
+            "maximumExact": 259,
+            "bestOffset": 4079,
+            "matchingEvaluations": 61,
+            "maxUpper": 259,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53807,
+            "firstWindowExactMaximum": 199,
+            "maximumExact": 259,
+            "bestOffset": 4079,
+            "matchingEvaluations": 61,
+            "maxUpper": 259,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4198,
+            "firstWindowExactMaximum": 193,
+            "maximumExact": 245,
+            "bestOffset": 4061,
+            "matchingEvaluations": 53,
+            "maxUpper": 245,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4198,
+            "firstWindowExactMaximum": 204,
+            "maximumExact": 259,
+            "bestOffset": 4061,
+            "matchingEvaluations": 56,
+            "maxUpper": 259,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4198,
+            "firstWindowExactMaximum": 204,
+            "maximumExact": 259,
+            "bestOffset": 4061,
+            "matchingEvaluations": 56,
+            "maxUpper": 259,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter3",
+      "original": {
+        "n": 437,
+        "D": 430,
+        "max": 2,
+        "pairs": 7
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 303,
+            "firstWindowExactMaximum": 188,
+            "maximumExact": 195,
+            "bestOffset": 297,
+            "matchingEvaluations": 8,
+            "maxUpper": 195,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 303,
+            "firstWindowExactMaximum": 201,
+            "maximumExact": 217,
+            "bestOffset": 297,
+            "matchingEvaluations": 17,
+            "maxUpper": 217,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 303,
+            "firstWindowExactMaximum": 202,
+            "maximumExact": 217,
+            "bestOffset": 297,
+            "matchingEvaluations": 16,
+            "maxUpper": 217,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74276,
+            "firstWindowExactMaximum": 213,
+            "maximumExact": 273,
+            "bestOffset": 70172,
+            "matchingEvaluations": 61,
+            "maxUpper": 273,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74276,
+            "firstWindowExactMaximum": 222,
+            "maximumExact": 282,
+            "bestOffset": 35252,
+            "matchingEvaluations": 61,
+            "maxUpper": 282,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74276,
+            "firstWindowExactMaximum": 222,
+            "maximumExact": 282,
+            "bestOffset": 35252,
+            "matchingEvaluations": 61,
+            "maxUpper": 282,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12106,
+            "firstWindowExactMaximum": 220,
+            "maximumExact": 228,
+            "bestOffset": 11229,
+            "matchingEvaluations": 9,
+            "maxUpper": 228,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12106,
+            "firstWindowExactMaximum": 233,
+            "maximumExact": 237,
+            "bestOffset": 11220,
+            "matchingEvaluations": 5,
+            "maxUpper": 237,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12106,
+            "firstWindowExactMaximum": 233,
+            "maximumExact": 237,
+            "bestOffset": 11220,
+            "matchingEvaluations": 5,
+            "maxUpper": 237,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53753,
+            "firstWindowExactMaximum": 214,
+            "maximumExact": 272,
+            "bestOffset": 4025,
+            "matchingEvaluations": 59,
+            "maxUpper": 272,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53753,
+            "firstWindowExactMaximum": 223,
+            "maximumExact": 287,
+            "bestOffset": 4025,
+            "matchingEvaluations": 65,
+            "maxUpper": 287,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53753,
+            "firstWindowExactMaximum": 223,
+            "maximumExact": 287,
+            "bestOffset": 4025,
+            "matchingEvaluations": 65,
+            "maxUpper": 287,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4144,
+            "firstWindowExactMaximum": 211,
+            "maximumExact": 272,
+            "bestOffset": 4005,
+            "matchingEvaluations": 62,
+            "maxUpper": 272,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4144,
+            "firstWindowExactMaximum": 223,
+            "maximumExact": 290,
+            "bestOffset": 4021,
+            "matchingEvaluations": 68,
+            "maxUpper": 290,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4144,
+            "firstWindowExactMaximum": 223,
+            "maximumExact": 290,
+            "bestOffset": 4021,
+            "matchingEvaluations": 68,
+            "maxUpper": 290,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter4",
+      "original": {
+        "n": 224,
+        "D": 224,
+        "max": 1,
+        "pairs": 0
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 516,
+            "firstWindowExactMaximum": 126,
+            "maximumExact": 127,
+            "bestOffset": 1,
+            "matchingEvaluations": 2,
+            "maxUpper": 127,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 516,
+            "firstWindowExactMaximum": 134,
+            "maximumExact": 137,
+            "bestOffset": 362,
+            "matchingEvaluations": 4,
+            "maxUpper": 137,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 516,
+            "firstWindowExactMaximum": 135,
+            "maximumExact": 137,
+            "bestOffset": 362,
+            "matchingEvaluations": 3,
+            "maxUpper": 137,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74489,
+            "firstWindowExactMaximum": 128,
+            "maximumExact": 164,
+            "bestOffset": 70411,
+            "matchingEvaluations": 37,
+            "maxUpper": 164,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 74489,
+            "firstWindowExactMaximum": 135,
+            "maximumExact": 168,
+            "bestOffset": 18500,
+            "matchingEvaluations": 34,
+            "maxUpper": 168,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74489,
+            "firstWindowExactMaximum": 135,
+            "maximumExact": 168,
+            "bestOffset": 18500,
+            "matchingEvaluations": 34,
+            "maxUpper": 168,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12319,
+            "firstWindowExactMaximum": 136,
+            "maximumExact": 142,
+            "bestOffset": 12072,
+            "matchingEvaluations": 7,
+            "maxUpper": 142,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 12319,
+            "firstWindowExactMaximum": 139,
+            "maximumExact": 151,
+            "bestOffset": 12072,
+            "matchingEvaluations": 13,
+            "maxUpper": 151,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12319,
+            "firstWindowExactMaximum": 139,
+            "maximumExact": 151,
+            "bestOffset": 12072,
+            "matchingEvaluations": 13,
+            "maxUpper": 151,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53966,
+            "firstWindowExactMaximum": 127,
+            "maximumExact": 164,
+            "bestOffset": 7904,
+            "matchingEvaluations": 38,
+            "maxUpper": 164,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 53966,
+            "firstWindowExactMaximum": 133,
+            "maximumExact": 171,
+            "bestOffset": 4131,
+            "matchingEvaluations": 39,
+            "maxUpper": 171,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53966,
+            "firstWindowExactMaximum": 133,
+            "maximumExact": 171,
+            "bestOffset": 4131,
+            "matchingEvaluations": 39,
+            "maxUpper": 171,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4357,
+            "firstWindowExactMaximum": 129,
+            "maximumExact": 164,
+            "bestOffset": 4345,
+            "matchingEvaluations": 36,
+            "maxUpper": 164,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "broad": {
+            "windows": 4357,
+            "firstWindowExactMaximum": 134,
+            "maximumExact": 168,
+            "bestOffset": 4351,
+            "matchingEvaluations": 35,
+            "maxUpper": 168,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4357,
+            "firstWindowExactMaximum": 134,
+            "maximumExact": 168,
+            "bestOffset": 4351,
+            "matchingEvaluations": 35,
+            "maxUpper": 168,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": 0,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter5",
+      "original": {
+        "n": 326,
+        "D": 320,
+        "max": 3,
+        "pairs": 7
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 414,
+            "firstWindowExactMaximum": 146,
+            "maximumExact": 156,
+            "bestOffset": 357,
+            "matchingEvaluations": 11,
+            "maxUpper": 156,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 414,
+            "firstWindowExactMaximum": 156,
+            "maximumExact": 175,
+            "bestOffset": 371,
+            "matchingEvaluations": 20,
+            "maxUpper": 175,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 414,
+            "firstWindowExactMaximum": 157,
+            "maximumExact": 175,
+            "bestOffset": 371,
+            "matchingEvaluations": 19,
+            "maxUpper": 175,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74387,
+            "firstWindowExactMaximum": 174,
+            "maximumExact": 216,
+            "bestOffset": 18474,
+            "matchingEvaluations": 43,
+            "maxUpper": 216,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74387,
+            "firstWindowExactMaximum": 181,
+            "maximumExact": 227,
+            "bestOffset": 18467,
+            "matchingEvaluations": 47,
+            "maxUpper": 227,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74387,
+            "firstWindowExactMaximum": 181,
+            "maximumExact": 227,
+            "bestOffset": 18467,
+            "matchingEvaluations": 47,
+            "maxUpper": 227,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12217,
+            "firstWindowExactMaximum": 178,
+            "maximumExact": 181,
+            "bestOffset": 11317,
+            "matchingEvaluations": 4,
+            "maxUpper": 181,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12217,
+            "firstWindowExactMaximum": 185,
+            "maximumExact": 189,
+            "bestOffset": 329,
+            "matchingEvaluations": 5,
+            "maxUpper": 189,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12217,
+            "firstWindowExactMaximum": 185,
+            "maximumExact": 189,
+            "bestOffset": 329,
+            "matchingEvaluations": 5,
+            "maxUpper": 189,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53864,
+            "firstWindowExactMaximum": 164,
+            "maximumExact": 220,
+            "bestOffset": 49326,
+            "matchingEvaluations": 57,
+            "maxUpper": 220,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53864,
+            "firstWindowExactMaximum": 171,
+            "maximumExact": 230,
+            "bestOffset": 4137,
+            "matchingEvaluations": 60,
+            "maxUpper": 230,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53864,
+            "firstWindowExactMaximum": 171,
+            "maximumExact": 230,
+            "bestOffset": 4137,
+            "matchingEvaluations": 60,
+            "maxUpper": 230,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4255,
+            "firstWindowExactMaximum": 165,
+            "maximumExact": 214,
+            "bestOffset": 3998,
+            "matchingEvaluations": 50,
+            "maxUpper": 214,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4255,
+            "firstWindowExactMaximum": 176,
+            "maximumExact": 225,
+            "bestOffset": 4252,
+            "matchingEvaluations": 50,
+            "maxUpper": 225,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4255,
+            "firstWindowExactMaximum": 176,
+            "maximumExact": 225,
+            "bestOffset": 4252,
+            "matchingEvaluations": 50,
+            "maxUpper": 225,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapter6",
+      "original": {
+        "n": 378,
+        "D": 375,
+        "max": 2,
+        "pairs": 3
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 362,
+            "firstWindowExactMaximum": 158,
+            "maximumExact": 181,
+            "bestOffset": 356,
+            "matchingEvaluations": 24,
+            "maxUpper": 181,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 362,
+            "firstWindowExactMaximum": 168,
+            "maximumExact": 202,
+            "bestOffset": 356,
+            "matchingEvaluations": 35,
+            "maxUpper": 202,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 362,
+            "firstWindowExactMaximum": 169,
+            "maximumExact": 202,
+            "bestOffset": 356,
+            "matchingEvaluations": 34,
+            "maxUpper": 202,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 74335,
+            "firstWindowExactMaximum": 191,
+            "maximumExact": 243,
+            "bestOffset": 70253,
+            "matchingEvaluations": 53,
+            "maxUpper": 243,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 74335,
+            "firstWindowExactMaximum": 199,
+            "maximumExact": 252,
+            "bestOffset": 18415,
+            "matchingEvaluations": 54,
+            "maxUpper": 252,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 74335,
+            "firstWindowExactMaximum": 199,
+            "maximumExact": 252,
+            "bestOffset": 18415,
+            "matchingEvaluations": 54,
+            "maxUpper": 252,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 12165,
+            "firstWindowExactMaximum": 196,
+            "maximumExact": 202,
+            "bestOffset": 11253,
+            "matchingEvaluations": 7,
+            "maxUpper": 202,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 12165,
+            "firstWindowExactMaximum": 205,
+            "maximumExact": 212,
+            "bestOffset": 341,
+            "matchingEvaluations": 8,
+            "maxUpper": 212,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 12165,
+            "firstWindowExactMaximum": 205,
+            "maximumExact": 212,
+            "bestOffset": 341,
+            "matchingEvaluations": 8,
+            "maxUpper": 212,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 53812,
+            "firstWindowExactMaximum": 188,
+            "maximumExact": 244,
+            "bestOffset": 49323,
+            "matchingEvaluations": 57,
+            "maxUpper": 244,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 53812,
+            "firstWindowExactMaximum": 197,
+            "maximumExact": 257,
+            "bestOffset": 4084,
+            "matchingEvaluations": 61,
+            "maxUpper": 257,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 53812,
+            "firstWindowExactMaximum": 197,
+            "maximumExact": 257,
+            "bestOffset": 4084,
+            "matchingEvaluations": 61,
+            "maxUpper": 257,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 4203,
+            "firstWindowExactMaximum": 191,
+            "maximumExact": 242,
+            "bestOffset": 4054,
+            "matchingEvaluations": 52,
+            "maxUpper": 242,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 4203,
+            "firstWindowExactMaximum": 202,
+            "maximumExact": 256,
+            "bestOffset": 4054,
+            "matchingEvaluations": 55,
+            "maxUpper": 256,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 4203,
+            "firstWindowExactMaximum": 202,
+            "maximumExact": 256,
+            "bestOffset": 4054,
+            "matchingEvaluations": 55,
+            "maxUpper": 256,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "all",
+      "original": {
+        "n": 2896,
+        "D": 2731,
+        "max": 5,
+        "pairs": 230
+      },
+      "donors": [
+        {
+          "name": "WARNING",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "WELCOME",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "SOME WISDOM",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN1",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "LOSS OF DIVINITY",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "KOAN2",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN INSTRUCTION",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "AN END",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "PARABLE",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "solved concatenated descriptive",
+          "strict": {
+            "windows": 0
+          },
+          "broad": {
+            "windows": 0
+          },
+          "typoBroad": {
+            "windows": 0
+          }
+        },
+        {
+          "name": "Emerson",
+          "strict": {
+            "windows": 71817,
+            "firstWindowExactMaximum": 1037,
+            "maximumExact": 1148,
+            "bestOffset": 3230,
+            "matchingEvaluations": 112,
+            "maxUpper": 1148,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 71817,
+            "firstWindowExactMaximum": 1091,
+            "maximumExact": 1212,
+            "bestOffset": 3230,
+            "matchingEvaluations": 122,
+            "maxUpper": 1212,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 71817,
+            "firstWindowExactMaximum": 1091,
+            "maximumExact": 1212,
+            "bestOffset": 3230,
+            "matchingEvaluations": 122,
+            "maxUpper": 1212,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Gibran",
+          "strict": {
+            "windows": 9647,
+            "firstWindowExactMaximum": 804,
+            "maximumExact": 819,
+            "bestOffset": 3869,
+            "matchingEvaluations": 16,
+            "maxUpper": 819,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 9647,
+            "firstWindowExactMaximum": 888,
+            "maximumExact": 899,
+            "bestOffset": 9612,
+            "matchingEvaluations": 12,
+            "maxUpper": 899,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 9647,
+            "firstWindowExactMaximum": 888,
+            "maximumExact": 900,
+            "bestOffset": 9612,
+            "matchingEvaluations": 13,
+            "maxUpper": 900,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "strict": {
+            "windows": 51294,
+            "firstWindowExactMaximum": 940,
+            "maximumExact": 1011,
+            "bestOffset": 25904,
+            "matchingEvaluations": 72,
+            "maxUpper": 1011,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 51294,
+            "firstWindowExactMaximum": 998,
+            "maximumExact": 1071,
+            "bestOffset": 25904,
+            "matchingEvaluations": 74,
+            "maxUpper": 1071,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 51294,
+            "firstWindowExactMaximum": 998,
+            "maximumExact": 1071,
+            "bestOffset": 25904,
+            "matchingEvaluations": 74,
+            "maxUpper": 1071,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        },
+        {
+          "name": "Blake",
+          "strict": {
+            "windows": 1685,
+            "firstWindowExactMaximum": 990,
+            "maximumExact": 1009,
+            "bestOffset": 1682,
+            "matchingEvaluations": 20,
+            "maxUpper": 1009,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "broad": {
+            "windows": 1685,
+            "firstWindowExactMaximum": 1086,
+            "maximumExact": 1100,
+            "bestOffset": 1682,
+            "matchingEvaluations": 15,
+            "maxUpper": 1100,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          },
+          "typoBroad": {
+            "windows": 1685,
+            "firstWindowExactMaximum": 1087,
+            "maximumExact": 1100,
+            "bestOffset": 1682,
+            "matchingEvaluations": 14,
+            "maxUpper": 1100,
+            "upperSurvivors": 0,
+            "exactSurvivors": 0,
+            "maxExactAmongCandidates": 0,
+            "orderedLengthSurvivors": null,
+            "first": null
+          }
+        }
+      ]
     }
   ],
   "inputBlobs": {
