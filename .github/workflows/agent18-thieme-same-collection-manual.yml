@@ -17,5 +17,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: agent18-thieme-same-collection-metrics
-          path: out_agent18_thieme_collection/comparison.json
+          path: out_agent18_thieme_collection/*
           if-no-files-found: error
