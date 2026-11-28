@@ -613,3 +613,11 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Freeze directions: WAY13->p13 tree29; THE12->p12 tree29; EPIPHANY5->p5 eight-curl route->p8 complete DH state.
 - Classification: source-numbered navigation packet; no general H/body decoder.
 - Files: im-results/lp2-p14-its-h3-navigation.md; sims/lp2_p14_its_h3_navigation_sft.cjs.
+
+## 2026-11-28 p14 SHED decomposition + p5 H3 hub
+
+- Refined p14 [27,5,14]: literal p57 SHED -> center5=EPIPHANY5; H2(circumference [27,14]) -> [13,12]=WAY/THE. Exact full packet occurs twice among716 three-rune words, so do not claim global uniqueness.
+- Strong p14 discriminator: among8 source-numbered three-rune objects, p14 alone has transformed circumference=[p-1,p-2], selecting immediately preceding p13/p12 tree copies.
+- Independently selected p5 center [5,28,24] has frozen H3=[10,0,28]=PRIMUS/HELLO/THE. Exact packet is unique among716 canonical three-rune words and among7 eligible three-rune odd-page centers.
+- P5 therefore routes PRIMUS10->p10 and THE28->p28, while its independently established GP0=57 route returns to solved p57. This cross-locks p14 EPIPHANY5->p5 without using p14 to select p5.
+- New files: im-results/lp2-p5-center-h3-primus-the.md; sims/lp2_p5_center_h3_primus_the_sft.cjs.

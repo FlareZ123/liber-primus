@@ -1,0 +1,33 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const ROOT=path.resolve(__dirname,"..");
+const read=p=>fs.readFileSync(path.join(ROOT,p),"utf8").replace(/\r/g,"");
+const corpus=JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const tx=read("resources/liber-primus/lp2-transcription.txt");
+const signed=read("resources/historical/cicada2016-4gq25-outguess.asc");
+const ri=new Map(corpus.runes.map((r,i)=>[r,i]));
+const parts=tx.split(/^\s*%\s*$/m).slice(0,55);
+const pages=parts.map((_,seg)=>({page:seg>=50?seg+1:seg,words:[],offset:0}));
+const all=[];let cur=[],ss=0,es=0,so=0;
+function flush(){if(!cur.length)return;if(ss===es){const p=pages[ss];const w={page:p.page,ordinal:p.words.length+1,start:so,end:p.offset,values:cur.slice()};p.words.push(w);all.push(w);}cur=[];}
+for(let seg=0;seg<parts.length;seg++){for(const ch of parts[seg]){const v=ri.get(ch);if(v!==undefined){if(!cur.length){ss=seg;so=pages[seg].offset;}es=seg;cur.push(v);pages[seg].offset++;}else if(ch==="/"||/\s/u.test(ch)){}else flush();}}flush();
+const clear=signed.split("-----BEGIN PGP SIGNATURE-----")[0].slice(signed.indexOf("Hello."));
+const W=clear.split(/[^A-Za-z0-9]+/u).filter(x=>/^[A-Za-z]+$/u.test(x)).map(x=>x.toUpperCase());
+const mod=x=>((x%29)+29)%29;
+const H3=v=>{assert.equal(v.length,3);return[mod(v[0]-v[2]),mod(v[0]+v[2]),v[1]];};
+assert.deepEqual([W[0],W[10],W[28]],["HELLO","PRIMUS","THE"]);
+const p5Page=pages.find(p=>p.page===5);
+const center=(corpus.pages.find(p=>p.page===5).runic_count-1)/2;assert.equal(center,131);
+const object=p5Page.words.find(w=>w.start<=center&&center<w.end);
+assert.deepEqual(object,{page:5,ordinal:31,start:130,end:133,values:[5,28,24]});
+const packet=H3(object.values);assert.deepEqual(packet,[10,0,28]);assert.deepEqual(packet.map(i=>W[i]),["PRIMUS","HELLO","THE"]);
+const three=all.filter(w=>w.values.length===3);assert.equal(three.length,716);
+assert.deepEqual(three.filter(w=>H3(w.values).join(",")==="10,0,28"),[object]);
+const centers=[];
+for(const p of corpus.pages.filter(p=>p.page<=55&&p.page!==50&&p.runic_count>0&&p.runic_count%2===1)){const c=(p.runic_count-1)/2;const page=pages.find(x=>x.page===p.page);const w=page.words.find(x=>x.start<=c&&c<x.end);assert.ok(w);centers.push({page:p.page,center:c,word:w,h:w.values.length===3?H3(w.values):null});}
+assert.equal(centers.length,32);assert.equal(centers.filter(x=>x.h).length,7);
+assert.deepEqual(centers.filter(x=>x.h&&x.h.join(",")==="10,0,28").map(x=>x.page),[5]);
+console.log("PASS p5 center H3 PRIMUS/HELLO/THE packet");
+console.log(JSON.stringify({selected:{page:5,center,object,packet,words:packet.map(i=>W[i])},controls:{canonicalThreeRuneWords:three.length,exactPacketHits:1,oddPageCenters:centers.length,eligibleThreeRuneCenters:centers.filter(x=>x.h).length,exactCenterHits:1},directions:{10:"p10 PRIMUS hub",0:"p0",28:"p28 DH/cube state",57:"p57 solved SHED operator via GP0"}},null,2));
