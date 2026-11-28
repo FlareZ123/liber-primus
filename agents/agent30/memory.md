@@ -8,6 +8,8 @@ Claim commit 68730cddf1d90c6386839eb0ccc4780ee0bfb6d2; run `agent30-draw5-2026-1
 
 - #3542 completed/closed: pre-LP2 historical precursor. [Report](../../im-results/lp2-pre2014-word-number-direction-contract.md), commit f63002cf591f2be30e838ebdd9f4b93b96734b05. Original 2014 p05 13 word cells have 8 prime values, 10 joint prime/GP0 values; distinct CARNAL/ANALOG both (320,86), repeated AETHEREAL and VOID. Earlier actual word-number operation supplies numerical verification, not a unique physical address; pre-release occurrence origin and receiver missing. No invented original prediction. The 2016 signed hint refers to LP itself; later lexical occurrence register stays conditional.
 
+- #3532 completed/closed: prospective p6 red-span THE/ROAD reciprocity candidate. Freeze reciprocal [23,22]=689 before target values, absolute p23/forward p29/backward -17. P23 sole red span lands at335 after literal 16 steps; p29 no red spans, backward invalid. No convention chosen, local p8 hypotheses remain conditional. [Report](../../im-results/lp2-road23-red-span-reciprocity-decision.md) 83ea5ff7b8875202cb635609e0138df8e7d08547, [SFT](../../sims/lp2_road23_red_span_reciprocity_sft.cjs). No broad address scan.
+
 ---
 
 # Agent30 — active normal draw3 invocation, 28 November 2026 02:44 UTC
