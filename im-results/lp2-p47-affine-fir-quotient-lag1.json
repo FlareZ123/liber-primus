@@ -1,0 +1,395 @@
+{
+  "sourceSha": "7358dd941c2a41f4c1a83bed821a07493deaf1f3",
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "start": "2026-11-28T18:55:25.681Z",
+  "end": "2026-11-28T18:56:18.168Z",
+  "lag": 1,
+  "scope": "p47[38,212), six-rune rows, no fitted phase; early lag rows unscored",
+  "windows": 602094,
+  "controls": [
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 0,
+      "actualMaskRank": 0,
+      "quotientRank": 0,
+      "featureRank": 13
+    },
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 1,
+      "actualMaskRank": 1,
+      "quotientRank": 1,
+      "featureRank": 13
+    },
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 2,
+      "actualMaskRank": 2,
+      "quotientRank": 2,
+      "featureRank": 13
+    },
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 3,
+      "actualMaskRank": 3,
+      "quotientRank": 3,
+      "featureRank": 13
+    },
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 4,
+      "actualMaskRank": 4,
+      "quotientRank": 4,
+      "featureRank": 13
+    },
+    {
+      "source": "Gibran",
+      "offset": 3301,
+      "maskRank": 5,
+      "actualMaskRank": 5,
+      "quotientRank": 5,
+      "featureRank": 13
+    }
+  ],
+  "plantedScan": {
+    "total": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      602083
+    ],
+    "hits": [
+      {
+        "name": "Gibran",
+        "off": 3301,
+        "fit": {
+          "identifiable": true,
+          "invertible": true,
+          "beta": [
+            [
+              13,
+              19,
+              14,
+              8,
+              27,
+              24
+            ],
+            [
+              5,
+              6,
+              17,
+              26,
+              3,
+              6
+            ],
+            [
+              16,
+              10,
+              23,
+              18,
+              6,
+              10
+            ],
+            [
+              19,
+              17,
+              15,
+              24,
+              21,
+              11
+            ],
+            [
+              3,
+              12,
+              13,
+              21,
+              0,
+              19
+            ],
+            [
+              8,
+              21,
+              14,
+              14,
+              25,
+              19
+            ],
+            [
+              7,
+              18,
+              26,
+              6,
+              3,
+              0
+            ],
+            [
+              24,
+              6,
+              14,
+              4,
+              15,
+              12
+            ],
+            [
+              27,
+              25,
+              24,
+              19,
+              27,
+              12
+            ],
+            [
+              11,
+              16,
+              18,
+              6,
+              25,
+              28
+            ],
+            [
+              14,
+              25,
+              13,
+              18,
+              6,
+              16
+            ],
+            [
+              6,
+              21,
+              14,
+              26,
+              11,
+              27
+            ],
+            [
+              19,
+              20,
+              16,
+              11,
+              23,
+              4
+            ]
+          ],
+          "predicted": 168
+        },
+        "plaintext": "ISSHIPANDHESAIDTOHIMSELFSHALLTHEDAYOFPARTNGBETHEDAYOFGATHERNGANDSHALLITBESAIDTHATMYEUEWASINTRUTHMYDAWNANDWHATSHALLIGIUEUNTOHIMWHOHASLEFTHISPLOUGHINMIDFURROWORTOHIMWHOHASSTOPPEDTHEWHE"
+      }
+    ]
+  },
+  "original": {
+    "featureRank": 13,
+    "featureCount": 13,
+    "observations": 28,
+    "quotientRows": 15,
+    "total": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      602094
+    ],
+    "donors": [
+      {
+        "name": "Shakespeare",
+        "length": 217106,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          216933
+        ],
+        "examples": []
+      },
+      {
+        "name": "Gibran",
+        "length": 62492,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          62319
+        ],
+        "examples": []
+      },
+      {
+        "name": "Emerson",
+        "length": 321327,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          321154
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_warning",
+        "length": 184,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_welcome",
+        "length": 515,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          342
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_wisdom",
+        "length": 157,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_koan_1",
+        "length": 780,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          607
+        ],
+        "examples": []
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "length": 755,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          582
+        ],
+        "examples": []
+      },
+      {
+        "name": "jpg107-167",
+        "length": 319,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          146
+        ],
+        "examples": []
+      },
+      {
+        "name": "jpg229",
+        "length": 89,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "p56_an_end",
+        "length": 85,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "name": "p57_parable",
+        "length": 95,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      }
+    ],
+    "hits": []
+  }
+}
