@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const R=path.resolve(__dirname,'..'), M=29, mod=n=>((n%M)+M)%M;
+const corpus=JSON.parse(fs.readFileSync(path.join(R,'resources/liber-primus/lp2-corpus.json'),'utf8'));
+const ink=JSON.parse(fs.readFileSync(path.join(R,'resources/liber-primus/lp2-ink-annotations.json'),'utf8'));
+const tr=fs.readFileSync(path.join(R,'resources/liber-primus/lp2-transcription.txt'),'utf8').replace(/\r/g,'');
+const sig=fs.readFileSync(path.join(R,'resources/historical/cicada2016-4gq25-outguess.asc'),'utf8').replace(/\r/g,'');
+const ri=new Map(corpus.runes.map((r,i)=>[r,i])), parts=tr.split(/^\s*%\s*$/m);
+const sw=sig.split('Hash: SHA1\n\n')[1].split('\n-----BEGIN PGP SIGNATURE-----')[0].match(/[A-Za-z]+/g).slice(0,43).map(x=>x.toUpperCase());
+assert.deepEqual(sw.slice(9,14),['LIBER','PRIMUS','IS','THE','WAY']);
+function seg(p){if(p===50)return '';return parts[p>=51?p-1:p]??'';}
+function pageWords(p){const o=[];let off=0,st=0,c=[];const f=()=>{if(c.length){o.push({page:p,start:st,end:off,values:c.slice()});c=[];}};for(const ch of seg(p)){const v=ri.get(ch);if(v!==undefined){if(!c.length)st=off;c.push(v);off++;}else if((ch==='-'||ch==='.')&&c.length)f();}f();return o;}
+function seamWords(ps){const o=[];let c=[],first=null,last=null;const f=()=>{if(c.length){o.push({values:c.slice(),first,last});c=[];first=null;last=null;}};for(const p of ps){const src=corpus.pages.find(x=>x.page===p).indices;let off=0;for(const ch of seg(p)){const v=ri.get(ch);if(v!==undefined){assert.equal(src[off],v);if(!c.length)first={page:p,local:off};last={page:p,local:off};c.push(v);off++;}else if(ch==='/'||/\s/u.test(ch)){}else f();}assert.equal(off,src.length);}f();return o;}
+function H(v){const o=[];for(let i=0,j=v.length-1;i<j;i++,j--){o.push(mod(v[i]-v[j]),mod(v[i]+v[j]));}if(v.length%2)o.push(v[(v.length-1)/2]);return o;}
+const target=[10,11,12], has=(v)=>target.every(x=>v.includes(x));
+const terminal=[];
+for(const ip of ink.pages.filter(x=>x.page>=0&&x.page<=55)){const cp=corpus.pages.find(x=>x.page===ip.page);if(!(ip.large_punctuation??[]).some(([o,n,c])=>o===cp.runic_count&&n===13&&c==='red'))continue;terminal.push(pageWords(ip.page).at(-1));}
+assert.equal(terminal.length,9);
+const headers=terminal.filter(w=>w.values[0]===13);
+assert.deepEqual(headers.map(w=>[w.page,w.start,w.values]),[[53,177,[13,9]]]);
+const ep=[9,13];assert.deepEqual(ep.map(x=>sw[x]),['LIBER','WAY']);
+assert.deepEqual(target.map(x=>sw[x]),['PRIMUS','IS','THE']);
+const i53=ink.pages.find(x=>x.page===53), span=i53.red_spans[0];assert.equal(span.start,128);assert.equal(span.length,51);
+const red53=pageWords(53).filter(w=>w.start>=span.start&&w.end<=span.start+span.length);assert.equal(red53.length,12);
+const hit53=red53.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
+assert.deepEqual(hit53.map(w=>[w.start,w.values,w.h]),[[165,[6,0,12,19,5],[1,11,10,19,12]]]);
+assert.notDeepEqual(hit53[0].h.filter(x=>target.includes(x)),target);
+const all=[...seamWords(Array.from({length:50},(_,i)=>i)),...seamWords([51,52,53,54,55])];assert.equal(all.length,2896);
+const five=all.filter(w=>w.values.length===5);assert.equal(five.length,317);
+const allHits=five.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
+assert.deepEqual(allHits.map(w=>[w.first.page,w.first.local,w.h]),[[0,117,[10,14,21,12,11]],[53,165,[1,11,10,19,12]]]);
+function red(w){if(w.first.page!==w.last.page)return false;const ip=ink.pages.find(x=>x.page===w.first.page),s=w.first.local,e=w.last.local+1;return (ip?.red_spans??[]).some(z=>s>=z.start&&e<=z.start+z.length);}
+const rf=five.filter(red);assert.equal(rf.length,9);
+const rh=rf.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
+assert.deepEqual(rh.map(w=>[w.first.page,w.first.local,w.h]),[[53,165,[1,11,10,19,12]]]);
+console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. H does not emit the interior in clause order, so this is interval-set completion, not a full plaintext decode.'},null,2));
