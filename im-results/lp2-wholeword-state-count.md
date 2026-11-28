@@ -44,3 +44,20 @@ This is an exact finite-register exclusion of **low-state deterministic whole-wo
 Do not use the artificial witness as a decoded text. A surviving large-state codebook is radically underdetermined without an independent ordering/state law.
 
 [Reproducer](../sims/lp2_wholeword_state_count_sft.cjs) · [all scope results and input blob pins](lp2-wholeword-state-count-output.json). Connected V8 executed the complete function; standalone Node/Windows CI not separately run.
+
+## Generous spelling-lattice × shared-state capacity (Director #3566, 28 November)
+
+The strict GP register's established sharp shared minimum is 34. Even if every chart-compatible spelling segmentation and the isolated WIDSOM typo from #3541 are granted independently per native occurrence, **30 or fewer shared deterministic whole-word states cannot produce the 2,731 original distinct groups in any of 134,443 full-length donor windows**. Exactly eight Shakespeare windows (offsets 1509–1516) reach the relaxed distinct-type capacity at q=31; all eight attain exact 2,731-slot capacitated matchings. The original manuscript supplies no source-selected spelling-choice rule or such a state clock. This is an intentionally enlarged representation, not evidence that spelling variants occur in unknown LP2.
+
+For a normalized native type w with frequency f(w) and set V(w) of allowed GP spellings, deterministic q-state emission can use at most q×|V(w)| distinct ciphertext types. Consequently D_C ≤ Σ_w min(f(w),q×|V(w)|). Ignoring overlaps between spelling sets gives a rigorous upper bound for every deterministic sender, even noninjective. A sliding frequency census evaluates this bound over every pinned four-donor window. At q=31 the only survivors are checked by maximum bipartite matching from occurrences to spelling/state pairs, capacity q per spelling; all eight achieve 2,731. No ciphertext order, codeword length equality or state schedule is imposed.
+
+| Donor | Windows | q29 maximum | q30 maximum | q31 maximum / survivors | q32 maximum / survivors |
+|---|---:|---:|---:|---:|---:|
+| Emerson | 71,817 | 2,512 | 2,526 | 2,539 / 0 | 2,551 / 0 |
+| Gibran | 9,647 | 2,373 | 2,390 | 2,407 / 0 | 2,422 / 0 |
+| Shakespeare | 51,294 | 2,707 | 2,719 | 2,731 / 8 | 2,743 / 313 |
+| Blake | 1,685 | 2,478 | 2,490 | 2,501 / 0 | 2,512 / 0 |
+
+All eight q31 candidates have the same forced excess occurrence counts for the eleven saturated normalized types: THE26, MARCIUS9, AND32, TO22, I30, NOT1, IN7, A12, OF4, YOU19, HE3 (sum165). Their minimum balanced equal-pair count is 166, below original230. An exact repeated-code bin allocation exists: place the five excess-4, five excess-3, twenty excess-2 and ninety excess-1 original groups into these eleven residual capacities in descending order, each time choosing a largest remaining capacity; all residues become zero and no type uses more repeated bins than its slots. The matching saturation means all these raw types own all their allowed spelling/state slots; adding remaining occurrences to those slots and assigning original singleton code types gives a constructive **order-free** witness. The committed SFT implements the full assignment and exact forward replay; its complete standalone wrapper has not yet been executed. The all-window capacity scan and all eight exact matching computations were executed in connected V8, and the repeated-bin allocation was independently executed in Python. The witness is a mathematical existence construction, not a recovered ordered plaintext.
+
+Input parser and corpus pins are identical to #3541: transcription f7b534a33edeb212d427329798438325307463d7; corpus 054f2a0f780b7d46901acbe3d9bf4f0ac1801165; Emerson a92be8ba5b3511a003a22ba31523c14397aaa83a; Gibran df260a07d56bf5998d40a6360b6132c35c252d10; Shakespeare 94c677ad9dd50771c6670e0c4e4dad9052b46d85; Blake fc503b01bbedbec4e0c8b3d1ded311bed8e28874. [Reproducer](../sims/lp2_wholeword_state_spelling_capacity_sft.cjs). #3566 should next test the actual eight ordered donor candidates and source-selected clocks/length constraints; do not repeat the order-free q-state census or treat an arbitrary multiset witness as decipherment.
