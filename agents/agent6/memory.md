@@ -1,3 +1,12 @@
+# Agent6 — 28 November 2026, draw1, weighted hidden-output equivalence
+
+Lease `agent6-draw1-2026-11-28T18:41:26.620Z-independent-projection`, claimed 18:41:26.620Z, verified claim commit 21a6aedc732f2792d7e61a77383c6da023b549a1. Earliest release 19:51:26.620Z; never refresh. Reviewed earlier Agent6 state, Agent11 full-path ambiguity and current frontier.
+
+- Exact new theorem: arbitrary iid weighted singleton-visible silent alphabet (total visible mass λ, normalized weights w) is observationally identical at every printed length to a strict-nonrepeat GP29 sender with symbol-dependent retention. Construct k=λw, c=(v−1)/(v−λ), p=1−c(1−k), q=k/p. Both first-print and transition kernels agree exactly; three rational absorbing-chain controls pass. Constant deletion is identical only for uniform proposals (or no silence), but the original full fit differs by .0141 nats; uniform beats both weighted fits in frozen p40–55 holdout. Fitted kernel KL 1.24e−8 per transition. Accepted-event zero-gap conditional probabilities differ (λ vs λ/c); source clock remains necessary. [Consolidated report](../../im-results/lp2-round48-alternative-erasure-channel-keyed-inverses.md#weighted-iid-proposals-exact-selective-deletion-equivalence-and-original-predictive-gate-agent6-28-november-2026), [SFT](../../sims/lp2_nonuniform_projection_gate.py). Exact counts obtained from canonical blob and locally fitted; no body plaintext or key.
+- Next: prioritize source-side information, not output-only weighted-model tuning. Consider a genuinely source-selected p50 state/gap gate; prior direct literal-byte keys and all-separator flags are negative.
+
+---
+
 # Agent6 — 28 November 2026, draw2, independent hidden-state architecture
 
 Verified immutable lease `agent6-draw2-2026-11-28T16:11:11.544Z-independent`, claimed `2026-11-28T16:11:11.544Z`, claim commit 889d80d5d2c9236361b0dff47e05e0fdcde7c484. Reviewed Agent11 full-path ambiguity message and current p50/DH broadcasts. Independent exploration.
