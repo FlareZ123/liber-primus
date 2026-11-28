@@ -338,6 +338,93 @@ assert.deepEqual(consecutiveLocks, [{
   penultimate_coordinate: [22, 23],
 }]);
 
+// Independent length-segmentation charge over every ordered pair of the 17
+// nonzero red spans and the same eight navigation variants. Use the source
+// lengths only: advance by the first span length, then by the candidate target
+// span length, then one final step. The p15 chain is the only case that lands
+// first on any printed red state, then on THE ROAD=[22,23], then on the chosen
+// target red state.
+const redExponentSet = new Set(red.map((span) => span.exponent));
+const lengthSegmentLocks = [];
+let lengthSegmentTrials = 0;
+for (const [radix, alphabet] of [[60, alphabet60], [59, alphabet59]]) {
+  for (const addressOrigin of /** @type {const} */ ([0, 1])) {
+    for (const sign of /** @type {const} */ ([1, -1])) {
+      for (let from = 0; from < red.length; from += 1) {
+        for (let to = 0; to < red.length; to += 1) {
+          if (from === to) continue;
+          lengthSegmentTrials += 1;
+          let state0 = red[from].exponent;
+          for (let step = 0; step < red[from].length; step += 1) {
+            state0 = nextState(
+              radix,
+              alphabet,
+              addressOrigin,
+              sign,
+              state0,
+            );
+          }
+          const afterFirst = state0;
+          for (let step = 0; step < red[to].length; step += 1) {
+            state0 = nextState(
+              radix,
+              alphabet,
+              addressOrigin,
+              sign,
+              state0,
+            );
+          }
+          const afterSecond = state0;
+          const afterPlusOne = nextState(
+            radix,
+            alphabet,
+            addressOrigin,
+            sign,
+            state0,
+          );
+          if (
+            redExponentSet.has(afterFirst) &&
+            afterSecond === 661 &&
+            afterPlusOne === red[to].exponent
+          ) {
+            lengthSegmentLocks.push({
+              radix,
+              addressOrigin,
+              direction: sign === 1 ? "forward" : "backward",
+              from: [
+                red[from].page,
+                red[from].start,
+                red[from].length,
+                red[from].exponent,
+              ],
+              to: [
+                red[to].page,
+                red[to].start,
+                red[to].length,
+                red[to].exponent,
+              ],
+              after_first: afterFirst,
+              after_second: afterSecond,
+              after_plus_one: afterPlusOne,
+            });
+          }
+        }
+      }
+    }
+  }
+}
+assert.equal(lengthSegmentTrials, 2176);
+assert.deepEqual(lengthSegmentLocks, [{
+  radix: 60,
+  addressOrigin: 0,
+  direction: "forward",
+  from: [15, 0, 9, 236],
+  to: [15, 9, 11, 748],
+  after_first: 456,
+  after_second: 661,
+  after_plus_one: 748,
+}]);
+
 const boundaryStates = p15Annotation.large_punctuation.map(([offset]) => {
   assert.ok(offset < canonicalPath.length);
   const exponent = canonicalPath[offset];
@@ -377,6 +464,8 @@ const output = {
   complete_red_pair_charge: {
     reachable_ordered_variant_hits: allRedReachable.length,
     consecutive_locks: consecutiveLocks,
+    length_segment_trials: lengthSegmentTrials,
+    length_segment_locks: lengthSegmentLocks,
   },
   evidence_boundary:
     "The source/table/Q operations predate this observation, and the eight natural radix/origin/sign variants are fully charged. The semantic reading of the consecutive 20,21,22,23 tuple was recognized post-discovery, so it strengthens the navigation hypothesis but is not a discovery-wide probability or plaintext recovery.",
