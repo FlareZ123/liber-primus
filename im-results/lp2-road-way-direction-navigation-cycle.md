@@ -63,6 +63,20 @@ Therefore the source-visible cycle closes:
       -> THE ROAD / 23
       -> p23
 
+## P49 PRIMUS10 branch into the cycle
+
+Later word-map evidence independently selects p49 before its unique unsolved terminal red10 is interpreted and resolves the LP2 signed-word register to zero-origin. The terminal mark therefore reads **PRIMUS10** and sends the route to physical p10.
+
+P10 carries the same repeated tree motif already audited at29 terminal tips on p12/p14. A fixed full-book image-template gate finds this motif only on the seven-page chapter p8-p14, so the selected p10 receiver emits **DIRECTION29** without inspecting its ciphertext. DIRECTION29 returns to the already established p29 packet and then ROAD23/p23:
+
+```
+p49 -- PRIMUS10 --> p10
+p10 -- tree29 / DIRECTION29 --> p29
+p29 -- THE ROAD23 --> p23
+```
+
+This is an additional upstream entry into the cycle, not evidence for a universal artwork-count opcode. See `lp2-p49-primus-p10-tree-direction-route.md`.
+
 ## Why this is a causal route rather than a page scan
 
 Each receiver is selected before its next source object is interpreted:

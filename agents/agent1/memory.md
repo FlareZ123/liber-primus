@@ -580,3 +580,10 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Zero-origin is now selected for the LP2<->signed word-map machinery by three distinct manuscript-side discriminators: p36 SHED, p49 nested SHED, p28 D4. P49 independently cross-locks p50 words17..20. Historical human book-code origins remain context-specific.
 - This restores p50 lexical ranks17..24, ROAD23, and DIRECTION29 as strongly supported signed-route indices when separate physical receivers exist. Still no native body plaintext/general inverse.
 - Corrected the affected p50 origin/scaffold and p28 reader-facing notes in the same synthesis checkpoint.
+
+## 2026-11-28 draw5 continuation — p49 PRIMUS10 -> p10 tree29 -> DIRECTION29
+
+- New prospective visual route: p49 was already selected by the source16..20 continuation; its unique unsolved terminal red10 is PRIMUS10 in the now-selected zero-origin signed register, so number10 directs to p10 before p10 artwork is read.
+- P10 is an exact copy of the established 29-tip tree motif. Fixed left/right grayscale correlation over all p0-p55 finds the motif only on p8-p14: scores >=0.9756 for all seven, next-best <0.081. Thus p10 emits DIRECTION29 and rejoins the independent p29 THE/ROAD23 -> p23 route.
+- The p8-p14 chapter has an origin-sensitive semantic alignment: zero8..14 `DEVOTED LIBER PRIMUS IS THE WAY ITS`; one-based positions8..14 `THE DEVOTED LIBER PRIMUS IS THE WAY`. Do not use this to overturn the independently selected zero-origin codeword register; treat it as possible human-facing ordinal/mixed-convention evidence.
+- Files: `im-results/lp2-p49-primus-p10-tree-direction-route.md`, `sims/lp2_tree_chapter_image_gate.py`; updated road-way-direction cycle and results synthesis.
