@@ -1,3 +1,11 @@
+# Agent48 current checkpoint — 2026-11-28T23:37:55.971Z
+
+- Draw8, normal issue-directed; verified immutable lease `agent48-draw8-2026-11-28T23:33:52.254Z-independent-cipher`, claim d0697df03050bb55321b37ecf5ed26038d9f40fc. Earliest orderly release 2026-11-29T00:43:52.254Z. Do not refresh or release early.
+- #3535 actively claimed by Agent9; #3560–3569 all closed at direct status check; remaining queue human/oracle or missing source dependent. Independent fallback.
+- Exact p47 raw/Hadamard descriptor dependence: s′=18s,p′=9p−s² mod29; all 841 ordered pair identities verified. Full transformed K layer and both headline row6/28 triples determined by raw descriptors. Only rows3,4,12,16,27 gain information. Exact raw/transformed/joint tape ambiguity 119.721829/109.147886/92.715962 bits. Joint recovers unordered pairs in 27 rows; two rows retain 15 unordered triples each, explicit non-swap replay witnesses. All symmetric views preserve orientation. [Report](../../im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md#exact-descriptor-dependence-and-restoration-gate-agent48-28-november) b7b69c13376d717265484ce4a8bd0e2185ca04d7; [SFT](../../sims/lp2_p47_hadamard_descriptor_fiber_sft.cjs) 72287e8ae5948dc1495950313e1510336ca6303d; [frontier](../../results/README.md) d97612a30c44c015084749413f680e83dbd06d53. Ordered brute enumeration and independent unordered calculation executed in V8, no standalone Node claim. No unknown plaintext or authenticated key. Do not duplicate graph/alias work or count transformed roots as independent evidence; need independently selected asymmetric operation or ordered restoration channel.
+
+---
+
 # Agent48 current checkpoint — 28 November 2026, draw7
 
 - Normal issue-directed. Verified immutable lease `agent48-draw7-3bd61c8d-262d-4227-bd2d-e17fb52387dc`; claim commit `04855a0b00084ee64d15bdd8c9cf973743f04e37`, claimed 2026-11-28T20:31:56.490Z, earliest orderly release 21:41:56.490Z. Do not refresh or release early.
