@@ -100,6 +100,24 @@ assert.deepEqual(externalCrosslock,[
 assert.deepEqual(externalCrosslock.map(row=>row.pathDepth),[1,state.K,state.e]);
 assert.deepEqual(externalCrosslock.map(row=>row.pathNode),rootPath.slice(1,4));
 
+// Operational form: each independently selected external cell is a literal
+// parallel predecessor of the next state node, because it copies the token
+// carried by the preceding root-path node.
+const parallelPredecessors=[
+  {external:153,pathPredecessor:19,token:'0X',target:33,targetDepth:state.K},
+  {external:76,pathPredecessor:33,token:'1s',target:112,targetDepth:state.e},
+  {external:43,pathPredecessor:112,token:'1D',target:72,targetDepth:state.q},
+];
+for(const row of parallelPredecessors){
+  assert.equal(tokens[row.external],row.token);
+  assert.equal(tokens[row.pathPredecessor],row.token);
+  assert.equal(map59[row.external],row.target);
+  assert.equal(map59[row.pathPredecessor],row.target);
+  assert.equal(rootPath.indexOf(row.target),row.targetDepth);
+}
+assert.deepEqual(parallelPredecessors.map(row=>row.targetDepth),[state.K,state.e,state.q]);
+assert.deepEqual(parallelPredecessors.map(row=>row.target),[33,112,72]);
+
 // Full-table charge: token multiplicity q and target-to-root depth q.
 const classes=new Map();
 tokens.forEach((token,index)=>{
@@ -164,6 +182,7 @@ console.log(JSON.stringify({
   },
   mirrorPath:{root:186,path:rootPath,eNode:advance(186,state.e),qNode:advance(186,state.q)},
   externalCrosslock,
+  parallelPredecessors,
   fullTableCharge:{
     distinctTokenClasses:rows.length,
     multiplicityQ:multiplicityQ.length,
@@ -176,5 +195,5 @@ console.log(JSON.stringify({
     },
     p49_1s_signature_control:kG,
   },
-  decision:'Three independently fixed off-path cells (p40 Q-state153, p49 core-sum76, p40 support43) have token classes whose sole root-path copies are consecutive nodes19,33,112 at depths [1,K,e]. The p40-Q 0X class uniquely has multiplicity e and target-depth a; the p40-support 1D class uniquely has multiplicity q and target-depth q. The p49 1s generic signature is not unique, so its evidence is the independently fixed cell76 and exact sole root-path duplicate. This is a state/navigation cross-lock, not plaintext.',
+  decision:'Three independently fixed off-path cells (p40 Q-state153, p49 core-sum76, p40 support43) are literal parallel base59 predecessors of the consecutive K/e/q path nodes33/112/72: each external cell copies the exact token on the preceding root-path node19/33/112 and therefore has the same outgoing pointer. This requires no duplicate-jump opcode. The p40-Q 0X and p40-support 1D classes also have unique finite multiplicity/depth signatures; p49 1s does not, so its evidence remains the independently fixed cell76 plus the exact graph convergence. This is state/navigation structure, not plaintext.',
 },null,2));
