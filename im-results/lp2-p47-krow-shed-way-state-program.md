@@ -170,6 +170,51 @@ There is exactly **one** hit: **p47 start38**. Adding the three SUM checks `[7,2
 
 This supplies a candidate authored row-navigation opcode rather than a post-hoc semantic choice. In particular, the first state-directed edge from K is unambiguously **13**, the same WAY13 receiver independently established on physical p13.
 
+## The direction cycle has a held-out physical-page state receiver
+
+Under the same authenticated numbers-as-direction rule, the numeric cycle
+
+```text
+2 -> 13 -> 7 -> 2
+```
+
+also selects physical pages
+
+```text
+p2 -> p13 -> p7 -> p2.
+```
+
+Their complete original rune counts were not used to derive the q-layer PRODUCT cycle:
+
+```text
+p2   count201 -> 27 mod29 = -K
+p13  count272 -> 11 mod29 = A^-1
+p7   count208 ->  5 mod29 = g.
+```
+
+So the directed page triple independently reads:
+
+```text
+[-K, A^-1, g] = [27,11,5].
+```
+
+The individual residues are not globally unique, but the receiver-first structure is useful:
+
+- **p2 is the sole unknown rune page with full-page residue27=-K**;
+- residue11 occurs on p13,p33,p42;
+- residue5 occurs on p1,p7,p32,p51,p53;
+- the PRODUCT cycle selects p13 and p7 before those count aliases are considered.
+
+P13 is independently typed as the WAY13 tree receiver (13 roots, 29 total tips), and p7 is independently a central state-transfer page whose five visible dots and red-polynomial route feed the p8 state machinery. Therefore the cycle does not land on three previously untyped pages.
+
+This also supplies a concrete continuation for a prior unresolved branch. The Q-tail **THE PATH** route had already produced `[K,-K]=[2,27]` and, under numbers-as-direction, selected `p2,p27`; that report explicitly retained p2 as a self-directed side node while p27 returned to the main state route. The new K-rooted PRODUCT cycle starts at the same state value **K=2** and gives that p2 node an executable continuation:
+
+```text
+p2 -> p13(WAY13) -> p7 -> p2.
+```
+
+This composition was not needed to discover the p47 cycle, so it is best treated as a cross-route state lock rather than another independent probability claim.
+
 ## Causal continuation: WAY13 already has a source-visible receiver
 
 The output is not an isolated English-looking pair. Before this result, the independent ROAD/WAY/DIRECTION navigation cycle had established:
