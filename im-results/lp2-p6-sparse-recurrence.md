@@ -57,3 +57,18 @@ OMP_NUM_THREADS=4 /tmp/p6-order6 < /tmp/p6-observations.txt
 ## Decision
 
 Do not treat the provisional local additive key vectors as samples from a common ordinary continuous order≤6 affine LFSR, including all homogeneous instances. This is an exact conditional incompatibility, stronger than failure to score plausible language. It does not falsify the receiver-location construction, rule out higher order, changing states, nonlinear feedback, other clocks, or demonstrate the candidate words are plaintext. The 13 cribs were public before this test; the algorithmic split is not a historically sealed holdout. Source-selected key generation remains missing.
+
+## Distinct direct field-state alphabet action
+
+A second exact recovery test changes the cipher rather than extending the additive key fit. Use the independently identified field GF(29²) with u²=3u+8 and a completely secret affine generator S[t+1]=a*S[t]+b+f[t], nonzero a, arbitrary b and seed. Unlike the earlier scalar/pair additive-key gate, a field state directly selects a permutation of the 29 rune alphabet:
+
+- Affine maps: P=x*C+y or P=y*C+x, with the multiplier nonzero; include their inverses.
+- Projective maps: represent C as [C:1] or [1:C], multiply by S=x+yu in the field, then project to the corresponding coordinate ratio. For the single removed projective infinity point, apply the same multiplication a second time if the first image is infinity. This is exact cycle-walking on the 30-point projective line and gives a genuine permutation of all 29 finite symbols for every nonzero S. Include the inverse permutations.
+
+All per-state maps are checked for bijectivity. Test two global clocks (ordinary physical and removing only the three frozen markers) and three fixed forcings (none, literal p50 bytes in base29, or printed digit pairs), for 48 presentations. Physical global positions of removed markers are 8877, 10052, 10356. Training p30–38 contains 35 candidate rune pairs; p39–42 contains 22.
+
+For each presentation, precompute the exact state fibers for two consecutive training (C,P) pairs. For every nonzero a and each possible pair of anchor states, derive b and the initial seed algebraically. Evaluate the remaining sparse observations. This is complete enumeration of the stated family, not heuristic search or a language threshold.
+
+**Result:** 31,610,880 anchor/state-multiplier candidates across the 48 original presentations; zero fit even the training observations, hence no held or complete-body candidate. All 48 independently parameterized control presentations retain their planted generator and predict all 22 held coordinates. Eight unforced projective controls have exactly 28 full survivors (the expected field-scalar projective gauge); the other 40 controls have one. Control parameters are chosen deterministically to ensure each sampled output is defined, not to guarantee that an affine map is valid at every unobserved position. This is a sparse action-recovery calibration, not a full native-prose plant.
+
+[Direct field-action SFT](../sims/lp2-p6-sparse-field-action.cjs), commit `0624c16f54591f200b2ff0690efd343d2087de15`, executed V8 core on canonical repo inputs, standalone Node wrapper supplied. This rejects both linear affine and source-field projective alphabet action interpretations of the specified common generator, conditional on the provisional corridor. It does not exclude unrelated state generation, alternate projective point removal or different target plaintext. The p3 field itself remains intact.
