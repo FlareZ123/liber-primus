@@ -500,9 +500,9 @@ assert.deepEqual(nestedSquares[1], [
   [4,9,6,5,6],
 ]);
 assert.deepEqual(nestedSquares[2], [
-  [4,3,4],
-  [4,4,7],
-  [4,5,3],
+  [q,e,q],
+  [q,q,g+K],
+  [q,g,e],
 ]);
 assert.deepEqual(nestedSquares[3], [[q]]);
 
@@ -1090,9 +1090,34 @@ for (const [polyName, polynomial, seedName, seed] of [
 assert.ok(lfsrResults.every((x) => x.score < nativeMin));
 
 // P57 now selects the centered 3x3, and p8 has exactly 243 black runes = 81*3.
+const inner3 = nestedSquares[2];
+assert.deepEqual(inner3[1], [q, q, g + K]);
+assert.deepEqual(transpose(inner3)[1], [e, q, g]);
+
+// Its characteristic polynomial supplies a source-selected cubic recurrence.
+// Freeze the two most literal seeds from the selected inner square: printed
+// center row and printed center column. Test only ordinary +/- consumption.
+const inner3Recurrence = nestedCharacteristic[2].slice(1);
+const inner3RecurrenceResults = [];
+for (const [seedName, seed] of [
+  ['center-row', inner3[1]],
+  ['center-column', transpose(inner3)[1]],
+]) {
+  const key = lfsr(inner3Recurrence, seed, p8Black.length);
+  for (const sign of [-1, 1]) {
+    const decoded = p8Black.map((x, i) => mod(x + sign * key[i]));
+    inner3RecurrenceResults.push({
+      seed: seedName,
+      sign,
+      score: score(decoded),
+      ioc: ioc(decoded),
+    });
+  }
+}
+assert.ok(inner3RecurrenceResults.every((x) => x.score < nativeMin));
+
 // Freeze the four ordinary Hill presentations: M, M^-1 and their transposes,
 // applied to consecutive printed triples with no phase, shift, or fitted key.
-const inner3 = nestedSquares[2];
 const inner3Inverse = inverseMatrix29(inner3);
 const hillBlocks = (operator, receiver) => {
   assert.equal(receiver.length % operator.length, 0);
@@ -1139,6 +1164,8 @@ console.log(JSON.stringify({
     hEmergeProducts: H(emergeProducts),
     fiveWindowPRootHits,
     threeWindowStateHits,
+    inner3StateTile: inner3,
+    inner3RecurrenceResults,
     directInner3Hill: inner3HillResults
   },
   status: 'PASS',
