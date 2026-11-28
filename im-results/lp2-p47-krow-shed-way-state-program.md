@@ -229,6 +229,39 @@ K-layer: p5:51,  p31:93, p47:38
 
 This is useful because it does not ask for the favorable state-numbered cycle nodes. The source-selected p47 receiver is the sole window where all three recursive SHED depths simultaneously have the same state-shaped graph cardinalities.
 
+### SUM defines a second, independently state-valued automaton
+
+The companion descriptor coordinate is structured under the **same** frozen row domain and SHED depths. Treat each row's SUM residue as the next row index, without changing any other convention.
+
+The exact SUM attractors are:
+
+| layer | SUM attractors | state reading | basin sizes |
+| --- | --- | --- | --- |
+| **a=6** | `7→20→23→7`; `14→22→19→21→24→14` | `g+K→qg→p→g+K`; `b-1→p-1→B→p-K→-g→b-1` | `3=e`, `26=-e` |
+| **q=4** | `0→0`; `19→19`; `8→23→17→24→16→9→8` | `F`; `B`; `A→p→b+K→-g→b+1→q+g→A` | `1,1,27=-K` |
+| **K=2** | `0→19→15→0`; `8→28→8` | `F→B→b→F`; `A→-1→A` | `6=a`, `23=p` |
+
+The topology cardinalities are themselves state-sized:
+
+- a-layer cycle lengths `3,5 = e,g`, attractor total `8=A`, transient total `21=p-K`;
+- q-layer cycle lengths `1,1,6 = 1,1,a`, attractor total `8=A`, transient total `21=p-K`;
+- K-layer cycle lengths `2,3 = K,e`, attractor total `5=g`, transient total `24=-g`, with basins exactly `p` and `a`.
+
+Again, the algebraic naming is post-discovery. The finite control is not. Across all 3,870 matched windows:
+
+```text
+SUM a-topology [(3,3),(5,26)]                    1 hit  -> p47:38
+SUM q-topology [(1,1),(1,1),(6,27)]              9 hits
+SUM K-topology [(2,23),(3,6)]                    4 hits
+all three SUM topologies jointly                   1 hit  -> p47:38
+SUM+PRODUCT topology at each individual layer      1 hit  -> p47:38
+all six SUM/PRODUCT topologies jointly              1 hit  -> p47:38
+```
+
+The q-layer's nine SUM-topology hits and the PRODUCT topology's three hits intersect only at p47:38; the K-layer's four SUM-topology hits and three PRODUCT hits likewise intersect only there. This is not a product-only language fit: **both coordinates of the canonical descriptor pair independently carry compatible finite-state structure on the same source-selected rectangle.**
+
+It still does not prove that SUM or PRODUCT is an encryption primitive. The manuscript never explicitly names this descriptor construction, and these automata are many-to-one. Their value is a stronger structural case that the p47 rectangle is an authored state/navigation object and that a missing body inverse should consume this state rather than reinterpret the graph itself as plaintext.
+
 ### Complete matched-window control
 
 Charge every one of the **3,870** page-local 174-rune windows with the same 29×6 reshape and the same recursive SHED layers.
@@ -350,7 +383,8 @@ What is established computationally:
 - every nonempty SHED depth has exactly two PRODUCT attractors composed entirely of recovered state values/one-operation expressions: a-layer `{-e}` plus `{1,p-1,b}`, q-layer `{K,b-K,g+K}` plus `{1,-g}`, and K-layer `{F,K,p+K,q}` plus `{p-K,p,-g}`;
 - each layer's exact two-attractor signature occurs only at p47 start38 among all3,870 same-sized windows; all three jointly leave the same sole hit (nested controls, not independent probabilities);
 - the DH/state fields split into deterministic basins at each layer, including q-layer `{p,g}` versus `{a,b,A,B,K,e,q}` and K-layer `{p}` versus all eight remaining recovered fields;
-- even after discarding attractor-node identities, the three layer topologies encode state-sized cycle/basin cardinalities and their joint topology occurs only at p47 start38 among all3,870 matched windows;
+- even after discarding attractor-node identities, the three PRODUCT layer topologies encode state-sized cycle/basin cardinalities and their joint topology occurs only at p47 start38 among all3,870 matched windows;
+- the companion SUM coordinate independently closes into recovered-state automata at all three SHED depths; its three topology signatures jointly occur only at p47 start38, and SUM+PRODUCT topology intersects uniquely at p47 on every layer;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -369,4 +403,4 @@ This later selector fixes the same endpoint without opening group47's rune value
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all six attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all PRODUCT and SUM attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.

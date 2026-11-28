@@ -167,6 +167,18 @@ const fullLayerDescriptors = rows.map((row) => descriptor(row));
 const kLayerDescriptors = rows.map((row) => descriptor(row.slice(2, -2)));
 const fullProductMap = fullLayerDescriptors.map((d) => d.product);
 const kProductMap = kLayerDescriptors.map((d) => d.product);
+const fullSumMap = fullLayerDescriptors.map((d) => d.sum);
+const qSumMap = qLayerDescriptors.map((d) => d.sum);
+const kSumMap = kLayerDescriptors.map((d) => d.sum);
+assert.deepEqual(fullSumMap, [
+  26,15,3,11,0,14,21,20,0,4,11,22,0,9,22,9,18,14,10,21,23,24,19,7,14,15,16,12,13,
+]);
+assert.deepEqual(qSumMap, [
+  0,16,7,12,14,3,3,24,23,8,20,26,9,2,18,12,9,24,12,19,6,4,1,17,16,9,10,26,20,
+]);
+assert.deepEqual(kSumMap, [
+  19,16,21,9,11,6,8,16,28,1,9,6,23,7,9,0,4,14,19,15,17,12,17,14,15,24,14,2,8,
+]);
 assert.deepEqual(fullProductMap, [
   6,22,23,0,0,26,26,6,1,24,19,0,0,0,6,1,0,7,22,12,8,2,15,15,6,17,26,0,17,
 ]);
@@ -193,6 +205,31 @@ assert.equal(kProductMap[4], 0);
 assert.equal(kProductMap[21], 23);
 assert.equal(kProductMap[23], 24);
 assert.equal(kProductMap[24], 21);
+
+// Exact SUM attractors under the same row-as-direction convention.
+assert.equal(fullSumMap[7], 20);
+assert.equal(fullSumMap[20], 23);
+assert.equal(fullSumMap[23], 7);
+assert.equal(fullSumMap[14], 22);
+assert.equal(fullSumMap[22], 19);
+assert.equal(fullSumMap[19], 21);
+assert.equal(fullSumMap[21], 24);
+assert.equal(fullSumMap[24], 14);
+
+assert.equal(qSumMap[0], 0);
+assert.equal(qSumMap[19], 19);
+assert.equal(qSumMap[8], 23);
+assert.equal(qSumMap[23], 17);
+assert.equal(qSumMap[17], 24);
+assert.equal(qSumMap[24], 16);
+assert.equal(qSumMap[16], 9);
+assert.equal(qSumMap[9], 8);
+
+assert.equal(kSumMap[0], 19);
+assert.equal(kSumMap[19], 15);
+assert.equal(kSumMap[15], 0);
+assert.equal(kSumMap[8], 28);
+assert.equal(kSumMap[28], 8);
 assert.equal(qProductMap[1], 24);
 assert.equal(qProductMap[24], 1);
 
@@ -253,6 +290,11 @@ function topologySignature(descriptors) {
   })).sort((left, right) => left.cycle - right.cycle || left.basin - right.basin);
 }
 
+/** @param {number[]} map */
+function topologyFromMap(map) {
+  return topologySignature(map.map((value) => ({ product: value })));
+}
+
 const threeCycleBasin = [];
 const twoCycleBasin = [];
 for (let row = 0; row < 29; row += 1) {
@@ -286,9 +328,34 @@ const targetTopologies = [
   [{ cycle: 2, basin: 12 }, { cycle: 3, basin: 17 }],
   [{ cycle: 3, basin: 4 }, { cycle: 4, basin: 25 }],
 ];
+const targetSumTopologies = [
+  [{ cycle: 3, basin: 3 }, { cycle: 5, basin: 26 }],
+  [{ cycle: 1, basin: 1 }, { cycle: 1, basin: 1 }, { cycle: 6, basin: 27 }],
+  [{ cycle: 2, basin: 23 }, { cycle: 3, basin: 6 }],
+];
 assert.deepEqual(topologySignature(fullLayerDescriptors), targetTopologies[0]);
 assert.deepEqual(topologySignature(qLayerDescriptors), targetTopologies[1]);
 assert.deepEqual(topologySignature(kLayerDescriptors), targetTopologies[2]);
+
+assert.deepEqual(topologyFromMap(fullSumMap), targetSumTopologies[0]);
+assert.deepEqual(topologyFromMap(qSumMap), targetSumTopologies[1]);
+assert.deepEqual(topologyFromMap(kSumMap), targetSumTopologies[2]);
+
+assert.deepEqual(terminalCycleSet(fullSumMap.map((product) => ({ product })), 7), [7,20,23]);
+assert.deepEqual(terminalCycleSet(fullSumMap.map((product) => ({ product })), 14), [14,19,21,22,24]);
+assert.deepEqual(terminalCycleSet(qSumMap.map((product) => ({ product })), state.F), [state.F]);
+assert.deepEqual(terminalCycleSet(qSumMap.map((product) => ({ product })), state.B), [state.B]);
+assert.deepEqual(terminalCycleSet(qSumMap.map((product) => ({ product })), state.A), [8,9,16,17,23,24]);
+assert.deepEqual(terminalCycleSet(kSumMap.map((product) => ({ product })), state.F), [0,15,19]);
+assert.deepEqual(terminalCycleSet(kSumMap.map((product) => ({ product })), state.A), [8,28]);
+
+// SUM topology cardinalities also reproduce state scalars.
+assert.equal(3 + state.g, state.A);        // a-layer attractor nodes
+assert.equal(MOD - state.A, state.p - state.K);
+assert.equal(1 + state.a + 1, state.A);   // q-layer attractor nodes
+assert.equal(MOD - state.A, state.p - state.K);
+assert.equal(state.K + state.e, state.g); // K-layer attractor nodes
+assert.equal(MOD - state.g, mod(-state.g));
 
 // Topology-only state identities. These were not used to select the window.
 assert.equal(1 + state.e, state.q);
@@ -345,6 +412,10 @@ const kLayerCycleSignatureHits = [];
 const allLayerCycleSignatureHits = [];
 const topologyHits = [[], [], []];
 const jointTopologyHits = [];
+const sumTopologyHits = [[], [], []];
+const jointSumTopologyHits = [];
+const jointSumProductLayerHits = [[], [], []];
+const jointAllDescriptorTopologyHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -383,6 +454,25 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
       if (matches) topologyHits[layer].push({ page: page.page, start });
     });
     if (topologyMatch.every(Boolean)) jointTopologyHits.push({ page: page.page, start });
+
+    const sumTopologies = [
+      topologyFromMap(full.map((d) => d.sum)),
+      topologyFromMap(q.map((d) => d.sum)),
+      topologyFromMap(k.map((d) => d.sum)),
+    ];
+    const sumTopologyMatch = sumTopologies.map(
+      (value, layer) => JSON.stringify(value) === JSON.stringify(targetSumTopologies[layer]),
+    );
+    sumTopologyMatch.forEach((matches, layer) => {
+      if (matches) sumTopologyHits[layer].push({ page: page.page, start });
+      if (matches && topologyMatch[layer]) {
+        jointSumProductLayerHits[layer].push({ page: page.page, start });
+      }
+    });
+    if (sumTopologyMatch.every(Boolean)) jointSumTopologyHits.push({ page: page.page, start });
+    if (sumTopologyMatch.every(Boolean) && topologyMatch.every(Boolean)) {
+      jointAllDescriptorTopologyHits.push({ page: page.page, start });
+    }
 
     const fullLayerCycleSignature =
       full[26].product === 26
@@ -473,6 +563,34 @@ assert.deepEqual(topologyHits, [
 ]);
 assert.deepEqual(jointTopologyHits, [{ page: 47, start: 38 }]);
 
+assert.deepEqual(sumTopologyHits, [
+  [{ page: 47, start: 38 }],
+  [
+    { page: 4, start: 41 },
+    { page: 13, start: 38 },
+    { page: 23, start: 14 },
+    { page: 25, start: 87 },
+    { page: 30, start: 33 },
+    { page: 42, start: 55 },
+    { page: 43, start: 95 },
+    { page: 46, start: 47 },
+    { page: 47, start: 38 },
+  ],
+  [
+    { page: 3, start: 29 },
+    { page: 16, start: 18 },
+    { page: 24, start: 50 },
+    { page: 47, start: 38 },
+  ],
+]);
+assert.deepEqual(jointSumTopologyHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(jointSumProductLayerHits, [
+  [{ page: 47, start: 38 }],
+  [{ page: 47, start: 38 }],
+  [{ page: 47, start: 38 }],
+]);
+assert.deepEqual(jointAllDescriptorTopologyHits, [{ page: 47, start: 38 }]);
+
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
   classification: "source-selected semantic/state readout; no general body plaintext inverse",
@@ -522,6 +640,16 @@ console.log(JSON.stringify({
         topology_signatures: targetTopologies,
         topology_hits: topologyHits,
         joint_topology_hits: jointTopologyHits,
+        sum_maps: {
+          full_a_layer: fullSumMap,
+          q_layer: qSumMap,
+          inner_K_layer: kSumMap,
+        },
+        sum_topology_signatures: targetSumTopologies,
+        sum_topology_hits: sumTopologyHits,
+        joint_sum_topology_hits: jointSumTopologyHits,
+        joint_sum_product_layer_hits: jointSumProductLayerHits,
+        joint_all_descriptor_topology_hits: jointAllDescriptorTopologyHits,
       },
     },
     physical_page_receiver: {
@@ -531,6 +659,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Even topology-only cycle/basin cardinalities reproduce state arithmetic, and the three-layer topology jointly occurs only at p47 start38 across all 3,870 matched windows.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Both SUM and PRODUCT define state-valued automata at every nonempty SHED depth. Their topology-only cycle/basin cardinalities jointly select p47 start38 across all 3,870 matched windows.",
 }, null, 2));
-console.log("SFT PASS: p47 SHED layers -> THE WAY -> state-valued PRODUCT graph topology");
+console.log("SFT PASS: p47 SHED layers -> dual SUM/PRODUCT state-valued graph topology");
