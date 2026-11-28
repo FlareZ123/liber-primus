@@ -76,6 +76,20 @@ The function word THE remains index17 here and is not collapsed onto THE1 or oth
 
 This is a strong new cross-route continuation, not established unknown-page plaintext. The immediate-successor interpretation was recognized after the p39:110 phrase, and the state/readout labels share the same authenticated 2016 source register. See [the consolidated WAY-codeword report](lp2-2016-wordmap-way-codewords.md) and [the transfer SFT](../sims/lp2_terminal_marker_rotation_transfer_sft.cjs), Windows Node22 **PASS 46156074496**.
 
+### P53: LIBER/WAY acts as local directions before state interpretation
+
+The terminal-red13 census independently selects p53's final word and fixes the oriented codeword `[9,13]=LIBER WAY`. Applying those two numbers literally from the start of the same visible red span (offset128) selects canonical boundaries **137..141**; the other ordinary start/end × 0/1-origin readings do not land on a word-boundary pair. The selected word `[9,8,6,11]` has descriptor
+
+```
+[4,5,25] = [q,g,-q],
+```
+
+unique among all 513 complete four-rune LP2 words, and H of that descriptor is `[8,0,5]=[A,F,g]`.
+
+The same endpoint pair also fixes authenticated source interval9..13, so the missing numbers are prospectively `{10,11,12}={PRIMUS,IS,THE}`. In the already fixed p53 red span, p53:165 is the unique H set-completer; it is also the sole wholly red five-rune word manuscript-wide whose H shell contains any consecutive source-index triple, namely `[10,11,12]`. Its raw endpoint pair `[6,5]` reverses p39's typed `[5,6]=EPIPHANY/SEEKS` pair.
+
+This supplies a second concrete realization of "numbers are the direction" inside a WAY-header receiver. It is state/navigation evidence, not recovered unknown-page plaintext: the full phrase `LIBER PRIMUS IS THE WAY` is an authenticated-source interval, and the local A=8 residue cross-link to p53:165 was recognized post-discovery. See [the p53 report](lp2-p53-liber-way-direction-state-interval.md) and [SFT](../sims/lp2_p53_liber_way_interval_completion_sft.cjs).
+
 ## Why p13 matters
 
 The p12/p2 Q-tail route had independently exposed a 29-terminal repeated tree motif on p12 after producing the signed words THE/PATH. That observation alone lacked a source-fixed traversal/receiver ordering.

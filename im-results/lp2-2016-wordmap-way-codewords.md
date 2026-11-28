@@ -393,38 +393,116 @@ The English strings are best classified as **source-selected candidate decoded i
 
 
 
-## P53 transfers the WAY-terminal orientation rule
+## P53 turns LIBER/WAY into a local direction/state receiver
 
-The p26 cycle orientation no longer rests only on interpreting its own terminal page mark. Charge the exact orientation rule across the unsolved terminal-mark family.
-
-There are **nine** p0–p55 pages whose final source object is a red 13-dot mark. Inspect only each page's final canonical word. Exactly one final word begins with GP0 value13:
+The terminal-WAY transfer is stronger than the earlier two-word fragment suggested. There are **nine** p0–p55 pages whose final source object is a red 13-dot mark. Inspect only each page's final canonical word. Exactly one final word begins with GP0 value13:
 
 ```
 p53 final word at177 = [13,9]
 raw word-map          = WAY LIBER.
 ```
 
-Preserve printed rune direction and align the unique leading `13=WAY` with the physically terminal red13 anchor. The forced cycle is
+Preserve printed rune direction and align the unique leading `13=WAY` with the physically terminal red13 anchor:
 
 ```
 [9,13] = LIBER WAY.
 ```
 
-Thus the same leading-WAY-to-terminal-WAY orientation used for p26 transfers to a **separately source-selected receiver family** without choosing a rotation by English quality. The short p53 output is only a fragment—it does not complete `LIBER PRIMUS IS THE WAY`—but it validates the orientation opcode itself.
+This remains a separately source-selected receiver family: p53 is fixed by the complete terminal-red13 census before any longer English clause is sought.
 
-Together the source-selected terminal-anchor examples are now:
+### Literal numbers-as-direction selects a whole state word
+
+The same page's terminal red span is fixed at offsets **128..179**. Apply the authenticated instruction "numbers are the direction" literally to the oriented endpoint numbers `LIBER=9` and `WAY=13`, using the red-span boundary as the local origin. Charge the four ordinary local choices (start/end × zero/one origin):
+
+```
+red-start, zero-origin: 128+9=137 ; 128+13=141  -> both canonical boundaries
+red-start, one-origin : 136..140                 -> not a boundary pair
+red-end,   zero-origin: 166..170                 -> not a boundary pair
+red-end,   one-origin : 167..171                 -> not a boundary pair
+```
+
+The sole boundary-preserving read selects exactly one four-rune word:
+
+```
+p53:137..141 = [9,8,6,11].
+```
+
+Its source-independent elementary descriptor is
+
+```
+(length, sum, product mod29) = [4,5,25] = [q,g,-q].
+```
+
+That descriptor occurs **only at p53:137** among all **513** source-aware complete four-rune words in p0–p55. Applying the already used outside-in H operation to the descriptor gives
+
+```
+H([q,g,-q]) = [8,0,5] = [A,F,g].
+```
+
+The first component also gives a post-discovery internal cross-lock: among the 12 word starts in the same red block, local start residue `A=8 mod29` occurs only at **p53:165**. `F=0` remains ambiguous (two starts) and `g=5` has one different start, so the route does not hide those controls.
+
+### The same endpoints predict the authenticated source interval
+
+Independently of that state readout, source positions9 and13 bound the already authenticated five-word clause
+
+```
+9      10      11 12  13
+LIBER  PRIMUS  IS THE WAY.
+```
+
+Thus `[9,13]` fixes the missing numeric set `{10,11,12}` before inspecting another p53 red word. Charge the established H operation only over the **12 complete words in the already fixed red span**. Exactly one contains all three predicted indices in its H image:
+
+```
+p53:165 raw = [6,0,12,19,5]
+H           = [1,11,10,19,12].
+```
+
+The output contains `{10,11,12}={PRIMUS,IS,THE}` as a set. H does **not** emit those three in source-clause order; the authenticated interval 9→13 supplies the ordering. This is therefore a **source-interval completion/cross-lock**, not a standalone plaintext decoder.
+
+Finite controls are unusually tight:
+
+- among all **317** source-aware complete five-rune words, only p0:117 and p53:165 contain all of `{10,11,12}` in H;
+- among the manuscript's **nine wholly red five-rune words**, p53:165 is the sole such hit;
+- target-free, p53:165 is the **only** wholly red five-rune H shell containing any ordinary consecutive source-index triple at all, and its sole triple is exactly `[10,11,12]`;
+- p53:165 raw endpoints are `[6,5]=SEEKS/EPIPHANY`, reversing the separately typed p39 pair `[5,6]=EPIPHANY/SEEKS`; only p4:62 and p53:165 among all 317 five-rune words have endpoint set `{5,6}`, and p53 is the only red one.
+
+The interval completion and the local `A=8` residue link converge on the same p53:165 receiver through different summaries, but the A-residue observation was recognized after p53:165 was already interesting and is recorded as corroboration rather than independent selection.
+
+### Classification
+
+P53 now supplies an executable human-scale sequence:
+
+```
+terminal red13 family
+ -> unique final leading13 word
+ -> LIBER9 / WAY13
+ -> literal local directions select p53:137
+ -> manuscript-unique [q,g,-q] state descriptor
+ -> H state [A,F,g]
+
+and independently
+
+LIBER9 / WAY13
+ -> authenticated source interval 9..13
+ -> predict {PRIMUS10,IS11,THE12}
+ -> unique p53-red H set completion at165.
+```
+
+This materially upgrades the WAY-header layer from an English fragment to a source-directed state/navigation mechanism. It still does **not** establish unknown LP2 body plaintext: the clause `LIBER PRIMUS IS THE WAY` comes from the already authenticated 2016 source, H does not output its interior in order, and the local A-residue bridge is post-discovery.
+
+Together the source-selected terminal-anchor examples are:
 
 ```
 p3  [13,23,2]       -> ROAD PATH WAY
 p39 [13,23,15,27]   -> ROAD WORDS ARE WAY
 p39 [13,6,17]       -> SEEKS THE WAY
 p26 [13,28,8,27,1]  -> THE DEVOTED ARE THE WAY
-p53 [13,9]           -> LIBER WAY
+p53 [13,9]           -> LIBER WAY -> source-directed p53 state/interval receivers
 ```
 
-Their receiver selectors differ, which is important: p3/p39 come from exact red punctuation geometry, p26 from the independent count/H address, and p53 from the complete terminal13-page final-word census.
+Do not generalize this into a direct word-map decoder for every LP2 word. The evidence comes from independently selected receivers, finite family charges and source-visible directions rather than a broad language scan.
 
-Do not generalize this into a direct word-map decoder for every LP2 word. A broad scan of all 13-leading words produces many accidental short source-word fragments. The evidence comes from **independently source-selected receivers** and the exact punctuation/state cross-locks, not from language fishing.
+Reproducer: [`sims/lp2_p53_liber_way_interval_completion_sft.cjs`](../sims/lp2_p53_liber_way_interval_completion_sft.cjs). Windows Node22 verified the directed receiver and interval controls in **PASS 46157330839**; the later SFT revision adds the explicitly labeled post-discovery A-residue cross-lock.
 
 ## Reproduction
 
