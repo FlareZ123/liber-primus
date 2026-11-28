@@ -1,0 +1,351 @@
+"use strict";
+
+/**
+ * SFT: p39 THE EPIPHANY WAY -> p50 self-page EPIPHANY5 -> p5 centered
+ * WAY-number twin -> physical p57 SHED/WITHIN/EMERGE operator.
+ *
+ * This is a navigation/operator handoff over already selected source objects.
+ * It does not decode unknown black-body plaintext.
+ *
+ * Run:
+ *   node sims/lp2_p39_epiphany_p5_way57_handoff_sft.cjs
+ */
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const { parseSharedCorpus } = require("./lp2_word_pages.cjs");
+
+const ROOT = path.resolve(__dirname, "..");
+const read = (relative) => fs.readFileSync(path.join(ROOT, relative), "utf8");
+
+const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
+const signed = read("resources/historical/cicada2016-4gq25-outguess.asc");
+const raw = read("resources/lp2-transcription.txt").replace(/\r/g, "");
+
+const MOD = 29;
+const mod = (value) => ((value % MOD) + MOD) % MOD;
+const page = (number) => corpus.pages.find((entry) => entry.page === number);
+const gridTokens = grid.pages.flatMap((entry) => entry.tokens);
+const runeIndex = new Map(corpus.runes.map((rune, index) => [rune, index]));
+
+assert.equal(gridTokens.length, 256);
+assert.equal(grid.bytes.length, 256);
+
+/** @param {number[]} values */
+function H(values) {
+  const out = [];
+  const half = Math.floor(values.length / 2);
+  for (let i = 0; i < half; i += 1) {
+    out.push(mod(values[i] - values[values.length - 1 - i]));
+  }
+  if (values.length % 2) out.push(values[half]);
+  for (let i = half - 1; i >= 0; i -= 1) {
+    out.push(mod(values[i] + values[values.length - 1 - i]));
+  }
+  return out;
+}
+
+/** @param {number[]} values */
+function rotateLeft(values) {
+  return values.slice(1).concat(values[0]);
+}
+
+const signedPrefix = signed.split("-----BEGIN PGP SIGNATURE-----")[0];
+const signedWords = signedPrefix.match(/[A-Za-z]+/g)
+  .map((word) => word.toUpperCase())
+  .slice(signedPrefix.match(/[A-Za-z]+/g)
+    .map((word) => word.toUpperCase()).indexOf("HELLO"));
+assert.equal(signedWords.length, 43);
+assert.deepEqual(
+  [signedWords[5], signedWords[13], signedWords[23]],
+  ["EPIPHANY", "WAY", "ROAD"],
+);
+
+// Transcript page 50 is the numerical grid and has no rune block.
+const parts = raw.split("%");
+/** @param {number} number */
+function physicalPart(number) {
+  return parts[number <= 49 ? number : number - 1] || "";
+}
+
+/**
+ * Parse complete page-local words. Printed line wraps do not split a word.
+ * @param {number} number
+ * @returns {Array<{start:number,end:number,values:number[]}>}
+ */
+function pageWords(number) {
+  const source = page(number).indices;
+  const block = physicalPart(number);
+  const words = [];
+  let offset = 0;
+  let start = 0;
+  let current = [];
+
+  function finish() {
+    if (!current.length) return;
+    words.push({ start, end: offset, values: current.slice() });
+    current = [];
+  }
+
+  for (const character of block) {
+    const value = runeIndex.get(character);
+    if (value !== undefined) {
+      assert.equal(source[offset], value);
+      if (!current.length) start = offset;
+      current.push(value);
+      offset += 1;
+    } else if (character === "/" || /\s/u.test(character)) {
+      // Printed wrapping remains inside the word.
+    } else {
+      finish();
+    }
+  }
+  finish();
+  assert.equal(offset, source.length);
+  return words;
+}
+
+/** @param {string} token */
+function base59Value(token) {
+  const alphabet = grid.alphabet;
+  const high = alphabet.indexOf(token[0]);
+  const low = alphabet.indexOf(token[1]);
+  assert.ok(high >= 0 && low >= 0);
+  return 59 * high + low;
+}
+
+// Source-selected p39 red triad and frozen H3 readout.
+const p39Red = page(39).indices.slice(119, 122);
+assert.deepEqual(p39Red, [27, 5, 15]);
+const p39H3 = H(p39Red);
+assert.deepEqual(p39H3, [12, 5, 13]);
+assert.deepEqual(
+  p39H3.map((value) => signedWords[value]),
+  ["THE", "EPIPHANY", "WAY"],
+);
+
+// The original p50 numerical table, addressed by physical p39 itself, points
+// to the middle codeword coordinate EPIPHANY=5 under both surviving radices.
+assert.equal(gridTokens[39], "05");
+assert.equal(grid.bytes[39], 5);
+assert.equal(base59Value(gridTokens[39]), 5);
+assert.equal(signedWords[grid.bytes[39]], "EPIPHANY");
+
+// Charge the p39 self-page pointer against the already existing short
+// WAY-codeword family, reconstructed from original rune coordinates.
+const codewords = [
+  {
+    id: "p3 ROAD PATH WAY",
+    page: 3,
+    values: rotateLeft(page(3).indices.slice(119, 122)),
+  },
+  {
+    id: "p7 ROAD EPIPHANY WAY",
+    page: 7,
+    values: H(page(7).indices.slice(191, 194)),
+  },
+  {
+    id: "p8 WAY IS THE WAY",
+    page: 8,
+    values: page(8).indices.slice(63, 67),
+  },
+  {
+    id: "p26 THE DEVOTED ARE THE WAY",
+    page: 26,
+    values: rotateLeft(page(26).indices.slice(16, 21)),
+  },
+  {
+    id: "p39 THE EPIPHANY WAY",
+    page: 39,
+    values: p39H3,
+  },
+  {
+    id: "p39 ROAD WORDS ARE WAY",
+    page: 39,
+    values: rotateLeft(page(39).indices.slice(122, 126)),
+  },
+  {
+    id: "p53 LIBER WAY",
+    page: 53,
+    values: rotateLeft(page(53).indices.slice(177, 179)),
+  },
+];
+
+assert.deepEqual(
+  codewords.map((entry) => entry.values.map((value) => signedWords[value]).join(" ")),
+  [
+    "ROAD PATH WAY",
+    "ROAD EPIPHANY WAY",
+    "WAY IS THE WAY",
+    "THE DEVOTED ARE THE WAY",
+    "THE EPIPHANY WAY",
+    "ROAD WORDS ARE WAY",
+    "LIBER WAY",
+  ],
+);
+
+const selfPageMapCharge = codewords.map((entry) => {
+  const token = gridTokens[entry.page];
+  const value60 = grid.bytes[entry.page];
+  const value59 = base59Value(token);
+  return {
+    id: entry.id,
+    page: entry.page,
+    token,
+    value60,
+    value59,
+    contains60: entry.values.includes(value60),
+    contains59: entry.values.includes(value59),
+  };
+});
+assert.deepEqual(
+  selfPageMapCharge
+    .filter((entry) => entry.contains60 || entry.contains59)
+    .map((entry) => [entry.id, entry.page, entry.token, entry.value60, entry.value59]),
+  [["p39 THE EPIPHANY WAY", 39, "05", 5, 5]],
+);
+
+// Reproduce the independent p5 WAY-number twin.
+const shared = parseSharedCorpus();
+assert.equal(shared.words.length, 2896);
+function wordValues(runes) {
+  return [...runes].map((rune) => {
+    const value = runeIndex.get(rune);
+    assert.notEqual(value, undefined);
+    return value;
+  });
+}
+const wayRunes = "ᚹᚪᚣ";
+const wayValues = wordValues(wayRunes);
+assert.deepEqual(wayValues, [7, 24, 26]);
+const ordinal = (values) => values.reduce((sum, value) => sum + value, 0);
+const prime = (values) => values.reduce(
+  (sum, value) => sum + corpus.prime[value],
+  0,
+);
+const wayNumbers = [ordinal(wayValues), prime(wayValues)];
+assert.deepEqual(wayNumbers, [57, 219]);
+
+const dualWayTwins = shared.words
+  .map((word) => ({ word, values: wordValues(word.runes) }))
+  .filter(({ values }) =>
+    ordinal(values) === wayNumbers[0] && prime(values) === wayNumbers[1]);
+assert.deepEqual(
+  dualWayTwins.map(({ word, values }) => [
+    word.startPage,
+    word.endPage,
+    word.runes,
+    values,
+  ]),
+  [[5, 5, "ᚳᛠᚪ", [5, 28, 24]]],
+);
+
+// P5 is odd-length and its exact center-containing word is the same dual-WAY
+// twin. It uniquely begins with its own physical page number among all
+// odd-length unsolved rune pages.
+assert.equal(page(5).runic_count, 263);
+assert.equal((page(5).runic_count - 1) / 2, 131);
+const p5CenterWord = pageWords(5)
+  .find((word) => word.start <= 131 && 131 < word.end);
+assert.ok(p5CenterWord);
+assert.deepEqual(
+  [p5CenterWord.start, p5CenterWord.end, p5CenterWord.values],
+  [130, 133, [5, 28, 24]],
+);
+assert.equal(p5CenterWord.values[0], 5);
+assert.equal(ordinal(p5CenterWord.values), 57);
+assert.equal(prime(p5CenterWord.values), 219);
+
+const oddPageCenterWords = corpus.pages
+  .filter((entry) =>
+    entry.page <= 55
+    && entry.page !== 50
+    && entry.runic_count > 0
+    && entry.runic_count % 2 === 1)
+  .map((entry) => {
+    const center = (entry.runic_count - 1) / 2;
+    const word = pageWords(entry.page)
+      .find((candidate) => candidate.start <= center && center < candidate.end);
+    assert.ok(word);
+    return {
+      page: entry.page,
+      runes: entry.runic_count,
+      center,
+      start: word.start,
+      values: word.values,
+      beginsWithOwnPage: word.values[0] === entry.page % MOD,
+    };
+  });
+assert.equal(oddPageCenterWords.length, 32);
+assert.deepEqual(
+  oddPageCenterWords
+    .filter((entry) => entry.beginsWithOwnPage)
+    .map((entry) => [entry.page, entry.runes, entry.center, entry.start, entry.values]),
+  [[5, 263, 131, 130, [5, 28, 24]]],
+);
+
+// The literal "numbers are the direction" instruction now has a source-exact
+// consumer: the p5 centered WAY-twin's canonical GP0 total is 57, selecting
+// physical solved p57 under the same zero-based manuscript page numbering.
+assert.equal(signedWords[26], "NUMBERS");
+assert.equal(signedWords[27], "ARE");
+assert.equal(signedWords[29], "DIRECTION");
+assert.equal(ordinal(p5CenterWord.values), 57);
+assert.equal(page(57).status, "solved");
+
+// Reconstruct the clear p57 words directly from the canonical rune transcript.
+const p57Words = pageWords(57)
+  .map((word) => word.values.map((value) => corpus.translit[value]).join(""));
+assert.deepEqual(p57Words, [
+  "PARABLE", "LICE", "THE", "INSTAR", "TUNNELNG", "TO", "THE", "SURFACE",
+  "WE", "MUST", "SHED", "OUR", "OWN", "CIRCUMFERENCES",
+  "FIND", "THE", "DIUINITY", "WITHIN", "AND", "EMERGE",
+]);
+assert.ok(p57Words.includes("SHED"));
+assert.ok(p57Words.includes("CIRCUMFERENCES"));
+assert.ok(p57Words.includes("WITHIN"));
+assert.ok(p57Words.includes("EMERGE"));
+
+console.log(JSON.stringify({
+  schema: "lp2-p39-epiphany-p5-way57-handoff-v1",
+  classification:
+    "source-selected navigation/operator handoff; no unknown body plaintext or general inverse",
+  p39: {
+    redTriad: p39Red,
+    h3: p39H3,
+    words: p39H3.map((value) => signedWords[value]),
+    p50SelfPage: {
+      address: 39,
+      token: gridTokens[39],
+      base60: grid.bytes[39],
+      base59: base59Value(gridTokens[39]),
+      destination: signedWords[5],
+    },
+  },
+  codewordFamilySelfPageCharge: selfPageMapCharge,
+  p5: {
+    runes: page(5).runic_count,
+    center: 131,
+    centeredWord: p5CenterWord,
+    uniqueOddPageCenterSelfLabel:
+      oddPageCenterWords.filter((entry) => entry.beginsWithOwnPage),
+    signedWAY: {
+      values: wayValues,
+      gp0: wayNumbers[0],
+      gpPrime: wayNumbers[1],
+      uniqueDualTwinCount: dualWayTwins.length,
+    },
+  },
+  direction: {
+    gp0: 57,
+    physicalTarget: 57,
+    targetStatus: page(57).status,
+    targetOperatorWords: ["SHED", "CIRCUMFERENCES", "WITHIN", "EMERGE"],
+  },
+  decision:
+    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; that twin's GP0=57 gives a numbers-as-direction handoff to solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
+}, null, 2));
+
+console.log("SFT PASS: p39 EPIPHANY -> p5 WAY57 -> solved-p57 operator handoff");
