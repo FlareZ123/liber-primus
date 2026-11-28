@@ -223,7 +223,7 @@ L=35: EPIPHANY ... FALSE
 
 Within the recovered state-size range `2..p=23`, these are the only four. Three are exact base fields `e,q,b`; length10 is state-arithmetic compatible (`gK=A+K=10`) but is retained only as an auxiliary observation.
 
-## Source-first state fingerprint independent of unknown LP2 body ciphertext
+## Conditional source/table size fingerprint (no independent DH-role recovery)
 
 The closure construction never reads an unknown LP2 body word. It uses only:
 
@@ -263,7 +263,7 @@ g = e + K.
 
 The **numeric values and phrase partitions are source/table facts**. The algebraic role names `e,q,b,K,g` are assigned by the existing DH/state model; they are not printed by the signed message.
 
-This distinction matters. The result is an independent state fingerprint rather than a fresh derivation of the variable names. It gives later p47 state readouts a source-first cross-check on five fixed values without consulting unknown plaintext:
+This distinction matters. The source/table observations are a conditional size-compatibility check rather than a fresh derivation of the variable names or five independent tests. They do not consult unknown plaintext:
 
 ```text
 (e,q,b,K,g) = (3,4,15,2,5).
@@ -288,7 +288,7 @@ WORDS ARE THE MAP    --q=4--> p50 closes MAP18 back to WORDS15
 THEIR NUMBERS ARE   --e=3--> p50 closes ARE27 back to THEIR25.
 ```
 
-This strongly favors reading p50 as the literal **MAP** named by the signed source and using signed **word numbers** as its addresses/directions. The e/K/g decomposition of the complete NUMBERS/DIRECTION clause makes the relationship operational rather than merely lexical. It is more constrained than treating “map” as a metaphor for an arbitrary later cipher.
+This is compatible with reading p50 as the literal **MAP** named by the signed source and using signed **word numbers** as its addresses/directions; the nested graph-motif control below provides the sharper conditional evidence. The e/K/g decomposition of the complete NUMBERS/DIRECTION clause makes the relationship operational rather than merely lexical. It is more constrained than treating “map” as a metaphor for an arbitrary later cipher.
 
 The two closures also explain why MAP index18 is a useful continuation from the p47 terminal branch. The terminal transducer converges to lexical **THE MAP** with invariant MAP number18; applying the already established p50 map at that exact number immediately returns **WORDS15**, the first word of the q-length source instruction block.
 
@@ -322,6 +322,18 @@ Interpretive limit:
 - the result identifies a highly specific map/instruction relationship; it still does not specify a reversible transform for arbitrary LP2 body runes;
 - `0F` and `0P` are zero-high tokens, so this particular closure does not distinguish base59 from base60 by radix alone;
 - the historical signed-word numbering convention is an upstream dependency and must remain fixed.
+
+## Critic interpretation and graph-preserving control (28 November)
+
+The direct closures and the nested NUMBERS/DIRECTION relation have different evidential strengths. On the 43-entry register actually used by the SFT, the p50 base60 map has seven directed edges staying within the register. Exactly five go backward; their inclusive lengths are 10, 4, 3, 35, 15. Three match the nine pre-existing DH scalar lengths. This is a measured intersection, not five independently recovered DH roles: the partition at THE DIRECTION is read from the same clause and the long b-tail begins inside that clause. Role assignments are inherited.
+
+A conditional background randomly relabels the 43 source-domain vertices (outside vertices remain fixed), conjugating the full 256-node map so every graph edge, degree, cycle, outside-domain excursion, and the seven internal edges are preserved. Seed 0x505743, 100,000 Fisher–Yates permutations, fixed state-size set: 7,519 have at least three distinct matching closure lengths. Among 16,268 draws with exactly five backward edges, 2,818 (17.32%) do. Thus the size-intersection statistic alone is weak under this background.
+
+The stronger relation is an actual graph motif: for some start x, P(x+2)=x and P²(x+4)=x. In the unlabelled 43-domain graph the only ordered distinct triples (a,b,c) with P(b)=a and P²(c)=a are (5,39,35) and (25,27,29). Consequently a uniformly permuted graph has expected number of arithmetic-progression embeddings 39×2/(43×42×41)=0.0010534, also an upper bound on the probability of at least one. The actual map has exactly one, at 25/27/29. The seeded background produced 101/100,000 with at least one and 13/100,000 with both a nested motif and three distinct state-size matches. These are conditional background frequencies for retrospective statistics, not discovery-wide probabilities; they cannot be multiplied as independent. In particular, the same e=3 closure is part of the nested motif. The numeric motifs and backward edges are unchanged for domains 0..43 and 1..43, so the graph cannot by itself select a word-origin convention. The **lexical** interpretation depends on the origin.
+
+The three zero-high direct closures are radix-insensitive, but the stronger nested motif **is** radix-sensitive: base60 gives 29→66→25, whereas drop-f base59 gives 29→65→251. This is a useful sharply bounded conditional discriminator. It supports the local base60 word-map model more than generic state-size coincidences, without authenticating the global model or selecting a value-changing body cipher.
+
+Reproducer: `node sims/lp2_critic_p50_signed_closure_graph_sft.cjs`. The numerical core was executed against grid blob `2550eae357442912220e05dc51147523a61dd75a` in connected JavaScript; standalone file was not separately run. No new CI is needed.
 
 ## Reproduction
 
