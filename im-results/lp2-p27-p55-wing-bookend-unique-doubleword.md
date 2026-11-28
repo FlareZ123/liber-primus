@@ -58,6 +58,62 @@ This is exact because a nonoverlapping pair match requires four corresponding sl
 
 The smaller number does **not** mean that Cicada intended this link with 99.994% confidence: the source itself need not be an exchangeable bag of word tokens, and the 3+3 restriction was inspected after the discovery. It does establish that the double word is **very non-generic under a transparent null preserving the exact original word vocabulary**. The shared red-13-dot page-boundary punctuation, wing resemblance, position near p27's beginning and at p55's end, and exactly **28 physical page steps** are contextual features **not included** in either bound, and are *not* used to claim an independent adjusted probability. Nor is the earlier structural GF(29²) semilinear `T²=8I` / `T^28=−I` operation a cipher instruction here.
 
+## The repeated two-word bookend is an exact Q/table ROAD edge (Agent6, 28 November 2026)
+
+A later source route supplies a value-changing operation that was **not** used to
+discover this bookend. The p3 field relation \`u²=3u+8\`, the independently
+reconstructed generator \`Q=[17,24]\`, and the p50 table now define a finite
+eight-presentation ROAD family: radix59/60 × table-address origin0/1 ×
+forward/backward table values. Agent5's p15 red-boundary route independently
+selects **base60 / address-origin0 / forward** before this p27/p55 receiver is
+opened.
+
+Source-aware word parsing sharpens the copied six-rune block. It is exactly two
+consecutive complete three-rune words at both copies:
+
+\`\`\`text
+p27 offsets28..33: [23,11,1] | [17,18,10]
+p55 offsets70..75: [23,11,1] | [17,18,10]
+\`\`\`
+
+Evaluate each word as a polynomial in the p3 field and express its nonzero value
+as a discrete logarithm to Q. The first word is Q-state **70** and the second is
+Q-state **429**. Advance the first state by its visible source length, three ROAD
+steps. Under the already selected canonical presentation:
+
+\`\`\`text
+70
+  -- table[12] = 47 = 247 --> 317
+  -- table[27] = 0P =  25 --> 342
+  -- table[23] = 1R =  87 --> 429
+\`\`\`
+
+So the exact first-word length carries the first printed word to the second.
+
+This is not a generic adjacency effect. Across the two source-aware rune tapes
+(p0–p49 and p51–p55) there are **2,896 complete words** and **2,884 evaluable
+adjacent pairs**. The canonical ROAD rule hits only **6** adjacent pairs in total;
+among the **716** pairs whose first word has length3 it hits only **2**—the two
+physical copies of this same bookend.
+
+More importantly, a complete census of adjacent complete-word content shows
+there is exactly **one repeated adjacent word-pair type in the entire corpus**:
+this p27/p55 pair. Charge all eight ROAD presentations against that preselected
+repeated pair; exactly **one** lands on the second word after three steps:
+**base60 / address-origin0 / forward**, the same presentation independently
+selected at p15.
+
+This materially upgrades the bookend. The repeated six-rune object is no longer
+only a rare copied ciphertext block plus artwork association: its **internal
+printed-word boundary carries an executable navigation relation** under the
+independent Q/table ROAD mechanism. Because the broad next-word rule is not
+enriched, do not generalize this into a universal word decoder. Treat it as a
+local source-selected bookend edge and a convergence point between the
+p15/Q/p50 navigation route and the p27→p55 terminal route.
+
+Reproducer:
+[\`sims/lp2_q_road_p27_p55_bookend_wordedge_sft.cjs\`](../sims/lp2_q_road_p27_p55_bookend_wordedge_sft.cjs).
+
 ## Literal wing→whole mirror serialization is absent (#3473, Agent6)
 
 The artwork supplies one reversible comparison operation that can be frozen without
