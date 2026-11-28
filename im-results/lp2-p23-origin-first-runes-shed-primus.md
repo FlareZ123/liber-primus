@@ -65,6 +65,24 @@ p23 line1.
 
 Thus the codeword is not selected from a large family of comparable five-word lines after opening the target values.
 
+## Center-word endpoint self-check
+
+The selected line's middle word is itself:
+
+```text
+[10,17,10].
+```
+
+So both its **origin** and its **end** are the same authenticated source index:
+
+```text
+10 = PRIMUS.
+```
+
+Charge every printed five-word line and ask only whether its middle word begins and ends in GP10. P23 line1 is the **sole hit among all 188 five-word lines**. Ten five-word lines have some repeated middle-word endpoint; only p23 has the specific PRIMUS10 endpoint at both sides.
+
+This means the surviving PRIMUS value is not sensitive to choosing the middle word's first versus last edge. It is a structural self-check on the ORIGIN readout, not a new destination rule.
+
 ## Literal SHED consequence
 
 Solved p57 supplies the exact operation:
