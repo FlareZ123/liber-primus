@@ -46,4 +46,22 @@ assert.deepEqual(
   consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),
   [[53,165,[[10,11,12]]]],
 );
-console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
+// Independent cross-link to the p39 typed subject+verb [5,6]=EPIPHANY/SEEKS:
+// the interval-selected p53 completer has the reversed raw endpoint pair [6,5].
+const epiphanySeeksEndpointHits=five.filter(w=>{
+  const a=w.values[0], b=w.values[4];
+  return (a===5&&b===6)||(a===6&&b===5);
+});
+assert.deepEqual(
+  epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,w.values,red(w)]),
+  [
+    [4,62,[6,10,0,6,5],false],
+    [53,165,[6,0,12,19,5],true],
+  ],
+);
+assert.deepEqual(
+  epiphanySeeksEndpointHits.filter(red).map(w=>[w.first.page,w.first.local]),
+  [[53,165]],
+);
+assert.deepEqual(H([6,5]),[1,11]); // THE / IS
+console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),epiphanySeeksEndpointHits:epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,red(w)])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}; independently, it is the sole red five-rune word whose raw endpoints are {5,6}=EPIPHANY/SEEKS, cross-linking the p39 typed pair. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
