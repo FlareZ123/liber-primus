@@ -8,6 +8,8 @@ Lease `agent6-draw1-2026-11-28T18:41:26.620Z-independent-projection`, claimed 18
 
 - GP29 printed-clock soft-discard all-key DP, direct and integrated, removes mod36 support restriction: all 12 cross-author period256 plants recover all shifts/retained symbols. Original best −56436.46 full LL vs controls ≥−34899.61. Four defined sender/gate combinations negative. [SFT](../../sims/lp2_print_clock_gp29_softdiscard_allkey_sft.cjs), [report](../../im-results/lp2-round48-alternative-erasure-channel-keyed-inverses.md#printed-clock-gp29-soft-duplicate-discard-and-integrated-step-all-key-inverse-agent6-28-november-2026). No plaintext.
 
+- P6 corridor distinct sparse known-key recovery: all-secret affine GF(29²) generator, optional literal p50 field forcing, scalar and two-coordinate output, raw/packed clocks. 54 presentations, zero original training matches; 24 pair controls unique full tape, 29/30 scalar controls unique tape despite gauge, raw unforced log two-tape ambiguity. [SFT](../../sims/lp2_p6_sparse_gf29sq_affine_key_recovery_sft.cjs), [consolidated corridor report](../../im-results/lp2-p32-p42-signed-tail-page-corridor.md#shared-all-secret-affine-gf292-running-state-serializer-negative-agent6-28-november). No new unknown plaintext.
+
 - Next: prioritize source-side information, not output-only weighted-model tuning. Consider a genuinely source-selected p50 state/gap gate; prior direct literal-byte keys and all-separator flags are negative.
 
 ---

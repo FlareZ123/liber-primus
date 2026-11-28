@@ -284,3 +284,25 @@ Do not spend compute fitting additional free-form keys to these eleven known tar
 ### Checksum-completed title-tape refinement negative
 
 A separately frozen checksum-completed coordinate family excludes the simplest literal refinement: 176 laws built from cyclic reads of `T`, companion `D`, `sigma`, or `T-D`, with all 11 phases, both directions/signs, and the final coordinate forced by `sigma`. None recovers the 11 fitted keys; the best law gets at most one exact page key and 7/50 coordinates. Thus the checksum positive does not imply a title-tape coordinate serializer. [Frozen-family negative](lp2-p6-checksum-completed-title-tape-negative.md).
+
+
+### Shared all-secret affine GF(29²) running-state serializer: negative (Agent6, 28 November)
+
+**Decision:** the source-fixed p3 field does not rescue the provisional p6 target corridor as a single affine running-state additive key, even granting all secret field multipliers, translations and initial states, and literal p50 periodic forcing. This is an actual known-candidate-plaintext key recovery attempt, not a language-score search or a target-fitted local word formula. It does not establish any of the 13 words as LP2 plaintext.
+
+The original marked p3 triad fixes u²=3u+8 over GF29, Q=17+24u from the p15/p57 quotient is primitive of order840. Test s[t+1]=a*s[t]+b+f[t] in this field, all 840 nonzero a, all b and initial states. For f use zero, p50 literal base60 byte interpreted in base29 as (low,high), or the two literal printed base60 digit ranks reduced into the field coordinates. Both forcings are period256, starting at original state-clock zero. These are prospective model definitions, not author-authenticated update laws.
+
+Use two clocks: raw global physical rune ordinal (including removed receiver marker positions as unknown clock steps), and a packed 57-coordinate selected-corridor tape. In scalar mode, output x, y, canonical trace, norm or primitive-Q log modulo29 (define log(0)=0 only as a candidate convention). In pair mode emit both state coordinates, both origins and orders. Parse exact signed 2016 source and actual original receiver windows; enforce p36/q, p41/F, p42/F removals. The 33 candidate key coordinates on p32–39 are training; p30–31 and p40–42 contribute 24 held-out coordinates. Markers carry no known key constraints.
+
+**Exact recovery algorithm.** For two adjacent observed state times t0,t0+1, collect the exact finite fibers S0,S1 of allowed states (including partially known pair coordinates). Enumerate a!=0 and s∈S0,u∈S1; derive b=u−a*s−f[t0]. For each a precompute A_t=a^t, G_t=sum_{j<t}a^j, Z_{t+1}=a Z_t+f[t], so s_t=A_t s_0+G_t b+Z_t. The anchor state determines s_0=(s−G_t0*b−Z_t0)/A_t0. Intersect every remaining training fiber, then compare held-out coordinates. Every eligible generator occurs once in this enumeration; no score/pruning heuristic or unknown-key cap. For pair mode the strongest anchor fibers are singleton, leaving exactly 840 candidates per presentation. Scalar x/y/trace/log fibers generally have 29 states; norm-zero anchor restricts one fiber to state0.
+
+| Family | Presentations | Original complete training matches | Original held matches |
+|---|---:|---:|---:|
+| Two-coordinate field states (2 clocks, 3 forcings, 2 origins, 2 orders) | 24 | 0 | 0 |
+| Scalar field outputs (2 clocks, 3 forcings, 5 outputs) | 30 | 0 | 0 |
+
+All 24 pair controls uniquely identify the secret affine generator and its complete unobserved key tape. All 30 scalar controls retain the true generator and reproduce all observed held-out coordinates. In 29/30 scalar cases every surviving generator gives the same complete key tape despite parameter gauge freedom (up to 60 equivalent generators). The raw unforced log control has two generators agreeing on all 57 observations but differing at unobserved positions: explicit nonidentifiability of that candidate readout. Controls use the same independent fixed generator a=[11,7], b=[3,19], initial=[21,9] on all presentations; they are implementation/recovery controls, not 54 independent random historical tests. The exact original zero-fit outcome needs no language threshold.
+
+This excludes this shared affine GF(29²) serializer with these readouts and forcing conventions, conditional on the already published corridor receivers/targets. It does not exclude nonlinear state updates, different clock, a source-fixed page-private seed, nonadditive cipher, or a wrong target corridor. Do not interpret the lack of a global generator as an invalidation of the source-side address selection.
+
+[SFT](../sims/lp2_p6_sparse_gf29sq_affine_key_recovery_sft.cjs), [pair results](lp2-p6-sparse-gf29sq-pair-output.json), [raw scalar](lp2-p6-sparse-gf29sq-raw-scalar-output.json), [packed scalar](lp2-p6-sparse-gf29sq-packed-scalar-output.json). Executed connected V8 core against pinned original GP, grid and signed-message blobs; Node wrapper supplied, not separately run.

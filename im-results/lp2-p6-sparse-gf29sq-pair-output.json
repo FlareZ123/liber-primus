@@ -1,0 +1,2450 @@
+[
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4046,
+        4047
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        29,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "raw",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4231,
+        4232
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 33,
+      "heldPoints": 24,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        29,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "none"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "byte"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 0,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": false,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  },
+  {
+    "original": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 0,
+      "held": 0,
+      "passes": [
+        840,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "survivors": []
+    },
+    "control": {
+      "opt": {
+        "clock": "packed",
+        "output": "pair",
+        "origin": 1,
+        "reverse": true,
+        "force": "digits"
+      },
+      "anchor": [
+        4,
+        5
+      ],
+      "anchorSizes": [
+        1,
+        1
+      ],
+      "trainPoints": 32,
+      "heldPoints": 25,
+      "total": 840,
+      "fit": 1,
+      "held": 1,
+      "passes": [
+        840,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "survivors": [
+        {
+          "a": 214,
+          "b": 554,
+          "seed": 282,
+          "fail": 0
+        }
+      ],
+      "control": {
+        "a": 214,
+        "b": 554,
+        "seed": 282,
+        "found": true
+      },
+      "predictionAgreement": true,
+      "completeSurvivors": true
+    }
+  }
+]
