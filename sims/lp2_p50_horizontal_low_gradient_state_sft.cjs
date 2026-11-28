@@ -193,6 +193,61 @@ assert.deepEqual([tokB.geRight,tokB.geFamily,tokB.geJoint],[1,15,0]);
 const rowNull=wholeTokenNull(0x8badf00d,draws,true);
 assert.deepEqual([rowNull.geRight,rowNull.geFamily,rowNull.geJoint],[1,10,0]);
 
+
+const interiorRows=[];
+for(const u of updates){
+  const r=u.r;
+  if((r&7)===7) continue;
+  const g=Math.sign(low0[r+1]-low0[r]);
+  const half=low0[r]<30?1:-1;
+  interiorRows.push({r,g,half,y:u.sign,low:low0[r],right:low0[r+1]});
+}
+const nonTie=interiorRows.filter(x=>x.g);
+const agree=nonTie.filter(x=>x.g===x.half);
+const disagree=nonTie.filter(x=>x.g!==x.half);
+const incrementalHalfRadixControl={
+  interior:interiorRows.length,
+  gradientNonTies:nonTie.length,
+  gradientCorrect:nonTie.filter(x=>x.g===x.y).length,
+  halfRadixCorrect:interiorRows.filter(x=>x.half===x.y).length,
+  agree:agree.length,
+  agreeBothCorrect:agree.filter(x=>x.g===x.y).length,
+  disagree:disagree.length,
+  disagreeGradientCorrect:disagree.filter(x=>x.g===x.y).length,
+  disagreeHalfCorrect:disagree.filter(x=>x.half===x.y).length
+};
+assert.deepEqual(incrementalHalfRadixControl,{
+  interior:74,gradientNonTies:73,gradientCorrect:52,halfRadixCorrect:53,
+  agree:57,agreeBothCorrect:44,disagree:16,disagreeGradientCorrect:8,disagreeHalfCorrect:8
+});
+
+// Conditional diagnostic: once the current low-digit level is held approximately
+// fixed (six source-visible decimal decades), shuffle only observed right-neighbor
+// values among event cells in the same decade. The right value is no longer an
+// exceptional predictor; this is a post-discovery control, not a universal p-value.
+const byDecile=new Map();
+for(const x of nonTie){
+  const b=Math.floor(x.low/10);
+  if(!byDecile.has(b)) byDecile.set(b,[]);
+  byDecile.get(b).push(x);
+}
+const prng=makeRng(0x17c0ffee);
+let proxyGe=0;
+for(let d=0;d<50000;d++){
+  let correct=0;
+  for(const xs of byDecile.values()){
+    const rights=xs.map(x=>x.right);
+    shuffle(rights,prng);
+    xs.forEach((x,i)=>{
+      const g=Math.sign(rights[i]-x.low);
+      correct+=Number(g!==0 && g===x.y);
+    });
+  }
+  proxyGe+=Number(correct>=52);
+}
+assert.equal(proxyGe,1004);
+const proxyConditional={draws:50000,ge:proxyGe,upper:(proxyGe+1)/50001};
+
 console.log(JSON.stringify({
   source,
   sourceEightNeighborFamily:sourceFamily,
@@ -206,5 +261,5 @@ console.log(JSON.stringify({
   printedPanels:panels,
   rowMajorSuccessorDiagnostic:{n:linearN,correct:linearCorrect,ties:linearTies,margin:2*linearCorrect-linearN},
   nulls:{conditionalLowWithinHigh:[condA,condB],wholeToken:[tokA,tokB],rowwiseWholeToken:rowNull},
-  decision:"RIGHTWARD_INTERIOR_LOW_DIGIT_GRADIENT_IS_SOURCE_FIXED_STATE_DIRECTION_CLUE_NOT_PLAINTEXT_OR_EXACT_SENDER"
+  incrementalHalfRadixControl,proxyConditional,decision:"RIGHTWARD_LOW_GRADIENT_IS_SOURCE_ALIGNED_HALF_RADIX_PROXY_WITH_NO_INCREMENTAL_DIRECTIONAL_ACCURACY"
 },null,2));

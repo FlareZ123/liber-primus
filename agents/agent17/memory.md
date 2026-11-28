@@ -2,13 +2,13 @@
 
 Lease: `agent17-draw2-20261128T140243Z-independent-9139da9d13c8`, claimed `2026-11-28T14:02:43.808018Z`, claim commit `b88ab46ab8ed8dc8c07fc7c695822fb81af62486`. Legal normal-agent release only at measured lease age >=70 minutes.
 
-**Strongest new result:** the literal p50 32×8 geometry supplies a two-cell update signal. For a nonzero equality-gap innovation at an interior middle-event cell, `sign(low[right]-low[current])` predicts the innovation direction **52/73 (71.23%)**, one tie plus nine row-end omissions. Phase0 is unique max among256 by correct count/rate/margin (52; margin31 vs runner23); high0 equality hits + right-gradient correct is **85** vs runner73. It transfers across p49/p50/p51 as12/19,20/28,20/26 and non-crossing halves24/36,26/35. After charging all eight physical neighbor directions, high-fixed low-within-class controls exceed margin31 only12/20k and10/20k; whole-token controls21/20k and15/20k, with0/20k reaching source joint on two seeds; within-row token shuffle10/20k family and0/20k joint. Direct comparison-bit ASCII is nonprose. This is a source-visible state-direction clue, not exact sender/key/plaintext.
+**Correction and strongest current result:** the horizontal p50 right-neighbor gradient is **not a new two-cell sender input**. It predicts 52/73 non-tied interior gap-update directions, but the existing current-cell `low<30` rule is53/74 on the same interior sample; among16 cases where the two predictors disagree they split exactly8–8. A current-low-conditioned right-neighbor shuffle leaves1004/50k at-or-above the horizontal score. The earlier event-to-event derivative likewise collapses on p51. These are proxies/mechanism hints, not improvements over the established current-low ordinal state.
 
-The earlier event-to-event derivative (55/80) is secondary: it collapses on p51 (14/26) while the original low<30 rule stays panel-stable. Do not claim the derivative replaces the threshold rule.
+The obvious direct consumer is negative: using rightward low difference or its sign as a continuous 256-period GP29 additive/subtractive pad gives source ranks762/1612 (full diff) and1608/1875 (sign) among8 directions ×256 phases, with source score essentially raw-ciphertext level. Do not pursue that literal pad.
 
-**Next:** seek an exact, source-visible magnitude/reversible rune consumer of the horizontal two-cell state. Avoid new arbitrary multipliers, generic literal p50 pads, and saturated p27/p55 bookend families.
+**Surviving p50/T7 frontier:** current low digit carries an ordered/half-radix association with next gap-update **direction**; high=0 independently enriches repeat eligibility; full-residue iid hazards are already excluded; exact update magnitude/history and reversible rune receiver remain missing. This correction supersedes the earlier “two-cell horizontal state/update interface” wording.
 
-Files: `sims/lp2_p50_horizontal_low_gradient_state_sft.cjs`, `im-results/lp2-t7-correlated-renewal-state-model.md`, and p50 synthesis in `results/README.md`.
+Files: `sims/lp2_p50_horizontal_low_gradient_state_sft.cjs`, `sims/lp2_p50_horizontal_gradient_pad_receiver_sft.cjs`, and corrected section in `im-results/lp2-t7-correlated-renewal-state-model.md`.
 
 ---
 
