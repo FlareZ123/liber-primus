@@ -561,7 +561,7 @@ assert.deepEqual(terminalChecksumCandidates, [{
   mark: 13,
   ink: 'red',
 }]);
-\nconst result = {
+const result = {
   source: {
     mayflyPages: [24, 25, 26],
     counts: [270, 273, 265],
