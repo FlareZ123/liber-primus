@@ -179,3 +179,10 @@ Academic corpus searches therefore corroborate the **notation**, not a copied hi
 
 Reproducer: `sims/lp2_p33_p39_cuneiform_numeric_sign_sft.py` (fixed crop, seven connected components, standard numeric grouping, and sexagesimal evaluation).
 
+
+
+## External four-copy reversal audit: source-raster correction (28 November)
+
+A later independent notebook, [Session 16: Four inscriptions and the reversal hypothesis](https://cicadanotebook.com/sessions/16.html), reports four copies on p33, p35, p38 and p39, and explicitly says no motif is visible on p34, p36 or p37. That occurrence table is contradicted by the original archive images. Under the already fixed crop and threshold above, each of images **51.jpg (p34), 52.jpg (p35), 53.jpg (p36), 54.jpg (p37), 55.jpg (p38) and 56.jpg (p39)** has exactly **31,669** foreground pixels, and all six 500×1,220 binary crops have pairwise XOR count **0**. Image 50.jpg (p33) has no motif in that top crop; its matching two-line graphic is at the bottom of the page. The original visual inventory is therefore **one bottom copy on p33 plus six pixel-identical top headers on p34–p39: seven copies total**.
+
+The Session 16 four-marker offsets and its five-block marker-reversal family omit three visible page headers, so they do not describe the complete original layout and must not be treated as a full-cluster test. Its separately defined word- and line-reversal probes are different hypotheses, but the claimed four-copy marker segmentation is not supported by these original pixels. The six repeated top headers remain a static page/chapter label; their visible orientation does not change, and no local operation, key, start endpoint or receiver is selected.
