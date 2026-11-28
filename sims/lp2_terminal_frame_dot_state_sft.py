@@ -74,6 +74,25 @@ assert sum(value == 0 for value in left_dark) == 2, left_dark
 packet = [3, 2, 5]
 assert H(packet) == [27, 2, 8]
 
+right_bits = [1 if value >= 300 else 0 for value in right_dark]
+left_bits = [1 if value >= 300 else 0 for value in left_dark]
+assert left_bits == [0, 1, 1, 1, 0]
+assert right_bits == [1, 1, 1, 1, 1]
+
+def bit_value(bits: list[int]) -> int:
+    value = 0
+    for bit in bits:
+        value = 2 * value + bit
+    return value
+
+left_field = bit_value(left_bits)
+right_field_raw = bit_value(right_bits)
+bit_packet = [left_field, right_field_raw % 29]
+assert left_field == 14
+assert right_field_raw == 31
+assert bit_packet == [14, 2]
+assert H(bit_packet) == [12, 16]
+
 LEFT_BOX = (335, 1440, 455, 1565)
 RIGHT_BOX = (1945, 1445, 2048, 1560)
 with Image.open(IMG / "64.jpg") as src:
@@ -162,6 +181,39 @@ for page in range(40, 56):
 
 assert all(row["solved_windows_at_or_below"] == 0 for row in results)
 
+bit_results = []
+for page in range(40, 56):
+    cipher = pages[page]
+    if len(cipher) < 2:
+        continue
+    controls = [
+        ioc(lp1[start:start + len(cipher)])
+        for start in range(len(lp1) - len(cipher) + 1)
+    ]
+    control_min = min(controls)
+    for sign in (-1, 1):
+        plain = [
+            mod(value + sign * bit_packet[index % 2])
+            for index, value in enumerate(cipher)
+        ]
+        replay = [
+            mod(value - sign * bit_packet[index % 2])
+            for index, value in enumerate(plain)
+        ]
+        assert replay == cipher
+        value = ioc(plain)
+        assert value < control_min
+        bit_results.append({
+            "page": page,
+            "sign": sign,
+            "length": len(cipher),
+            "ioc": value,
+            "solved_control_min": control_min,
+            "solved_windows_at_or_below": sum(x <= value for x in controls),
+        })
+
+assert all(row["solved_windows_at_or_below"] == 0 for row in bit_results)
+
 print(json.dumps({
     "status": "PASS",
     "p47_dark_pixel_counts": {
@@ -170,14 +222,27 @@ print(json.dumps({
     },
     "visual_packet": packet,
     "H3_packet": H(packet),
+    "binary_occupancy": {
+        "left_bits": left_bits,
+        "right_bits": right_bits,
+        "raw_values": [left_field, right_field_raw],
+        "gp29_packet": bit_packet,
+        "H2_packet": H(bit_packet),
+    },
     "state_reading": {
         "visual_packet": "[e,K,g]",
         "H3": "[-K,K,A]",
+        "binary_gp29": "[-b,K]",
+        "binary_H2": "[aK,K-b]",
     },
     "exact_repeat_pages": repeat_pages,
-    "direct_page_reset_additive_results": results,
+    "direct_page_reset_additive_results": {
+        "count_key_3_2_5": results,
+        "binary_key_14_2": bit_results,
+    },
     "decision": (
-        "source-visible [3,2,5] state packet survives as structural evidence; "
-        "its literal phase0 page-reset additive consumer is solved-control negative"
+        "source-visible count [3,2,5] and binary [14,2] state packets survive "
+        "as structural evidence; both literal phase0 page-reset additive consumers "
+        "are solved-control negative"
     ),
 }, indent=2))

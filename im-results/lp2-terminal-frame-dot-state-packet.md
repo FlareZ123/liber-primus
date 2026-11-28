@@ -31,6 +31,24 @@ Under the already established outside-in H operation:
 
 This is a compact DH/state-shaped packet encoded by a section-wide original artwork asymmetry. It is **post-observation state labeling**, not proof that the author intended those labels.
 
+
+## Binary occupancy packet
+
+The same aligned positions have a second source-native readout that does not depend on the exact darkness magnitudes. Classify each position as filled=1 or pale/empty=0, top-to-bottom:
+
+    left  = 0 1 1 1 0 = binary 14
+    right = 1 1 1 1 1 = binary 31 = 2 mod29.
+
+The left pattern is palindromic, so reversing bit significance does not change its value. In GP29 the pair is therefore:
+
+    [14,2] = [-b,K].
+
+Applying the same outside-in H2 gives:
+
+    H2([14,2]) = [12,16] = [aK,K-b].
+
+Together with the count packet, the artwork redundantly lands on the existing state vocabulary: e=3, K=2, g=5, -b=14, and the H readouts 8=A and 12=aK. This is unusually compact structural agreement, but the state labels were recognized after the visual packet was found; it is not independent proof of author intent or a body cipher.
+
 ## Exact section scope
 
 The fixed p47 left/right motif crop bytes are byte-for-byte identical on p40 through p55 and on no p0-p39 page. Therefore any role for [3,2,5] is naturally section-level, not a selector for one terminal page.
@@ -56,14 +74,25 @@ The whole terminal rune stream remains ciphertext-flat (about 0.0345 IoC); solve
 
 Do not rescue this direct key by rotating [3,2,5], reversing it, fitting phases, changing page clocks, or layering another arbitrary cipher. A new source clue must select any stronger consumer.
 
+
+### Binary pair direct consumer: also negative
+
+The binary pair has an equally literal reversible test: use [14,2] as the phase0 page-reset GP29 additive key under the same repeated frame, charging both signs only. Every rune-bearing p40-p55 page again falls below every same-length solved-LP1 IoC window. Examples:
+
+    p40: 0.03444 / 0.03497; solved-window min 0.05647
+    p47: 0.03385 / 0.03393; solved-window min 0.05740
+    p55: 0.03614 / 0.03614; solved-window min 0.04667
+
+All 30 page/sign cases have zero solved controls at or below the candidate, and exact inverse replay passes. Therefore [14,2] is not a direct periodic body key either. Do not tune its phase, order, or reset rule absent another original selector.
+
 ## Consequence
 
 Preserve the visual asymmetry itself:
 
     terminal repeated frame p40-p55
       -> categorical dot counts [3 filled,2 pale,5 filled]
-      -> [3,2,5]
-      -> H3 = [27,2,8].
+      -> count packet [3,2,5], H3 = [27,2,8]
+      -> occupancy packet [14,2], H2 = [12,16].
 
 This is more plausibly a state/navigation hint than a periodic body key. Its direct additive interpretation is closed.
 
@@ -75,4 +104,4 @@ Run:
 
     python sims/lp2_terminal_frame_dot_state_sft.py
 
-The SFT reads the original JPEGs, reconstructs the dark/pale counts at reflected coordinates, proves the exact p40-p55 frame scope, derives H3([3,2,5]), and tests only the phase0 page-reset additive consumer against every same-length solved-LP1 window.
+The SFT reads the original JPEGs, reconstructs the dark/pale counts and filled/unfilled bitfields at reflected coordinates, proves the exact p40-p55 frame scope, derives H3([3,2,5]) and H2([14,2]), and tests only the two phase0 page-reset additive consumers against every same-length solved-LP1 window.
