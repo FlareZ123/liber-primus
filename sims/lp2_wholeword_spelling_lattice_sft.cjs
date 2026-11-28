@@ -43,7 +43,8 @@ function analyze(inputs) {
  let toyChecks=0;const subsets=Array.from({length:8},(_,i)=>["a","b","c"].filter((_,j)=>i&(1<<j)));
  for(let k=0;k<4096;k++){let n=k,lists=[];for(let i=0;i<4;i++){lists.push(subsets[n%8]);n=Math.floor(n/8);}assert(match(lists).size===brute(lists),"exact matching toy");toyChecks++;}
  const profile=words=>{let counts=new Map();for(const w of words)counts.set(w,(counts.get(w)||0)+1);return {n:words.length,D:counts.size,max:Math.max(...counts.values()),pairs:[...counts.values()].reduce((a,c)=>a+c*(c-1)/2,0)}};
- const scopes=[8,7].map(i=>({name:"chapter"+i,words:groups.filter(x=>x.offset>=cuts[i]&&x.offset<cuts[i+1]).map(x=>x.w)}));
+ const scopes=[8,7,0,1,2,3,4,5,6].map(i=>({name:"chapter"+i,words:groups.filter(x=>x.offset>=cuts[i]&&x.offset<cuts[i+1]).map(x=>x.w)}));
+ scopes.push({name:"all",words:groups.map(x=>x.w)});
  assert(scopes[0].words.length===66&&scopes[1].words.length===669,"frozen chapters");
  function scan(d,target,mode){const n=target.n,words=d.words;if(words.length<n)return {windows:0};let counts=new Map(),upper=0,maxUpper=0,upperSurvivors=0,exactSurvivors=0,orderedLengthSurvivors=0,first=null,maxExactAmongCandidates=0;
   const change=(w,delta)=>{const old=counts.get(w.word)||0,now=old+delta,cap=w[mode].length;upper+=Math.min(now,cap)-Math.min(old,cap);if(now)counts.set(w.word,now);else counts.delete(w.word);};
