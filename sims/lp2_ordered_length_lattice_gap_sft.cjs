@@ -51,7 +51,7 @@ function prepare(inputs) {
 function main(){
  const fs=require("node:fs"),path=require("node:path"),cp=require("node:child_process"),crypto=require("node:crypto");
  const raw=paths.map(p=>fs.readFileSync(path.resolve(__dirname,"..",p),"utf8"));
- const {groups,donors,cuts}=prepare(raw);
+ const {groups,donors,cuts}=prepare(raw.map(s=>s.replace(/\r\n/g,"\n")));
  const scopes=[{name:"book",words:groups},...cuts.slice(0,-1).map((v,i)=>({name:"chapter"+i,words:groups.filter(g=>g.offset>=v&&g.offset<cuts[i+1])}))];
  const rows=[String(donors.length)];
  for(const d of donors){rows.push(d.name,String(d.words.length));for(const w of d.words){const lens=[...new Set(w.typoBroad.map(s=>s.length))].sort((a,b)=>a-b);rows.push(lens.length+" "+lens.join(" "));}}
@@ -65,6 +65,6 @@ function main(){
  result.inputSha256=Object.fromEntries(paths.map((p,i)=>[p,crypto.createHash("sha256").update(raw[i]).digest("hex")]));
  result.bestText=result.scopes.map(s=>{if(!s.best)return null;const b=s.best;const d=donors.find(d=>d.name===b.donor);return {scope:s.name,donor:b.donor,start:b.start,end:b.end,firstWords:d.words.slice(b.start,b.start+25).map(w=>w.word),lastWords:d.words.slice(b.end-15,b.end).map(w=>w.word)};});
  const out=process.argv[3]||"agent18-ordered-gap-output.json";fs.writeFileSync(out,JSON.stringify(result,null,2)+"\n");
- console.log(JSON.stringify({controls:result.controls,scopes:result.scopes.map(s=>({name:s.name,runes:s.runes,groups:s.groups,best:s.best,budget:s.budget,withinBudget:s.withinBudget,holdout:s.holdout})),plants:result.plants},null,2));
+ console.log(JSON.stringify({controls:result.controls,scopes:result.scopes.map(s=>({name:s.name,runes:s.runes,groups:s.groups,best:s.best&&{donor:s.best.donor,cost:s.best.cost,start:s.best.start,end:s.best.end},budget:s.budget,withinBudget:s.withinBudget,holdout:s.holdout&&{trainCost:s.holdout.train.cost,trainDonor:s.holdout.train.donor,heldCost:s.holdout.held?.cost??null}})),plants:result.plants.map(p=>({donor:p.donor,exactLocation:p.exactLocation,edits:p.edits,bestCost:p.best.cost,tiedEnds:p.tiedEnds}))},null,2));
 }
 module.exports={paths,prepare};if(require.main===module)main();
