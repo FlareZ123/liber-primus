@@ -292,6 +292,8 @@ Across every p0-p55 black fragment and every index i<29, only four fragments beg
 
 Detailed charge: [p8 WAY13 self-index gate](lp2-p8-way13-self-index-codeword.md). Reproducer: [SFT](../sims/lp2_p8_way13_selfindex_codeword_sft.cjs).
 
+The same selected cell is the first non-corner position down the right edge of the p8 7x7 circumference. Preserving that boundary role under the already source-selected 7->5->3->1 shedding gives fragment indices **13->19->25->24**. Across fixed first/terminal/length/sum/product channels, only the terminal-rune channel has source endpoints WAY13->ROAD23, and it reads **WAY IS ITS ROAD**. ROAD23 therefore supplies a candidate numbers-as-direction handoff to the independently state-bearing p23. This continuation was also recognized post-discovery; keep it as a strong source-shaped navigation candidate, not a blind plaintext recovery.
+
 ## Evidence boundary
 
 What is established by direct source/computation:

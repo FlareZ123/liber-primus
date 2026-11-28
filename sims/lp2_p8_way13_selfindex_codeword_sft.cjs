@@ -119,10 +119,79 @@ assert.deepEqual(p26.values, [13, 28, 8, 27, 1]);
 const p26Oriented = p26.values.slice(1).concat(p26.values[0]);
 assert.deepEqual(wordMap(p26Oriented), ['THE', 'DEVOTED', 'ARE', 'THE', 'WAY']);
 
+assert.equal(signedWords[14], 'ITS');
+assert.equal(signedWords[23], 'ROAD');
+
+const homologyPath = [13, 19, 25, 24];
+const selectedFragments = homologyPath.map((index) => p8[index]);
+const productMod29 = (values) => values.reduce(
+  (product, value) => (product * value) % 29,
+  1,
+);
+const channels = {
+  first: selectedFragments.map((fragment) => fragment.values[0]),
+  last: selectedFragments.map(
+    (fragment) => fragment.values[fragment.values.length - 1],
+  ),
+  length: selectedFragments.map((fragment) => fragment.values.length),
+  sum: selectedFragments.map(
+    (fragment) => fragment.values.reduce((sum, value) => (sum + value) % 29, 0),
+  ),
+  product: selectedFragments.map((fragment) => productMod29(fragment.values)),
+};
+assert.deepEqual(channels, {
+  first: [13, 28, 24, 3],
+  last: [13, 21, 14, 23],
+  length: [4, 5, 7, 4],
+  sum: [19, 4, 17, 11],
+  product: [11, 22, 13, 20],
+});
+assert.deepEqual(wordMap(channels.last), ['WAY', 'IS', 'ITS', 'ROAD']);
+assert.deepEqual(
+  Object.entries(channels)
+    .filter(([, values]) => values[0] === 13 && values[values.length - 1] === 23)
+    .map(([name]) => name),
+  ['last'],
+);
+
+// The selected WAY cell is the first non-corner cell from the top of the
+// right edge. Preserve that same side/rank while each circumference is shed.
+const homologyRays = {
+  topLeft: [1, 9, 17, 24],
+  topRight: [5, 11, 17, 24],
+  rightTop: [13, 19, 25, 24],
+  rightBottom: [41, 33, 25, 24],
+  bottomRight: [47, 39, 31, 24],
+  bottomLeft: [43, 37, 31, 24],
+  leftBottom: [35, 29, 23, 24],
+  leftTop: [7, 15, 23, 24],
+};
+const rayTerminalWords = Object.fromEntries(Object.entries(homologyRays).map(
+  ([name, indices]) => [
+    name,
+    wordMap(indices.map(
+      (index) => p8[index].values[p8[index].values.length - 1],
+    )),
+  ],
+));
+assert.deepEqual(rayTerminalWords.rightTop, ['WAY', 'IS', 'ITS', 'ROAD']);
+assert.equal(
+  Object.entries(rayTerminalWords)
+    .filter(([, words]) => words[0] === 'WAY')
+    .length,
+  1,
+);
+
 console.log(JSON.stringify({
   p8BlackFragments: p8.length,
   target: { page: 8, blackFragmentIndex: 13, runeOffset: 63, values: p8[13].values, decoded: wordMap(p8[13].values).join(' ') },
   oneBasedControl: { zeroBasedIndex: 12, values: p8[12].values, decoded: wordMap(p8[12].values).join(' ') },
   selfIndexedBothEnds,
   exactWayOccurrences,
+  nestedCircumference: {
+    path: homologyPath,
+    channels,
+    decodedTerminal: wordMap(channels.last).join(' '),
+    rayTerminalWords,
+  },
 }, null, 2));

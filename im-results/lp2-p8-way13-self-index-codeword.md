@@ -47,6 +47,53 @@ The best current human-facing chain is:
 
 This is a same-register transfer into a different independently motivated LP2 object and materially strengthens the short 2016 word-number codebook interpretation. It does not establish a universal LP2 word decoder or a general body inverse. The phrase is self-referential and supplies no independently authenticated next receiver; do not force IS=21, THE=1, or another page/fragment walk from it.
 
+## Nested circumference continuation
+
+The self-indexed WAY fragment also fixes a physical point on the already established 7x7 p8 fragment square. Zero-based cell13 is coordinate (row1,col6): the **first non-corner cell from the top on the right edge** of the outer circumference.
+
+The solved p57 instruction already selects recursive circumference shedding. Preserve the selected cell's source-visible boundary role while shedding 7x7 -> 5x5 -> 3x3 -> 1x1: stay on the right edge and take its first non-corner cell from the top at each nondegenerate ring, then the center. This uniquely gives black-fragment indices:
+
+    13 -> 19 -> 25 -> 24
+
+Their exact fragments are:
+
+| black index | original rune start | fragment | length |
+| ---: | ---: | --- | ---: |
+| 13 | 63 | [13,21,1,13] | 4 |
+| 19 | 89 | [28,24,4,14,21] | 5 |
+| 25 | 112 | [24,3,11,27,1,24,14] | 7 |
+| 24 | 108 | [3,25,18,23] | 4 |
+
+Charge five fixed page-native readout channels on this path:
+
+| channel | GP values | 2016 word map |
+| --- | --- | --- |
+| first rune | [13,28,24,3] | WAY THE AND LIES |
+| **terminal rune** | **[13,21,14,23]** | **WAY IS ITS ROAD** |
+| fragment length | [4,5,7,4] | EMPTY EPIPHANY THE EMPTY |
+| fragment sum mod29 | [19,4,17,11] | THEIR EMPTY THE IS |
+| fragment product mod29 | [11,22,13,20] | IS THE WAY MEANING |
+
+The terminal channel is the **only** one of these fixed channels whose endpoints are the independently supplied semantic anchors WAY=13 and ROAD=23. It reads exactly:
+
+    WAY IS ITS ROAD
+
+This is source-shaped in two additional ways. The existing codebook observations already use a **terminal WAY** presentation, making fragment terminals a motivated channel; and the authenticated 2016 instruction explicitly says that the words' **meaning is the road** and their numbers are the direction. ROAD=23 therefore gives a candidate physical p23 handoff. P23 was independently state-bearing before this observation through the Q/DH route, so the landing is not invented to rescue the phrase.
+
+### Finite geometry control
+
+From the selected outer cell13, there are only three nearest-inward 7->5->3->1 paths. Their terminal readouts are:
+
+- [13,12,18,24] -> WAY THE LIBER ROAD
+- [13,19,18,24] -> WAY IS LIBER ROAD
+- **[13,19,25,24] -> WAY IS ITS ROAD**
+
+The chosen path is not selected by English: it is the unique one preserving the same right-edge / first-non-corner-from-top role on every ring. Across all eight analogous first-non-corner homology rays of the square, only this ray starts in the independently selected WAY13 cell.
+
+### Evidence boundary
+
+The terminal phrase and its readout channel were recognized during exploration rather than frozen in a preregistered blind test. Preserve **WAY IS ITS ROAD -> ROAD23 -> p23** as a strong candidate navigation continuation, not as established body plaintext. The operation still depends on interpreting circumference shedding as boundary-role inheritance and on reading fragment terminals. A future independent receiver should use those exact rules without retuning.
+
 ## Reproduction
 
 Run:

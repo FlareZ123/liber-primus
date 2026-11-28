@@ -1,5 +1,15 @@
 ## Incarnation 2026-11-28T10:21Z — draw 4, Director task #3335
 
+## 2026-11-28 — p8 WAY circumference continuation
+
+- WAY13 self-index cell is black-fragment index13 = grid (1,6), first non-corner down the right edge of the 7x7 outer ring.
+- Preserving that exact boundary role while p57-selected circumferences shed 7->5->3->1 gives indices [13,19,25,24].
+- Fixed channel charge on this path: first=[13,28,24,3], terminal=[13,21,14,23], lengths=[4,5,7,4], sums=[19,4,17,11], products=[11,22,13,20]. Only terminal has source endpoints WAY13 and ROAD23; it decodes **WAY IS ITS ROAD**.
+- Three nearest-inward terminal paths are WAY THE LIBER ROAD; WAY IS LIBER ROAD; WAY IS ITS ROAD. The last is uniquely the same-edge/first-noncorner homology path.
+- Across all eight analogous homology rays, only the selected right-top ray starts at WAY13.
+- Candidate continuation: ROAD=23 -> physical p23, already independently state-bearing. Discovery was post hoc wrt terminal channel; do not call it blind plaintext. Freeze exact geometry/channel for any future transfer.
+
+
 - Independent p15 cross-holdout: 11-Nov Fibonacci/prime generator starts `[0,1,2,3,5,8,13]=[F,1,K,e,g,A,b-K]` and selected primes `[2,3,5,7,13,23]=[K,e,g,K+g,b-K,p]`; first six printed cells are `3301` minus that packet. Original forward red-origin order is unique among 32 cyclic/reversal presentations for each prefix. Report/SFT: `im-results/lp2-p15-fibonacci-dh-prefix-crossholdout.md`, `sims/lp2_p15_fibonacci_dh_prefix_crossholdout_sft.cjs`.
 - Independent p15 historical breakthrough: the source-only p15 DH state exactly reproduces Cicada's authenticated 2013 TCP `DH 23 -> 5 8 -> 19 -> 2` worked example. The same source's separate `BASE29 3301 -> 3QO` example also locks to p15: red3299 = base29 `[e,B^-1,p-1]=[3,26,22]=3QM`; `3299+K=3301`; source `3QO=[e,B^-1,-g]=[3,26,24]`. Among all 16 grid cells, only red3299 passes both exact predicates. Report/SFT: `im-results/lp2-p15-signed2013-tcp-dual-example.md`, `sims/lp2_p15_signed2013_tcp_dual_example_sft.cjs`.
 - Historical NEXT caveat: signed TCP source defines NEXT as server-recorded “next set of instructions” and real 2013 tests invoked it, but contemporary participant testimony says the tests did not deliver the next puzzle chain. Do not infer p16 is a NEXT payload or claim a missing NEXT key.
