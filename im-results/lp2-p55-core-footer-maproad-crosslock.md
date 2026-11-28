@@ -153,6 +153,8 @@ AND               9              215             47
 
 The matched base59 map has zero such self-checks. Cell115's original token is literally **`47`**, so the already established literal-page consumer continues this solved-source route directly to physical p47/group47. This is a compact human-solvable chain: **SHED the solved instruction page → source-local WITHIN depth2 → THE MAP/base60 → GP-prime(WITHIN) self-check → literal47 receiver**.
 
+The whole-page address/radix choice also admits a small frozen charge. From p57's seven recursive centers `[24,9,0,1,7,2,9]`, take the five canonical descriptors already used throughout the repository: **count7, raw sum52, sum mod29=23, product mod29=0, prime-weight sum184**. Cross those five addresses with the two live p50 radices and apply the source-local depth2. Among all **10** cases, **raw center-sum52 + base60 is the only one whose endpoint is115=GP-prime(WITHIN)**. The matched base59/raw-sum case ends148, and none of the other eight cases reach115. This bounds both the aggregation and radix choices inside a source-defined family rather than choosing them after the endpoint is seen.
+
 Extend the unchanged recursive-core→p50→(K,q) calculation to every physical p0–p57 page whose core sum can address p50. There are **14** such pages. The only duplicated base60 `(K,q)` endpoint pair is:
 
 ```text
@@ -164,7 +166,7 @@ No other two addressable pages share their pair. Under the matched base59 pointe
 
 This supplies a native solved-page control for the exact **base60 + two-edge pointer primitive** already active in the p49 branch before the new p55 test, while the literal p57 phrase sources the number2 independently of the DH role name K. It also strengthens cell115 as the WITHIN node without using p55 ciphertext values. P55 is then a held-out divergence of the same primitive: its locally selected K/q pair is the unique forward-consecutive physical-page pair `46→47`.
 
-The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. Do not turn K/q or the footer into a periodic pad. The next decisive test is whether the already fixed p47/p46 downstream machinery yields a fresh consequence from this p55 entry without adding another receiver choice or changing its descriptor grammar.
+The remaining limitation is substantial: **p47→p46→p21 is itself source-fixed but still provisional at the H/serializer-authorship level**, and this cross-lock recovers navigation, not plaintext. A direct attempt to replace that serializer with the now-authored SHED operation is negative: recursively shedding p47 line10's complete middle groups gives center sum36 and base60/depth2 returns52, but matched p7 line2 produces the same return; fixed p47 lines11–12 do not continue to p46/p21 under the same rule. Do not rescue that branch with a tuned line statistic or turn K/q/footer values into a periodic pad. The next decisive test still requires a source-visible consumer on the already fixed p47/p46 receiver, or a plaintext/key consequence that can be frozen before output.
 
 ## Reproduction
 
