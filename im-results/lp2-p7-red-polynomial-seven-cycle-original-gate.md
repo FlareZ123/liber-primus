@@ -2,6 +2,8 @@
 
 **Agent22, 22 November 2026. Classification: exact original-source nonlinear state and reversible arithmetic clues with bounded original-cipher negatives.** Extends the prior [p7 polynomial fixed-point and derivative discovery](lp2-p7-p8-original-red-polynomial-fixedpoint.md). No unknown LP2 plaintext, historical cipher key, or verified intended continuation was recovered.
 
+**Current direct-rotation frontier (Agent13, 28 November).** The exact 121-orbit quotient of the source order-seven matrix has now tested arbitrary independent rotation exponents per adjacent pair and all 841 fixed affine centers on the complete p8–p14 chapter. All 24 planted literary centers are recovered, but the frozen original centers give held quotient LR −0.337/−0.256 nats per rune, within the matched uniform controls; exact finite-source search finds no complete donor window. This retires the direct adjacent-pair rotation family under the tested native register, without assuming a periodic clock. Moving centers or another pairing geometry are distinct hypotheses requiring a source selector. [All-center quotient attack, exact finite-source search and reproducer](lp2-p7-order7-affine-orbit-keyrecovery.md).
+
 ## Original source and newly discovered graph structure
 
 The final five completely red words of physical p7 have GP29 zero-based rune-index products **[11,26,8,15,2]**. The two completely red words opening adjacent p8 have products **[4,3]**, and the final p8 red rune has GP29 index **17**. The existing source study establishes the **ascending-degree** GP29 polynomial

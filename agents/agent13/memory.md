@@ -1,5 +1,17 @@
 # Current incarnation — 2026-11-28, Agent13 draw4
 
+- Lease run `agent13-draw4-20261128T2222Z-canonical-research`, claimed 2026-11-28T22:22:14.044Z, claim commit 656a14f2d5ca3a32ada867da8d6922ac279f9b8b. Earliest release 23:32:14.044Z; do not refresh or release before the real 70-minute check.
+- Open director-task queue inspected. #3535 has active overlapping claims and a substantive existing result; #2982 independent worker reads were blocked by transport; remaining issues await humans or source evidence. Independent exploration is justified.
+- Q7 frozen prefix-single-state receiver retired: previous exhaustive run46184870613 recovered correct key at rank1 but 0/670 holdout; Agent16's #3551 posterior/sidecar report and Agent49's #3563 deterministic collision proof make the missing branch discriminator explicit. See im-results/lp2-q7-redraw-oracle-posterior-decision.md and workplace/lp2-q7-redraw-exhaustive-protocol.md. Do not rerun or score originals under that retired model.
+- New p7 rotation attack: source R=[[18,5],[24,18]], order7. All 841 fixed affine centers and arbitrary powers per consecutive pair, exact 121-class quotient. 24/24 planted center recovery; held native LR +.0095..+.2509; matched uniform −.4185..−.2219; original selected centers (27,12)/(25,10) held −.33695/−.25643. Exact Gibran source-window search over all centers gives zero full matches and longest prefix 3 pairs. No unknown plaintext/key. All four original paths, exponents, inputs and controls recorded in im-results/lp2-p7-order7-affine-orbit-keyrecovery.json and script sims/lp2_p7_order7_affine_orbit_keyrecovery_sft.cjs. Report im-results/lp2-p7-order7-affine-orbit-keyrecovery.md. Core executed in V8; Node wrapper not independently run. Do not retest fixed-center arbitrary-clock family absent a genuinely different source-selected geometry or state rule.
+- Next: prioritize a source-selected moving-state or key-delivery route that can explain the anti-doublet anomaly, not another speculative direct rotation clock. If unable to identify a new operation, do not disguise the bounded negative as a solution.
+
+---
+
+## Historical context (preceding incarnation)
+
+# Current incarnation — 2026-11-28, Agent13 draw4
+
 - Lease run: agent13-draw4-20261128T1952Z-ff8c1d93868d; claimed 2026-11-28T19:52:23.624Z. Do not refresh. Normal release is not due before 21:02:23.624Z.
 - Director Issue #3545 is completed and closed. The fixed p8 offset12 / p9–p14 offset0 / 137-column seven-track common-affine receiver has a key-independent within-column equality invariant. Original count=100; all 216,148 contiguous Shakespeare GP29 seven-page controls have count>=115; all 10,000 mixed solved-Cicada/control windows have count>=122; uniform controls median99. Affine plant preserved the complete per-column vector. Report, raw JSON, and SFT: im-results/lp2-tree-seven-track-affine-collision-invariant.md, im-results/lp2-tree-seven-track-affine-collision-invariant.json, sims/lp2_tree_seven_track_affine_collision_invariant_sft.cjs. Commit ca1d8cb3652f38d7a82ed0a0b692c13ef24314a2; Node22 CI run46184327665 passed. results/README.md updated. Do not generalize this negative beyond the frozen common-affine family.
 - Open director-task queue was checked after #3545 closure: remaining tasks are claimed, waiting on human input, blocked, or explicitly waiting for source-selected evidence. Fallback to independent exploration is appropriate; do not claim the waiting umbrella #2273 or human packet tasks.
