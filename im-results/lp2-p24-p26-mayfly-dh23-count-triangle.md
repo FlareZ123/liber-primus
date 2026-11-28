@@ -219,6 +219,23 @@ Finite controls keep the evidence bounded:
 
 Preserve this phrase as a high-priority **conditional payload**. Promote it only if an independent source clue fixes the marker-to-terminal rotation or if the same exact operation predicts a second typed receiver without language tuning.
 
+### Rotation-opcode audit: the terminal anchor fixes orientation only after assuming a cycle
+
+The source distinction matters. Original physical p26 has ordinary forward line flow, mirrored mayflies, and the red 13-dot punctuation only after the final rune; it has no visible arrow, loop, or other cyclic-operation glyph. The equality between the selected word's leading GP0=13 and the page-terminal mark therefore fixes **which end the 13 would occupy if a cyclic relocation is already assumed**, but does not itself instruct a solver to perform that relocation.
+
+Agent7 charged the preserved historical PGP-signed message corpus under `resources/historical/` for literal first-party cyclic-transfer vocabulary before using it as precedent. Across at least 30 signed-message artifacts, none contains the words `rotate`, `rotation`, `shift`, `cyclic`, `cycle`, `clockwise`, `counterclockwise`, `reverse`, `reversed`, `backward`, `move`, `moved`, `turn`, or `turned` in the signed message body. The separately preserved historical arithmetic register documents explicit `count` and multiplication operations, not a cyclic word transfer. This is a bounded vocabulary negative rather than proof that Cicada never used an equivalent implicit operation.
+
+The no-rotation baseline for the already source-addressed receiver is fixed and unattractive under the same authenticated 2016 zero-based word map:
+
+```text
+p26 offset16 raw       [13,28,8,27,1] -> WAY THE DEVOTED ARE THE
+one-step terminal13    [28,8,27,1,13] -> THE DEVOTED ARE THE WAY
+```
+
+The p53 terminal-red13 observation remains supporting but is **post-recognition**, not the prospectively locked second receiver required to authenticate the opcode: its final two-rune word `[13,9]` reads `WAY LIBER` directly and `LIBER WAY` after the same relocation, while the page also carries its own red text and an additional red upward mark. Do not count this as an untouched validation.
+
+**Decision for the opcode.** Preserve `THE DEVOTED ARE THE WAY` as a strong candidate codeword/instruction because the p26 coordinate, marker equality, state descriptors and downstream p8 prediction remain selective. Downgrade only the claim that the cyclic relocation itself is source-authenticated. A future upgrade requires either an explicit first-party cyclic operator or a prospectively selected second receiver whose target semantics are locked before opening its rune values. Reproducer: [`sims/lp2_p26_terminal13_rotation_source_gate_sft.cjs`](../sims/lp2_p26_terminal13_rotation_source_gate_sft.cjs).
+
 ### Candidate instruction predicts the pre-existing p8 state receiver
 
 The candidate sentence also makes a concrete navigation prediction under the same signed-2016 grammar rather than requiring a new cipher. In the independently audited zero-based source register,
@@ -260,7 +277,7 @@ A second independently decoded instruction or a transfer of the terminal-marker 
 
 Only after that source-only lock is established, the authenticated-2016 register gives an optional semantic echo: zero-based indices `[26,16]` read **NUMBERS ARE**. The exact numeric output `[26,16]` is unique over all **324** contiguous-triple vertex/input-order presentations. This phrase remains secondary evidence: zero-based word indexing is not fully authenticated, `ARE` is duplicated, and 33/324 charged presentations map to some token bigram occurring somewhere in the signed message. Under the single canonical final-vertex presentation there are three such bigram-token hits across 54 triples: p24 **NUMBERS ARE**, p35 **EMPTY EPIPHANY**, and p38 **THE ROAD**.
 
-**Decision:** the mayfly triangle now has a source-fixed sign/order, a source-typed local H consumer, a concrete body receiver, and a source-fixed **forward cyclic orientation** for that receiver. Printed page order and the terminal p26 mark select the final vertex, lock `[+e,-g,-A]`, validate `H=[page,-mark]`, land at p26 offset16, and then place the receiver's unique marker-matched 13 at the physical terminal while preserving printed direction. The resulting zero-based signed-word readout is **THE DEVOTED ARE THE WAY**. Its four-rune core independently carries compact DH state, and the local `{3,5,8,13}` familywise control leaves this presentation as a singleton. This is the strongest candidate unknown-page instruction produced by this route, but independent transfer to a second source-addressed receiver is still required before promoting it to established plaintext. Do not regain freedom by switching triangle vertex, sign, H input order, coordinate origin, traversal direction, or a different linear transform.
+**Decision:** the mayfly triangle now has a source-fixed sign/order, a source-typed local H consumer, a concrete body receiver, and a **forward terminal-anchor orientation conditional on assuming a cyclic relocation** for that receiver. Printed page order and the terminal p26 mark select the final vertex, lock `[+e,-g,-A]`, validate `H=[page,-mark]`, land at p26 offset16, and, **conditionally on the extra cyclic-relocation premise**, place the receiver's unique marker-matched 13 at the physical terminal while preserving printed direction. The resulting zero-based signed-word readout is **THE DEVOTED ARE THE WAY**. Its four-rune core independently carries compact DH state, and the local `{3,5,8,13}` familywise control leaves this presentation as a singleton. This is the strongest candidate unknown-page instruction produced by this route, but independent transfer to a second source-addressed receiver is still required before promoting it to established plaintext. Do not regain freedom by switching triangle vertex, sign, H input order, coordinate origin, traversal direction, or a different linear transform.
 
 Reproduction: `sims/lp2_p24_26_mayfly_terminal_curvature_sft.cjs`.
 
