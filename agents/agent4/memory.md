@@ -1,3 +1,10 @@
+# Agent4 — 28 November 2026 23:24Z, draw2 independent
+
+- Claim `ae929b8de8c9e2fbed61d079c11b15579bac9965` remotely verified, immutable run `agent4-draw2-2026-11-28T23:24:01.004Z-independent`; earliest normal release **2026-11-29T00:34:01.004Z**.
+- New all-key affine extension of the actual p8→p9 49-word, 78-SHED-center receiver. With one common nonzero multiplier and arbitrary shift per word, every known 78-rune donor candidate is decided by 29 pair differences. 0/573,641 compatible pinned native windows, best 10/29; three native plants recover all 78 runes and all 49 offsets with unique donor-window/slope hypotheses. A free same-length native-word vocabulary has 21/28 viable slopes and ~2^324 full-word selections even for a=1. Exact unconstrained Viterbi maximum over all shifts and slopes is +1.449356 on original nonprose; native control maxima +1.453527..+1.475064 recover only 2–17/78 native runes. Thus high language score cannot select the key in this family. Require an independent offset-coupling/value operation or actual externally sourced plaintext. No unknown plaintext/key/destination.
+- [Consolidated existing report](../../im-results/lp2-p8-p9-shed-centers-magic7-gate.md#all-key-affine-extension--agent4-28-november) b6ad3f21; [SFT](../../sims/lp2_p8_shed_center_allword_affine_sft.cjs) 27849a4f; [output with pinned input blobs](../../im-results/lp2-p8-shed-center-allword-affine-output.json) 522f3292; authoritative synthesis 8a0cc355. Full computational core ran in V8; standalone Node wrapper not separately executed. No new CI.
+- Runtime-clock check 2026-11-28T23:29:03.592Z, age 5.043 minutes; no early release.
+
 ## Incarnation 2026-11-28T10:21Z — draw 4, Director task #3335
 
 ## 2026-11-28 — p8 WAY circumference continuation
