@@ -1,0 +1,333 @@
+{
+  "source": {
+    "words": 2896,
+    "runes": 12956,
+    "cutoff": 9640,
+    "interiors": 2365,
+    "dict": 20678
+  },
+  "original": {
+    "full": {
+      "states": 793,
+      "best": 2333,
+      "upper": 2333,
+      "patternEligible": 2346,
+      "nodes": 23611,
+      "aborted": [],
+      "incompatible": [
+        {
+          "k": 435,
+          "best": 2,
+          "patternEligible": 3,
+          "nodes": 18
+        },
+        {
+          "k": 262,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 169
+        },
+        {
+          "k": 493,
+          "best": 5,
+          "patternEligible": 6,
+          "nodes": 24
+        },
+        {
+          "k": 505,
+          "best": 2,
+          "patternEligible": 3,
+          "nodes": 10
+        },
+        {
+          "k": 309,
+          "best": 5,
+          "patternEligible": 6,
+          "nodes": 9
+        },
+        {
+          "k": 640,
+          "best": 3,
+          "patternEligible": 4,
+          "nodes": 14
+        },
+        {
+          "k": 31,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 1428
+        },
+        {
+          "k": 515,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 13
+        },
+        {
+          "k": 364,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 2745
+        },
+        {
+          "k": 551,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 11
+        },
+        {
+          "k": 668,
+          "best": 5,
+          "patternEligible": 6,
+          "nodes": 460
+        },
+        {
+          "k": 571,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 20
+        },
+        {
+          "k": 243,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 51
+        }
+      ]
+    },
+    "fullReplay": {
+      "words": 2365,
+      "hits": 2333,
+      "truth": 0,
+      "runes": 0,
+      "covered": 0
+    },
+    "train": {
+      "states": 745,
+      "best": 1737,
+      "upper": 1737,
+      "patternEligible": 1742,
+      "nodes": 4878,
+      "aborted": [],
+      "incompatible": [
+        {
+          "k": 435,
+          "best": 1,
+          "patternEligible": 2,
+          "nodes": 17
+        },
+        {
+          "k": 262,
+          "best": 4,
+          "patternEligible": 5,
+          "nodes": 169
+        },
+        {
+          "k": 309,
+          "best": 5,
+          "patternEligible": 6,
+          "nodes": 9
+        },
+        {
+          "k": 640,
+          "best": 3,
+          "patternEligible": 4,
+          "nodes": 14
+        },
+        {
+          "k": 243,
+          "best": 2,
+          "patternEligible": 3,
+          "nodes": 47
+        }
+      ]
+    },
+    "held": {
+      "words": 608,
+      "hits": 225,
+      "truth": 0,
+      "runes": 0,
+      "covered": 0
+    },
+    "oracle": {
+      "heldRunes": 1861,
+      "seenCount": 350,
+      "fullySeenWords": 45,
+      "unseenStates": 48,
+      "ambiguityBits": 6110.709963302103
+    }
+  },
+  "controls": [
+    {
+      "type": "native-plant",
+      "full": {
+        "states": 793,
+        "best": 2365,
+        "upper": 2365,
+        "patternEligible": 2365,
+        "nodes": 10786,
+        "aborted": [],
+        "incompatible": []
+      },
+      "fullReplay": {
+        "words": 2365,
+        "hits": 2365,
+        "truth": 1818,
+        "runes": 7247,
+        "covered": 298
+      },
+      "train": {
+        "states": 745,
+        "best": 1757,
+        "upper": 1757,
+        "patternEligible": 1757,
+        "nodes": 3693,
+        "aborted": [],
+        "incompatible": []
+      },
+      "held": {
+        "words": 608,
+        "hits": 249,
+        "truth": 118,
+        "runes": 1861,
+        "covered": 18
+      },
+      "oracle": {
+        "heldRunes": 1861,
+        "seenCount": 579,
+        "fullySeenWords": 88,
+        "unseenStates": 48,
+        "ambiguityBits": 4940.177642159301
+      }
+    },
+    {
+      "type": "native-plant",
+      "full": {
+        "states": 793,
+        "best": 2365,
+        "upper": 2365,
+        "patternEligible": 2365,
+        "nodes": 5133,
+        "aborted": [],
+        "incompatible": []
+      },
+      "fullReplay": {
+        "words": 2365,
+        "hits": 2365,
+        "truth": 1799,
+        "runes": 7247,
+        "covered": 274
+      },
+      "train": {
+        "states": 745,
+        "best": 1757,
+        "upper": 1757,
+        "patternEligible": 1757,
+        "nodes": 2523,
+        "aborted": [],
+        "incompatible": []
+      },
+      "held": {
+        "words": 608,
+        "hits": 229,
+        "truth": 124,
+        "runes": 1861,
+        "covered": 17
+      },
+      "oracle": {
+        "heldRunes": 1861,
+        "seenCount": 517,
+        "fullySeenWords": 69,
+        "unseenStates": 48,
+        "ambiguityBits": 5118.276759432989
+      }
+    },
+    {
+      "type": "independent-per-word-rune-shuffle",
+      "full": {
+        "states": 793,
+        "best": 2335,
+        "upper": 2336,
+        "patternEligible": 2346,
+        "nodes": 30791,
+        "aborted": [
+          {
+            "k": 503,
+            "best": 7,
+            "patternEligible": 8,
+            "nodes": 20001
+          }
+        ],
+        "incompatible": [
+          {
+            "k": 262,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 149
+          },
+          {
+            "k": 133,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 7
+          },
+          {
+            "k": 309,
+            "best": 5,
+            "patternEligible": 6,
+            "nodes": 9
+          },
+          {
+            "k": 257,
+            "best": 3,
+            "patternEligible": 4,
+            "nodes": 84
+          },
+          {
+            "k": 640,
+            "best": 3,
+            "patternEligible": 4,
+            "nodes": 14
+          },
+          {
+            "k": 515,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 21
+          },
+          {
+            "k": 551,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 14
+          },
+          {
+            "k": 668,
+            "best": 5,
+            "patternEligible": 6,
+            "nodes": 430
+          },
+          {
+            "k": 571,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 39
+          },
+          {
+            "k": 243,
+            "best": 4,
+            "patternEligible": 5,
+            "nodes": 50
+          }
+        ]
+      },
+      "fullReplay": {
+        "words": 2365,
+        "hits": 2335,
+        "truth": 0,
+        "runes": 0,
+        "covered": 0
+      }
+    }
+  ]
+}
