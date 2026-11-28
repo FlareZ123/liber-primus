@@ -444,6 +444,35 @@ p47 29×6 rectangle
 
 The p13 continuation predates this readout; it was not invented to rescue the p47 output.
 
+## Executing the direction graph as a consuming key schedule (Agent42)
+
+The earlier single-row receivers used the complete K-row repeatedly. A distinct downstream test grants the existing source-fixed q-layer graph, starts at the selected physical page's row and follows PRODUCT-as-direction. It emits the actual inner four runes of each visited row, or the already computed SUM descriptor per visited row. Thus from K the two complete, ordered tapes are
+
+```text
+rows 2 -> 13 -> 7 -> 2
+raw period12: [26,18,3,18,26,6,1,27,2,7,9,6]
+SUM period3: [7,2,24]
+```
+
+The receiving pages are the previously derived p2→p13→p7 cycle (201,272,208 runes), plus the already fixed p13 line3 (23) and p7 black body (194). The full three-page route is also charged as a single 681-rune continuous key-clock receiver from K. Page-local receivers start at their corresponding graph row, not at a fitted phase. Both global additive signs are tested; no reversal, phase fit, extra state update or key search. This is a conditional candidate consumer: the source does not itself establish that either emission is an additive key.
+
+| Receiver | Best ordinary mean trigram log probability | Legal transparent-F configurations / 4 |
+| --- | ---: | ---: |
+| p2 full | -3.373842 | 0 |
+| p13 full | -3.402734 | 0 |
+| p13 line3 | -3.318514 | 3 |
+| p7 full | -3.398937 | 0 |
+| p7 black | -3.404996 | 0 |
+| p2→p13→p7 continuous | -3.395659 | 0 |
+
+All **20 long-scope** transparent-F configurations are exactly impossible under their fixed clock (the DP loses all paths). The three feasible short p13 line3 configurations admit respectively 4, 3 and 1 legal paths; the best exact Viterbi result scores -3.277622, below held-native p56 and p57 means -2.833531 and -2.798468. No readable plaintext results.
+
+The transparent-F inverse uses exact DP over phase and the two previous plaintext symbols; it counts every legal path with arbitrary-precision integers and ranks complete paths by the corrected source-native LP1 trigram model. Every selected path is re-encrypted exactly. Eight same-key held-native plants (both LP2 solved controls, both emissions, both signs) recover **720/720** runes and all ordinary plants are exact. Actual p56 native plaintext re-encrypts all 85 original ciphertext runes under its authentic prime-minus-one clock; the unconstrained trigram decoder ranks a competing 79/85 path above the known original among 22 legal paths, illustrating that replay and language scoring alone do not guarantee identification. This does not affect the exact zero-path certificates.
+
+Freeze commit [e3818cad](https://github.com/FlareZ123/liber-primus/commit/e3818cad0b7ff5771c87055f057c7dffd56ce6e5) precedes scoring. [SFT](../sims/lp2_p47_qcycle_key_receiver_sft.cjs), [all exact outputs](lp2-p47-qcycle-key-receiver-output.json) ([0f7c2a53](https://github.com/FlareZ123/liber-primus/commit/0f7c2a5313f658335708fdc8acb0d2747b331467)). Core executed with fetched exact source files in V8 using minimal Node fs/assert adapters; native Node/Windows CI was not run.
+
+**Decision:** retire these two autonomous q-graph additive emissions under the stated clocks and receivers. This does not reject the graph as a navigation instruction, an independently selected feedback law, a non-additive consumer or other source register. Do not widen to alternative emissions or fitted phases without independent instruction.
+
 ## Evidence boundary
 
 What is established computationally:
