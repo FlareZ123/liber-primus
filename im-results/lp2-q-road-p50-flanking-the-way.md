@@ -117,9 +117,10 @@ The new result joins a growing source-visible route:
 - p15/p6 reconstruct **MEANING IS THE ROAD** and select the canonical ROAD transition;
 - p12, independently selected by **THE PATH**, uses the same rule and lands on **THE ROAD**;
 - the exact frozen post-p50 continuation sentence contains a single canonical edge landing on **THE WAY**;
-- large punctuation independently maps 13 to **WAY** and ROAD23/WAY13 now participate in a p23→p13→p29 navigation cycle.
+- large punctuation independently maps 13 to **WAY** and ROAD23/WAY13 now participate in a p23→p13→p29 navigation cycle;
+- the previously established signed-codeword content-direction grammar consumes **WAY13→p13** while leaving grammatical THE positions as syntax, so the new p52 output has an already typed receiver rather than requiring p17 to be invented as a page target.
 
-The p52 result therefore gives the numeric panel a direct receiver in the surrounding unknown ciphertext: the table's canonical transition relation is actually instantiated in the posttable sentence and outputs another authenticated route phrase.
+The p52 result therefore gives the numeric panel a direct receiver in the surrounding unknown ciphertext: the table's canonical transition relation is actually instantiated in the posttable sentence, outputs another authenticated route phrase, and hands **THE WAY→WAY13→p13** into the independently selected tree receiver.
 
 ## Evidence boundary
 
@@ -137,7 +138,6 @@ Not established:
 
 - that the two p52 ciphertext words themselves decrypt to THE WAY;
 - a general body-word decoder;
-- whether THE WAY should immediately select p13 or another receiver without an independently typed handoff;
 - any full-page plaintext.
 
 The next experiment should preserve this pair as a **typed navigation object** and seek a source-visible consumer for [17,13] before opening another ciphertext target. Do not promote arbitrary neighboring words or tune the route to make a longer phrase.
