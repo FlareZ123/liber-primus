@@ -1,0 +1,89 @@
+{
+  "control": 100,
+  "modes": [
+    {
+      "pg": "outer",
+      "cg": "adj-left",
+      "reverse": false,
+      "result": {
+        "words": 2896,
+        "patternFailures": 0,
+        "totalConstraints": 5747,
+        "maxSatisfied": 4869,
+        "minimumViolatedConstraints": 878,
+        "minimumBadWords": 186,
+        "maximumCoveredWords": 2710
+      }
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-left",
+      "reverse": true,
+      "result": {
+        "words": 2896,
+        "patternFailures": 1,
+        "totalConstraints": 5744,
+        "maxSatisfied": 4866,
+        "minimumViolatedConstraints": 878,
+        "minimumBadWords": 187,
+        "maximumCoveredWords": 2709
+      }
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-right",
+      "reverse": false,
+      "result": {
+        "words": 2896,
+        "patternFailures": 0,
+        "totalConstraints": 5747,
+        "maxSatisfied": 4846,
+        "minimumViolatedConstraints": 901,
+        "minimumBadWords": 192,
+        "maximumCoveredWords": 2704
+      }
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-right",
+      "reverse": true,
+      "result": {
+        "words": 2896,
+        "patternFailures": 1,
+        "totalConstraints": 5744,
+        "maxSatisfied": 4851,
+        "minimumViolatedConstraints": 893,
+        "minimumBadWords": 191,
+        "maximumCoveredWords": 2705
+      }
+    },
+    {
+      "pg": "outer",
+      "cg": "outer",
+      "reverse": false,
+      "result": {
+        "words": 2896,
+        "patternFailures": 0,
+        "totalConstraints": 5750,
+        "maxSatisfied": 4809,
+        "minimumViolatedConstraints": 941,
+        "minimumBadWords": 201,
+        "maximumCoveredWords": 2695
+      }
+    },
+    {
+      "pg": "outer",
+      "cg": "outer",
+      "reverse": true,
+      "result": {
+        "words": 2896,
+        "patternFailures": 0,
+        "totalConstraints": 5750,
+        "maxSatisfied": 4793,
+        "minimumViolatedConstraints": 957,
+        "minimumBadWords": 205,
+        "maximumCoveredWords": 2691
+      }
+    }
+  ]
+}
