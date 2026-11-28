@@ -297,6 +297,47 @@ Requiring all three layer signatures jointly leaves the same sole hit. These are
 
 The source-word labels are secondary. The new evidence is the finite-state topology and its exact reuse of the recovered DH/state algebra. It materially strengthens the interpretation of the p47 rectangle as a state program, while still supplying no reversible body-cipher inverse.
 
+## Literal 2D circumference peeling emits a unique state packet
+
+The row-wise SHED analysis above treats each six-rune row as an object with its own circumference. A second interpretation is more literal for the source-fixed **29×6 rectangle itself**: repeatedly remove the entire 2D perimeter.
+
+This operation is fully fixed by the solved p57 instruction **SHED OUR OWN CIRCUMFERENCES** and the independently selected rectangle geometry; it has no traversal-order ambiguity for SUM or PRODUCT. The three nonempty shells are:
+
+| shell | rectangle before shed | perimeter length | length mod29 | SUM mod29 | PRODUCT mod29 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 0 | 29×6 | 66 | **8=A** | **14=b-1** | **0=F** |
+| 1 | 27×4 | 58 | **0=F** | **2=K** | **0=F** |
+| 2 | 25×2 | 50 | **21=p-K** | **0=F** | **0=F** |
+
+The dimension schedule itself is also state-shaped:
+
+```text
+widths:  6 -> 4 -> 2 = a -> q -> K
+heights: 29 -> 27 -> 25 ≡ F -> -K -> p+K  (mod29)
+```
+
+So literal 2D shedding yields two independent state vectors before any word-map semantics are applied:
+
+```text
+perimeter lengths mod29 = [A, F, p-K] = [8,0,21]
+perimeter SUMs mod29    = [b-1, K, F] = [14,2,0]
+perimeter PRODUCTs      = [F,F,F]     = [0,0,0]
+```
+
+### Complete matched-window control
+
+Charge the identical 29×6 reshape and three literal perimeter peels on every one of the **3,870** page-local 174-rune windows. Require only the three perimeter SUMs:
+
+```text
+[14,2,0]
+```
+
+There is exactly **1 / 3,870** hit: **p47 start38**. Adding the zero PRODUCT vector or the invariant perimeter lengths leaves the same sole hit.
+
+This is a stronger clue-to-operation link than treating SHED only as a metaphor for row endpoints: the visible rectangle is literally peeled by circumferences, and the order-independent shell descriptors recover existing state. The algebraic labels were recognized after the numerical packet, so they remain post-discovery state consistency. No English phrase or body plaintext is claimed from these shell values.
+
+The direct peeled interiors also remain ciphertext-like under the repository's calibrated native-GP scorer, so literal 2D shedding is best understood as a **state extraction / validation operation**, not a raw plaintext extractor. The missing reversible body consumer remains open.
+
 ## The direction cycle has a held-out physical-page state receiver
 
 Under the same authenticated numbers-as-direction rule, the numeric cycle
@@ -385,6 +426,7 @@ What is established computationally:
 - the DH/state fields split into deterministic basins at each layer, including q-layer `{p,g}` versus `{a,b,A,B,K,e,q}` and K-layer `{p}` versus all eight remaining recovered fields;
 - even after discarding attractor-node identities, the three PRODUCT layer topologies encode state-sized cycle/basin cardinalities and their joint topology occurs only at p47 start38 among all3,870 matched windows;
 - the companion SUM coordinate independently closes into recovered-state automata at all three SHED depths; its three topology signatures jointly occur only at p47 start38, and SUM+PRODUCT topology intersects uniquely at p47 on every layer;
+- literal 2D perimeter shedding of the same 29×6 rectangle gives widths `a→q→K`, perimeter-length residues `[A,F,p-K]`, and perimeter SUMs `[b-1,K,F]=[14,2,0]`; the SUM packet alone occurs only at p47 start38 across all3,870 windows;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -403,4 +445,4 @@ This later selector fixes the same endpoint without opening group47's rune value
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all PRODUCT and SUM attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all PRODUCT and SUM attractor cycles across the a/q/K SHED depths, literal 2D circumference-shell descriptors, the layer-specific DH/state basin partitions and topology cardinalities, and charges every row, all101 p47 windows, and all3,870 page-local windows.

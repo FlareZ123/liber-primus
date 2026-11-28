@@ -51,6 +51,49 @@ function shedLayers(row) {
   return out;
 }
 
+/**
+ * Peel the full 2D perimeter of a rectangular matrix.
+ * @param {number[][]} matrix
+ * @returns {{perimeter:number[], inner:number[][]}}
+ */
+function peelCircumference(matrix) {
+  const height = matrix.length;
+  const width = matrix[0].length;
+  const perimeter = [];
+  if (height === 1) {
+    perimeter.push(...matrix[0]);
+  } else if (width === 1) {
+    for (const row of matrix) perimeter.push(row[0]);
+  } else {
+    perimeter.push(...matrix[0]);
+    for (let row = 1; row < height - 1; row += 1) perimeter.push(matrix[row][width - 1]);
+    perimeter.push(...matrix[height - 1].slice().reverse());
+    for (let row = height - 2; row >= 1; row -= 1) perimeter.push(matrix[row][0]);
+  }
+  const inner = height > 2 && width > 2
+    ? matrix.slice(1, -1).map((row) => row.slice(1, -1))
+    : [];
+  return { perimeter, inner };
+}
+
+/**
+ * Three literal circumference shells of a 29x6 rectangle.
+ * @param {number[][]} matrix
+ */
+function rectangleShells(matrix) {
+  const shells = [];
+  let current = matrix.map((row) => row.slice());
+  while (current.length && current[0].length) {
+    const { perimeter, inner } = peelCircumference(current);
+    shells.push({
+      shape: [current.length, current[0].length],
+      ...descriptor(perimeter),
+    });
+    current = inner;
+  }
+  return shells;
+}
+
 const page47 = corpus.pages.find((p) => p.page === 47);
 assert.ok(page47);
 
@@ -62,6 +105,13 @@ const rows = Array.from(
   (_, row) => rectangle.slice(row * 6, row * 6 + 6),
 );
 assert.ok(rows.every((row) => row.length === 6));
+
+const shells = rectangleShells(rows);
+assert.deepEqual(shells, [
+  { shape: [29, 6], length: 66, sum: 14, product: 0 },
+  { shape: [27, 4], length: 58, sum: 2, product: 0 },
+  { shape: [25, 2], length: 50, sum: 0, product: 0 },
+]);
 
 const state = {
   F: 0,
@@ -75,6 +125,12 @@ const state = {
   B: 19,
   p: 23,
 };
+
+assert.deepEqual(shells.map((shell) => shell.shape[1]), [state.a, state.q, state.K]);
+assert.deepEqual(shells.map((shell) => mod(shell.shape[0])), [state.F, mod(-state.K), mod(state.p + state.K)]);
+assert.deepEqual(shells.map((shell) => mod(shell.length)), [state.A, state.F, mod(state.p - state.K)]);
+assert.deepEqual(shells.map((shell) => shell.sum), [state.b - 1, state.K, state.F]);
+assert.deepEqual(shells.map((shell) => shell.product), [state.F, state.F, state.F]);
 
 const selected = rows[state.K];
 assert.deepEqual(selected, [27, 26, 18, 3, 18, 27]);
@@ -416,6 +472,7 @@ const sumTopologyHits = [[], [], []];
 const jointSumTopologyHits = [];
 const jointSumProductLayerHits = [[], [], []];
 const jointAllDescriptorTopologyHits = [];
+const circumferenceSumHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -430,6 +487,15 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
     }
     if (JSON.stringify(signature) === targetSignature) {
       fullSignatureHits.push({ page: page.page, start, rowK });
+    }
+
+    const windowRows = Array.from(
+      { length: 29 },
+      (_, row) => page.indices.slice(start + row * 6, start + row * 6 + 6),
+    );
+    const windowShells = rectangleShells(windowRows);
+    if (JSON.stringify(windowShells.map((shell) => shell.sum)) === JSON.stringify([14,2,0])) {
+      circumferenceSumHits.push({ page: page.page, start });
     }
 
     const full = [];
@@ -591,6 +657,8 @@ assert.deepEqual(jointSumProductLayerHits, [
 ]);
 assert.deepEqual(jointAllDescriptorTopologyHits, [{ page: 47, start: 38 }]);
 
+assert.deepEqual(circumferenceSumHits, [{ page: 47, start: 38 }]);
+
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
   classification: "source-selected semantic/state readout; no general body plaintext inverse",
@@ -650,6 +718,10 @@ console.log(JSON.stringify({
         joint_sum_topology_hits: jointSumTopologyHits,
         joint_sum_product_layer_hits: jointSumProductLayerHits,
         joint_all_descriptor_topology_hits: jointAllDescriptorTopologyHits,
+        literal_2d_circumference: {
+          shells,
+          sum_hits: circumferenceSumHits,
+        },
       },
     },
     physical_page_receiver: {
@@ -659,6 +731,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Both SUM and PRODUCT define state-valued automata at every nonempty SHED depth. Their topology-only cycle/basin cardinalities jointly select p47 start38 across all 3,870 matched windows.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions. Both SUM and PRODUCT define state-valued automata at every nonempty SHED depth. Literal 2D circumference peeling independently yields state-valued shell descriptors. The topology and circumference controls each select p47 start38 across all 3,870 matched windows.",
 }, null, 2));
-console.log("SFT PASS: p47 SHED layers -> dual SUM/PRODUCT state-valued graph topology");
+console.log("SFT PASS: p47 row-SHED automata + literal 2D circumference state packet");
