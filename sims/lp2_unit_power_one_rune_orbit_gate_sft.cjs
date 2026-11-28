@@ -80,6 +80,44 @@ function study(corpus, transcription, ink, native, assert) {
       uncovered_labels:uncovered.map(i=>labels[i]),attaining_conjugation:S,
       singleton_witness:witness};
   }
+  // Independent fixed input/output charts: A and B need not agree.
+  // Choose A(allowed[k]) in each of the k largest unit-power orbits,
+  // then B maps their union to the most frequent output labels.
+  // This attains the schedule-free bound for arbitrary permitted labels.
+  function independentOptimum(h,allowed){
+    const k=allowed.length, classes=orbits.slice(0,k);
+    const cap=classes.reduce((s,o)=>s+o.length,0);
+    const ordered=Array.from({length:A},(_,i)=>i).sort((a,b)=>h[b]-h[a]||a-b);
+    const selected=ordered.slice(0,cap);
+    const input=Array(A).fill(-1),output=Array(A).fill(-1);
+    const plainFor=Array(A).fill(-1);
+    let z=0;
+    for(let j=0;j<k;j++){
+      const o=classes[j];
+      input[allowed[j]]=o[0];
+      for(const y of o){const c=selected[z++];output[y]=c;plainFor[c]=allowed[j];}
+    }
+    const unused=Array.from({length:A},(_,i)=>i).filter(i=>!input.includes(i));
+    z=0;for(let i=0;i<A;i++)if(input[i]<0)input[i]=unused[z++];
+    const rem=ordered.slice(cap);
+    z=0;for(let i=0;i<A;i++)if(output[i]<0)output[i]=rem[z++];
+    assert.equal(new Set(input).size,A);
+    assert.equal(new Set(output).size,A);
+    const inverse=Array(A);output.forEach((v,i)=>{inverse[v]=i;});
+    const witness=selected.map(c=>{
+      const p=plainFor[c],e=units.find(e=>output[pow(input[p],e)]===c);
+      assert.ok(e!==undefined);
+      const d=units.find(d=>d*e%28===1);
+      assert.equal(pow(inverse[c],d),input[p]);
+      return {cipher:labels[c],plain:labels[p],exponent:e,count:h[c]};
+    });
+    for(const c of rem)for(const p of allowed)
+      assert.ok(!units.some(e=>output[pow(input[p],e)]===c));
+    return {allowed:allowed.map(i=>labels[i]),capacity:cap,
+      minimum_exceptions:rem.reduce((s,i)=>s+h[i],0),
+      uncovered_labels:rem.map(i=>labels[i]),attaining_input_chart:input,
+      attaining_output_chart:output,singleton_witness:witness};
+  }
   const nativeIndex=new Map(native.runes.map((r,i)=>[r,i]));
   assert.deepEqual(native.runes,corpus.runes);
   function nativeWords(joinApostrophe){
@@ -110,7 +148,8 @@ function study(corpus, transcription, ink, native, assert) {
     const h=hist(rr),nTypes=h.filter(Boolean).length;
     return {scope,groups:rr.length,types:nTypes,histogram:h,
       minimum_plaintext_types:capacity.findIndex(v=>v>=nTypes)+1,
-      bounds:sets.map(([name,allow])=>({name,...optimum(h,allow)}))};
+      bounds:sets.map(([name,allow])=>({name,...optimum(h,allow)})),
+      independent_chart_bounds:sets.map(([name,allow])=>({name,...independentOptimum(h,allow)}))};
   });
   assert.deepEqual(scopes.map(s=>[s.groups,s.types,s.minimum_plaintext_types]),
     [[83,28,6],[81,28,6],[67,27,5]]);
@@ -134,7 +173,27 @@ function study(corpus, transcription, ink, native, assert) {
     plants.push({k,runes:clock,changed,one_rune_types:h.filter(Boolean).length,
       singleton_tokens:h.reduce((a,b)=>a+b,0),minimum_exceptions:opt.minimum_exceptions});
   }
-  return {orbits,capacity,native:{grouped_words:nativeGrouped.length,
+  const independentExpected=[[15,4,4,2,1],[14,4,4,2,1],[12,3,3,1,0]];
+  assert.deepEqual(scopes.map(s=>s.independent_chart_bounds.map(x=>x.minimum_exceptions)),independentExpected);
+  const independentPlants=[];
+  for(let k=0;k<4;k++){
+    const input=Array.from({length:A},(_,i)=>((2*k+3)*i+7+k)%A);
+    const output=Array.from({length:A},(_,i)=>((2*k+9)*i+11+2*k)%A);
+    const invOut=Array(A),invIn=Array(A);
+    output.forEach((v,i)=>{invOut[v]=i;});input.forEach((v,i)=>{invIn[v]=i;});
+    let clock=0;
+    const ciphertext=nativeGrouped.map(w=>w.map(p=>{
+      const e=units[(clock*7+k*5)%units.length];clock++;
+      const c=output[pow(input[p],e)];
+      const d=units.find(d=>d*e%28===1);
+      assert.equal(invIn[pow(invOut[c],d)],p);return c;
+    }));
+    const h=groupHist(ciphertext),opt=independentOptimum(h,[24,10]);
+    assert.equal(opt.minimum_exceptions,0);
+    independentPlants.push({k,runes:clock,one_rune_types:h.filter(Boolean).length,
+      singleton_tokens:h.reduce((a,b)=>a+b,0),minimum_exceptions:opt.minimum_exceptions});
+  }
+  return {independentPlants,orbits,capacity,native:{grouped_words:nativeGrouped.length,
     raw_words:nativeRaw.length,grouped_histogram:nativeHist,raw_histogram:rawHist},
     scopes,plants,records};
 }
