@@ -42,6 +42,24 @@ The .8 receiver with true key/phase achieves 8,924/8,937 full Viterbi hits on no
 
 Missing information is a source-selected branch/phase discriminator or equivalent side channel. A deterministic sender must specify how the reader distinguishes same-endpoint alternatives; a stochastic claim must report uncertainty. Even key plus exact phase endpoints cannot resolve the demonstrated local merges. For guaranteed distinction among M positive-support alternatives, a side variable must have ≥M distinct values (fixed width ceil(log2 M) bits). Conditional LM entropy gives a much smaller model-dependent average coding burden. No authentic LP2 clue currently selects such a discriminator. Do not add arbitrary side information or tune .8.
 
+## Exact event-mask and checksum sufficiency
+
+A follow-up conditions on the true starting phase throughout and additionally grants any of (1) exact final phase; (2) exact total F holds and redraws; (3) the complete true F-position mask; (4) the complete true redraw-position mask; (5) both masks. These are oracle grants, not manuscript-derived data. For fixed event totals F,D, the phase after i emissions is j0+i−F_i+D_i mod7, so exact BigInt DP needs only cumulative F_i,D_i. All counted branches have positive channel and LM support. All 30 unconditioned counts independently reproduce the previous exact count.
+
+| Oracle side information, in addition to key and initial phase | Nonunique individual controls (of 27) | Nonunique long controls (of 3) | Long-control log2 support range |
+|---|---:|---:|---:|
+| Final phase | 27 | 3 | 83.752–127.022 |
+| Exact hold and redraw totals | 27 | 3 | 78.375–108.637 |
+| All F positions + exact totals | 26 | 3 | 34.259–40.585 |
+| All redraw positions + exact totals | 19 | 3 | 8.585–23.224 |
+| Both event-position masks | 0 | 0 | 0 |
+
+The original-key long control retains 504580318026629537209686773694048 compatible plaintexts even with exact event totals, 1,648,864,788,480 with all F locations and both totals, and 9,797,760 with all redraw locations and both totals. With both masks there is exactly one branch at each step: hold when tagged F, redraw when tagged redraw, otherwise normal consume. This is an explicit sufficient sidecar, not a claim that both complete masks are mathematically necessary; a smaller source-selected code distinguishing the residual paths could suffice.
+
+Two-emission witnesses explain why counts alone fail: [1,2] versus [2,1] can preserve both totals and F mask while changing plaintext, and [0,1] versus [1,0] can preserve totals and redraw mask while changing plaintext. Both preserve phase endpoints. Hence a checksum that only reports the consumed-key extent or total redraw/hold counts cannot uniquely identify these controls. The actual observed ciphertext cannot encode an independent discriminator for two plaintexts that emit exactly the same tape; punctuation or independently specified state might, but no such authentic receiver is established.
+
+[Exact count script](../sims/lp2_q7_redraw_sideinfo_counts.cjs) · [raw side-information counts](lp2-q7-redraw-sideinfo-counts.json). Reproduce with `node sims/lp2_q7_redraw_sideinfo_counts.cjs im-results/lp2-q7-redraw-sideinfo-counts.json`. No new original scoring.
+
 ## Reproduction
 
 - [Exact posterior controls](../sims/lp2_q7_redraw_oracle_posterior.cjs) · [raw data](lp2-q7-redraw-oracle-posterior.json)
