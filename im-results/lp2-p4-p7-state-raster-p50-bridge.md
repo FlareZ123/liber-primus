@@ -51,6 +51,22 @@ p7 red length = 14 = A + a
 
 The p7 red span ends exactly at raster cell 927, the final rune of the 32×29 object. These equations use printed red positions and lengths, not ciphertext values inside the spans.
 
+## Row-permutation interpretation is rejected
+
+The preregistered [Latin-rectangle test](../workplace/agent14-p4-p7-32x29-row-permutation-prereg.md) checks the exact source-selected row-major 32×29 raster, including red runes, without shifting or reordering any row. **None of the 32 rows is a permutation of the 29-symbol GP alphabet.** All 32 row vectors are distinct, but each contains only 16–22 unique symbols:
+
+| Unique symbols in a row | Number of rows |
+|---:|---:|
+| 16 | 1 |
+| 17 | 8 |
+| 18 | 3 |
+| 19 | 7 |
+| 20 | 7 |
+| 21 | 5 |
+| 22 | 1 |
+
+This rejects the tempting interpretation of the raster as 32 complete substitution alphabets or a Latin rectangle. Do not rescue it with row rotations, column permutations, page resets, or selective red-rune removal. The original red coordinates and p50 cell-address bridge remain unchanged; the raster is supported as a state/address object, not as a row-wise substitution schedule.
+
 ## The geometry selects two physical p50 cells
 
 The independent p49–p51 numeric table is **32×8**, and its width is the same state value `A=8`. Preserve the 32-row coordinate from the p4–p7 raster. Fold each red-span length into the A-wide p50 column by subtracting A (equivalently `length mod A` here):
@@ -142,8 +158,8 @@ p40 berries/red
  -> base59 sink189
 ```
 
-This remains a materially stronger causal path than a standalone numerical coincidence because every handoff is selected by a prior artifact and the p4–p7 raster equations recover established state fields. However, the p50 sink convergence must not be counted as an independent selector: it is universal under base59. The new p50 evidence is the two physical cell selections, their state-valued dual-radix tokens, and their state-exact base59 distances.
+This remains a materially stronger causal path than a standalone numerical coincidence because every handoff is selected by a prior artifact and the p4–p7 raster equations recover established state fields. The exact row-major 32×29 contents are **not** a Latin rectangle or 32 substitution alphabets; the p50 bridge remains an address/state relationship. The p50 sink convergence must not be counted as an independent selector: it is universal under base59. The selector-specific p50 evidence is the two physical cell selections, their state-valued dual-radix tokens, and their state-exact base59 distances.
 
-It still does **not** decrypt unknown body text. The next useful question is what the two sink distances `[16,9]=[2^q,e^2]`, or the first-hop packets `[81,82]` and `[186,189]`, instruct the solver to do at sink189. No phase/key search is licensed yet.
+It still does **not** decrypt unknown body text. The next useful question is what the two sink distances `[16,9]=[2^q,e^2]`, or the first-hop packets `[81,82]` and `[186,189]`, instruct the solver to do at sink189. Do not treat the raster as a substitution schedule; no phase/key search is licensed yet.
 
-Reproducer: `sims/lp2_p4_p7_state_raster_p50_bridge_sft.cjs`.
+Reproducers: `sims/lp2_p4_p7_state_raster_p50_bridge_sft.cjs` and `sims/lp2_p4_p7_row_permutation_negative_sft.cjs`.
