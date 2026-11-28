@@ -121,7 +121,7 @@ The reproduction script sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs performs the
 
 - Across all **3,870** page-local 174-rune windows in LP2 (excluding numeric p50), the row-6 a-layer address [1,7] occurs 7 times, q-layer [25,23] occurs 5 times, and K-layer [28,18] occurs 11 times. Their three-layer conjunction occurs exactly once: **p47, offset 38**. The terminal-row a/q/K triple also matches only at that same window.
 - It exhausts all **28** symmetric-circulant matrices with determinant q=4 across those same windows. Only M produces both the row-6 and terminal-row triples, and only at p47 offset 38.
-- On the selected p47 window, among **784** invertible symmetric-circulant matrices, only two reproduce both triples: M (determinant 4) and [[25,22],[22,25]] (determinant 25). The p6 q=4 state selects M.
+- On the selected p47 window, the SFT exhausts all **23,548 invertible symmetric 2×2 matrices** over GF(29). Only two reproduce both row-6 and terminal-row a/q/K triples: M=[[22,25],[25,22]] (determinant 4) and [[25,22],[22,25]] (determinant 25). The p6 q=4 state selects M. The narrower 784-matrix symmetric-circulant sweep returns the same two candidates.
 - For the innermost K-layer alone, row-6 [28,18] occurs in 11 windows, the five-node zero-indegree set [2,3,4,15,19] occurs in 4, and their conjunction occurs only at p47 offset 38.
 - Applying M after sum/product, rather than to the outside-in pairs before layer reduction, does not reproduce the signature. The inverse and the common complex/rotation arrangement do not reproduce it either.
 
