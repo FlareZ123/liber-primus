@@ -1,0 +1,88 @@
+{
+  "primitiveCount": 258,
+  "paddedPrimitiveCount": 259,
+  "statesPerSide": 17373979,
+  "exactKeyBits": 70,
+  "forwardLaneStateCounts": [
+    14208,
+    28839,
+    841,
+    31372
+  ],
+  "forwardUnique": 10060050,
+  "original": {
+    "laneStateCounts": [
+      15217,
+      28503,
+      841,
+      31356
+    ],
+    "meetingStates": 0,
+    "backwardMatches": 0,
+    "trainMatches": 0,
+    "heldMatches": 0,
+    "examples": [],
+    "heldExamples": []
+  },
+  "calibration": {
+    "laneStateCounts": [
+      15375,
+      28935,
+      841,
+      31398
+    ],
+    "meetingStates": 1,
+    "backwardMatches": 1,
+    "trainMatches": 2,
+    "heldMatches": 1,
+    "examples": [
+      {
+        "seq": [
+          "Qlog true",
+          "title H slot -1",
+          "integer multiply a",
+          "triangular shear 5",
+          "Qpair false b 1",
+          "integer add table@start -1"
+        ],
+        "exactHeld": 7
+      },
+      {
+        "seq": [
+          "Qlog true",
+          "title H page -1",
+          "integer multiply a",
+          "triangular shear 5",
+          "Qpair false b 1",
+          "integer add table@start -1"
+        ],
+        "exactHeld": 1
+      }
+    ],
+    "heldExamples": [
+      [
+        "Qlog true",
+        "title H slot -1",
+        "integer multiply a",
+        "triangular shear 5",
+        "Qpair false b 1",
+        "integer add table@start -1"
+      ]
+    ]
+  },
+  "plant": [
+    "Qlog true",
+    "title H slot -1",
+    "integer multiply a",
+    "triangular shear 5",
+    "Qpair false b 1",
+    "integer add table@start -1"
+  ],
+  "execution": {
+    "runtime": "native Node 22.16.0 Linux",
+    "elapsedSeconds": 25.95,
+    "maxRSSKiB": 734680,
+    "sourceMirrorPrimitiveFingerprint": 2072743835,
+    "githubPrimitiveFingerprint": 2072743835
+  }
+}
