@@ -15,7 +15,7 @@ next signed word = WILL33, GP length4
 p33 printed word = [132,136), exactly length4
 ```
 
-The four-rune ciphertext word is `[3,15,17,22]`. The independently existing local key `[25,5,26,2]` yields `[7,10,20,20]=WILL`; the geometry selector itself never inspects those rune values.
+The four-rune ciphertext word is `[3,15,17,22]`. The independently existing local key `[25,5,26,2]` yields `[7,10,20,20]=WILL`; the geometry selector itself never inspects those rune values. The printed framing continues for one more word: from offset132 the manuscript word lengths begin **4,2,1**, while the authenticated source from index33 begins **WILL(4), BE(2), FOUND(5)**. Across all five next-word addresses that land on a printed boundary, p33 is the only one with any initial length agreement and it has the unique two-word prefix match. The third word breaks immediately. Applying the local WILL key to the following two-rune word does **not** produce BE, so this strengthens receiver framing while keeping the cipher event local to the four-rune WILL word.
 
 This also explains the prospective transfer failures without erasing them: p27/LIES starts three runes into a seven-rune word, p23/THEIR at the last rune of a five-rune word, and p15/PATHS at the last rune of a nine-rune word. Solved p57/PATHS begins a three-rune word and would cross its separator; p7/SEEK has no in-page receiver.
 
