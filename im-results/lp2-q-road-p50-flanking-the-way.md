@@ -84,6 +84,20 @@ The sole hit is the canonical p52 pair above.
 
 The structural uniqueness is exact. No discovery-wide probability is claimed: a Q-state equality is sparse by construction, and THE/WAY was recognized after the destination coordinate was computed.
 
+
+A further exact, post-discovery lock comes from the receiver's position **inside the pre-frozen sentence**. The unique hit is sentence word pair **28→29**. In the same authenticated zero-based signed register,
+
+    word28 = THE
+    word29 = DIRECTION
+
+so the complete relation is:
+
+    sentence positions [28,29] = THE / DIRECTION
+      -- visible-length ROAD relation -->
+    destination Q coordinate [17,13] = THE / WAY
+
+This was not used to select the pair and should not be treated as an independent probability. It does, however, connect the two route nouns that the independently selected p13 tree also carries as nested visible counts: **13 roots = WAY13** and **29 total terminals = DIRECTION29**.
+
 ## Four-step source trace
 
 The source-selected first word has four runes, so the route takes exactly four p50 transitions:
