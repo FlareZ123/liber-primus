@@ -1,0 +1,1623 @@
+{
+  "control": 100,
+  "result": [
+    {
+      "g": "adj-left",
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "periods": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 40840,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 19,
+          "maxCollisions": 46406,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 29,
+          "maxCollisions": 52204,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 29,
+          "maxCollisions": 57706,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 30,
+          "maxCollisions": 62994,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 36,
+          "maxCollisions": 69298,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 39,
+          "maxCollisions": 74294,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 40,
+          "maxCollisions": 79970,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 45,
+          "maxCollisions": 86280,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 51,
+          "maxCollisions": 91580,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 51,
+          "maxCollisions": 99344,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 47,
+          "maxCollisions": 101792,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 53,
+          "maxCollisions": 109710,
+          "states": 13
+        },
+        {
+          "q": 14,
+          "maxMode": 50,
+          "maxCollisions": 111766,
+          "states": 14
+        },
+        {
+          "q": 15,
+          "maxMode": 53,
+          "maxCollisions": 117426,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 56,
+          "maxCollisions": 124712,
+          "states": 16
+        },
+        {
+          "q": 17,
+          "maxMode": 62,
+          "maxCollisions": 129466,
+          "states": 17
+        },
+        {
+          "q": 18,
+          "maxMode": 62,
+          "maxCollisions": 136334,
+          "states": 18
+        },
+        {
+          "q": 19,
+          "maxMode": 63,
+          "maxCollisions": 139266,
+          "states": 19
+        },
+        {
+          "q": 20,
+          "maxMode": 68,
+          "maxCollisions": 147268,
+          "states": 20
+        },
+        {
+          "q": 21,
+          "maxMode": 70,
+          "maxCollisions": 154752,
+          "states": 21
+        },
+        {
+          "q": 22,
+          "maxMode": 76,
+          "maxCollisions": 160916,
+          "states": 22
+        },
+        {
+          "q": 23,
+          "maxMode": 72,
+          "maxCollisions": 163200,
+          "states": 23
+        },
+        {
+          "q": 24,
+          "maxMode": 72,
+          "maxCollisions": 166418,
+          "states": 24
+        },
+        {
+          "q": 25,
+          "maxMode": 77,
+          "maxCollisions": 174614,
+          "states": 25
+        },
+        {
+          "q": 26,
+          "maxMode": 81,
+          "maxCollisions": 181078,
+          "states": 26
+        },
+        {
+          "q": 27,
+          "maxMode": 86,
+          "maxCollisions": 187796,
+          "states": 27
+        },
+        {
+          "q": 28,
+          "maxMode": 83,
+          "maxCollisions": 190696,
+          "states": 28
+        },
+        {
+          "q": 29,
+          "maxMode": 86,
+          "maxCollisions": 197084,
+          "states": 29
+        }
+      ],
+      "adversary": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 40840
+        },
+        {
+          "q": 2,
+          "maxMode": 32,
+          "maxCollisions": 87420
+        },
+        {
+          "q": 3,
+          "maxMode": 47,
+          "maxCollisions": 133998
+        },
+        {
+          "q": 4,
+          "maxMode": 62,
+          "maxCollisions": 180568
+        },
+        {
+          "q": 5,
+          "maxMode": 77,
+          "maxCollisions": 227132
+        },
+        {
+          "q": 6,
+          "maxMode": 91,
+          "maxCollisions": 273704
+        },
+        {
+          "q": 7,
+          "maxMode": 105,
+          "maxCollisions": 320226
+        },
+        {
+          "q": 8,
+          "maxMode": 119,
+          "maxCollisions": 366796
+        },
+        {
+          "q": 9,
+          "maxMode": 133,
+          "maxCollisions": 413348
+        },
+        {
+          "q": 10,
+          "maxMode": 146,
+          "maxCollisions": 459878
+        },
+        {
+          "q": 11,
+          "maxMode": 159,
+          "maxCollisions": 506364
+        },
+        {
+          "q": 12,
+          "maxMode": 172,
+          "maxCollisions": 552962
+        },
+        {
+          "q": 13,
+          "maxMode": 185,
+          "maxCollisions": 599396
+        },
+        {
+          "q": 14,
+          "maxMode": 198,
+          "maxCollisions": 645838
+        },
+        {
+          "q": 15,
+          "maxMode": 211,
+          "maxCollisions": 692318
+        }
+      ],
+      "minimumPeriodic": 26,
+      "minimumAdversarial": 6,
+      "contexts": {
+        "chapter": {
+          "maxMode": 45,
+          "maxCollisions": 78126,
+          "states": 9,
+          "passesNecessary": false
+        },
+        "page": {
+          "maxMode": 120,
+          "maxCollisions": 312544,
+          "states": 55,
+          "passesNecessary": true
+        },
+        "wordLength": {
+          "maxMode": 52,
+          "maxCollisions": 89142,
+          "states": 13,
+          "passesNecessary": false
+        },
+        "depth": {
+          "maxMode": 31,
+          "maxCollisions": 56188,
+          "states": 7,
+          "passesNecessary": false
+        },
+        "lengthDepth": {
+          "maxMode": 98,
+          "maxCollisions": 156438,
+          "states": 49,
+          "passesNecessary": false
+        },
+        "chapterDepth": {
+          "maxMode": 108,
+          "maxCollisions": 177720,
+          "states": 56,
+          "passesNecessary": true
+        },
+        "pageDepth": {
+          "maxMode": 364,
+          "maxCollisions": 854938,
+          "states": 285,
+          "passesNecessary": true
+        },
+        "chapterLength": {
+          "maxMode": 176,
+          "maxCollisions": 388218,
+          "states": 101,
+          "passesNecessary": true
+        },
+        "chapterLengthDepth": {
+          "maxMode": 403,
+          "maxCollisions": 843798,
+          "states": 342,
+          "passesNecessary": true
+        },
+        "previousPair": {
+          "maxMode": 863,
+          "maxCollisions": 3706932,
+          "states": 829,
+          "passesNecessary": true
+        },
+        "previousFirst": {
+          "maxMode": 82,
+          "maxCollisions": 194114,
+          "states": 30,
+          "passesNecessary": true
+        },
+        "previousLast": {
+          "maxMode": 85,
+          "maxCollisions": 194168,
+          "states": 30,
+          "passesNecessary": true
+        }
+      }
+    },
+    {
+      "g": "adj-right",
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "periods": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 40322,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 20,
+          "maxCollisions": 45760,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 28,
+          "maxCollisions": 51612,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 26,
+          "maxCollisions": 56886,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 31,
+          "maxCollisions": 61786,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 35,
+          "maxCollisions": 67860,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 38,
+          "maxCollisions": 75028,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 37,
+          "maxCollisions": 80188,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 43,
+          "maxCollisions": 85950,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 46,
+          "maxCollisions": 89856,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 48,
+          "maxCollisions": 96822,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 52,
+          "maxCollisions": 101798,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 52,
+          "maxCollisions": 107724,
+          "states": 13
+        },
+        {
+          "q": 14,
+          "maxMode": 52,
+          "maxCollisions": 113276,
+          "states": 14
+        },
+        {
+          "q": 15,
+          "maxMode": 56,
+          "maxCollisions": 117056,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 59,
+          "maxCollisions": 125122,
+          "states": 16
+        },
+        {
+          "q": 17,
+          "maxMode": 58,
+          "maxCollisions": 130178,
+          "states": 17
+        },
+        {
+          "q": 18,
+          "maxMode": 63,
+          "maxCollisions": 135010,
+          "states": 18
+        },
+        {
+          "q": 19,
+          "maxMode": 65,
+          "maxCollisions": 140370,
+          "states": 19
+        },
+        {
+          "q": 20,
+          "maxMode": 66,
+          "maxCollisions": 145084,
+          "states": 20
+        },
+        {
+          "q": 21,
+          "maxMode": 68,
+          "maxCollisions": 152916,
+          "states": 21
+        },
+        {
+          "q": 22,
+          "maxMode": 72,
+          "maxCollisions": 159744,
+          "states": 22
+        },
+        {
+          "q": 23,
+          "maxMode": 69,
+          "maxCollisions": 162206,
+          "states": 23
+        },
+        {
+          "q": 24,
+          "maxMode": 77,
+          "maxCollisions": 168410,
+          "states": 24
+        },
+        {
+          "q": 25,
+          "maxMode": 75,
+          "maxCollisions": 175490,
+          "states": 25
+        },
+        {
+          "q": 26,
+          "maxMode": 81,
+          "maxCollisions": 180182,
+          "states": 26
+        },
+        {
+          "q": 27,
+          "maxMode": 78,
+          "maxCollisions": 187588,
+          "states": 27
+        },
+        {
+          "q": 28,
+          "maxMode": 83,
+          "maxCollisions": 192502,
+          "states": 28
+        },
+        {
+          "q": 29,
+          "maxMode": 80,
+          "maxCollisions": 195256,
+          "states": 29
+        }
+      ],
+      "adversary": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 40322
+        },
+        {
+          "q": 2,
+          "maxMode": 36,
+          "maxCollisions": 86386
+        },
+        {
+          "q": 3,
+          "maxMode": 52,
+          "maxCollisions": 132438
+        },
+        {
+          "q": 4,
+          "maxMode": 67,
+          "maxCollisions": 178466
+        },
+        {
+          "q": 5,
+          "maxMode": 82,
+          "maxCollisions": 224494
+        },
+        {
+          "q": 6,
+          "maxMode": 97,
+          "maxCollisions": 270546
+        },
+        {
+          "q": 7,
+          "maxMode": 112,
+          "maxCollisions": 316586
+        },
+        {
+          "q": 8,
+          "maxMode": 127,
+          "maxCollisions": 362578
+        },
+        {
+          "q": 9,
+          "maxMode": 141,
+          "maxCollisions": 408586
+        },
+        {
+          "q": 10,
+          "maxMode": 155,
+          "maxCollisions": 454526
+        },
+        {
+          "q": 11,
+          "maxMode": 169,
+          "maxCollisions": 500558
+        },
+        {
+          "q": 12,
+          "maxMode": 183,
+          "maxCollisions": 546538
+        },
+        {
+          "q": 13,
+          "maxMode": 197,
+          "maxCollisions": 592590
+        },
+        {
+          "q": 14,
+          "maxMode": 211,
+          "maxCollisions": 638502
+        },
+        {
+          "q": 15,
+          "maxMode": 224,
+          "maxCollisions": 684436
+        }
+      ],
+      "minimumPeriodic": 26,
+      "minimumAdversarial": 5,
+      "contexts": {
+        "chapter": {
+          "maxMode": 43,
+          "maxCollisions": 77006,
+          "states": 9,
+          "passesNecessary": false
+        },
+        "page": {
+          "maxMode": 121,
+          "maxCollisions": 314272,
+          "states": 55,
+          "passesNecessary": true
+        },
+        "wordLength": {
+          "maxMode": 52,
+          "maxCollisions": 89326,
+          "states": 13,
+          "passesNecessary": false
+        },
+        "depth": {
+          "maxMode": 34,
+          "maxCollisions": 55702,
+          "states": 7,
+          "passesNecessary": false
+        },
+        "lengthDepth": {
+          "maxMode": 97,
+          "maxCollisions": 156514,
+          "states": 49,
+          "passesNecessary": false
+        },
+        "chapterDepth": {
+          "maxMode": 107,
+          "maxCollisions": 177762,
+          "states": 56,
+          "passesNecessary": true
+        },
+        "pageDepth": {
+          "maxMode": 369,
+          "maxCollisions": 859096,
+          "states": 285,
+          "passesNecessary": true
+        },
+        "chapterLength": {
+          "maxMode": 177,
+          "maxCollisions": 386032,
+          "states": 101,
+          "passesNecessary": true
+        },
+        "chapterLengthDepth": {
+          "maxMode": 405,
+          "maxCollisions": 841868,
+          "states": 342,
+          "passesNecessary": true
+        },
+        "previousPair": {
+          "maxMode": 853,
+          "maxCollisions": 3746148,
+          "states": 834,
+          "passesNecessary": true
+        },
+        "previousFirst": {
+          "maxMode": 89,
+          "maxCollisions": 194170,
+          "states": 30,
+          "passesNecessary": true
+        },
+        "previousLast": {
+          "maxMode": 86,
+          "maxCollisions": 193480,
+          "states": 30,
+          "passesNecessary": true
+        }
+      }
+    },
+    {
+      "g": "outer",
+      "envelope": {
+        "maxDistinct": 481,
+        "minCollisions": 170802,
+        "minMode": 80,
+        "windows": 1313893
+      },
+      "periods": [
+        {
+          "q": 1,
+          "maxMode": 18,
+          "maxCollisions": 39380,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 20,
+          "maxCollisions": 45018,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 23,
+          "maxCollisions": 50286,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 30,
+          "maxCollisions": 56426,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 32,
+          "maxCollisions": 63040,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 33,
+          "maxCollisions": 67042,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 39,
+          "maxCollisions": 74482,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 45,
+          "maxCollisions": 79080,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 42,
+          "maxCollisions": 84268,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 46,
+          "maxCollisions": 91356,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 52,
+          "maxCollisions": 95480,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 52,
+          "maxCollisions": 101262,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 49,
+          "maxCollisions": 106436,
+          "states": 13
+        },
+        {
+          "q": 14,
+          "maxMode": 58,
+          "maxCollisions": 114174,
+          "states": 14
+        },
+        {
+          "q": 15,
+          "maxMode": 57,
+          "maxCollisions": 119354,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 61,
+          "maxCollisions": 124738,
+          "states": 16
+        },
+        {
+          "q": 17,
+          "maxMode": 62,
+          "maxCollisions": 127772,
+          "states": 17
+        },
+        {
+          "q": 18,
+          "maxMode": 62,
+          "maxCollisions": 134128,
+          "states": 18
+        },
+        {
+          "q": 19,
+          "maxMode": 64,
+          "maxCollisions": 140628,
+          "states": 19
+        },
+        {
+          "q": 20,
+          "maxMode": 65,
+          "maxCollisions": 146928,
+          "states": 20
+        },
+        {
+          "q": 21,
+          "maxMode": 66,
+          "maxCollisions": 152714,
+          "states": 21
+        },
+        {
+          "q": 22,
+          "maxMode": 74,
+          "maxCollisions": 156678,
+          "states": 22
+        },
+        {
+          "q": 23,
+          "maxMode": 70,
+          "maxCollisions": 160546,
+          "states": 23
+        },
+        {
+          "q": 24,
+          "maxMode": 78,
+          "maxCollisions": 168068,
+          "states": 24
+        },
+        {
+          "q": 25,
+          "maxMode": 76,
+          "maxCollisions": 173878,
+          "states": 25
+        },
+        {
+          "q": 26,
+          "maxMode": 81,
+          "maxCollisions": 180646,
+          "states": 26
+        },
+        {
+          "q": 27,
+          "maxMode": 78,
+          "maxCollisions": 184808,
+          "states": 27
+        },
+        {
+          "q": 28,
+          "maxMode": 82,
+          "maxCollisions": 192158,
+          "states": 28
+        },
+        {
+          "q": 29,
+          "maxMode": 87,
+          "maxCollisions": 197408,
+          "states": 29
+        }
+      ],
+      "adversary": [
+        {
+          "q": 1,
+          "maxMode": 18,
+          "maxCollisions": 39380
+        },
+        {
+          "q": 2,
+          "maxMode": 34,
+          "maxCollisions": 84498
+        },
+        {
+          "q": 3,
+          "maxMode": 50,
+          "maxCollisions": 129614
+        },
+        {
+          "q": 4,
+          "maxMode": 65,
+          "maxCollisions": 174718
+        },
+        {
+          "q": 5,
+          "maxMode": 80,
+          "maxCollisions": 219824
+        },
+        {
+          "q": 6,
+          "maxMode": 94,
+          "maxCollisions": 264914
+        },
+        {
+          "q": 7,
+          "maxMode": 108,
+          "maxCollisions": 309982
+        },
+        {
+          "q": 8,
+          "maxMode": 122,
+          "maxCollisions": 355066
+        },
+        {
+          "q": 9,
+          "maxMode": 135,
+          "maxCollisions": 400100
+        },
+        {
+          "q": 10,
+          "maxMode": 148,
+          "maxCollisions": 445154
+        },
+        {
+          "q": 11,
+          "maxMode": 161,
+          "maxCollisions": 490142
+        },
+        {
+          "q": 12,
+          "maxMode": 174,
+          "maxCollisions": 535170
+        },
+        {
+          "q": 13,
+          "maxMode": 187,
+          "maxCollisions": 580166
+        },
+        {
+          "q": 14,
+          "maxMode": 200,
+          "maxCollisions": 625226
+        },
+        {
+          "q": 15,
+          "maxMode": 213,
+          "maxCollisions": 670224
+        }
+      ],
+      "minimumPeriodic": 26,
+      "minimumAdversarial": 5,
+      "contexts": {
+        "chapter": {
+          "maxMode": 38,
+          "maxCollisions": 75858,
+          "states": 9,
+          "passesNecessary": false
+        },
+        "page": {
+          "maxMode": 124,
+          "maxCollisions": 313970,
+          "states": 55,
+          "passesNecessary": true
+        },
+        "wordLength": {
+          "maxMode": 50,
+          "maxCollisions": 87040,
+          "states": 13,
+          "passesNecessary": false
+        },
+        "depth": {
+          "maxMode": 33,
+          "maxCollisions": 55406,
+          "states": 7,
+          "passesNecessary": false
+        },
+        "lengthDepth": {
+          "maxMode": 96,
+          "maxCollisions": 157716,
+          "states": 49,
+          "passesNecessary": false
+        },
+        "chapterDepth": {
+          "maxMode": 100,
+          "maxCollisions": 175376,
+          "states": 56,
+          "passesNecessary": true
+        },
+        "pageDepth": {
+          "maxMode": 360,
+          "maxCollisions": 857732,
+          "states": 285,
+          "passesNecessary": true
+        },
+        "chapterLength": {
+          "maxMode": 171,
+          "maxCollisions": 383252,
+          "states": 101,
+          "passesNecessary": true
+        },
+        "chapterLengthDepth": {
+          "maxMode": 402,
+          "maxCollisions": 848342,
+          "states": 342,
+          "passesNecessary": true
+        },
+        "previousPair": {
+          "maxMode": 859,
+          "maxCollisions": 3825738,
+          "states": 840,
+          "passesNecessary": true
+        },
+        "previousFirst": {
+          "maxMode": 82,
+          "maxCollisions": 188038,
+          "states": 30,
+          "passesNecessary": true
+        },
+        "previousLast": {
+          "maxMode": 80,
+          "maxCollisions": 193476,
+          "states": 30,
+          "passesNecessary": true
+        }
+      }
+    },
+    {
+      "g": "stream0",
+      "envelope": {
+        "maxDistinct": 493,
+        "minCollisions": 218058,
+        "minMode": 91,
+        "windows": 1303018
+      },
+      "periods": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 51416,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 24,
+          "maxCollisions": 57680,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 25,
+          "maxCollisions": 64838,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 33,
+          "maxCollisions": 70682,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 34,
+          "maxCollisions": 76902,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 37,
+          "maxCollisions": 83772,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 42,
+          "maxCollisions": 90068,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 44,
+          "maxCollisions": 98080,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 46,
+          "maxCollisions": 102008,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 52,
+          "maxCollisions": 107960,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 51,
+          "maxCollisions": 115166,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 55,
+          "maxCollisions": 122000,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 55,
+          "maxCollisions": 129236,
+          "states": 13
+        },
+        {
+          "q": 14,
+          "maxMode": 58,
+          "maxCollisions": 132882,
+          "states": 14
+        },
+        {
+          "q": 15,
+          "maxMode": 60,
+          "maxCollisions": 142500,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 70,
+          "maxCollisions": 149158,
+          "states": 16
+        },
+        {
+          "q": 17,
+          "maxMode": 63,
+          "maxCollisions": 151010,
+          "states": 17
+        },
+        {
+          "q": 18,
+          "maxMode": 63,
+          "maxCollisions": 158844,
+          "states": 18
+        },
+        {
+          "q": 19,
+          "maxMode": 65,
+          "maxCollisions": 163878,
+          "states": 19
+        },
+        {
+          "q": 20,
+          "maxMode": 68,
+          "maxCollisions": 171616,
+          "states": 20
+        },
+        {
+          "q": 21,
+          "maxMode": 71,
+          "maxCollisions": 177434,
+          "states": 21
+        },
+        {
+          "q": 22,
+          "maxMode": 78,
+          "maxCollisions": 184900,
+          "states": 22
+        },
+        {
+          "q": 23,
+          "maxMode": 76,
+          "maxCollisions": 190034,
+          "states": 23
+        },
+        {
+          "q": 24,
+          "maxMode": 78,
+          "maxCollisions": 200672,
+          "states": 24
+        },
+        {
+          "q": 25,
+          "maxMode": 80,
+          "maxCollisions": 203008,
+          "states": 25
+        },
+        {
+          "q": 26,
+          "maxMode": 82,
+          "maxCollisions": 211930,
+          "states": 26
+        },
+        {
+          "q": 27,
+          "maxMode": 86,
+          "maxCollisions": 215156,
+          "states": 27
+        },
+        {
+          "q": 28,
+          "maxMode": 87,
+          "maxCollisions": 222106,
+          "states": 28
+        },
+        {
+          "q": 29,
+          "maxMode": 95,
+          "maxCollisions": 230068,
+          "states": 29
+        }
+      ],
+      "adversary": [
+        {
+          "q": 1,
+          "maxMode": 19,
+          "maxCollisions": 51416
+        },
+        {
+          "q": 2,
+          "maxMode": 37,
+          "maxCollisions": 109298
+        },
+        {
+          "q": 3,
+          "maxMode": 54,
+          "maxCollisions": 167174
+        },
+        {
+          "q": 4,
+          "maxMode": 70,
+          "maxCollisions": 225044
+        },
+        {
+          "q": 5,
+          "maxMode": 86,
+          "maxCollisions": 282886
+        },
+        {
+          "q": 6,
+          "maxMode": 102,
+          "maxCollisions": 340736
+        },
+        {
+          "q": 7,
+          "maxMode": 118,
+          "maxCollisions": 398650
+        },
+        {
+          "q": 8,
+          "maxMode": 133,
+          "maxCollisions": 456416
+        },
+        {
+          "q": 9,
+          "maxMode": 148,
+          "maxCollisions": 514232
+        },
+        {
+          "q": 10,
+          "maxMode": 163,
+          "maxCollisions": 572040
+        },
+        {
+          "q": 11,
+          "maxMode": 178,
+          "maxCollisions": 629858
+        },
+        {
+          "q": 12,
+          "maxMode": 193,
+          "maxCollisions": 687680
+        },
+        {
+          "q": 13,
+          "maxMode": 208,
+          "maxCollisions": 745560
+        },
+        {
+          "q": 14,
+          "maxMode": 222,
+          "maxCollisions": 803182
+        },
+        {
+          "q": 15,
+          "maxMode": 236,
+          "maxCollisions": 860968
+        }
+      ],
+      "minimumPeriodic": 29,
+      "minimumAdversarial": 6,
+      "contexts": {
+        "chapter": {
+          "maxMode": 46,
+          "maxCollisions": 93786,
+          "states": 9,
+          "passesNecessary": false
+        },
+        "page": {
+          "maxMode": 133,
+          "maxCollisions": 359976,
+          "states": 55,
+          "passesNecessary": true
+        },
+        "wordLength": {
+          "maxMode": 52,
+          "maxCollisions": 106516,
+          "states": 14,
+          "passesNecessary": false
+        },
+        "previousPair": {
+          "maxMode": 860,
+          "maxCollisions": 4252742,
+          "states": 833,
+          "passesNecessary": true
+        },
+        "previousFirst": {
+          "maxMode": 86,
+          "maxCollisions": 223650,
+          "states": 30,
+          "passesNecessary": false
+        },
+        "previousLast": {
+          "maxMode": 94,
+          "maxCollisions": 225190,
+          "states": 30,
+          "passesNecessary": true
+        }
+      }
+    },
+    {
+      "g": "stream1",
+      "envelope": {
+        "maxDistinct": 493,
+        "minCollisions": 218010,
+        "minMode": 91,
+        "windows": 1303033
+      },
+      "periods": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 50964,
+          "states": 1
+        },
+        {
+          "q": 2,
+          "maxMode": 23,
+          "maxCollisions": 57002,
+          "states": 2
+        },
+        {
+          "q": 3,
+          "maxMode": 27,
+          "maxCollisions": 64096,
+          "states": 3
+        },
+        {
+          "q": 4,
+          "maxMode": 32,
+          "maxCollisions": 69564,
+          "states": 4
+        },
+        {
+          "q": 5,
+          "maxMode": 34,
+          "maxCollisions": 76876,
+          "states": 5
+        },
+        {
+          "q": 6,
+          "maxMode": 39,
+          "maxCollisions": 82304,
+          "states": 6
+        },
+        {
+          "q": 7,
+          "maxMode": 40,
+          "maxCollisions": 88870,
+          "states": 7
+        },
+        {
+          "q": 8,
+          "maxMode": 44,
+          "maxCollisions": 94924,
+          "states": 8
+        },
+        {
+          "q": 9,
+          "maxMode": 46,
+          "maxCollisions": 101500,
+          "states": 9
+        },
+        {
+          "q": 10,
+          "maxMode": 47,
+          "maxCollisions": 107374,
+          "states": 10
+        },
+        {
+          "q": 11,
+          "maxMode": 50,
+          "maxCollisions": 113976,
+          "states": 11
+        },
+        {
+          "q": 12,
+          "maxMode": 50,
+          "maxCollisions": 120292,
+          "states": 12
+        },
+        {
+          "q": 13,
+          "maxMode": 58,
+          "maxCollisions": 127794,
+          "states": 13
+        },
+        {
+          "q": 14,
+          "maxMode": 57,
+          "maxCollisions": 131892,
+          "states": 14
+        },
+        {
+          "q": 15,
+          "maxMode": 60,
+          "maxCollisions": 140948,
+          "states": 15
+        },
+        {
+          "q": 16,
+          "maxMode": 63,
+          "maxCollisions": 145714,
+          "states": 16
+        },
+        {
+          "q": 17,
+          "maxMode": 64,
+          "maxCollisions": 156836,
+          "states": 17
+        },
+        {
+          "q": 18,
+          "maxMode": 65,
+          "maxCollisions": 158142,
+          "states": 18
+        },
+        {
+          "q": 19,
+          "maxMode": 67,
+          "maxCollisions": 165034,
+          "states": 19
+        },
+        {
+          "q": 20,
+          "maxMode": 66,
+          "maxCollisions": 170056,
+          "states": 20
+        },
+        {
+          "q": 21,
+          "maxMode": 72,
+          "maxCollisions": 179906,
+          "states": 21
+        },
+        {
+          "q": 22,
+          "maxMode": 74,
+          "maxCollisions": 184152,
+          "states": 22
+        },
+        {
+          "q": 23,
+          "maxMode": 77,
+          "maxCollisions": 189178,
+          "states": 23
+        },
+        {
+          "q": 24,
+          "maxMode": 79,
+          "maxCollisions": 194774,
+          "states": 24
+        },
+        {
+          "q": 25,
+          "maxMode": 80,
+          "maxCollisions": 203766,
+          "states": 25
+        },
+        {
+          "q": 26,
+          "maxMode": 83,
+          "maxCollisions": 208920,
+          "states": 26
+        },
+        {
+          "q": 27,
+          "maxMode": 85,
+          "maxCollisions": 215554,
+          "states": 27
+        },
+        {
+          "q": 28,
+          "maxMode": 88,
+          "maxCollisions": 220638,
+          "states": 28
+        },
+        {
+          "q": 29,
+          "maxMode": 93,
+          "maxCollisions": 229336,
+          "states": 29
+        }
+      ],
+      "adversary": [
+        {
+          "q": 1,
+          "maxMode": 17,
+          "maxCollisions": 50964
+        },
+        {
+          "q": 2,
+          "maxMode": 33,
+          "maxCollisions": 108398
+        },
+        {
+          "q": 3,
+          "maxMode": 49,
+          "maxCollisions": 165822
+        },
+        {
+          "q": 4,
+          "maxMode": 65,
+          "maxCollisions": 223242
+        },
+        {
+          "q": 5,
+          "maxMode": 80,
+          "maxCollisions": 280656
+        },
+        {
+          "q": 6,
+          "maxMode": 95,
+          "maxCollisions": 338066
+        },
+        {
+          "q": 7,
+          "maxMode": 110,
+          "maxCollisions": 395454
+        },
+        {
+          "q": 8,
+          "maxMode": 125,
+          "maxCollisions": 452874
+        },
+        {
+          "q": 9,
+          "maxMode": 140,
+          "maxCollisions": 510266
+        },
+        {
+          "q": 10,
+          "maxMode": 155,
+          "maxCollisions": 567646
+        },
+        {
+          "q": 11,
+          "maxMode": 169,
+          "maxCollisions": 625006
+        },
+        {
+          "q": 12,
+          "maxMode": 183,
+          "maxCollisions": 682398
+        },
+        {
+          "q": 13,
+          "maxMode": 197,
+          "maxCollisions": 739728
+        },
+        {
+          "q": 14,
+          "maxMode": 211,
+          "maxCollisions": 797046
+        },
+        {
+          "q": 15,
+          "maxMode": 225,
+          "maxCollisions": 854436
+        }
+      ],
+      "minimumPeriodic": 29,
+      "minimumAdversarial": 6,
+      "contexts": {
+        "chapter": {
+          "maxMode": 44,
+          "maxCollisions": 92958,
+          "states": 9,
+          "passesNecessary": false
+        },
+        "page": {
+          "maxMode": 121,
+          "maxCollisions": 355358,
+          "states": 55,
+          "passesNecessary": true
+        },
+        "wordLength": {
+          "maxMode": 59,
+          "maxCollisions": 106922,
+          "states": 14,
+          "passesNecessary": false
+        },
+        "previousPair": {
+          "maxMode": 870,
+          "maxCollisions": 4278408,
+          "states": 839,
+          "passesNecessary": true
+        },
+        "previousFirst": {
+          "maxMode": 88,
+          "maxCollisions": 222760,
+          "states": 30,
+          "passesNecessary": false
+        },
+        "previousLast": {
+          "maxMode": 88,
+          "maxCollisions": 223576,
+          "states": 30,
+          "passesNecessary": false
+        }
+      }
+    }
+  ]
+}
