@@ -44,7 +44,7 @@ H_2^{-1}=15\begin{pmatrix}1&1\\-1&1\end{pmatrix}
 \pmod{29}.
 \]
 
-The p6 state gives -e=26. The existing p8 layout-twin packet [18,2,15,20,3,1] supplies p-g=18 under the p8/DH23 state interpretation. The diagonal operator in this H₂ basis is therefore
+The p6 state gives -e=26. The raw p8 layout-twin packet at offsets 206–211 is [18,2,15,20,3,1], independently supplying the second eigenvalue 18 as its first visible value. The diagonal operator in this H₂ basis is therefore
 
 \[
 D=\operatorname{diag}(26,18).
@@ -61,10 +61,10 @@ Checks:
 
 - H₂([22,25]) = [26,18], matching [-e,p-g].
 - det(M)=26·18=4=q.
-- M⁻¹ = [[20,1],[1,20]]; its first row [20,1] matches the p8 packet's [qg,u] fields under the existing state interpretation.
-- The p8 packet's central K=2 core [15,20] maps under M to [18,3], exactly its own values at positions 0 and 4.
+- M⁻¹ = [[20,1],[1,20]]; its first row [20,1] matches the raw p8 packet values at positions 3 and 5. No DH23 field labels are needed for this arithmetic check.
+- The p8 packet's central K=2 core [15,20] maps under M to [18,3], exactly its raw values at positions 0 and 4.
 
-The p8 DH23 field labels are inherited from an existing post-discovery interpretation, so treat these as arithmetic consistency checks, not independent authentication. The p47 mirror artwork is consistent with a symmetric operator, but is not needed to manufacture a free matrix parameter: the H₂ spectral values fix M.
+The raw p8 packet checks above use visible values only. Its separate DH23 field labels are inherited from an existing post-discovery interpretation and are not needed for the arithmetic cross-checks. The p47 mirror artwork is consistent with a symmetric operator, but is not needed to manufacture a free matrix parameter: the H₂ spectral values fix M.
 
 ## 2. Applying M to the p47 a/q/K layers
 
@@ -150,7 +150,7 @@ Caveats:
 - The signed source does not explicitly prescribe a universal word-index origin; zero-origin including HELLO is the working convention used by the existing p47 MAP branch.
 - The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29×6 reshape depend on the conditional local group47 self-index hypothesis in im-results/lp2-p47-qroad-29x6-state-rectangle.md.
 - The paired five-dot/vine crop is an exact repeated frame on p40–p55; it does not uniquely select p47 or the 1|5 split. See im-results/lp2-p47-fivedot-frame-census.md.
-- The p8 DH23 field labels are inherited from an existing post-discovery interpretation.
+- The separate p8 DH23 field labels are inherited from an existing post-discovery interpretation; the raw packet arithmetic does not depend on them.
 - The pair [22,25] is not globally rare; its value is the shared adjacent pair in the selected p6/p23 successor streams.
 - The semantic layer triples and zero-indegree word sets are post-discovery observations, not authenticated plaintext.
 - No complete plaintext, external address, or final Cicada destination has been recovered by this result.
