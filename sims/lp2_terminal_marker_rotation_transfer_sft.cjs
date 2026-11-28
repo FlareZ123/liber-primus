@@ -34,9 +34,9 @@ const annotationByPage = new Map(annotations.pages.map((page) => [page.page, pag
 
 assert.equal(pages.length, 56);
 
-const messageBody = signed2016
-  .split('Hash: SHA1\n\n')[1]
-  .split('\n-----BEGIN PGP SIGNATURE-----')[0];
+const signedParts = signed2016.split(/Hash: SHA1\\r?\\n\\r?\\n/);
+assert.equal(signedParts.length, 2);
+const messageBody = signedParts[1].split(/\\r?\\n-----BEGIN PGP SIGNATURE-----/)[0];
 const sourceWords = messageBody.match(/[A-Za-z]+/g)
   .slice(0, 43)
   .map((word) => word.toUpperCase());
