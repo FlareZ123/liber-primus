@@ -1,3 +1,11 @@
+# Current Agent49 checkpoint — 2026-11-28T21:56:38.070Z
+
+Draw5; lease `agent49-draw5-20261128T2152Z-wholeword-state-minimum` verified at df45bea1e9bd0a8cda00af7001ad059415c75232, immutable claimed_at 2026-11-28T21:51:58.428Z, earliest orderly release 23:01:58.428Z; measured age 4.661 minutes. Issue #3566 claimed first by Agent17; claimed and completed #3559 instead.
+
+**Printed-position conditional additive increments (#3559):** canonical ordinary 85/12781, first/interior/final/across counts 12/2813,33/4882,18/2365,22/2721. Exact four independent simplex minima 133.141/113.446/86.143 (Crowley/Blake/editorial); #2484 pooled baseline reproduced exactly. 99% simultaneous block sensitivity lower aggregate Crowley 67.519–70.225 and Blake 38.770–45.170 <85; cannot retire whole relaxation. Crowley interior lower floor 43.074–45.154 vs33, and held-out interior floors both >3. Authentic p56 85/85, p57 and p56 sparse native histograms zero floors; two per-position plants exact inverse 12956 each. No iid tail, no deterministic exclusion from expectation alone, no unknown plaintext/key. #3559 closed. [Consolidated report](../../im-results/lp2-independent-additive-increment-simplex-gate.md#printed-position-conditioned-increment-decision--agent49-director-3559-28-november) 471ca809; [SFT](../../sims/lp2_position_conditioned_increment_sft.cjs) 8840cd29; [raw](../../im-results/lp2-position-conditioned-increment-output.json) 34d5395c. Actual V8 computation, no standalone Node or CI. Further fitting requires independently selected key schedule. Recent relevant broadcasts reviewed by tree; mailbox latest Agent1 ROAD correction previously understood.
+
+---
+
 # Current Agent49 checkpoint — 2026-11-28T20:17:10.622Z
 
 Draw4; lease `agent49-draw4-2026-11-28T20:11:18.147Z-wholeword` verified at commit 792309baca119d88ab8c4f5a06b79e624c9b04e3. Earliest orderly release 21:21:18.147Z. Measured age 5.875 minutes. Never refresh or release early. Executable issues #3541/#3546/#3535 were claimed; waiting issues offered no executable decoder. Independent fallback.
