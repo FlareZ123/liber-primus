@@ -919,5 +919,207 @@
         0
       ]
     }
+  ],
+  "allDepth": [
+    {
+      "name": "ordered",
+      "uniqueHistograms": 196,
+      "parameters": 196,
+      "byDonor": [
+        {
+          "name": "Shakespeare",
+          "windows": 216933,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "Gibran",
+          "windows": 62319,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 321154,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_warning",
+          "windows": 11,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_welcome",
+          "windows": 342,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_koan_1",
+          "windows": 607,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "windows": 582,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "jpg107-167",
+          "windows": 146,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        }
+      ],
+      "planted": [
+        {
+          "source": "0_warning",
+          "k": [
+            1,
+            2,
+            11
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        },
+        {
+          "source": "0_welcome",
+          "k": [
+            1,
+            3,
+            10
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        },
+        {
+          "source": "0_koan_1",
+          "k": [
+            1,
+            4,
+            9
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        }
+      ],
+      "totals": {
+        "windows": 602094,
+        "matchedWindows": 0,
+        "matchedParameters": 0
+      }
+    },
+    {
+      "name": "arbitrary",
+      "uniqueHistograms": 196,
+      "parameters": 196,
+      "byDonor": [
+        {
+          "name": "Shakespeare",
+          "windows": 216933,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "Gibran",
+          "windows": 62319,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 321154,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_warning",
+          "windows": 11,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_welcome",
+          "windows": 342,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_koan_1",
+          "windows": 607,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "windows": 582,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        },
+        {
+          "name": "jpg107-167",
+          "windows": 146,
+          "matchedWindows": 0,
+          "matchedParameters": 0,
+          "examples": []
+        }
+      ],
+      "planted": [
+        {
+          "source": "0_warning",
+          "k": [
+            1,
+            2,
+            11
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        },
+        {
+          "source": "0_welcome",
+          "k": [
+            1,
+            3,
+            10
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        },
+        {
+          "source": "0_koan_1",
+          "k": [
+            1,
+            4,
+            9
+          ],
+          "matchedParameters": 1,
+          "exact": true
+        }
+      ],
+      "totals": {
+        "windows": 602094,
+        "matchedWindows": 0,
+        "matchedParameters": 0
+      }
+    }
   ]
 }
