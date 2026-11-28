@@ -46,6 +46,18 @@ const selected=projectionCharge[2];
 assert.deepEqual(selected.cells,[163,254]);
 assert.deepEqual(selected.merge,{node:33,depthLeft:A+K,depthRight:e});
 
+// Cell254's first base59 hop is the independently established mirror root186.
+// The root->sink path has A=8 edges and its K/q/A subdivisions are exact.
+assert.equal(map59[254],186);
+const mirrorStateNodes={
+  K: (()=>{let x=186;for(let i=0;i<K;i++)x=map59[x];return x;})(),
+  q: (()=>{let x=186;for(let i=0;i<g-1;i++)x=map59[x];return x;})(),
+  A: (()=>{let x=186;for(let i=0;i<A;i++)x=map59[x];return x;})(),
+};
+assert.deepEqual(mirrorStateNodes,{K:33,q:72,A:189});
+assert.equal(selected.merge.depthRight,1+K);
+assert.equal(e,1+K);
+
 const fixedRowCharge=[];
 for(let c0=0;c0<A;c0++)for(let c1=0;c1<A;c1++){
   const cells=[A*reds[0].row+c0,A*reds[1].row+c1];
