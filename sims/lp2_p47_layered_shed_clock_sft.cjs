@@ -228,4 +228,89 @@ for(const {name,c} of scopes){
 }
 const hist={};
 for(let i=0;i<87;i++){const o=orbit(i),key=o.transient+":"+o.period;hist[key]=(hist[key]||0)+1;}
-console.log(JSON.stringify({sourceOrbit,machineRoute,orbitHistogram:hist,controls,results},null,2));
+
+/**
+ * Exact relaxed maximum hits in any three chosen phases of a 9-cycle,
+ * over all 29^3 fixed images and every literal-F branch. The other six
+ * phases still advance normally but earn zero hits.
+ * @param {number[]} cipher @param {number[]} subset
+ */
+function maxSubset9(cipher,subset){
+  const q=9, blocks=[];
+  let h=new Int32Array(q*29),n=0,zeros=0;
+  for(const x of cipher){
+    if(x===0){blocks.push([h,n%q,true]);h=new Int32Array(q*29);n=0;zeros++;}
+    else{h[(n%q)*29+x]++;n++;}
+  }
+  blocks.push([h,n%q,false]);
+  const off=Array.from({length:q},(_,s)=>subset.map(k=>29*((k-s+q)%q)));
+  const sel=new Int32Array(q).fill(-1);
+  subset.forEach((v,i)=>{sel[v]=i;});
+  const k=new Int32Array(3),d=new Int32Array(q),t=new Int32Array(q);
+  let best=-1,keyBest;
+  for(let code=0;code<29**3;code++){
+    let num=code;
+    for(let j=0;j<3;j++){k[j]=num%29;num=Math.floor(num/29);}
+    d.fill(0);
+    for(const [hist,rem,zero] of blocks){
+      for(let s=0;s<q;s++){
+        t[(s+rem)%q]=d[s]+hist[off[s][0]+k[0]]+hist[off[s][1]+k[1]]+hist[off[s][2]+k[2]];
+      }
+      if(zero){
+        for(let s=0;s<q;s++){
+          const p=(s+q-1)%q;
+          d[s]=Math.max(t[s],t[p]+Number(sel[p]>=0&&k[sel[p]]===0));
+        }
+      }else d.set(t);
+    }
+    for(let s=0;s<q;s++)if(d[s]>best){best=d[s];keyBest=[...k];}
+  }
+  return {best,keyBest,zeros};
+}
+/**
+ * Independent slow enumerator for the small 9-state F-branch control.
+ * @param {number[]} c @param {number[]} subset
+ */
+function bruteSubset9(c,subset){
+  const pos=new Map(subset.map((v,i)=>[v,i]));
+  let best=0;
+  for(let a=0;a<29;a++)for(let b=0;b<29;b++)for(let d=0;d<29;d++){
+    const k=[a,b,d];
+    const walk=(i,s,n)=>{
+      if(i===c.length){best=Math.max(best,n);return;}
+      if(c[i]===0)walk(i+1,s,n);
+      walk(i+1,(s+1)%9,n+Number(pos.has(s)&&k[pos.get(s)]===c[i]));
+    };
+    for(let s=0;s<9;s++)walk(0,s,0);
+  }
+  return best;
+}
+const tiny=[0,7,7,0,2,0,7,4];
+for(const sub of [[0,1,2],[0,3,6]])assert.equal(maxSubset9(tiny,sub).best,bruteSubset9(tiny,sub));
+const maxTransient={3:0,9:0};
+for(let s=0;s<87;s++){
+  const o=orbit(s);
+  assert(o.period===3||o.period===9);
+  maxTransient[o.period]=Math.max(maxTransient[o.period],o.transient);
+}
+assert.deepEqual(maxTransient,{3:7,9:8});
+/**
+ * The three rotations of either subset partition the nine phases.
+ * Each group has the same maximum because start phase is free.
+ * Thus total hits <= 3 * min(two maxima), plus transient allowance.
+ * @param {number[]} c
+ */
+function allFBound(c){
+  const f3=maxModalF3(c),contiguous=maxSubset9(c,[0,1,2]),interleaved=maxSubset9(c,[0,3,6]);
+  const mode3=Math.max(f3.zeros,f3.nonF+maxTransient[3]);
+  const mode9=Math.max(f3.zeros,3*Math.min(contiguous.best,interleaved.best)+maxTransient[9]);
+  return {period3:mode3,period9:mode9,modeBound:Math.max(mode3,mode9),contiguous,interleaved};
+}
+const seed9=Array.from({length:87},(_,s)=>s).find(s=>orbit(s).period===9);
+const planted9=encrypt(p57,seed9,1,true),p9=held(planted9,seed9,1);
+assert.notEqual(p9.paths,"0");
+assert(p9.mean>=model.scoreStream(p57).mean-1e-12);
+const plantBound=allFBound(planted9);
+assert(plantBound.modeBound>=stats(p57).mode);
+for(let j=0;j<results.length;j++)results[j].allF=allFBound(scopes[j].c);
+console.log(JSON.stringify({sourceOrbit,machineRoute,orbitHistogram:hist,maxTransient,controls,period9Control:{seed:seed9,paths:p9.paths,accuracy:p9.plain.filter((x,i)=>x===p57[i]).length,plantBound},results},null,2));
