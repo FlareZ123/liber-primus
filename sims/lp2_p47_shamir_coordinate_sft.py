@@ -66,13 +66,13 @@ def main():
             print(f'Control {n}\n'+result,end='')
             assert 'coordinates=9687600 direct=0 affine=1\n' in result
             assert f"first={','.join(map(str,x))}, a={a} b={b}" in result
-        for prime_input, seed in [(False,3303),(True,3304)]:
-            flags = ['--prime-label'] + (['--prime-input'] if prime_input else [])
+        for prime_label, prime_input, seed in [(True,False,3303),(True,True,3304),(False,True,3305)]:
+            flags = (['--prime-label'] if prime_label else []) + (['--prime-input'] if prime_input else [])
             result = run(exe, original, *flags)
             print(f'Original {flags}\n'+result, end='')
             assert 'coordinates=9687600 direct=0 affine=0\n' in result
-            x,a,b = [1,4,8,12,19,27],7,11
-            result = run(exe, plant(x,a,b,seed,True,prime_input), *flags)
+            x,a,b = ([1,4,8,12,19,27],7,11) if prime_label else ([1,6,2,15,20,24],19,3)
+            result = run(exe, plant(x,a,b,seed,prime_label,prime_input), *flags)
             print(f'Control {flags}\n'+result,end='')
             assert 'coordinates=9687600 direct=0 affine=1\n' in result
             assert f"first={','.join(map(str,x))}, a={a} b={b}" in result
