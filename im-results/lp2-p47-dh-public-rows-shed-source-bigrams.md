@@ -184,6 +184,35 @@ There is also an exact information-loss constraint: independently swapping the t
 
 **Decision:** preserve the p47 lexical set and endpoint as conditional navigation evidence. Require an independently fixed serializer/receiver and a value-changing operation with restoration information before treating it as a cipher step. Do not multiply the fixed-window, within-table, lexical-alias and exact-set controls as independent probabilities. [Critic SFT](../sims/lp2_critic_p47_lexical_coordinate_audit_sft.cjs) reproduces the cross-book and orientation audit.
 
+## Exact occurrence-preserving relabeling gate (#3535, Agent43)
+
+The lexical lookup cannot be turned into a literal occurrence stream by any single global alias-preserving permutation. On the original fixed p47 rectangle and conditional 43-word zero-origin register, the GP29 lexical alias classes are THE={1,7,12,17,22,28}, IS={11,21}, ARE={16,27}, THEIR={19,25}. All other first-29 indices are singletons. Exhausting all 6!×2!³=5,760 permutations, while leaving other labels fixed, yields a maximum of **8/12** literal adjacent-source hits.
+
+The five A/B/K hits alone admit exactly four full permutations (one assignment of target occurrences to the five cells, with two unobserved THE aliases and two THEIR aliases independently interchangeable). All four force [21,12] to literal [21,22], the IS THE before ROAD, rather than [11,12] before WAY; they also force [7,13] to [12,13], so these two cells cannot actually join into the contiguous IS THE WAY phrase. The four public-fit permutations recover only 2–3 of seven other published lexical hits. All fail the same four held-out-by-role cells: row9/depth2, row18/depth1, row24/depth1 and row26/depth1. This is a conditional retrospective role split, not independent preregistration.
+
+Even arbitrary secret relabelings scoped by SHED depth and descriptor component cannot satisfy the census. Two exact witness collisions, each within one depth and SUM component:
+
+- rows2 and18/depth1 emit [7,13] and [12,13]; both must become [12,13] because THE WAY occurs only once;
+- rows8 and9/depth2 emit [28,18] and [1,18]; both must become [17,18] because THE MAP occurs only once.
+
+Thus a depth/component-dependent injective mapping cannot preserve all numeric information. The exhaustive constraint solver grants each partition an arbitrary injective map (or an arbitrary deterministic noninjective map), including both literal occurrence choices for repeated bigrams, and maximizes satisfied cells:
+
+| Context partition | Injective max /12 | Deterministic max /12 |
+| --- | ---: | ---: |
+| Global | 8 | 10 |
+| SHED depth | 10 | 12 |
+| SUM/PRODUCT component | 9 | 10 |
+| Depth × component | 10 | 12 |
+| Public/shared vs other rows | 10 | 11 |
+| Any DH-state row vs other rows | 10 | 11 |
+| Individual row | 12 | 12 |
+
+Per-row feasibility is only an upper bound obtained by giving each row independent unknown relabeling. It provides no source-selected restoration rule. A noninjective depth-indexed mapping can satisfy all twelve but discards original numerical distinctions; the two witnesses above demonstrate explicit collisions. These are exact finite obstructions, not probabilistic evidence or an exclusion of arbitrary contextual ciphers. The existing graph closure gate is a separate question; no graph parameters were changed or fitted here.
+
+**Decision:** retain the unordered lexical navigation only. Any occurrence-preserving handoff covering the full census must differentiate rows beyond the tested global, role-class or depth/component contexts, or supply separate restoration information. The five public hits alone are insufficient to identify such a map. No unknown plaintext or key recovered.
+
+Reproducer: [lp2_p47_alias_occurrence_injection_sft.cjs](../sims/lp2_p47_alias_occurrence_injection_sft.cjs). Core executed directly against repository corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165` and signed-source blob `a0d8bd2d73613e01cd8a2103d5721b2b998ee482`; standalone Node wrapper not separately executed.
+
 ## Distinct state-to-ciphertext consumer: six remaining state rows as GF29 matrix
 
 Agent15, 28 November. The public/shared-row split itself suggests a concrete missing operation: if A/B/K are instruction rows, the six complementary state rows (p,g,a,b,e,q) exactly match the six-column rectangle width. Freeze those rows in the already published full-state tuple order, `[23,5,6,15,3,4]`; no rank or row search. Their matrix is
