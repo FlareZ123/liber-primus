@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "lp2-prev-plain-symbol-chart-locator-v1",
+  "sourcePins": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/liber-primus/lp2-transcription.txt": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "resources/control/latin-vulgate-gp-wholewords.txt": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+  },
+  "scope": {
+    "cipherRunes": 12956,
+    "runeBearingPages": 55,
+    "freePageInitials": 55,
+    "repeatExceptions": 86,
+    "ordinaryEvents": 12815,
+    "sourceWindows": 753907
+  },
+  "regressionComparisons": 1280,
+  "original": {
+    "bySource": [
+      {
+        "source": "Gibran",
+        "windows": 49537,
+        "hits": 0,
+        "examples": [],
+        "avgChecksPerWindow": 17.844722126895046
+      },
+      {
+        "source": "Shakespeare",
+        "windows": 204151,
+        "hits": 0,
+        "examples": [],
+        "avgChecksPerWindow": 18.313566918604366
+      },
+      {
+        "source": "Emerson",
+        "windows": 308372,
+        "hits": 0,
+        "examples": [],
+        "avgChecksPerWindow": 18.09226842904025
+      },
+      {
+        "source": "Latin Vulgate",
+        "windows": 191847,
+        "hits": 0,
+        "examples": [],
+        "avgChecksPerWindow": 16.08385327891497
+      }
+    ],
+    "totalWindows": 753907,
+    "totalHits": 0
+  },
+  "positivePlants": [
+    {
+      "source": "Gibran",
+      "offset": 18000,
+      "seed": 894631937,
+      "locator": {
+        "bySource": [
+          {
+            "source": "Gibran",
+            "windows": 49537,
+            "hits": 1,
+            "examples": [
+              18000
+            ],
+            "avgChecksPerWindow": 17.272463007448977
+          },
+          {
+            "source": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.360674206837096
+          },
+          {
+            "source": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.20318641121762
+          },
+          {
+            "source": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 15.442373349596293
+          }
+        ],
+        "totalWindows": 753907,
+        "totalHits": 1
+      },
+      "training": {
+        "trainEvents": 10216,
+        "heldEvents": 2599,
+        "trainChart": {
+          "cellsKnown": 473,
+          "rowsVisited": 28,
+          "ambiguityBits": 1004.7442231451533
+        },
+        "fullChart": {
+          "cellsKnown": 484,
+          "rowsVisited": 28,
+          "ambiguityBits": 966.8640161430691
+        },
+        "oracleStateHeld": {
+          "known": 2587,
+          "forced": 0,
+          "ambiguous": 12,
+          "wrong": 0
+        },
+        "causalHeld": {
+          "decoded": 2033,
+          "pagesComplete": 32,
+          "pagesStopped": 23
+        }
+      }
+    },
+    {
+      "source": "Shakespeare",
+      "offset": 30000,
+      "seed": 894631938,
+      "locator": {
+        "bySource": [
+          {
+            "source": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.13975412318065
+          },
+          {
+            "source": "Shakespeare",
+            "windows": 204151,
+            "hits": 1,
+            "examples": [
+              30000
+            ],
+            "avgChecksPerWindow": 17.54350946113416
+          },
+          {
+            "source": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.34426601636984
+          },
+          {
+            "source": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 15.553894509687407
+          }
+        ],
+        "totalWindows": 753907,
+        "totalHits": 1
+      },
+      "training": {
+        "trainEvents": 10216,
+        "heldEvents": 2599,
+        "trainChart": {
+          "cellsKnown": 485,
+          "rowsVisited": 28,
+          "ambiguityBits": 961.6815527360936
+        },
+        "fullChart": {
+          "cellsKnown": 505,
+          "rowsVisited": 28,
+          "ambiguityBits": 893.8982376700004
+        },
+        "oracleStateHeld": {
+          "known": 2577,
+          "forced": 0,
+          "ambiguous": 22,
+          "wrong": 0
+        },
+        "causalHeld": {
+          "decoded": 1873,
+          "pagesComplete": 27,
+          "pagesStopped": 28
+        }
+      }
+    },
+    {
+      "source": "Emerson",
+      "offset": 60000,
+      "seed": 894631939,
+      "locator": {
+        "bySource": [
+          {
+            "source": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 16.989886347578576
+          },
+          {
+            "source": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.399973548990697
+          },
+          {
+            "source": "Emerson",
+            "windows": 308372,
+            "hits": 1,
+            "examples": [
+              60000
+            ],
+            "avgChecksPerWindow": 17.23245301129804
+          },
+          {
+            "source": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 15.319457692848989
+          }
+        ],
+        "totalWindows": 753907,
+        "totalHits": 1
+      },
+      "training": {
+        "trainEvents": 10216,
+        "heldEvents": 2599,
+        "trainChart": {
+          "cellsKnown": 491,
+          "rowsVisited": 29,
+          "ambiguityBits": 936.5800391864527
+        },
+        "fullChart": {
+          "cellsKnown": 500,
+          "rowsVisited": 29,
+          "ambiguityBits": 905.30717864007
+        },
+        "oracleStateHeld": {
+          "known": 2590,
+          "forced": 0,
+          "ambiguous": 9,
+          "wrong": 0
+        },
+        "causalHeld": {
+          "decoded": 2058,
+          "pagesComplete": 35,
+          "pagesStopped": 20
+        }
+      }
+    },
+    {
+      "source": "Latin Vulgate",
+      "offset": 45000,
+      "seed": 894631940,
+      "locator": {
+        "bySource": [
+          {
+            "source": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.047055736116437
+          },
+          {
+            "source": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.37360581138471
+          },
+          {
+            "source": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "avgChecksPerWindow": 17.16603323258921
+          },
+          {
+            "source": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 1,
+            "examples": [
+              45000
+            ],
+            "avgChecksPerWindow": 15.130932461805502
+          }
+        ],
+        "totalWindows": 753907,
+        "totalHits": 1
+      },
+      "training": {
+        "trainEvents": 10216,
+        "heldEvents": 2599,
+        "trainChart": {
+          "cellsKnown": 383,
+          "rowsVisited": 27,
+          "ambiguityBits": 1333.6754087703357
+        },
+        "fullChart": {
+          "cellsKnown": 392,
+          "rowsVisited": 27,
+          "ambiguityBits": 1297.627614779588
+        },
+        "oracleStateHeld": {
+          "known": 2588,
+          "forced": 0,
+          "ambiguous": 11,
+          "wrong": 0
+        },
+        "causalHeld": {
+          "decoded": 1956,
+          "pagesComplete": 34,
+          "pagesStopped": 21
+        }
+      }
+    }
+  ]
+}
