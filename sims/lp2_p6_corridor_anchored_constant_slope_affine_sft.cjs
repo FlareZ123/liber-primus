@@ -53,6 +53,7 @@ function calc(raw,options={}){
     check(Math.abs(jointGrade(scaled,ph,f.key,split)-f.best)<1e-7,"MAP objective");
     const hold=grade(scaled,ph,f.key,split,C.length),trainGrade=grade(scaled,ph,f.key,0,split);
     check(known.every(r=>m(ia*C[r.g]-f.key[ph[r.g]%q])===r.P),"all 57 anchors");
+    seed=(0x17c01228 ^ Math.imul(idx+1,0x9e3779b1))>>>0;
     const plants=plantCases.has(idx)?plainSource.map((P,d)=>{
       const trueKey=Array.from({length:q},()=>rand()%29);
       const cipher=P.map((v,i)=>ph[i]<0?v:m(a*(v+trueKey[ph[i]%q]))),scale=cipher.map(x=>m(ia*x)),k=key.map((v,i)=>v<0?-1:trueKey[i]);
@@ -60,7 +61,7 @@ function calc(raw,options={}){
       check(Math.abs(jointGrade(scale,ph,F.key,split)-F.best)<1e-7,"plant objective");
       return {donor:d,keyMatches:F.key.filter((v,i)=>v===trueKey[i]).length,q,heldMatches:G.out.filter((v,i)=>v===T.out[i]).length,heldN:T.out.length,heldMean:G.mean,trueMean:T.mean};
     }):[];
-    predictions.push({idx,mode,skip,q,a,fixed,key:f.key,trainMean:trainGrade.mean,holdMean:hold.mean,heldN:hold.n,plants,holdPreview:hold.out.slice(0,120).map(x=>c.translit[x]).join(""),heldOutput:hold.out});
+    predictions.push({idx,mode,skip,q,a,fixed,key:f.key,trainMean:trainGrade.mean,holdMean:hold.mean,heldN:hold.n,plants,holdPreview:hold.out.slice(0,120).map(x=>c.translit[x]).join(""),heldOutput:options.fullOutput?hold.out:undefined});
   }
   return {scans,total:candidates.length,split,start,end,predictions};
 }
