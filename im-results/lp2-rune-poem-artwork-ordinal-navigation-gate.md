@@ -43,7 +43,9 @@ The exact 29-stanza order equals GP29. In ordinary one-based stanza numbering:
 
 The prior p14 Rune-Poem report already proposed the visible plant/day-fly pair as **Eolh-secg / Dæg**, giving project labels p14 and p23. Written without origin mixing, this is simply **15th stanza -> 15th LP2 page (p14)** and **24th stanza -> 24th LP2 page (p23)**. The first component is a self-location; the second points to the opening of the p23–26 five-dot/mayfly chapter.
 
-The present p22 result uses the **same ordinal grammar** and lands on the independently productive p28 DH page. This is a stronger held relationship than inventing a new page-number convention after seeing the p28 result.
+**Scope of local marker transfer (#3561):** The p22 sole-doublet evidence does not transfer to p14: p14 has no adjacent equal-rune pair. The pixel-identical stalk copies on p10 and p12 instead have sole doublets of GP14 (Eolh-secg) and GP25 (Aesc), respectively, and the unlabelled stalk has no species-diagnostic feature fixing either. The historically attested day-fly name supports Dæg as a semantic candidate but supplies no independent typed page receiver. See the [consolidated p14 selector decision](lp2-old-english-rune-poem-codebook-selector.md#independent-p14-clue-semantic-candidates-local-selector-and-missing-operation-3561). Treat p14 as a conditional analogy only; the distinct p22 observation is preserved.
+
+The present p22 result uses the **same ordinal grammar** and lands on the independently productive p28 DH page. This shares a coordinate convention with the prior p14 candidate, but p14 does not independently authenticate that convention.
 
 ## P32 oak checksum: AC's two GP numbers exactly equal the page length
 
