@@ -42,5 +42,5 @@ const propositionNumbers=[2,18,3],propositionRunes=propositionNumbers.map(i=>GP2
 if(propositionRunes!=="THEO"||password!=="THEOINTUS")throw Error("Liber XXIV / INTUS password derivation changed");
 return {propositionNumbers,propositionRunes,pageTitle,password};
 }
-if(process.argv.includes("--password-only"))process.stdout.write(derivePassword().password+"\\n");
+if(process.argv.includes("--password-only"))process.stdout.write(derivePassword().password+"\n");
 else {const result=attack(fs.readFileSync("resources/transcriptions/lp2-image-corrected.txt","utf8"));result.derivedPassword=derivePassword();console.log(JSON.stringify(result,null,2));}
