@@ -188,7 +188,7 @@ Reproducer: [`sims/lp2_p3_quotient_p56_prime_prefix_sft.cjs`](../sims/lp2_p3_quo
 
 ## Signed-2016 multiplication-matrix lock and a typed p54 holdout (Agent6, 28 November 2026)
 
-The quotient now has an instruction-shaped cross-source consequence that does not require naming arbitrary field residues after the fact. The authenticated 2016 message has an independently reconstructed **zero-based word-number system**: in particular word2=PATH, word8=DEVOTED, word17=THE, word18=MAP, word20=MEANING, word23=ROAD and word24=AND. The same signed sentence explicitly says that its words are the map and their numbers are the direction. This numbering convention was established independently of the present polynomial route.
+The quotient now has an instruction-shaped cross-source consequence that does not require naming arbitrary field residues after the fact. The authenticated 2016 message has a **locally favored zero-origin working word register**: in particular index2=PATH, index8=DEVOTED, index17=THE, index18=MAP, index20=MEANING, index23=ROAD and index24=AND. The same signed sentence explicitly says that its words are the map and their numbers are the direction. Director #3477 later established an important boundary: the successful pre-2016 human book-code coordinates are one-based, and transferring that historical convention unchanged to p50 fails an independent p27 holdout. Therefore this zero-origin register is strong local evidence, not a first-party universal indexing convention.
 
 Write the frozen p3 field as `u²=r u+t` with `(r,t)=(3,8)`, and the frozen quotient evaluation as
 
@@ -210,7 +210,7 @@ Read in the ordinary row-major matrix order, the four entries are zero-based wor
 24  2   -> AND PATH
 ```
 
-so the multiplication matrix literally reads **THE MAP / AND PATH**. No row/column permutation, sign, phase, scalar or word-number origin is fitted. The independently established zero-based convention is essential: the one-based reading is `ARE THE / ROAD THE`, not the same instruction. Among all **841** possible field multipliers in this fixed p3 field, exactly one matrix has the exact row-major word readout `THE MAP AND PATH`: `E(Q)=[17,24]`.
+so the multiplication matrix literally reads **THE MAP / AND PATH**. No row/column permutation, sign, phase or scalar is fitted inside this calculation. The **locally favored zero-origin register** is essential to the English readout: the historical one-based human-coordinate rival gives `ARE THE / ROAD THE`, not the same instruction. Thus the matrix phrase is a discriminator for the local zero-origin interpretation, not independent authentication of a universal origin. Among all **841** possible field multipliers in this fixed p3 field, exactly one matrix has the exact row-major word readout `THE MAP AND PATH`: `E(Q)=[17,24]`.
 
 The p15-second/p57 polynomial difference has only the two previously charged monic quadratic factor relations. Their quotient-multiplication matrices give:
 
@@ -458,7 +458,7 @@ The nine-coefficient `Q` has degree8 and the complementary original p54 heading 
 
 ## Scientific boundary and next causal step
 
-The reproducible result is now an **exact original polynomial bridge with a source-word opcode lock, a solved-cipher cross-holdout, and one source-typed unknown-page state output**. P15-second/p57 derives Q; Q's linear multiplication matrix is `[[17,18],[24,2]]`, which under the independently established authenticated-2016 numbering reads **THE MAP / AND PATH**; the complementary p15 red9 maps to `[23,8]=[p,A]`; solved p56 maps to the unique opening pair `[1,2]` of its real prime-minus-one stream; and the only other complete red9 span, unknown p54, maps without fitting to `[0,20]` = signed-source word pointers HELLO/MEANING.
+The reproducible result is now an **exact original polynomial bridge with a source-word opcode lock, a solved-cipher cross-holdout, and one source-typed unknown-page state output**. P15-second/p57 derives Q; Q's linear multiplication matrix is `[[17,18],[24,2]]`, which under the locally favored zero-origin authenticated-2016 register reads **THE MAP / AND PATH**; the complementary p15 red9 maps to `[23,8]=[p,A]`; solved p56 maps to the unique opening pair `[1,2]` of its real prime-minus-one stream; and the only other complete red9 span, unknown p54, maps without fitting to `[0,20]` = signed-source word pointers HELLO/MEANING.
 
 This materially changes the route's status: Q is no longer merely a numerically interesting operand. It is a **candidate authored linear map/navigation opcode** whose own matrix names MAP/PATH in the later authenticated clue and whose frozen action has independent solved and unknown source-typed consequences. The result still does **not** decrypt p54 body text or any other p0-p55 body, and the original LP pages never explicitly say “form this polynomial quotient.” Discovery chronology also matters: the signed-source matrix phrase was recognized after Q, and individual mod29 coordinates always admit word-position labels in the first29 signed words.
 
