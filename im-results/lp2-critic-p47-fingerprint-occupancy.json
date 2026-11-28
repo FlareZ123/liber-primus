@@ -1,0 +1,408 @@
+{
+  "n": 3870,
+  "results": [
+    {
+      "name": "P6",
+      "classes": 1277,
+      "singletons": 913,
+      "target_count": 4,
+      "target": [
+        [
+          1,
+          20
+        ],
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "P4",
+      "classes": 1533,
+      "singletons": 1135,
+      "target_count": 3,
+      "target": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          17
+        ]
+      ]
+    },
+    {
+      "name": "P2",
+      "classes": 1735,
+      "singletons": 1295,
+      "target_count": 3,
+      "target": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          25
+        ]
+      ]
+    },
+    {
+      "name": "S6",
+      "classes": 1735,
+      "singletons": 1335,
+      "target_count": 1,
+      "target": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          26
+        ]
+      ]
+    },
+    {
+      "name": "S4",
+      "classes": 1666,
+      "singletons": 1246,
+      "target_count": 9,
+      "target": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          27
+        ]
+      ]
+    },
+    {
+      "name": "S2",
+      "classes": 1740,
+      "singletons": 1313,
+      "target_count": 4,
+      "target": [
+        [
+          2,
+          23
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "P_all",
+      "classes": 3862,
+      "singletons": 3854,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            1,
+            20
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            25
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "S_all",
+      "classes": 3868,
+      "singletons": 3866,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            26
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            27
+          ]
+        ],
+        [
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "joint6",
+      "classes": 3538,
+      "singletons": 3365,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            1,
+            20
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            26
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "joint4",
+      "classes": 3632,
+      "singletons": 3496,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            27
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "joint2",
+      "classes": 3661,
+      "singletons": 3528,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            25
+          ]
+        ],
+        [
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "all6",
+      "classes": 3870,
+      "singletons": 3870,
+      "target_count": 1,
+      "target": [
+        [
+          [
+            [
+              1,
+              20
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          [
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              17
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              25
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              26
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              27
+            ]
+          ],
+          [
+            [
+              2,
+              23
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "colsum",
+      "classes": 3870,
+      "singletons": 3870,
+      "target_count": 1,
+      "target": [
+        14,
+        11,
+        19,
+        26,
+        24,
+        9
+      ]
+    },
+    {
+      "name": "colprod",
+      "classes": 2690,
+      "singletons": 2428,
+      "target_count": 1,
+      "target": [
+        14,
+        25,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "shellsum",
+      "classes": 3572,
+      "singletons": 3286,
+      "target_count": 1,
+      "target": [
+        14,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "row2_nested",
+      "classes": 3866,
+      "singletons": 3862,
+      "target_count": 1,
+      "target": [
+        [
+          3,
+          23
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          21,
+          25
+        ]
+      ]
+    }
+  ]
+}

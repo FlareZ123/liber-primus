@@ -4,6 +4,8 @@
 
 ## Decision
 
+**Critic correction — full-background fingerprint occupancy:** the exact p47 signature counts below are numerically correct, but their retrospective uniqueness is not evidence of an unusual state machine. Across all 3,870 eligible windows, 3,854 have unique three-layer PRODUCT topologies, 3,866 have unique three-layer SUM topologies, and all 3,870 have unique combined six-topology fingerprints and six-column SUM vectors. Nested row2 signatures are unique for 3,862; perimeter SUMs for 3,286; column PRODUCTs for 2,428. See the [complete occupancy census](lp2-critic-p47-fingerprint-occupancy.md). The observed signatures are descriptive; state-expression matches need a separately fixed prediction. Preserve the raw data and prospective receiver selection, but do not upgrade the authorship/state-machine claim on exact fingerprint rarity.
+
 The p47 Q/ROAD edge independently fixes the rectangle start. A later value-blind audit of the original p47 layout independently fixes the same far endpoint: among p47's seven line-spanning canonical groups, group47 is the sole `1|5` split, and p47/group47 is the manuscript's sole self-indexed spanning `1|5` case. Together these source-visible constraints bound the **29×6** black-body rectangle at p47 rune offsets38..212. Because the layout selector was found after the favorable packet, use it as a prospective receiver selector and structural cross-lock rather than retroactive held-out validation. The p47 edge independently reconstructs the fixed state, including:
 
 ```text
@@ -213,7 +215,7 @@ Ignore the identities of the attractor nodes and retain only functional-graph to
 
 Every row belongs to exactly one basin, so each basin pair sums to29 as required. These algebraic labels were noticed **after** the topology was computed; they are supporting state consistency, not independent predictions.
 
-A weaker, value-blind matched-window control charges only these topology signatures, without requiring any particular attractor node:
+A node-label-free, target-conditioned matched-window census charges only these topology signatures, without requiring any particular attractor node:
 
 - a-layer topology `(cycle,basin)={(1,20),(3,9)}`: **4 / 3,870** windows;
 - q-layer topology `{(2,12),(3,17)}`: **3 / 3,870** windows;
@@ -227,7 +229,7 @@ q-layer: p11:81, p31:79, p47:38
 K-layer: p5:51,  p31:93, p47:38
 ```
 
-This is useful because it does not ask for the favorable state-numbered cycle nodes. The source-selected p47 receiver is the sole window where all three recursive SHED depths simultaneously have the same state-shaped graph cardinalities.
+This omits the favorable node labels but retains the target-derived topology. The exact conjunction is unique at p47, as it is for 3,854 of the 3,870 windows; it does not discriminate p47 from ordinary background uniqueness.
 
 ### SUM defines a second, independently state-valued automaton
 
@@ -247,7 +249,7 @@ The topology cardinalities are themselves state-sized:
 - q-layer cycle lengths `1,1,6 = 1,1,a`, attractor total `8=A`, transient total `21=p-K`;
 - K-layer cycle lengths `2,3 = K,e`, attractor total `5=g`, transient total `24=-g`, with basins exactly `p` and `a`.
 
-Again, the algebraic naming is post-discovery. The finite control is not. Across all 3,870 matched windows:
+Both the algebraic naming and exact signature selection are post-discovery; the finite enumeration itself is exhaustive. Across all 3,870 matched windows:
 
 ```text
 SUM a-topology [(3,3),(5,26)]                    1 hit  -> p47:38
@@ -258,9 +260,9 @@ SUM+PRODUCT topology at each individual layer      1 hit  -> p47:38
 all six SUM/PRODUCT topologies jointly              1 hit  -> p47:38
 ```
 
-The q-layer's nine SUM-topology hits and the PRODUCT topology's three hits intersect only at p47:38; the K-layer's four SUM-topology hits and three PRODUCT hits likewise intersect only there. This is not a product-only language fit: **both coordinates of the canonical descriptor pair independently carry compatible finite-state structure on the same source-selected rectangle.**
+The q-layer's nine SUM-topology hits and the PRODUCT topology's three hits intersect only at p47:38; the K-layer's four SUM-topology hits and three PRODUCT hits likewise intersect only there. Both coordinates define functional graphs, as they do for every eligible window. All 3,870 combined six-topology signatures are unique; their exact conjunction is not independent authentication.
 
-It still does not prove that SUM or PRODUCT is an encryption primitive. The manuscript never explicitly names this descriptor construction, and these automata are many-to-one. Their value is a stronger structural case that the p47 rectangle is an authored state/navigation object and that a missing body inverse should consume this state rather than reinterpret the graph itself as plaintext.
+It still does not prove that SUM or PRODUCT is an encryption primitive. The manuscript never explicitly names this descriptor construction, and these automata are many-to-one. Their value is a reproducible description of a candidate state/navigation object; the occupancy test removes the claimed additional authorship evidence from exact uniqueness.
 
 ### Complete matched-window control
 
@@ -293,9 +295,9 @@ For the **K-layer**, require:
 
 Again there is **1 / 3,870** hit: **p47 start38**.
 
-Requiring all three layer signatures jointly leaves the same sole hit. These are nested views of the same ciphertext rectangle, so do not multiply their uniqueness counts as independent probabilities. The important fact is structural: the independently selectable p47 rectangle is the only matched window where **each SHED depth closes into simple recovered-state cycles under the same PRODUCT-as-direction rule**.
+Requiring all three layer signatures jointly leaves the same sole hit. These are nested views of the same ciphertext rectangle, so do not multiply their uniqueness counts as independent probabilities. The exact named cycles are retained as observed candidate state relations. Every functional map on 29 nodes has attractors; exact post-selected signatures do not constitute an independent prediction.
 
-The source-word labels are secondary. The new evidence is the finite-state topology and its exact reuse of the recovered DH/state algebra. It materially strengthens the interpretation of the p47 rectangle as a state program, while still supplying no reversible body-cipher inverse.
+The source-word labels are secondary. The finite-state topology and DH labels are descriptive evidence, not an authentication upgrade. A source-fixed independent prediction or body inverse is needed.
 
 ## Literal 2D circumference peeling emits a unique state packet
 
@@ -368,7 +370,7 @@ For every one of the 3,870 page-local 174-rune windows, reshape row-major to 29�
 p47 start38
 ```
 
-The state labels were recognized after the vectors were computed, so do not treat them as independent predictions. The important structural fact is orthogonal: **the same source-selected rectangle is uniquely state-valued when summarized by columns as well as by row-SHED graphs and literal circumference shells**.
+The state labels were recognized after the vectors were computed, so do not treat them as independent predictions. The column vectors are candidate operands, but all 3,870 column-SUM vectors and 2,428 column-PRODUCT vectors are unique; retrospective uniqueness does not establish state provenance.
 
 This still supplies state/key material rather than an operation family. The six-column vector is therefore preserved as a candidate operand for a future independently selected inverse; it is not licensed as a repeating keystream merely because it is state-rich.
 
@@ -496,7 +498,7 @@ What is established computationally:
 What remains interpretive:
 
 - the manuscript does not explicitly say “take SUM then PRODUCT” at this row; that ordered descriptor convention is already heavily used in the state analysis but remains a derived readout;
-- **THE WAY** is a source-selected semantic codeword, not a direct rune-by-rune plaintext decryption;
+- **THE WAY** is a conditional, post-discovery semantic readout, not a direct rune-by-rune plaintext decryption;
 - this result does not yet provide the reversible operation for the surrounding p47 body.
 
 The next decisive receiver should start from the pre-existing p13/DIRECTION29 continuation or use the K-row's full nested state signature to predict another independently typed object. Do not tune a language cipher around THE WAY.
@@ -505,7 +507,7 @@ The next decisive receiver should start from the pre-existing p13/DIRECTION29 co
 
 The original K-row semantic result was discovered while the far endpoint still depended on the retrospective group47 self-index. That dependency has since been narrowed independently from **value-blind original layout**: physical p47 is selected upstream by solved-p57 navigation, and p47's ordinal47 spanning group is the sole `1|5` split among that page's seven spanning groups; p47/group47 is also the only self-indexed spanning `1|5` case in the manuscript.
 
-This later selector fixes the same endpoint without opening group47's rune values. It makes the 29×6 rectangle a justified receiver for **future prospective tests** and removes the current receiver ambiguity. Because it was discovered after THE WAY and the favorable state packet, it does not retroactively turn those discoveries into blind predictions. The exact numerical controls remain valid and are now best read as source-structured state evidence on an independently selectable receiver.
+This later selector fixes the same endpoint without opening group47's rune values. It makes the 29×6 rectangle a justified receiver for **future prospective tests** and removes the current receiver ambiguity. Because it was discovered after THE WAY and the favorable state packet, it does not retroactively turn those discoveries into blind predictions. The exact numerical controls remain valid as descriptive fingerprints on an independently selectable receiver; the occupancy census shows their uniqueness is typical.
 
 ## Reproduction
 
