@@ -90,6 +90,27 @@ The p57 instruction **does** select p8's black nested receiver. It successfully 
 
 Those source-selected operations produce striking state serializations. The literal reversible content permutations have been charged and are negative. INNER/SHED says what material to retain/remove and in what direction; it does not state how to alter the retained rune values.
 
+## Original-JPEG carrier does not currently supply the missing instruction
+
+The exact May-2014 LP2 carrier set has already been audited at the original-byte level.
+
+For all 58 LP2 JPEGs:
+- 58/58 match the contemporaneous 2014 participant archive byte-for-byte;
+- there are no page-specific appended bytes, COM/APP metadata, or variable ICC payloads;
+- p8 therefore has no unique container field that can act as a local operation/key instruction.
+
+OutGuess/OpenPuff avenues are also bounded:
+- default-key OutGuess on the 58 original LP2 DCT retrieval bitmaps produces a shared false-header/high-entropy family rather than recognizable payloads;
+- the authentic 2014 OpenPuff password belongs to the earlier Interconnectedness MP3, and fixed transfers to the seven cuneiform images/full 58-image chain were negative;
+- the deterministic BASE29(1033)=16I candidate is too short for native OpenPuff and yields OutGuess pseudopayloads indistinguishable in kind from a known-empty synthetic JPEG.
+
+This does **not** prove that coefficient-domain steganography is absent. It sharpens the gate: any future JPEG-side p8 instruction needs an independently sourced LP2-specific extraction method/key/carrier order. Generic knowledge that Cicada used OutGuess or OpenPuff is not sufficient.
+
+Relevant audits:
+- `im-results/lp2-2014-original-distribution-carrier-gate.md`
+- `im-results/jpeg-container-census.md`
+- `im-results/2014-lp2-jpeg-password-source-gate.md`
+
 ## Minimum missing instruction
 
 A causally complete p8 body decoder now needs an independently recoverable clue that supplies, at minimum:
