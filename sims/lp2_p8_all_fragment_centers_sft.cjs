@@ -42,17 +42,18 @@ function model() {
   return {sections,score,ioc};
 }
 function run() {
-  const p8=corpus.pages.find(p=>p.page===8), ann=ink.pages.find(p=>p.page===8);
-  const all=fragments(8), red=all.filter(f=>(ann.red_spans||[]).some(s=>f.start>=s.start&&f.end<=s.start+s.length));
+  const all=fragments(8), p9=fragments(9), ann=ink.pages.find(p=>p.page===8);
+  const red=all.filter(f=>(ann.red_spans||[]).some(s=>f.start>=s.start&&f.end<=s.start+s.length));
   const black=all.filter(f=>!red.includes(f));
   assert.deepEqual(red.map(f=>f.values.length),[4,8]); assert.equal(black.length,49);
   assert.equal(black.reduce((z,f)=>z+f.values.length,0),243);
-  const rows=black.map((f,i)=>({blackIndex:i+1,pageFragmentIndex:f.index+1,printedLine:f.line,start:f.start,end:f.end,length:f.values.length,values:f.values,center:center(f.values)}));
-  const out=rows.flatMap(r=>r.center); assert.equal(out.length,77);
-  const m=model(), word=black.at(-1).values.concat(fragments(9)[0].values), seam=center(word);
-  assert.deepEqual(word,[12,26,7,25,6,11]); assert.deepEqual(seam,[7,25]);
-  const seamOut=out.slice(0,-1).concat(seam);
-  const controls=[];
+  const seamWord=black.at(-1).values.concat(p9[0].values);
+  assert.deepEqual(seamWord,[12,26,7,25,6,11]);
+  const words=black.slice(0,-1).map((f,i)=>({wordIndex:i+1,source:'p8',line:f.line,start:f.start,end:f.end,values:f.values,center:center(f.values)}));
+  words.push({wordIndex:49,source:'p8@254:255 + p9@0:5',line:'p8 '+black.at(-1).line+' + p9 '+p9[0].line,start:254,end:255,values:seamWord,center:center(seamWord)});
+  const output=words.flatMap(w=>w.center), pageLocal=black.flatMap(f=>center(f.values));
+  assert.equal(words.length,49); assert.equal(output.length,78); assert.equal(pageLocal.length,77);
+  const m=model(), controls=[];
   for(let si=0;si<native.sections.length;si++){
     const ws=nativeWords(native.sections[si].source_text);
     for(let st=0;st+49<=ws.length;st++){
@@ -62,17 +63,17 @@ function run() {
   }
   assert.equal(controls.length,409);
   const scores=controls.map(x=>x.score), iocs=controls.map(x=>x.ioc), lens=controls.map(x=>x.length);
-  const median=a=>{a=a.slice().sort((x,y)=>x-y);return a[Math.floor(a.length/2)];};
-  const nativeScores=m.sections.map(m.score), raw=p8.indices.slice(12);
-  assert(m.score(out)<Math.min(...scores)); assert(m.score(seamOut)<Math.min(...scores));
-  return {status:'PASS',input:{redFragments:red.length,redLengths:red.map(f=>f.values.length),blackFragments:black.length,blackRunes:243},
-    fragments:rows,output:{values:out,length:out.length,score:m.score(out),ioc:m.ioc(out)},
-    seam:{word,center:seam,length:seamOut.length,score:m.score(seamOut),ioc:m.ioc(seamOut)},
+  const med=a=>{a=a.slice().sort((x,y)=>x-y);return a[Math.floor(a.length/2)];};
+  const nativeScores=m.sections.map(m.score), raw=corpus.pages.find(p=>p.page===8).indices.slice(12);
+  assert(m.score(output)<Math.min(...scores));
+  return {status:'PASS',input:{redFragments:red.length,redLengths:red.map(f=>f.values.length),blackFragments:black.length,blackRunes:243,completeWords:words.length},words,
+    output:{values:output,length:output.length,score:m.score(output),ioc:m.ioc(output)},
+    pageLocalFragmentVariant:{values:pageLocal,length:pageLocal.length,score:m.score(pageLocal),ioc:m.ioc(pageLocal)},
     rawBody:{length:raw.length,score:m.score(raw),ioc:m.ioc(raw)},
     native:{sectionScores:nativeScores,sectionRange:[Math.min(...nativeScores),Math.max(...nativeScores)],windows:controls.length,
-      outputLengthRange:[Math.min(...lens),Math.max(...lens)],scoreRange:[Math.min(...scores),Math.max(...scores)],
-      scoreMedian:median(scores),iocRange:[Math.min(...iocs),Math.max(...iocs)],iocMedian:median(iocs)},
-    decision:'Direct center-as-plaintext rejected; no source-typed key consumer or independent prediction.'};
+      outputLengthRange:[Math.min(...lens),Math.max(...lens)],scoreRange:[Math.min(...scores),Math.max(...scores)],scoreMedian:med(scores),
+      iocRange:[Math.min(...iocs),Math.max(...iocs)],iocMedian:med(iocs)},
+    decision:'The source-correct 49-complete-word center stream is not native plaintext; no typed key consumer or independent prediction follows.'};
 }
 if(require.main===module) console.log(JSON.stringify(run(),null,2));
 module.exports={run,fragments,center};

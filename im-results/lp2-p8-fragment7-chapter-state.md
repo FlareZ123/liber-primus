@@ -265,13 +265,13 @@ No unknown p8 rune plaintext follows yet. The cleanest matrix consumer is the ce
 [Hidden p57 IN THE INNER gate](lp2-p57-p1-up-infinity-p8-p2-north-loop.md).
 
 
-### Direct center extraction of all 49 p8 black page-local fragments (#3502, Agent21)
+### Direct center extraction of all 49 complete p8→p9 words (#3502, Agent21)
 
-The solved p57 instruction **SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN** motivates one literal word-level continuation: freeze p8's two annotated red fragments (4 and 8 runes), then independently shed the circumference of every remaining black page-local fragment. The original p8 scan is `resources/liber-primus/25.jpg`; the canonical transcription and corpus agree rune-for-rune. This produces **49 black fragments / 243 runes**. The last fragment is a one-rune page-local tail of a six-rune word continued on p9; it is retained as a one-rune fragment in the frozen p8 test and separately seam-checked below.
+The solved p57 instruction **SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN** motivates a literal word-level continuation. Freeze p8's two annotated red fragments (4 and 8 runes), then take the **48 complete black words wholly on p8** and join its final one-rune page-local tail to the first five runes on p9. This is the issue's source-correct receiver: **49 complete words spanning p8→p9**, not 49 page-local fragments. Original scans are `resources/liber-primus/25.jpg` and `26.jpg`; the canonical transcription and corpus agree rune-for-rune.
 
-For each fragment, repeatedly remove its first and last rune. Odd lengths retain one center rune; even lengths retain **both** central runes. No language-based choice is made. The 49 cells therefore yield **77 GP29 symbols** (21 odd-length fragments and 28 even-length fragments).
+For each complete word, repeatedly remove its first and last rune. Odd lengths retain one center rune; even lengths retain **both** central runes. No language-based choice is made. The last word is `[12,26,7,25,6,11]`, assembled from p8 offset254 (line 13) and p9 offsets0–4 (line 1); its center is `[7,25]`. The 49 complete words yield **78 GP29 symbols**.
 
-| Black fragment | Printed line | p8 rune offsets | Length | Original GP0 values | Retained center |
+| Complete word | Source line | Rune offsets | Length | Original GP0 values | Retained center |
 |---:|---:|---:|---:|---|---|
 | 1 | 1 | [12,15) | 3 | [27,9,16] | [9] |
 | 2 | 2 | [15,17) | 2 | [28,14] | [28,14] |
@@ -321,19 +321,19 @@ For each fragment, repeatedly remove its first and last rune. Odd lengths retain
 | 46 | 12 | [233,242) | 9 | [9,23,17,3,9,2,27,8,22] | [9] |
 | 47 | 12 | [242,248) | 6 | [4,13,9,0,13,23] | [9,0] |
 | 48 | 12 | [248,254) | 6 | [15,3,10,28,26,9] | [10,28] |
-| 49 | 13 | [254,255) | 1 | [12] | [12] |
+| 49 | p8 L13 + p9 L1 | p8 [254,255) + p9 [0,5) | 6 | [12,26,7,25,6,11] | [7,25] |
 
-Flattened center stream (GP0 indices):
+Flattened 78-symbol center stream (GP0 indices):
 
 ```
-[9, 28, 14, 4, 21, 10, 16, 0, 20, 9, 3, 19, 12, 25, 7, 16, 2, 15, 4, 21, 1, 2, 4, 21, 20, 14, 20, 7, 12, 4, 8, 15, 26, 9, 25, 9, 25, 18, 27, 27, 28, 8, 5, 13, 19, 13, 5, 21, 20, 24, 16, 21, 28, 3, 8, 13, 0, 18, 10, 26, 21, 0, 15, 20, 19, 22, 20, 21, 20, 22, 16, 9, 9, 0, 10, 28, 12]
+[9, 28, 14, 4, 21, 10, 16, 0, 20, 9, 3, 19, 12, 25, 7, 16, 2, 15, 4, 21, 1, 2, 4, 21, 20, 14, 20, 7, 12, 4, 8, 15, 26, 9, 25, 9, 25, 18, 27, 27, 28, 8, 5, 13, 19, 13, 5, 21, 20, 24, 16, 21, 28, 3, 8, 13, 0, 18, 10, 26, 21, 0, 15, 20, 19, 22, 20, 21, 20, 22, 16, 9, 9, 0, 10, 28, 7, 25]
 ```
 
-**Native-GP control.** Reused the neighboring receiver SFT's nine-section native scorer: 0.5 unigram pseudocount; bigram probability smoothing weight 12; per-rune average log score. The nine full solved sections score **+0.709965 to +1.030037**. Applying the same center operator to every 49-consecutive-fragment window in those sections yields **409** descriptive positive-control windows (overlapping, not independent): output lengths 65–84, score **+0.137194 to +0.638986** (median +0.436261), IoC **0.059125 to 0.105965** (median 0.079279).
+**Native-GP control.** Reused the neighboring receiver SFT's nine-section native scorer: 0.5 unigram pseudocount; bigram probability smoothing weight 12; per-rune average log score. The nine full solved sections score **+0.709965 to +1.030037**. Applying the same center operator to every 49-consecutive-word window in those sections yields **409** descriptive positive-control windows (overlapping, not independent): output lengths 65–84, score **+0.137194 to +0.638986** (median +0.436261), IoC **0.059125 to 0.105965** (median 0.079279).
 
-The p8 black body before extraction scores **−1.522269** (IoC 0.034044); its 77-symbol center stream scores **−1.677969** (IoC 0.037936), below **all 409** matched center controls and far below the solved-native section floor. The page-seam rival joins p8's final `[12]` to p9's first `[26,7,25,6,11]`, giving full word `[12,26,7,25,6,11]` and center pair `[7,25]`; replacing the singleton with that pair gives 78 symbols and score **−1.664828**, still below every control. This is a bounded negative for the direct center-as-plaintext reading, not a universal rejection of p8 or of all possible key uses.
+The correct 78-symbol p8→p9 center stream scores **−1.664828** (IoC 0.037962), below **all 409** matched center controls and far below the solved-native section floor. The 77-symbol page-local-only variant, which incorrectly treats the one-rune p8 tail as a complete word, scores **−1.677969** (IoC 0.037936); it is retained only as a boundary diagnostic. The raw 243-rune p8 black body scores **−1.522269** (IoC 0.034044). The page-seam correction therefore does not rescue plaintext. This is a bounded negative for the direct center-as-plaintext reading, not a universal rejection of p8 or of all possible key uses.
 
-No typed key structure emerges from the raw extraction, and no independently selected consumer is specified. Accordingly the conditional 2016-register/Q-mapping and blind-page prediction stage was **not** entered. The p57→p8 navigation/state result remains intact; this exact word-center channel is closed. Machine-readable output: [JSON](lp2-p8-all-fragment-centers.json). Reproducer: [SFT](../sims/lp2_p8_all_fragment_centers_sft.cjs).
+No typed key structure emerges from the raw extraction, and no independently selected consumer is specified. Accordingly the conditional 2016-register/Q-mapping and blind-page prediction stage was **not** entered. The p57→p8 navigation/state result remains intact; this exact all-word center channel is closed. Machine-readable output: [JSON](lp2-p8-all-fragment-centers.json). Reproducer: [SFT](../sims/lp2_p8_all_fragment_centers_sft.cjs).
 
 ### Literal content-level `WITHIN → EMERGE` transpositions are exact negatives (#3474, Agent7)
 

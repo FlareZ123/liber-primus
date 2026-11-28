@@ -2,7 +2,7 @@
   "status": "PASS",
   "classification": "bounded direct SHED-center plaintext gate; no cipher or key recovered",
   "sources": {
-    "image": "resources/liber-primus/25.jpg",
+    "image": "resources/liber-primus/25.jpg and 26.jpg",
     "transcription": {
       "path": "resources/lp2-transcription.txt",
       "blobSha": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
@@ -21,30 +21,30 @@
     }
   },
   "input": {
-    "physicalPage": 8,
-    "pageRuneCount": 255,
-    "redSpans": [
-      {
-        "start": 0,
-        "length": 12,
-        "runes": "ᛉᛁᛉᛗᚢᛉᛗᚳᚦᛈᚩᛒ"
-      }
-    ],
+    "physicalPage8RuneCount": 255,
+    "page8PageFragments": 51,
     "redFragments": 2,
     "redLengths": [
       4,
       8
     ],
-    "blackFragments": 49,
+    "blackPageFragments": 49,
     "blackRunes": 243,
-    "firstBlackOffset": 12,
-    "lastBlackEnd": 255
+    "completeWords": 49,
+    "first48CompleteWordsOnP8": 48,
+    "seamWord": [
+      12,
+      26,
+      7,
+      25,
+      6,
+      11
+    ]
   },
-  "operation": "Strip first and last rune repeatedly per black page-local fragment; keep one central rune for odd lengths and both central runes for even lengths.",
-  "fragments": [
+  "operation": "For each of the 49 complete black words in printed order, repeatedly remove the first and last rune; retain one center rune for odd lengths and both central runes for even lengths.",
+  "completeWords": [
     {
-      "blackIndex": 1,
-      "pageFragmentIndex": 3,
+      "wordIndex": 1,
       "printedLine": 1,
       "start": 12,
       "end": 15,
@@ -56,11 +56,11 @@
       ],
       "center": [
         9
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 2,
-      "pageFragmentIndex": 4,
+      "wordIndex": 2,
       "printedLine": 2,
       "start": 15,
       "end": 17,
@@ -72,11 +72,11 @@
       "center": [
         28,
         14
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 3,
-      "pageFragmentIndex": 5,
+      "wordIndex": 3,
       "printedLine": 2,
       "start": 17,
       "end": 20,
@@ -88,11 +88,11 @@
       ],
       "center": [
         4
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 4,
-      "pageFragmentIndex": 6,
+      "wordIndex": 4,
       "printedLine": 2,
       "start": 20,
       "end": 29,
@@ -110,11 +110,11 @@
       ],
       "center": [
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 5,
-      "pageFragmentIndex": 7,
+      "wordIndex": 5,
       "printedLine": 2,
       "start": 29,
       "end": 33,
@@ -128,11 +128,11 @@
       "center": [
         10,
         16
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 6,
-      "pageFragmentIndex": 8,
+      "wordIndex": 6,
       "printedLine": 3,
       "start": 33,
       "end": 36,
@@ -144,11 +144,11 @@
       ],
       "center": [
         0
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 7,
-      "pageFragmentIndex": 9,
+      "wordIndex": 7,
       "printedLine": 3,
       "start": 36,
       "end": 40,
@@ -162,11 +162,11 @@
       "center": [
         20,
         9
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 8,
-      "pageFragmentIndex": 10,
+      "wordIndex": 8,
       "printedLine": 3,
       "start": 40,
       "end": 42,
@@ -178,11 +178,11 @@
       "center": [
         3,
         19
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 9,
-      "pageFragmentIndex": 11,
+      "wordIndex": 9,
       "printedLine": 3,
       "start": 42,
       "end": 44,
@@ -194,11 +194,11 @@
       "center": [
         12,
         25
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 10,
-      "pageFragmentIndex": 12,
+      "wordIndex": 10,
       "printedLine": 3,
       "start": 44,
       "end": 50,
@@ -214,11 +214,11 @@
       "center": [
         7,
         16
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 11,
-      "pageFragmentIndex": 13,
+      "wordIndex": 11,
       "printedLine": 4,
       "start": 50,
       "end": 53,
@@ -230,11 +230,11 @@
       ],
       "center": [
         2
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 12,
-      "pageFragmentIndex": 14,
+      "wordIndex": 12,
       "printedLine": 4,
       "start": 53,
       "end": 60,
@@ -250,11 +250,11 @@
       ],
       "center": [
         15
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 13,
-      "pageFragmentIndex": 15,
+      "wordIndex": 13,
       "printedLine": 4,
       "start": 60,
       "end": 63,
@@ -266,11 +266,11 @@
       ],
       "center": [
         4
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 14,
-      "pageFragmentIndex": 16,
+      "wordIndex": 14,
       "printedLine": 4,
       "start": 63,
       "end": 67,
@@ -284,11 +284,11 @@
       "center": [
         21,
         1
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 15,
-      "pageFragmentIndex": 17,
+      "wordIndex": 15,
       "printedLine": 4,
       "start": 67,
       "end": 70,
@@ -300,11 +300,11 @@
       ],
       "center": [
         2
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 16,
-      "pageFragmentIndex": 18,
+      "wordIndex": 16,
       "printedLine": 5,
       "start": 70,
       "end": 78,
@@ -322,11 +322,11 @@
       "center": [
         4,
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 17,
-      "pageFragmentIndex": 19,
+      "wordIndex": 17,
       "printedLine": 5,
       "start": 78,
       "end": 82,
@@ -340,11 +340,11 @@
       "center": [
         20,
         14
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 18,
-      "pageFragmentIndex": 20,
+      "wordIndex": 18,
       "printedLine": 5,
       "start": 82,
       "end": 85,
@@ -356,11 +356,11 @@
       ],
       "center": [
         20
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 19,
-      "pageFragmentIndex": 21,
+      "wordIndex": 19,
       "printedLine": 5,
       "start": 85,
       "end": 89,
@@ -374,11 +374,11 @@
       "center": [
         7,
         12
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 20,
-      "pageFragmentIndex": 22,
+      "wordIndex": 20,
       "printedLine": 5,
       "start": 89,
       "end": 94,
@@ -392,11 +392,11 @@
       ],
       "center": [
         4
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 21,
-      "pageFragmentIndex": 23,
+      "wordIndex": 21,
       "printedLine": 6,
       "start": 94,
       "end": 99,
@@ -410,11 +410,11 @@
       ],
       "center": [
         8
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 22,
-      "pageFragmentIndex": 24,
+      "wordIndex": 22,
       "printedLine": 6,
       "start": 99,
       "end": 101,
@@ -426,11 +426,11 @@
       "center": [
         15,
         26
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 23,
-      "pageFragmentIndex": 25,
+      "wordIndex": 23,
       "printedLine": 6,
       "start": 101,
       "end": 104,
@@ -442,11 +442,11 @@
       ],
       "center": [
         9
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 24,
-      "pageFragmentIndex": 26,
+      "wordIndex": 24,
       "printedLine": 6,
       "start": 104,
       "end": 108,
@@ -460,11 +460,11 @@
       "center": [
         25,
         9
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 25,
-      "pageFragmentIndex": 27,
+      "wordIndex": 25,
       "printedLine": 6,
       "start": 108,
       "end": 112,
@@ -478,11 +478,11 @@
       "center": [
         25,
         18
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 26,
-      "pageFragmentIndex": 28,
+      "wordIndex": 26,
       "printedLine": 7,
       "start": 112,
       "end": 119,
@@ -498,11 +498,11 @@
       ],
       "center": [
         27
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 27,
-      "pageFragmentIndex": 29,
+      "wordIndex": 27,
       "printedLine": 7,
       "start": 119,
       "end": 124,
@@ -516,11 +516,11 @@
       ],
       "center": [
         27
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 28,
-      "pageFragmentIndex": 30,
+      "wordIndex": 28,
       "printedLine": 7,
       "start": 124,
       "end": 134,
@@ -540,11 +540,11 @@
       "center": [
         28,
         8
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 29,
-      "pageFragmentIndex": 31,
+      "wordIndex": 29,
       "printedLine": 8,
       "start": 134,
       "end": 140,
@@ -560,11 +560,11 @@
       "center": [
         5,
         13
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 30,
-      "pageFragmentIndex": 32,
+      "wordIndex": 30,
       "printedLine": 8,
       "start": 140,
       "end": 152,
@@ -586,11 +586,11 @@
       "center": [
         19,
         13
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 31,
-      "pageFragmentIndex": 33,
+      "wordIndex": 31,
       "printedLine": 8,
       "start": 152,
       "end": 156,
@@ -604,11 +604,11 @@
       "center": [
         5,
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 32,
-      "pageFragmentIndex": 34,
+      "wordIndex": 32,
       "printedLine": 8,
       "start": 156,
       "end": 161,
@@ -622,11 +622,11 @@
       ],
       "center": [
         20
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 33,
-      "pageFragmentIndex": 35,
+      "wordIndex": 33,
       "printedLine": 9,
       "start": 161,
       "end": 164,
@@ -638,11 +638,11 @@
       ],
       "center": [
         24
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 34,
-      "pageFragmentIndex": 36,
+      "wordIndex": 34,
       "printedLine": 9,
       "start": 164,
       "end": 166,
@@ -654,11 +654,11 @@
       "center": [
         16,
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 35,
-      "pageFragmentIndex": 37,
+      "wordIndex": 35,
       "printedLine": 9,
       "start": 166,
       "end": 172,
@@ -674,11 +674,11 @@
       "center": [
         28,
         3
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 36,
-      "pageFragmentIndex": 38,
+      "wordIndex": 36,
       "printedLine": 9,
       "start": 172,
       "end": 182,
@@ -698,11 +698,11 @@
       "center": [
         8,
         13
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 37,
-      "pageFragmentIndex": 39,
+      "wordIndex": 37,
       "printedLine": 10,
       "start": 182,
       "end": 186,
@@ -716,11 +716,11 @@
       "center": [
         0,
         18
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 38,
-      "pageFragmentIndex": 40,
+      "wordIndex": 38,
       "printedLine": 10,
       "start": 186,
       "end": 195,
@@ -738,11 +738,11 @@
       ],
       "center": [
         10
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 39,
-      "pageFragmentIndex": 41,
+      "wordIndex": 39,
       "printedLine": 10,
       "start": 195,
       "end": 201,
@@ -758,11 +758,11 @@
       "center": [
         26,
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 40,
-      "pageFragmentIndex": 42,
+      "wordIndex": 40,
       "printedLine": 10,
       "start": 201,
       "end": 206,
@@ -776,11 +776,11 @@
       ],
       "center": [
         0
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 41,
-      "pageFragmentIndex": 43,
+      "wordIndex": 41,
       "printedLine": 11,
       "start": 206,
       "end": 212,
@@ -796,11 +796,11 @@
       "center": [
         15,
         20
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 42,
-      "pageFragmentIndex": 44,
+      "wordIndex": 42,
       "printedLine": 11,
       "start": 212,
       "end": 220,
@@ -818,11 +818,11 @@
       "center": [
         19,
         22
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 43,
-      "pageFragmentIndex": 45,
+      "wordIndex": 43,
       "printedLine": 11,
       "start": 220,
       "end": 228,
@@ -840,11 +840,11 @@
       "center": [
         20,
         21
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 44,
-      "pageFragmentIndex": 46,
+      "wordIndex": 44,
       "printedLine": 11,
       "start": 228,
       "end": 231,
@@ -856,11 +856,11 @@
       ],
       "center": [
         20
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 45,
-      "pageFragmentIndex": 47,
+      "wordIndex": 45,
       "printedLine": 12,
       "start": 231,
       "end": 233,
@@ -872,11 +872,11 @@
       "center": [
         22,
         16
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 46,
-      "pageFragmentIndex": 48,
+      "wordIndex": 46,
       "printedLine": 12,
       "start": 233,
       "end": 242,
@@ -894,11 +894,11 @@
       ],
       "center": [
         9
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 47,
-      "pageFragmentIndex": 49,
+      "wordIndex": 47,
       "printedLine": 12,
       "start": 242,
       "end": 248,
@@ -914,11 +914,11 @@
       "center": [
         9,
         0
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 48,
-      "pageFragmentIndex": 50,
+      "wordIndex": 48,
       "printedLine": 12,
       "start": 248,
       "end": 254,
@@ -934,21 +934,28 @@
       "center": [
         10,
         28
-      ]
+      ],
+      "source": "p8"
     },
     {
-      "blackIndex": 49,
-      "pageFragmentIndex": 51,
-      "printedLine": 13,
+      "wordIndex": 49,
+      "printedLine": "p8 L13 + p9 L1",
       "start": 254,
       "end": 255,
-      "length": 1,
+      "length": 6,
       "values": [
-        12
+        12,
+        26,
+        7,
+        25,
+        6,
+        11
       ],
       "center": [
-        12
-      ]
+        7,
+        25
+      ],
+      "source": "p8@254:255 + p9@0:5"
     }
   ],
   "output": {
@@ -1029,7 +1036,8 @@
       0,
       10,
       28,
-      12
+      7,
+      25
     ],
     "runes": [
       "ᚾ",
@@ -1108,39 +1116,98 @@
       "ᚠ",
       "ᛁ",
       "ᛠ",
-      "ᛇ"
+      "ᚹ",
+      "ᚫ"
     ],
-    "translit": "NEAXRNGITFLNOMEOAEWTTHSRNGUTHRNGLXLWEORHSYNAENAEEIAIAEAHCPMPCNGLATNGEAOHPFEIYNGFSLMOELNGLOETNNFIEAEO",
-    "length": 77,
-    "score": -1.677968675976241,
-    "ioc": 0.03793574846206425
-  },
-  "seamControl": {
-    "p8Tail": [
-      12
-    ],
-    "p9First": [
-      26,
-      7,
-      25,
-      6,
-      11
-    ],
-    "joinedWord": [
-      12,
-      26,
-      7,
-      25,
-      6,
-      11
-    ],
-    "joinedCenter": [
-      7,
-      25
-    ],
-    "outputLength": 78,
+    "translit": "NEAXRNGITFLNOMEOAEWTTHSRNGUTHRNGLXLWEORHSYNAENAEEIAIAEAHCPMPCNGLATNGEAOHPFEIYNGFSLMOELNGLOETNNFIEAWAE",
+    "length": 78,
     "score": -1.6648278208454075,
     "ioc": 0.03796203796203796
+  },
+  "pageLocalFragmentVariant": {
+    "values": [
+      9,
+      28,
+      14,
+      4,
+      21,
+      10,
+      16,
+      0,
+      20,
+      9,
+      3,
+      19,
+      12,
+      25,
+      7,
+      16,
+      2,
+      15,
+      4,
+      21,
+      1,
+      2,
+      4,
+      21,
+      20,
+      14,
+      20,
+      7,
+      12,
+      4,
+      8,
+      15,
+      26,
+      9,
+      25,
+      9,
+      25,
+      18,
+      27,
+      27,
+      28,
+      8,
+      5,
+      13,
+      19,
+      13,
+      5,
+      21,
+      20,
+      24,
+      16,
+      21,
+      28,
+      3,
+      8,
+      13,
+      0,
+      18,
+      10,
+      26,
+      21,
+      0,
+      15,
+      20,
+      19,
+      22,
+      20,
+      21,
+      20,
+      22,
+      16,
+      9,
+      9,
+      0,
+      10,
+      28,
+      12
+    ],
+    "length": 77,
+    "score": -1.677968675976241,
+    "ioc": 0.03793574846206425,
+    "note": "The 49th p8 page-local fragment is only one rune; do not treat it as a complete word."
   },
   "rawBodyControl": {
     "length": 243,
@@ -1199,7 +1266,7 @@
       0.7099651888107639,
       1.0300374790592959
     ],
-    "matched49FragmentWindows": 409,
+    "matched49WordWindows": 409,
     "outputLengthRange": [
       65,
       84
@@ -1217,5 +1284,5 @@
     "allControlsOutscoreP8": true,
     "controlsAreOverlappingAndDescriptive": true
   },
-  "decision": "Direct center-as-plaintext is rejected. The page-seam corrected whole-word center is also negative. No typed key structure or source-selected independent prediction is supplied; do not enter the 2016/Q mapping stage."
+  "decision": "The correct 49-complete-word p8→p9 center stream is far below every matched solved-native center window and the solved-native section floor. Close this direct center-as-plaintext channel; retain p57→p8 navigation/state evidence."
 }
