@@ -1,0 +1,14 @@
+"use strict";
+const fs=require("node:fs");
+function analyze(corpus,native,st){
+const W=137, T=7, N=10000;const orig=Array.from({length:T},(_,j)=>corpus.pages.find(x=>x.page===8+j).indices.slice(j===0?12:0,(j===0?12:0)+W));const pairs=[];for(let j=0;j<T;j++)for(let k=j+1;k<T;k++)if(j%2===k%2)pairs.push([j,k]);function scores(t){const a=[0,0];for(let i=0;i<W;i++)for(const [j,k] of pairs)a[j%2]+=+(t[j][i]===t[k][i]);return [a[0],a[1],a[0]+a[1]]}const obs=scores(orig);const ix=new Map(corpus.runes.map((x,i)=>[x,i]));const pool=native.sections.map(s=>Array.from(s.source_text,x=>ix.get(x)).filter(x=>x!==undefined)).filter(t=>t.length>=W);const alpha=corpus.translit.map((spelling,index)=>({spelling,index})).sort((a,b)=>b.spelling.length-a.spelling.length);let sh=[];for(const word of st.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<word.length;){if(word.startsWith("ING",i)){sh.push(21);i+=3;}else if(word.startsWith("IO",i)){sh.push(27);i+=2;}else{const m=alpha.find(x=>word.startsWith(x.spelling,i));if(!m)throw Error("unmapped");sh.push(m.index);i+=m.spelling.length;}}}
+if(sh.length!==217106||pool.length!==6||orig.some(x=>x.length!==W))throw Error("input mismatch");
+let seed=3545;const rng=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/4294967296*n);};const slice=t=>{const i=rng(t.length-W+1);return t.slice(i,i+W);};
+const mixed=Array.from({length:N},()=>scores([...pool.map(slice),slice(sh)]));
+const cont=[];let by=[0,0];const col=i=>{let s=[0,0];for(const [j,k] of pairs)s[j%2]+=+(sh[i+j*W]===sh[i+k*W]);return s;};for(let i=0;i<W;i++){const x=col(i);by[0]+=x[0];by[1]+=x[1];}for(let start=0;start<=sh.length-T*W;start++){cont.push([by[0],by[1],by[0]+by[1]]);if(start<sh.length-T*W){const old=col(start),next=col(start+W);by[0]+=next[0]-old[0];by[1]+=next[1]-old[1];}}
+const uniform=Array.from({length:N},()=>scores(Array.from({length:T},()=>Array.from({length:W},()=>rng(29)))));
+function summary(rows){return {n:rows.length,columns:obs.map((v,i)=>{const s=rows.map(x=>x[i]).sort((a,b)=>a-b);return {min:s[0],median:s[Math.floor((s.length-1)/2)],max:s.at(-1),atOrBelow:s.filter(x=>x<=v).length}}),jointLower:rows.filter(x=>x[0]<=obs[0]&&x[1]<=obs[1]).length};}
+return {model:"separate arbitrary common deterministic maps by alternating tree side at each column; collisions cannot decrease",pages:[8,9,10,11,12,13,14],offsets:[12,0,0,0,0,0,0],width:W,obs,pairs,mixed:summary(mixed),contiguous:summary(cont),uniform:summary(uniform)};
+}
+const paths=["resources/liber-primus/lp2-corpus.json","resources/external/relikd-solved-gp29-native-v1.json","resources/control/shakespeare_first300k.txt"];
+console.log(JSON.stringify(analyze(JSON.parse(fs.readFileSync(paths[0],"utf8")),JSON.parse(fs.readFileSync(paths[1],"utf8")),fs.readFileSync(paths[2],"utf8")),null,2));
