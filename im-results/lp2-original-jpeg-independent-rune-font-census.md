@@ -6,7 +6,7 @@ An original-image-only, 29-class GP29 rune reader reproduces **13,087 of the 13,
 
 The result substantially reduces the plausibility that numerous incorrect body-glyph readings are blocking decryption, while retaining the 49 excluded readings as unverified. **No original unknown plaintext, key, or decipherment mechanism was recovered.** Work on unexplained ciphertext mechanisms and source-selected keys should not be delayed by a new general transcription campaign. Local disputed glyphs and unusual original marks remain individual problems.
 
-The complete implemented reproduction is `sims/lp2_raster_anchor_ocr_sft.py`, run by `.github/workflows/agent19-raster-anchor-ocr-source-manual.yml`. [Successful frozen-source GitHub Actions run #5](https://github.com/FlareZ123/liber-primus/actions/runs/46154562058) prints the alignment, per-page counts, source image locations, and uploads the full JSON artifact.
+The complete implemented reproduction is `sims/lp2_raster_anchor_ocr_sft.py`, run by `.github/workflows/agent19-raster-anchor-ocr-source-manual.yml`. [Successful full-source GitHub Actions run](https://github.com/FlareZ123/liber-primus/actions/runs/46155221228) prints the alignment, per-page counts, source image locations, and uploads the full JSON artifact.
 
 ## Source-independent method
 
@@ -26,6 +26,10 @@ The complete implemented reproduction is `sims/lp2_raster_anchor_ocr_sft.py`, ru
 
 
 **Width-controlled connected-stencil extension.** The final gate retains body-height components as wide as 230 source pixels, rather than discarding every group wider than 95px. Precisely 93 additional components are admitted for independent source-only classification; 64 fit a pair of anchored GP stencils under the same locked shape/margin gates and contribute 128 readings. A total of 29 additional wide shapes are rejected. The final 105 connected-doublet count comprises 41 previously visible pairs plus 64 new wide pairs. This upgrade reduces the unread set from 177 to 49 without loosening shape thresholds, consulting canonical symbols, or adding language inference.
+
+### Remaining 49 original-image exclusions
+
+The [subsequent source-image CI run](https://github.com/FlareZ123/liber-primus/actions/runs/46155221228) retains the 13,087/49/0 edit ledger and now emits `SOURCE_UNREAD_RUNE_POSITIONS`: every omitted rune's source page, exact canonical offset and two nearest image-derived neighbouring rune coordinates. **These 49 positions are a finite visual-investigation register, not guessed reconstructions.** The omissions include enlarged chapter-first runes at p0, p3, p8, p23, p27, p33, p40, p54, p56 and p57, plus connected components and illustration-interrupted line segments. The unread list identifies where normal-font source shape matching cannot substitute for independent human examination. The CI command also asserts zero source/canonical substitutions or insertions and at least the current 13,087 source-matched runes; a future silent regression fails the workflow rather than merely printing lower coverage.
 
 ## Limitations and interpretation
 
