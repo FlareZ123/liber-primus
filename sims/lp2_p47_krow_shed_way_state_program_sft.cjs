@@ -158,6 +158,38 @@ assert.deepEqual(
   [7, 2, 24],
 );
 
+// Numbers-as-direction sends the PRODUCT cycle to physical p2->p13->p7.
+// Their full-page rune-count residues are a held-out state packet [-K,A^-1,g].
+const directionPages = [2,13,7];
+const directionPageCounts = directionPages.map((pageNumber) => {
+  const page = corpus.pages.find((p) => p.page === pageNumber);
+  assert.ok(page);
+  return {
+    page: pageNumber,
+    count: page.indices.length,
+    residue: page.indices.length % MOD,
+  };
+});
+assert.deepEqual(
+  directionPageCounts.map((x) => [x.page,x.count,x.residue]),
+  [[2,201,27],[13,272,11],[7,208,5]],
+);
+assert.deepEqual(
+  directionPageCounts.map((x) => x.residue),
+  [mod(-state.K), 11, state.g],
+);
+assert.equal(mod(state.A * 11), 1);
+
+const residueBuckets = new Map();
+for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
+  const residue = page.indices.length % MOD;
+  if (!residueBuckets.has(residue)) residueBuckets.set(residue, []);
+  residueBuckets.get(residue).push(page.page);
+}
+assert.deepEqual(residueBuckets.get(27), [2]);
+assert.deepEqual(residueBuckets.get(11), [13,33,42]);
+assert.deepEqual(residueBuckets.get(5), [1,7,32,51,53]);
+
 let windowCount = 0;
 const wayHits = [];
 const fullSignatureHits = [];
@@ -238,6 +270,11 @@ console.log(JSON.stringify({
       signed_words: ["PATH","WAY","THE","PATH"],
       product_cycle_hits: productCycleHits,
       product_plus_sum_hits: fullCycleHits,
+    },
+    physical_page_receiver: {
+      pages: directionPages,
+      full_page_counts: directionPageCounts,
+      residues_as_state: ["-K","A^-1","g"],
     },
   },
   decision:
