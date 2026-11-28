@@ -1,0 +1,2288 @@
+{
+  "modes": [
+    {
+      "pg": "adj-left",
+      "cg": "adj-left",
+      "reverse": false,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 828,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 2,
+        "matching": 361,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 381,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 530,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 530,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 586,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-left",
+      "cg": "adj-right",
+      "reverse": false,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 833,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 2,
+        "matching": 376,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 535,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 535,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 589,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-left",
+      "cg": "outer",
+      "reverse": false,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 0,
+        "matching": 367,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 385,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 616,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-left",
+      "cg": "adj-left",
+      "reverse": true,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 828,
+        "emptyPairDomains": 1,
+        "forcedPairDomains": 4,
+        "matching": 363,
+        "occurrenceDeficit": 1,
+        "disjointConflicts": 1,
+        "minBadWords": 1,
+        "firstConflicts": [
+          [
+            1154,
+            2879
+          ]
+        ],
+        "emptyPairs": [
+          200
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 381,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 530,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 530,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 585,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-left",
+      "cg": "adj-right",
+      "reverse": true,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 833,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 4,
+        "matching": 376,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 535,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 535,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 608,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-left",
+      "cg": "outer",
+      "reverse": true,
+      "inventory": 635,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 0,
+        "matching": 363,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 385,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 589,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "adj-left",
+      "reverse": false,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 828,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 2,
+        "matching": 390,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 381,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 530,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 530,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 617,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "adj-right",
+      "reverse": false,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 833,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 2,
+        "matching": 397,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 535,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 535,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 626,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "outer",
+      "reverse": false,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 1,
+        "matching": 402,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 385,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 628,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "adj-left",
+      "reverse": true,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 828,
+        "emptyPairDomains": 2,
+        "forcedPairDomains": 2,
+        "matching": 387,
+        "occurrenceDeficit": 2,
+        "disjointConflicts": 1,
+        "minBadWords": 1,
+        "firstConflicts": [
+          [
+            272,
+            1997
+          ]
+        ],
+        "emptyPairs": [
+          369,
+          147
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 381,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 530,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 530,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 620,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "adj-right",
+      "reverse": true,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 833,
+        "emptyPairDomains": 1,
+        "forcedPairDomains": 3,
+        "matching": 396,
+        "occurrenceDeficit": 1,
+        "disjointConflicts": 0,
+        "minBadWords": 1,
+        "firstConflicts": [],
+        "emptyPairs": [
+          147
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 535,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 535,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 624,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "adj-right",
+      "cg": "outer",
+      "reverse": true,
+      "inventory": 643,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 0,
+        "forcedPairDomains": 0,
+        "matching": 399,
+        "occurrenceDeficit": 0,
+        "disjointConflicts": 0,
+        "minBadWords": 0,
+        "firstConflicts": [],
+        "emptyPairs": []
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 385,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 631,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-left",
+      "reverse": false,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 828,
+        "emptyPairDomains": 9,
+        "forcedPairDomains": 4,
+        "matching": 529,
+        "occurrenceDeficit": 9,
+        "disjointConflicts": 3,
+        "minBadWords": 3,
+        "firstConflicts": [
+          [
+            874,
+            2624
+          ],
+          [
+            272,
+            883
+          ],
+          [
+            12,
+            2312
+          ]
+        ],
+        "emptyPairs": [
+          549,
+          589,
+          659,
+          609,
+          369,
+          283,
+          51,
+          162,
+          291
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 381,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 530,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 5,
+          "matching": 529,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 0,
+          "matching": 659,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-right",
+      "reverse": false,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 833,
+        "emptyPairDomains": 6,
+        "forcedPairDomains": 4,
+        "matching": 549,
+        "occurrenceDeficit": 6,
+        "disjointConflicts": 2,
+        "minBadWords": 2,
+        "firstConflicts": [
+          [
+            874,
+            1492
+          ],
+          [
+            272,
+            883
+          ]
+        ],
+        "emptyPairs": [
+          589,
+          659,
+          162,
+          369,
+          283,
+          291
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 535,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 5,
+          "matching": 534,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 661,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "outer",
+      "reverse": false,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 2,
+        "forcedPairDomains": 2,
+        "matching": 554,
+        "occurrenceDeficit": 2,
+        "disjointConflicts": 2,
+        "minBadWords": 2,
+        "firstConflicts": [
+          [
+            230,
+            833
+          ],
+          [
+            272,
+            312
+          ]
+        ],
+        "emptyPairs": [
+          679,
+          538
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 3,
+          "matching": 383,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 667,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-left",
+      "reverse": true,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 1,
+        "pairTypes": 828,
+        "emptyPairDomains": 5,
+        "forcedPairDomains": 6,
+        "matching": 542,
+        "occurrenceDeficit": 5,
+        "disjointConflicts": 4,
+        "minBadWords": 5,
+        "firstConflicts": [
+          [
+            162,
+            272
+          ],
+          [
+            2312,
+            2580
+          ],
+          [
+            594,
+            874
+          ],
+          [
+            330,
+            1914
+          ]
+        ],
+        "emptyPairs": [
+          549,
+          589,
+          609,
+          369,
+          371
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 271,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 271,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 381,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 0,
+          "matching": 380,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 497,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 497,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 1,
+          "pairTypes": 529,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 3,
+          "matching": 529,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 1
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 446,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 446,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 492,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 492,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 660,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 0,
+          "matching": 659,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 127,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 127,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "adj-right",
+      "reverse": true,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 1,
+        "pairTypes": 833,
+        "emptyPairDomains": 4,
+        "forcedPairDomains": 4,
+        "matching": 549,
+        "occurrenceDeficit": 4,
+        "disjointConflicts": 2,
+        "minBadWords": 3,
+        "firstConflicts": [
+          [
+            160,
+            874
+          ],
+          [
+            272,
+            2752
+          ]
+        ],
+        "emptyPairs": [
+          589,
+          51,
+          409,
+          369
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 270,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 270,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 383,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 1,
+          "matching": 383,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 506,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 506,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 1,
+          "pairTypes": 535,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 3,
+          "matching": 535,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 1
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 360,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 360,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 450,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 450,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 485,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 485,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 661,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 661,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 125,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 125,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    },
+    {
+      "pg": "outer",
+      "cg": "outer",
+      "reverse": true,
+      "inventory": 746,
+      "whole": {
+        "words": 2896,
+        "impossiblePatterns": 0,
+        "pairTypes": 839,
+        "emptyPairDomains": 2,
+        "forcedPairDomains": 4,
+        "matching": 547,
+        "occurrenceDeficit": 2,
+        "disjointConflicts": 1,
+        "minBadWords": 1,
+        "firstConflicts": [
+          [
+            272,
+            312
+          ]
+        ],
+        "emptyPairs": [
+          494,
+          679
+        ]
+      },
+      "chapters": [
+        {
+          "words": 158,
+          "impossiblePatterns": 0,
+          "pairTypes": 274,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 274,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 255,
+          "impossiblePatterns": 0,
+          "pairTypes": 385,
+          "emptyPairDomains": 1,
+          "forcedPairDomains": 3,
+          "matching": 383,
+          "occurrenceDeficit": 1,
+          "disjointConflicts": 1,
+          "minBadWords": 1
+        },
+        {
+          "words": 383,
+          "impossiblePatterns": 0,
+          "pairTypes": 523,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 523,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 437,
+          "impossiblePatterns": 0,
+          "pairTypes": 536,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 536,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 224,
+          "impossiblePatterns": 0,
+          "pairTypes": 358,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 358,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 326,
+          "impossiblePatterns": 0,
+          "pairTypes": 449,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 449,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 378,
+          "impossiblePatterns": 0,
+          "pairTypes": 487,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 487,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 669,
+          "impossiblePatterns": 0,
+          "pairTypes": 667,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 667,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        },
+        {
+          "words": 66,
+          "impossiblePatterns": 0,
+          "pairTypes": 133,
+          "emptyPairDomains": 0,
+          "forcedPairDomains": 0,
+          "matching": 133,
+          "occurrenceDeficit": 0,
+          "disjointConflicts": 0,
+          "minBadWords": 0
+        }
+      ]
+    }
+  ],
+  "plant": {
+    "words": 2896,
+    "impossiblePatterns": 0,
+    "pairTypes": 558,
+    "emptyPairDomains": 0,
+    "forcedPairDomains": 2,
+    "matching": 558,
+    "occurrenceDeficit": 0,
+    "disjointConflicts": 0,
+    "minBadWords": 0
+  }
+}
