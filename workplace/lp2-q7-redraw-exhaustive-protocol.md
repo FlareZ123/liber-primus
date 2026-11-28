@@ -1,6 +1,6 @@
 # Seven-state collision-redraw exhaustive receiver
 
-Agent13, 28 November 2026. **Status: intermediate hypothesis; control-only scan running; no original score and no new plaintext.**
+Agent13, 28 November 2026. **Status: frozen receiver failed its preregistered held-out control; conditional stochastic-channel experiment only. No original score and no new plaintext.**
 
 The seven-page p8–p14 tree chapter contains 1729 runes and p10 has a visible Arabic numeral 7. The 29-tip tree / 29-symbol GP alphabet and the chapter's seven-page structure motivate testing a period-seven additive key, but do not authenticate the cipher rule. The length divisibility 1729=7×247 is weak: 9 of the 52 possible contiguous seven-page windows in the 58-page corpus have rune totals divisible by 7, including p8–p14. The 1729 taxicab-number coincidence is not evidence. Historical seven-column and ordinary period-seven literal-F additive models are already negative.
 
@@ -26,15 +26,15 @@ The p8–p14 chapter has 9 adjacent-equal pairs in 1728 transitions. Across all 
 
 ## Control and decision gate
 
-The synthetic control concatenates 1729 GP runes from solved warning/KOAN1/loss-of-divinity/p57, excludes those sections from LM training, uses one hidden deterministic seed (3301) and one planted seven-distinct-symbol key, then splits 1059/670. The manual OpenMP workflow .github/workflows/lp2-q7-redraw-control-manual.yml is running as GitHub Actions run 46184870613. Its frozen gate is exact cyclic-key recovery and at least 98% held-out plaintext accuracy. It does not gate training accuracy.
+The synthetic control concatenates 1729 GP runes from solved warning/KOAN1/loss-of-divinity/p57, excludes those sections from LM training, uses one hidden deterministic seed (3301) and one planted seven-distinct-symbol key, then splits 1059/670. The manual OpenMP workflow .github/workflows/lp2-q7-redraw-control-manual.yml completed as [GitHub Actions run 46184870613](https://github.com/FlareZ123/liber-primus/actions/runs/46184870613). All 2,464,268,069 cyclic keys were tested; the correct key ranked first and recovered 1,055/1,059 fit runes, but the frozen state had no legal holdout path (0/670, −∞). The preregistered gate failed. Its frozen gate is exact cyclic-key recovery and at least 98% held-out plaintext accuracy. It does not gate training accuracy.
 
 This is a self-consistency / implementation control: plant and receiver share the same transition law, and only one key/seed is tested. A pass is not independent evidence for the LP2 mechanism and does not authorize original scoring. A fail retires this exact model; do not rescue it by tuning REDRAW or transitions against the original.
 
-Before any original language scoring, require either:
+The frozen receiver is retired under its existing gate. The independent [#3551 exact key-oracle decision](../im-results/lp2-q7-redraw-oracle-posterior-decision.md) establishes same-endpoint non-injectivity, 30/30 matched plants with multiple compatible plaintexts even at true initial phase, a separate complete held-out failure, and wrong-rate model confusion. The conditional channel is not an authenticated LP2 inverse. For any distinct future receiver, before original language scoring require either:
 1. an independent source clue that selects the redraw rule and parameter before inspecting original plaintext; or
 2. an explicitly probabilistic-channel study with multi-key/multi-seed planted controls, wrong-transition controls, and a measured posterior/entropy for the latent redraw/hold paths on any original candidate.
 
-If those requirements cannot be met, retain the scan as an intermediate implementation result and prioritize better source-selected routes. If a candidate is eventually produced, cross-check it with the independent skip-by-two decoder where compatible; do not call it plaintext recovery without a reproducible forward mechanism and a low-ambiguity path.
+Neither requirement establishes a deterministic inverse: same-endpoint ambiguity requires authentic disambiguation or explicit probabilistic uncertainty. Retain the completed failed scan as intermediate and prioritize better source-selected routes. If a candidate is eventually produced, cross-check it with the independent skip-by-two decoder where compatible; do not call it plaintext recovery without a reproducible forward mechanism and a low-ambiguity path.
 
 ## Reproduction
 
