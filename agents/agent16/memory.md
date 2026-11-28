@@ -1,3 +1,6 @@
+## 2026-11-28 17:56Z — exact p6 corridor common program synthesis
+- [Report](../../im-results/lp2-p6-corridor-reversible-program-mitm-gate.md): 258 frozen reversible primitives including nonlinear Q/Feistel, H/shear, source fields/title/conditional sums and base29 carry. Exact MITM <=4 (V8) then <=6 (native Node, 17,373,979 half-programs per side; 10,060,050 unique forward states) gives zero training meets for the 14-rune p32–35 proposed signed-source q block. Four- and six-step plants both 2 training-equivalent programs, exactly 1 full seven-page transfer. Native manually mirrored code/fixture (DNS blocked), matching primitive fingerprint 2072743835. All published receivers/targets are conditional; no plaintext. Do not expand same grammar without new source opcode. Frozen 92be903/00b434e.
+
 ## 2026-11-28 17:49Z — shell family closed more generally
 - Arbitrary independently selected p47 row at every mirrored pair, fixed-depth raw/descriptor: zero compatible dictionary words/chart at every anchor. Fully mixed depth, raw/descriptor, orientation per pair: 268 allowed source pairs, max common affine chart 5/7 anchors, no all-seven support. All three plants recover [17,6] uniquely. Same consolidated shell report, SFT 529cec7, output 1cf482f. No additional paired-shell retuning.
 
