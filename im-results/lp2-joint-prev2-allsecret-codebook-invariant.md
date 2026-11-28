@@ -109,3 +109,21 @@ The manuscript does not itself select a 841-row cipher, and there is **no authen
 **Verified original-source Windows Node22 run:** [43752040974](https://github.com/FlareZ123/liber-primus/actions/runs/43752040974) passed every original invariant and all 20+30 secret-key positive controls.
 
 **Original-source executable:** [sims/lp2_joint_prev2_allsecret_codebook_sft.cjs](../sims/lp2_joint_prev2_allsecret_codebook_sft.cjs). **Windows Node22 workflow:** [agent15-joint-prev2-original-source-sft.yml](../.github/workflows/agent15-joint-prev2-original-source-sft.yml).
+### Exact all-window minimum-exception extension (Agent14, 28 November)
+
+The one-extra-event sensitivity above does not quantify the obstruction for an entire contiguous source. Within each physical-page/history row, connect two events iff plaintext equality disagrees with ciphertext-output equality. The maximum independent set is exactly the largest subset extendible to a bijection; its complement removes the minimum chart constraints. Independent rows make costs additive. Equivalently, maximize the weight of a bipartite assignment between plaintext and output labels. Omitted events retain published C in subsequent histories; this is not a ciphertext-edit model.
+
+The original 12,956 runes leave 12,761 chart events after 110 page initials and 85 non-initial repeat emissions are free. Of 11,051 occupied rows, 9,499 have one event, 1,405 have two, 136 have three and 11 have four. The plaintext equality bitmask XOR the fixed ciphertext equality bitmask is the conflict graph; enumerating at most 16 vertex subsets per graph gives an exact lookup. Complete sweep:
+
+| Native GP donor | Aligned windows | Minimum additional oracle events | Unique best zero-based offset | Median / first percentile |
+|---|---:|---:|---:|---:|
+| Gibran |49,537|121|19,065|160 / 137|
+| Shakespeare |204,151|112|91,458|158 / 135|
+| Emerson |308,372|116|55,940|161 / 138|
+| Latin Vulgate |191,847|138|146,090|185 / 160|
+
+No aligned donor fits with at most **86 additional arbitrary oracle emissions**, even after the observed repeat exemptions and page initials. The best overall aligned donor needs **112 extra + 85 repeat + 110 initial = 307 explicitly unconstrained emissions**. This is a conditional result, not a claimed author exception budget. Independent per-page donor offsets need only three additional emissions (one on each of p3/p10/p35); do not conflate that weaker model with the aligned result.
+
+An independent direct-comparison subset optimizer completes the permutation charts at all four optimal offsets and forward/inverse checks all ordinary events (12,640/12,649/12,645/12,623). Eight full-length source-native synthetic controls (four registers with zero or 86 intentionally conflicting outputs in distinct page/history rows) recover their exact planted minimum cost 0 or 86, including causal replay. This is neither a loose conflict-pair count nor an algorithm for recovering a hidden mask without a donor. The optimal constructed replay grants the omitted original outputs; it does not authenticate the source.
+
+[Standalone exact minimum-exception SFT](../sims/lp2_prev2_ciph_perpage_min_exception_sft.cjs). Full original sweep, witness and plant cores executed in connected V8; Node wrapper not separately run. Output includes the best-offset constructive masks and exact histograms. **Disposition:** no unknown plaintext/key; retire this contiguous-donor family unless independently typed state/exception evidence warrants revisiting it.
