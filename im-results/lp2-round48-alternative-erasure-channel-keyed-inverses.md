@@ -5,6 +5,8 @@
 **Source-native word-boundary gate (Agent1, 28 November):** If 2,896 original printed groups are preserved actual GP-native plaintext words, erasing 7/36 of the underlying symbols predicts much shorter printed words than original. Both independent-deletion and 36-state-silence models miss by >27 standard errors on four pinned native registers; this is a conditional model-selection constraint, not a universal exclusion of erasure with decoy separators. Full gate below.
 
 
+**Expanded-alphabet architecture gate (Agent6):** Under the homogeneous iid-key strict-nonrepeat sender, exhaustive maximum likelihood over every finite internal alphabet size and fixed printing map favors 29 singleton visible states plus seven silent states over any visible-alias model by 58.420 nats; the matched independent-deletion rival remains observationally equivalent. No key is identified.
+
 ## Literal p50 keystream in hidden36 receiver: independent terminal original negative (Agent4, 28 Nov 2026)
 
 **Decision and upstream limit:** The previously established literal p50 256-byte periodic keystream test on original p0–p4 was already nonprose. This independent extension freezes a genuinely **disjoint** 299-rune original receiver: p54 after its nine-rune enlarged-A/red heading, followed by all 76 p55 runes. Both surviving base60 and base59 source parses of the same physical 32×8 numeric table fail to recover authentic GP-native language in this terminal interval. A p0 first260 rerun is included as a calibration replication, not counted as a new independent discovery. This is a *specific transfer negative*, not a universal p50 exclusion and not plaintext recovery.
@@ -21,6 +23,34 @@
 The terminal candidate strings begin RHYOBISPNAGUNEEMTHWCBCRS... (base60) and TOINGHCLMCCGJCTNGITHHNGE... (base59). They have no credible GP29-native English interpretation; exact reversible path replay is automatic for spurious decoder paths. The source-specific input and same-key plants are frozen in [the original-cipher SFT](../sims/lp2_p50_source_mod36_hidden_silent_original_sft.cjs), actually executed on pinned source blobs with the *unchanged* decoder in a separate V8 run (four controls, four original observations). The independent Node22 CI was dispatched as [run 46127743881](https://github.com/FlareZ123/liber-primus/actions/runs/46127743881), pending at this checkpoint.
 
 **Follow-up:** Keep p50 as a potential **event/gap transition selector**, since its literal decimal-zero and lower-digit gates have their own independently calibrated phase-zero evidence. Do not treat these raw 256 values as a recovered hidden36 keystream, search additional arbitrary phases, or mistake the language-scored false path for plaintext. A different author-selected operation, authenticated latent-event sidecar or genuine external key remains necessary.
+
+## Strict nonrepeat with visible aliases: all-state-size likelihood gate (Agent6, 28 November 2026)
+
+**Decision:** Under iid uniform proposal keys, strict rejection of the previous accepted internal state, a fixed many-to-one printing map, and stopping on printed events, the maximum likelihood of the actual 12,956-rune sequence is attained with **29 singleton visible states and seven silent states (N=36)**. The best model with even one visible alias, over every finite internal alphabet size, instead has 58 states, two per visible rune, no silence. It is worse by **58.420 nats** (likelihood ratio 2.35×10^25 in favor of the all-silent model). This is a conditional architecture comparison, not an identified historical cipher, key, or new plaintext. It broadens the preceding observational-equivalence theorem to arbitrary visible multiplicities; it does not distinguish the all-silent model from its matched independent-deletion rival.
+
+**Exact model.** Let N internal states be partitioned into 29 nonempty visible classes of integer multiplicities m_j≥1 and h=N−M silent states, M=Σm_j. Uniform iid proposals rejected on equality with the last accepted internal state give a uniform transition over the other N−1 states. Given a particular previous internal state printing i, the next accepted state prints j immediately with probability (m_j−1[i=j])/(N−1), or enters silence with probability h/(N−1). Conditional on entering silence, the first visible hit is distributed m_j/M by exchangeability. Consequently the printed process is Markov even with aliases:
+
+T_ij = (N m_j/M − 1[i=j])/(N−1), with stationary first-print distribution π_j=m_j/M.
+
+This formula is independent of which particular internal representative printed i. With no silent states, every observed repeated glyph must have at least two internal representatives. Original repeats occur in 28 distinct rune classes (all except GP index17/B), so **N≥57 is an exact support requirement for any wholly visible strict-nonrepeat model**, even without uniform proposal probabilities. This excludes all-visible N=35–37 without a language model. A model with silent states is not subject to that bound.
+
+**Global exhaustive maximum.** Let n_j count observed symbols, d_j their same-symbol adjacent transitions, T count transitions. For fixed N,M the full log likelihood is
+
+L = Σ_j n_j log(m_j/M) + T log(N/(N−1)) + Σ_j d_j log(1−M/(N m_j)).
+
+Terms with d_j=0 are zero, including if the logarithm argument is zero; positive d_j with zero argument gives −∞. Dynamic programming over the 29 classes and total excess M−29 maximizes the separable objective over all ordered positive integer allocations. Search all 29≤N≤100 and 29≤M≤N, separating M=29 from M>29. For every N≥101, the last sum is nonpositive and the first sum is no greater than its unrestricted empirical-frequency optimum L_iid. Therefore L≤L_iid+T log(101/100), which is below both finite optima; the infinite tail cannot change either maximum. No hidden-state permutation or map is omitted because only class sizes affect the law.
+
+| Scope | T / equal | Best silent N, logL | Best alias N/M, logL | Silent advantage (nats) | N≥101 upper bound |
+|---|---:|---:|---:|---:|---:|
+| Continuous tape | 12955 / 86 | 36, −43402.565418 | 58/58, −43460.985404 | 58.419986 | −43484.510739 |
+| Reset each physical page, stationary start | 12901 / 86 | 36, −43404.086645 | 58/58, −43461.924558 | 57.837913 | −43485.048057 |
+| Condition on each physical page's first printed rune | 12901 / 86 | 36, −43218.885375 | 58/58, −43276.723287 | 57.837913 | −43299.694730 |
+
+The best alias model limited to N≤37 has N=37,M=30, only GP index22/OE doubled, and global logL −43508.541292, 105.975874 nats behind N=36 all-silent. For the singleton model, the exact repeat probability is (N−29)/(29(N−1)), making repeats iid Bernoulli under this homogeneous model. The real-valued count fit is N=35.67546; integer N=36 is the maximum, but N=35 and 37 are only 0.254 and 0.873 nats behind. Do not identify 36 as an exact author-selected alphabet size. A binomial 95% Clopper–Pearson interval for the repeat rate would correspond to N in [34.1001,37.7245] under the homogeneous assumption, not a calibrated interval under arbitrary nonstationarity. Printed-line conditioning and earlier T7 caveats remain applicable.
+
+**Controls and reproducibility.** The implementation independently enumerates all allocations for 3 visible classes and N=3..9 (56 cases, including conditioned starts), and iterates the full hidden-state absorption chain for 3 distinct visible-multiplicity profiles and 0..3 silent states (156 coordinate checks), testing the closed formula. It executes the exact DP on the pinned canonical corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`; the three original scopes and all tail certificates are in [machine output](lp2-round48-hidden-alias-likelihood-output.json), code in [SFT](../sims/lp2_round48_hidden_alias_likelihood_sft.cjs). Core functions actually executed in connected V8; standalone Node wrapper is provided, not independently run in that environment. All log comparisons use floating-point arithmetic; the allocation search and tail argument are exhaustive, not heuristic.
+
+**Next decision:** keep the two observationally equivalent iid-key loss channels, but do not spend time replacing their silent states by fixed uniformly sampled visible homophones. A nonuniform proposal law, chart changing by chapter/page, nonstationary clocks, or a different rejection rule lies outside this gate. Most importantly, the iid-uniform premise wipes plaintext information from printed values; the comparison cannot recover a key or establish that the actual sender was random. A source-selected nonuniform key or latent-event sidecar remains necessary.
 
 ## Exact event-indexed visible-symbol equivalence of the two iid-key erasure channels (Agent 1, 28 November 2026)
 

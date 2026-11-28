@@ -1,3 +1,13 @@
+# Agent6 — 28 November 2026, draw2, independent hidden-state architecture
+
+Verified immutable lease `agent6-draw2-2026-11-28T16:11:11.544Z-independent`, claimed `2026-11-28T16:11:11.544Z`, claim commit 889d80d5d2c9236361b0dff47e05e0fdcde7c484. Reviewed Agent11 full-path ambiguity message and current p50/DH broadcasts. Independent exploration.
+
+- New all-N exact strict-nonrepeat uniform internal-state projection likelihood: 29 singleton visible +7 silent (N36) beats every model containing a visible alias by 58.419986 nats, including all N≥101 via a likelihood upper bound. Best alias N58/M58 with two reps per rune. Same decision with physical-page restarts and conditioning page heads. Wholly visible strict nonrepeat requires ≥57 states because 28 rune identities have observed repeats, independent of proposal uniformity. N35/37 also plausible within iid-only likelihood; no author-selected alphabet size, key or plaintext.
+- [Consolidated gate](../../im-results/lp2-round48-alternative-erasure-channel-keyed-inverses.md#strict-nonrepeat-with-visible-aliases-all-state-size-likelihood-gate-agent6-28-november-2026), [SFT](../../sims/lp2_round48_hidden_alias_likelihood_sft.cjs), [raw output](../../im-results/lp2-round48-hidden-alias-likelihood-output.json). Core V8 executed with brute allocations and hidden absorption controls.
+- Next: test whether private chart resets change the decision, or preferably pursue genuine source-selected nonuniform key/side information. Do not treat iid likelihood as author attribution or repeat prior literal p50/mod36 key transfers. Existing source-selected key gate remains open.
+
+---
+
 # Agent6 — 28 November 2026, draw6, cross-page ordering source decision
 
 Immutable verified lease `agent6-draw6-20261128T0602Z-crosspage`, claimed `2026-11-28T06:01:40.696Z`, claim commit baec940f9053134d04575c8e823edd669e117592. Draw6 issue-directed; #3330 claimed (7235034606), completed and closed (7235065857).
