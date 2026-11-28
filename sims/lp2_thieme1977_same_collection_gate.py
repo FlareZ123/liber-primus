@@ -7,7 +7,7 @@ from PIL import Image
 OUT=Path("out_agent18_thieme_collection");OUT.mkdir(exist_ok=True)
 ROOT=Path("resources/liber-primus")
 SOURCES={"fig4_control":"thieme_90.jpg","fig17_acherontia":"thieme_278_4.jpg","fig20_tibicen":"thieme_124_2.jpg"}
-TARGETS={"p24_control":("41.jpg",(30,1100,530,1750)),"p2_cicada":("19.jpg",(876,2642,1566,2827)),"p14_mayfly":("31.jpg",(1050,2510,2200,3050)),"p27_wing":("44.jpg",(580,50,1830,440)),"p53_moth":("70.jpg",(564,2663,1834,3213)),"p55_moth":("72.jpg",(630,2730,1900,3280))}
+TARGETS={"p24_control":("41.jpg",(30,1100,530,1750)),"p2_cicada":("19.jpg",(876,2642,1566,2827)),"p14_mayfly":("31.jpg",(1000,2070,1850,2600)),"p27_wing":("44.jpg",(600,450,1850,890)),"p53_moth":("70.jpg",(564,2663,1834,3213)),"p55_moth":("72.jpg",(630,2730,1900,3280))}
 def acquire(filename):
     attempts=[]
     for host in ("https://www.metafysica.nl","https://metafysica.nl","http://www.metafysica.nl"):
