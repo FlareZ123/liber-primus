@@ -80,3 +80,17 @@ For each state, group positions by output ciphertext pair. A proposed ordered do
 Five independent seeded full-size controls use Shakespeare pair streams at offsets 1000, 1100, 1200, 1300, 1400, and random 841-way row permutations with sequential ciphertext feedback. Their training prefixes (80%, without any suffix equality or inequality constraints) each locate exactly one donor window over the same 15 donor streams, and the known planted inverse recovers every pair after the explicitly free first pair. The learned partial table from the training prefix alone directly covers only 49/1151, 47/1151, 46/1151, 53/1296, and 59/1296 held pairs, respectively. Thus successful donor location is distinct from recovering a general key. The held suffix agrees with the true planted maps; the original has no compatible donor even before checking inequalities.
 
 [SFT](../sims/lp2_prevpair_pair_bijection_exact_locator_sft.cjs) (c5d3bad1032a3f1ecb51dc22a9835f603fec71ff) · [full results and input blob pins](lp2-prevpair-pair-bijection-exact-locator-output.json) (f2cdb4f1fb1667844ff955c31ced565d9156e5f1). Exact computational core executed in connected V8; standalone Node wrapper not independently run. Retire this direct full-book preceding-pair feedback locator for the pinned ordered sources. Arbitrary reordering, resets, other sources, unknown original prose and non-bijective mechanisms remain open. No plaintext or authentic key recovered.
+
+### Information-theoretic obstruction even with an oracle plaintext prefix
+
+The original target itself quantifies the missing key information without assuming an actual recovered prefix. Given any compatible oracle plaintext for the first floor(0.8n) pair events, let k_s be the count of distinct observed outputs assigned in state s and m_s the distinct new outputs of that state occurring in the suffix. The exact number of possible projected suffixes under all compatible key completions is the product over s of (841-k_s) falling-factorial m_s. This is an exact combinatorial count, not a statistical language entropy estimate; it is conditional on arbitrary independent bijections and no language restriction. Repeated new outputs share a choice, and every partial injection can extend to a full row permutation. The actual ciphertext uniquely fixes k_s and m_s. No unassigned row is nearly exhausted (the largest prefix row has only 15–18 assigned outputs).
+
+| Geometry | Held pairs | Already fixed by oracle prefix | Distinct new state/output entries | log2 possible suffixes | Fraction of unconstrained log2 count |
+|---|---:|---:|---:|---:|---:|
+| adj-left | 1151 | 10 | 1139 | 11054.128 | 98.847% |
+| adj-right | 1151 | 7 | 1144 | 11102.691 | 99.281% |
+| outer | 1151 | 10 | 1139 | 11054.362 | 98.849% |
+| stream0 | 1296 | 8 | 1288 | 12498.356 | 99.257% |
+| stream1 | 1296 | 8 | 1288 | 12498.729 | 99.260% |
+
+Consequently even exact knowledge of 80% of original projected plaintext would determine only 7–10 held pair events under this unrestricted state model. The remaining combinatorial freedom is 98.8–99.3% of the raw unconstrained suffix count in log space. This provides an independent structural reason not to search arbitrary 841-state tables or report a fitted decoder as a solution: a source-fixed compact key-generation law is essential. The calculation is reproduced by the SFT above and its extended JSON output. No claim about actual English entropy or any author-selected compact cipher follows.
