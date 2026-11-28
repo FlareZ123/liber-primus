@@ -356,7 +356,6 @@ for (const match of signedBody.matchAll(/[A-Za-z0-9]+|[;,.]/g)) {
   if (/^[A-Za-z0-9]+$/.test(token)) {
     const upper = token.toUpperCase();
     if (upper === "3301" || upper === "7A35090F") {
-      latestSourceIndex = -1;
       continue;
     }
     sourceWordCounter += 1;
@@ -367,7 +366,7 @@ for (const match of signedBody.matchAll(/[A-Za-z0-9]+|[;,.]/g)) {
     punctuationAfterSourceIndex.set(latestSourceIndex, marks);
   }
 }
-assert.deepEqual([...punctuationAfterSourceIndex.keys()], [0, 4, 8, 13, 18, 23, 29, 35, 37, 40]);
+assert.deepEqual([...punctuationAfterSourceIndex.keys()], [0, 4, 8, 13, 18, 23, 29, 35, 37, 40, 42]);
 
 const stateClauseCumulative = [];
 let stateClauseTotal = 0;
@@ -397,6 +396,33 @@ assert.deepEqual(punctuationAlignedStateStarts, [{
   text: "IS THE WAY ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD AND THEIR NUMBERS ARE THE DIRECTION",
 }]);
 
+const nextSignedSentence = sourceWords.slice(30, 36);
+assert.equal(nextSignedSentence.length, p57SecretExponent);
+assert.equal(nextSignedSentence.join(" "), "SEEK AND YOU WILL BE FOUND");
+assert.deepEqual(punctuationAfterSourceIndex.get(35), ["."]);
+
+const heldOutSuffixChunks = [
+  sourceWords.slice(30, 36),
+  sourceWords.slice(36, 38),
+  sourceWords.slice(38, 41),
+  sourceWords.slice(41, 43),
+];
+const heldOutSuffixLengths = heldOutSuffixChunks.map((chunk) => chunk.length);
+assert.deepEqual(heldOutSuffixLengths, [6, 2, 3, 2]);
+assert.deepEqual(
+  heldOutSuffixChunks.map((chunk) => chunk.join(" ")),
+  [
+    "SEEK AND YOU WILL BE FOUND",
+    "GOOD LUCK",
+    "BEWARE FALSE PATHS",
+    "VERIFY OPENPGP",
+  ],
+);
+assert.deepEqual(
+  [35, 37, 40, 42].map((index) => punctuationAfterSourceIndex.get(index)),
+  [["."], ["."], ["."], ["."]],
+);
+
 console.log(JSON.stringify({
   status: "PASS",
   q: Q,
@@ -422,6 +448,16 @@ console.log(JSON.stringify({
     },
     p40RedWordLengths: p40RedWords.map((word) => word.length),
     p40RedSpanLength: 8,
+    p57TerminalDotCount,
+    p57InnerCircumference,
+    p57SecretExponent,
+    uniqueEightWordTwentyThreeRuneWindow,
+    eightWordWindowCount: eightWordWindows.length,
+    stateClauseLengths,
+    punctuationAlignedStateStarts,
+    nextSignedSentence,
+    nextSentenceLengthEqualsA: nextSignedSentence.length === p57SecretExponent,
+    heldOutSuffixLengths,
   },
   finiteControl: {
     testedExponents: "1..28 inclusive",
