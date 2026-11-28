@@ -264,6 +264,34 @@ No unknown p8 rune plaintext follows yet. The cleanest matrix consumer is the ce
 
 [Hidden p57 IN THE INNER gate](lp2-p57-p1-up-infinity-p8-p2-north-loop.md).
 
+### Literal content-level `WITHIN → EMERGE` transpositions are exact negatives (#3474, Agent7)
+
+The state cascade above fixes two nested original objects **before** their black-rune values are used: the 49 black fragments reshaped row-major as 7×7, and the exact 243-rune black body recursively reduced by central thirds. This supplies a finite, reversible test of the most literal remaining cipher reading of the solved instruction.
+
+For the 7×7 fragment square, freeze each circumference's internal order to the fragments' original printed row-major order. The source sentence's `WITHIN AND EMERGE` direction then gives the unique cell schedule `center1 → centered-3×3 ring → centered-5×5 ring → outer-7×7 ring`.
+
+Concatenating the **actual fragment contents** in that order is a bijective permutation of all 243 black runes; the inverse uses the already-fixed per-cell fragment lengths. The outer→inner ring order is the wording-direction control. Under the same pinned native-GP bigram scorer used by the neighboring receiver gates:
+
+```text
+native solved range             +0.709965 .. +1.030037
+raw p8 black body               -1.522269
+outer→inner row-major rings     -1.516344
+center→outer row-major rings    -1.503061
+```
+
+The independently selected body nesting gives a second literal reversible test. Recursively split the 243-rune receiver into thirds, shed the two outer thirds, and retain the center: `243 → 81 → 27 → 9 → 3 → 1`.
+
+The exact shell sizes are `[162,54,18,6,2,1]`. Preserving source order inside each shed shell and emitting the shells center→out is again a bijective permutation of all 243 runes; outer→inner is the direction control:
+
+```text
+outer→inner central-third shells   -1.507264
+center→outer central-third shells  -1.500371
+```
+
+Both inverses reproduce the original ciphertext exactly, so the failure is not an implementation ambiguity. Neither literal content transposition approaches the solved-native floor, and no rotation, reversal, arithmetic map, phase, or language-selected variant was admitted. Reproducer: [`sims/lp2_p8_inner_emerge_fragment_transposition_sft.cjs`](../sims/lp2_p8_inner_emerge_fragment_transposition_sft.cjs).
+
+**Decision.** The solved p57 instruction now has strong evidence as a p8 **selector and state-serialization operation**, but its literal reversible content-order readings do not expose native plaintext. The center1 values (fragment-length center `q=4`, body center `-e=26`) are operands, not opcodes: turning either into a value-changing cipher requires an independently supplied operation such as addition, multiplication, substitution, or a clock. That operation is still missing. Do not rescue `IN THE INNER` with fitted ring starts, rotations, arithmetic signs, or key phases.
+
 ## Source path to the 7×7 matrix
 
 P8's two red heading words reconstruct the DH state under the canonical outside-in H transform in the companion [p8 red-state circuit](lp2-p8-red-h-state-circuit.md).
