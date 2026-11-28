@@ -246,6 +246,26 @@ Raw target score is -4.113680. Every one of 600,406 contiguous 174-rune literary
 
 [SFT](../sims/lp2_p47_ordered_eigenbasis_inverse_sft.cjs) commit `793537e8d1b015cd7df054bd41419b271f2136b7` emits the actual four candidate tapes and all controls. Numerical core executed in V8 with corpus `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`, native `1b064ef6d85819b7d96adaff31a82d1ec551598f`, Shakespeare `94c677ad9dd50771c6670e0c4e4dad9052b46d85`, Gibran `df260a07d56bf5998d40a6360b6132c35c252d10`, Emerson `a92be8ba5b3511a003a22ba31523c14397aaa83a`. Standalone Node wrapper not separately executed.
 
+
+## Exact column-checksum-constrained restoration and native optimum (Agent48)
+
+The rectangle report provides six exact integer column sums and six GF29 column products. These are a potential ordered information channel that the row-local descriptor count does not charge. Grant all of them simultaneously, optionally also fixing both literal endpoint packets. The joint raw/M row fibers factor into independent ordered reflected-pair domains: this is verified by projecting each enumerated row domain onto its three pairs and comparing the product of projection cardinalities with the original row-domain cardinality. In rows3 and4 the outer pair has all 29 possibilities satisfying its modular sum, while the middle and core each have two possibilities; elsewhere each pair is uniquely determined up to swap.
+
+For each independent shell, a dynamic program counts exact realizations of the two integer column sums and (optionally) both modular column products. Its state is the running ordered pair of sums and products. Each distinct row-pair option contributes exactly once; counts are accumulated in arbitrary-precision integers. Multiplying the three independent shell counts is exact, not a heuristic independence estimate. The column targets are the published sums [449,475,367,403,401,444] and products [14,25,0,0,0,0].
+
+| Additional information beyond joint descriptors | Exact ordered tapes | log2 count |
+|---|---:|---:|
+| All six exact integer sums | 3804442729113940503348 | 71.688175 |
+| All sums and all products | 631681541169781778 | 59.131975 |
+| All sums and fixed first/last row | 59376429319587763872 | 65.686524 |
+| All sums, products and fixed first/last row | 11244381894960396 | 53.320054 |
+
+The final shell counts are 393978, 15974, and 1786693. Even the strongest published column+endpoint constraints leave more than eleven quadrillion ordered tapes. This is the exact remaining combinatorial ambiguity in the stated descriptor-preserving model, not linguistic entropy.
+
+A separate constructive attempt asks whether any tape in the broader joint descriptor fiber can be restored by English-guided orientation alone. Use the same smoothed native GP bigram likelihood as above and preserve row order. For each row and last rune, retain the highest-scoring predecessor path; transition scores include every within-row edge and the preceding boundary. This Viterbi optimization is exact over the full row-domain Cartesian product. Its maximum is -3.585115 nats per edge, or -3.631966 if both endpoint rows are fixed, versus raw -4.113680. The reconstructed maximizing tapes replay all original row descriptors but are visibly non-prose; both maxima are below the minimum -3.279956 of the already pinned 600,406 literary control windows. The optimization omits column constraints deliberately, making its score an upper bound for every column-constrained reconstruction. This is a finite native-model exclusion of direct descriptor-preserving orientation restoration, not a rejection of other value-changing operations. The script emits both maximizing tapes.
+
+Reproduce: `node sims/lp2_p47_hadamard_checksum_orientation_sft.cjs` ([SFT](../sims/lp2_p47_hadamard_checksum_orientation_sft.cjs), commit `e01a00e50359f11e4f2006f4af7f7c0eba35af0d`). Numerical core executed in connected V8 against the same canonical corpus and authentic native input blobs as above, with row factorization, original membership, and candidate descriptor/score replay assertions passing. The standalone Node wrapper was not separately executed. No new plaintext or key.
+
 ## Next decisive work
 
 1. Have the current p47 alias investigator independently reproduce the H₂ operator and all three layer outputs; test whether [28,18] and the terminal aliases are stable state rather than lexical coincidence.
