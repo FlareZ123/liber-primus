@@ -1,0 +1,1179 @@
+{
+  "slots": [
+    {
+      "ordinal": 2577,
+      "start": 0,
+      "len": 4
+    },
+    {
+      "ordinal": 2578,
+      "start": 4,
+      "len": 2
+    },
+    {
+      "ordinal": 2579,
+      "start": 6,
+      "len": 6
+    },
+    {
+      "ordinal": 2580,
+      "start": 12,
+      "len": 11
+    },
+    {
+      "ordinal": 2581,
+      "start": 23,
+      "len": 7
+    },
+    {
+      "ordinal": 2582,
+      "start": 30,
+      "len": 2
+    },
+    {
+      "ordinal": 2583,
+      "start": 32,
+      "len": 4
+    },
+    {
+      "ordinal": 2584,
+      "start": 36,
+      "len": 6
+    },
+    {
+      "ordinal": 2585,
+      "start": 42,
+      "len": 3
+    },
+    {
+      "ordinal": 2586,
+      "start": 45,
+      "len": 2
+    },
+    {
+      "ordinal": 2587,
+      "start": 47,
+      "len": 5
+    },
+    {
+      "ordinal": 2588,
+      "start": 52,
+      "len": 4
+    },
+    {
+      "ordinal": 2589,
+      "start": 56,
+      "len": 3
+    },
+    {
+      "ordinal": 2590,
+      "start": 59,
+      "len": 4
+    },
+    {
+      "ordinal": 2591,
+      "start": 63,
+      "len": 3
+    },
+    {
+      "ordinal": 2592,
+      "start": 66,
+      "len": 3
+    },
+    {
+      "ordinal": 2593,
+      "start": 69,
+      "len": 8
+    },
+    {
+      "ordinal": 2594,
+      "start": 77,
+      "len": 8
+    },
+    {
+      "ordinal": 2595,
+      "start": 85,
+      "len": 3
+    },
+    {
+      "ordinal": 2596,
+      "start": 88,
+      "len": 6
+    },
+    {
+      "ordinal": 2597,
+      "start": 94,
+      "len": 4
+    },
+    {
+      "ordinal": 2598,
+      "start": 98,
+      "len": 3
+    },
+    {
+      "ordinal": 2599,
+      "start": 101,
+      "len": 2
+    },
+    {
+      "ordinal": 2600,
+      "start": 103,
+      "len": 3
+    },
+    {
+      "ordinal": 2601,
+      "start": 106,
+      "len": 1
+    },
+    {
+      "ordinal": 2602,
+      "start": 107,
+      "len": 2
+    },
+    {
+      "ordinal": 2603,
+      "start": 109,
+      "len": 9
+    },
+    {
+      "ordinal": 2604,
+      "start": 118,
+      "len": 3
+    },
+    {
+      "ordinal": 2605,
+      "start": 121,
+      "len": 5
+    },
+    {
+      "ordinal": 2606,
+      "start": 126,
+      "len": 6
+    },
+    {
+      "ordinal": 2607,
+      "start": 132,
+      "len": 2
+    },
+    {
+      "ordinal": 2608,
+      "start": 134,
+      "len": 5
+    },
+    {
+      "ordinal": 2609,
+      "start": 139,
+      "len": 2
+    },
+    {
+      "ordinal": 2610,
+      "start": 141,
+      "len": 4
+    },
+    {
+      "ordinal": 2611,
+      "start": 145,
+      "len": 4
+    },
+    {
+      "ordinal": 2612,
+      "start": 149,
+      "len": 4
+    },
+    {
+      "ordinal": 2613,
+      "start": 153,
+      "len": 3
+    },
+    {
+      "ordinal": 2614,
+      "start": 156,
+      "len": 3
+    },
+    {
+      "ordinal": 2615,
+      "start": 159,
+      "len": 9
+    },
+    {
+      "ordinal": 2616,
+      "start": 168,
+      "len": 6
+    }
+  ],
+  "original": {
+    "minOov": 1,
+    "count": "2666218755667845069275952766196859588966894486614710574579712000000",
+    "p": [
+      6,
+      20,
+      1,
+      19,
+      24,
+      1,
+      24,
+      20,
+      15,
+      24,
+      5,
+      18,
+      0,
+      0,
+      0,
+      14,
+      21,
+      0,
+      8,
+      0,
+      0,
+      9,
+      11,
+      24,
+      9,
+      15,
+      7,
+      18,
+      4,
+      21,
+      1,
+      15,
+      1,
+      16,
+      24,
+      8,
+      19,
+      10,
+      15,
+      8,
+      5,
+      24,
+      17,
+      1,
+      15,
+      17,
+      5,
+      19,
+      3,
+      24,
+      9,
+      21,
+      20,
+      18,
+      21,
+      2,
+      1,
+      26,
+      21,
+      5,
+      4,
+      1,
+      15,
+      17,
+      22,
+      4,
+      4,
+      24,
+      16,
+      23,
+      10,
+      5,
+      16,
+      24,
+      16,
+      27,
+      9,
+      15,
+      18,
+      19,
+      24,
+      9,
+      16,
+      10,
+      5,
+      17,
+      10,
+      16,
+      1,
+      24,
+      20,
+      3,
+      1,
+      4,
+      8,
+      28,
+      4,
+      2,
+      5,
+      1,
+      13,
+      16,
+      4,
+      7,
+      8,
+      3,
+      2,
+      10,
+      0,
+      5,
+      8,
+      4,
+      3,
+      19,
+      24,
+      16,
+      10,
+      5,
+      24,
+      23,
+      1,
+      7,
+      3,
+      4,
+      5,
+      21,
+      5,
+      4,
+      10,
+      19,
+      18,
+      15,
+      0,
+      18,
+      20,
+      24,
+      1,
+      5,
+      5,
+      16,
+      3,
+      13,
+      3,
+      3,
+      8,
+      9,
+      10,
+      5,
+      5,
+      5,
+      1,
+      4,
+      20,
+      23,
+      3,
+      2,
+      11,
+      22,
+      20,
+      0,
+      24,
+      4,
+      19,
+      8,
+      3,
+      1,
+      15,
+      18,
+      5,
+      3,
+      9,
+      16,
+      4,
+      24
+    ],
+    "oov": [
+      2580
+    ],
+    "stats": [
+      {
+        "row": 0,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 1,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 2,
+        "deltaTriples": 56,
+        "live": 6,
+        "minOov": 0
+      },
+      {
+        "row": 3,
+        "deltaTriples": 112,
+        "live": 4777,
+        "minOov": 1
+      },
+      {
+        "row": 4,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 5,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 6,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 7,
+        "deltaTriples": 112,
+        "live": 3614,
+        "minOov": 1
+      },
+      {
+        "row": 8,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 1
+      },
+      {
+        "row": 9,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 1
+      },
+      {
+        "row": 10,
+        "deltaTriples": 56,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 11,
+        "deltaTriples": 112,
+        "live": 4326,
+        "minOov": 1
+      },
+      {
+        "row": 12,
+        "deltaTriples": 112,
+        "live": 4326,
+        "minOov": 1
+      },
+      {
+        "row": 13,
+        "deltaTriples": 112,
+        "live": 18,
+        "minOov": 1
+      },
+      {
+        "row": 14,
+        "deltaTriples": 112,
+        "live": 4658,
+        "minOov": 1
+      },
+      {
+        "row": 15,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 1
+      },
+      {
+        "row": 16,
+        "deltaTriples": 112,
+        "live": 190,
+        "minOov": 1
+      },
+      {
+        "row": 17,
+        "deltaTriples": 112,
+        "live": 190,
+        "minOov": 1
+      },
+      {
+        "row": 18,
+        "deltaTriples": 112,
+        "live": 203,
+        "minOov": 1
+      },
+      {
+        "row": 19,
+        "deltaTriples": 112,
+        "live": 754,
+        "minOov": 1
+      },
+      {
+        "row": 20,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 21,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 22,
+        "deltaTriples": 112,
+        "live": 3601,
+        "minOov": 1
+      },
+      {
+        "row": 23,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 1
+      },
+      {
+        "row": 24,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 1
+      },
+      {
+        "row": 25,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 26,
+        "deltaTriples": 112,
+        "live": 3398,
+        "minOov": 1
+      },
+      {
+        "row": 27,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      },
+      {
+        "row": 28,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 1
+      }
+    ],
+    "keys": [
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          24,
+          12,
+          14
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          true,
+          true
+        ],
+        "shifts": [
+          22,
+          2,
+          3
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          27,
+          26,
+          18
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          27,
+          25,
+          0
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          true,
+          false
+        ],
+        "shifts": [
+          7,
+          21,
+          22
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          1,
+          8,
+          9
+        ]
+      },
+      {
+        "scale": 14,
+        "flips": [
+          true,
+          true,
+          true
+        ],
+        "shifts": [
+          27,
+          23,
+          17
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          9,
+          1,
+          21
+        ]
+      },
+      {
+        "scale": 10,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          14,
+          24,
+          9
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          14,
+          21,
+          16
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          6,
+          23,
+          3
+        ]
+      },
+      {
+        "scale": 4,
+        "flips": [
+          false,
+          true,
+          false
+        ],
+        "shifts": [
+          9,
+          0,
+          12
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          true,
+          false,
+          false
+        ],
+        "shifts": [
+          9,
+          20,
+          19
+        ]
+      },
+      {
+        "scale": 10,
+        "flips": [
+          true,
+          true,
+          false
+        ],
+        "shifts": [
+          23,
+          11,
+          27
+        ]
+      },
+      {
+        "scale": 11,
+        "flips": [
+          false,
+          true,
+          false
+        ],
+        "shifts": [
+          2,
+          7,
+          21
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          true,
+          true,
+          true
+        ],
+        "shifts": [
+          18,
+          15,
+          12
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          9,
+          24,
+          28
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          17,
+          15,
+          16
+        ]
+      },
+      {
+        "scale": 10,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          20,
+          0,
+          22
+        ]
+      },
+      {
+        "scale": 6,
+        "flips": [
+          false,
+          true,
+          false
+        ],
+        "shifts": [
+          5,
+          27,
+          6
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          12,
+          3,
+          5
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          0,
+          14,
+          6
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          true,
+          false,
+          false
+        ],
+        "shifts": [
+          21,
+          26,
+          1
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          20,
+          21,
+          28
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          7,
+          8,
+          0
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          false,
+          false
+        ],
+        "shifts": [
+          16,
+          18,
+          5
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          true,
+          true
+        ],
+        "shifts": [
+          10,
+          4,
+          26
+        ]
+      },
+      {
+        "scale": 1,
+        "flips": [
+          false,
+          true,
+          true
+        ],
+        "shifts": [
+          18,
+          15,
+          28
+        ]
+      },
+      {
+        "scale": 10,
+        "flips": [
+          true,
+          false,
+          true
+        ],
+        "shifts": [
+          11,
+          0,
+          24
+        ]
+      }
+    ],
+    "words": [
+      "GLUM",
+      "AU",
+      "ALSACE",
+      "FFFXNGFHFFNJ",
+      "ANSWERNG",
+      "US",
+      "UTAH",
+      "MISHCA",
+      "BUS",
+      "BC",
+      "MOANNG",
+      "LENGTH",
+      "UYNG",
+      "CRUS",
+      "BOER",
+      "RAT",
+      "DICTATIAN",
+      "SEMANTIC",
+      "BIT",
+      "UALOUR",
+      "HEARTH",
+      "CUP",
+      "TR",
+      "WHO",
+      "TH",
+      "IF",
+      "CHROMATIC",
+      "ADU",
+      "WORCNG",
+      "CRIMES",
+      "FE",
+      "LAUCC",
+      "TO",
+      "POOH",
+      "NICC",
+      "CURL",
+      "DOTH",
+      "JOEL",
+      "FARMHOUSE",
+      "CONTRA"
+    ]
+  },
+  "plant": {
+    "minOov": 0,
+    "count": "1945185173116748584198874836163517484071512364212280000",
+    "truthMatches": 38,
+    "stats": [
+      {
+        "row": 0,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 1,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 2,
+        "deltaTriples": 112,
+        "live": 11,
+        "minOov": 0
+      },
+      {
+        "row": 3,
+        "deltaTriples": 112,
+        "live": 4777,
+        "minOov": 0
+      },
+      {
+        "row": 4,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 5,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 6,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 7,
+        "deltaTriples": 56,
+        "live": 3614,
+        "minOov": 0
+      },
+      {
+        "row": 8,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 0
+      },
+      {
+        "row": 9,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 0
+      },
+      {
+        "row": 10,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 11,
+        "deltaTriples": 112,
+        "live": 4326,
+        "minOov": 0
+      },
+      {
+        "row": 12,
+        "deltaTriples": 112,
+        "live": 4326,
+        "minOov": 0
+      },
+      {
+        "row": 13,
+        "deltaTriples": 112,
+        "live": 15,
+        "minOov": 0
+      },
+      {
+        "row": 14,
+        "deltaTriples": 112,
+        "live": 4658,
+        "minOov": 0
+      },
+      {
+        "row": 15,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 0
+      },
+      {
+        "row": 16,
+        "deltaTriples": 112,
+        "live": 190,
+        "minOov": 0
+      },
+      {
+        "row": 17,
+        "deltaTriples": 56,
+        "live": 190,
+        "minOov": 0
+      },
+      {
+        "row": 18,
+        "deltaTriples": 56,
+        "live": 141,
+        "minOov": 0
+      },
+      {
+        "row": 19,
+        "deltaTriples": 112,
+        "live": 754,
+        "minOov": 0
+      },
+      {
+        "row": 20,
+        "deltaTriples": 56,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 21,
+        "deltaTriples": 28,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 22,
+        "deltaTriples": 112,
+        "live": 3601,
+        "minOov": 0
+      },
+      {
+        "row": 23,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 0
+      },
+      {
+        "row": 24,
+        "deltaTriples": 112,
+        "live": 2124,
+        "minOov": 0
+      },
+      {
+        "row": 25,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 26,
+        "deltaTriples": 112,
+        "live": 3398,
+        "minOov": 0
+      },
+      {
+        "row": 27,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      },
+      {
+        "row": 28,
+        "deltaTriples": 112,
+        "live": 1,
+        "minOov": 0
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-transcription.txt",
+      "sha": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    },
+    {
+      "path": "resources/control/english_wordfreq_textblob.txt",
+      "sha": "140e1d22b5f8c45deddd2e8b25549d9d6307d938"
+    }
+  ]
+}
