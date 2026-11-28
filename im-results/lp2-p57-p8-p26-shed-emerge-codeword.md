@@ -12,6 +12,18 @@ Director #3475 correctly found that p26 alone does not instruct a cycle: termina
 4. original Stage11 numbering sends26 to p26;
 5. the p24–p26 H route independently preselects p26 offset16, raw `[13,28,8,27,1]`.
 
+## Historical landing confirmation: Instar Emergence → mayfly p26
+
+The repository's pinned 2013 source contract preserves a stronger first-party semantic check. The Cicada OS file `audio/761.mp3` is titled **The Instar Emergence**, and its TXXX metadata is:
+
+`Like the instar, tunneling to the surface\nWe must shed our own circumferences;\nFind the divinity within and emerge.`
+
+Thus `EMERGE` is not merely an isolated verb in the solved text; the original carrier explicitly binds it to an **instar**, an insect developmental stage. Independently, the repeated p24–p26 artwork has been source-identified as the mayfly specimen *Ephemerella ignita*. The p8 body-center value26 selects **p26 specifically** from that three-page insect family, while the historical Instar/Emergence wording supplies a semantic confirmation that the numerical landing is in the intended visual class.
+
+This is a held-out class check, not an extra selector: mayfly imagery alone would leave p24/p25/p26 ambiguous. The number26 fixes the page; the insect/emergence correspondence confirms the landing.
+
+Pinned source contract: [`resources/external/2013-instar-xor-source.md`](../resources/external/2013-instar-xor-source.md). Mayfly source identification: [`im-results/lp2-1977-mayfly-plate-legend-access.md`](lp2-1977-mayfly-plate-legend-access.md).
+
 ## Literal one-shell readout
 
 Shed the word's two endpoints:
