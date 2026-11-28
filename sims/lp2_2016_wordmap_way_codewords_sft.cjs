@@ -286,6 +286,15 @@ assert.deepEqual(p26Oriented, [28, 8, 27, 1, 13]);
 assert.deepEqual(p26Oriented.map((value) => signedWords[value]), [
   'THE', 'DEVOTED', 'ARE', 'THE', 'WAY',
 ]);
+
+const codebookPublicDh = [
+  signedWords.indexOf('ROAD'),
+  signedWords.indexOf('EPIPHANY'),
+  signedWords.indexOf('DEVOTED'),
+];
+assert.deepEqual(codebookPublicDh, [23, 5, 8]);
+assert.equal((5n ** 6n) % 23n, 8n);
+
 assert.deepEqual(H(p26Oriented), [15, 7, 27, 9, 12]);
 
 console.log(JSON.stringify({
@@ -310,6 +319,7 @@ console.log(JSON.stringify({
       .map((value) => signedWords[value]),
     p39: p39Oriented.map((value) => signedWords[value]),
     p26: p26Oriented.map((value) => signedWords[value]),
+    publicDhContentNumbers: codebookPublicDh,
   },
   stateChecks: {
     p3H3: H(p3.values),
