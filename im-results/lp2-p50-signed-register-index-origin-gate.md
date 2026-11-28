@@ -186,6 +186,60 @@ The closer 2014 signed Self-Reliance book code (`zN4h51m.jpg.asc`, blob `1f9a61b
 
 The 2016 signed prose has no array syntax, index-zero marker or coordinate tuple. The OpenPGP key ID supplies hexadecimal notation, not a textual-index origin.
 
+
+## Historical first-party origin prior does not transfer to p50 (#3477, Agent6)
+
+The earlier organizer record now gives a stronger bounded test than treating zero versus
+one origin as symmetric conventions. Across three independently reproduced successful
+first-party textual book codes before the 2016 message, the human coordinate axes are
+**one-based**:
+
+- 2012: line:character records, with the reconstructed sender addressing line *i*
+  one-based;
+- 2013: chapter:verse:character, with one-based verse and character indices;
+- 2014: paragraph:sentence:word:letter, with one subtracted from every printed
+  coordinate axis before lookup (plus the separately documented source-edition
+  paragraph adjustment).
+
+This is the strongest historical prior available for a human-readable word-number
+register. Freeze it **before** applying the 2016 word numbers. It makes ROAD human
+word24 and human word29 = **THE**, not DIRECTION. On the existing origin-invariant
+p50 scaffold, ROAD24 is the cell195 \`1T\` anchor, which is ordinary prime #24 only
+under **base60**.
+
+The independent p27 pointer receiver supplies the held-out consequence. Its start
+cell186, public count8 and endpoint189 were frozen outside this origin audit.
+Applying the one-based ROAD24/base60 prediction gives
+
+\`\`\`text
+186 -> 19 -> 33 -> 114 -> 197 -> 115 -> 247 -> 192 -> 0
+\`\`\`
+
+and misses endpoint189. The explicit zero-origin rival, ROAD index23 at cell41
+\`1O\`, selects base59 and gives
+
+\`\`\`text
+186 -> 19 -> 33 -> 112 -> 72 -> 161 -> 214 -> 247 -> 189
+\`\`\`
+
+which hits the independent endpoint.
+
+This is a useful **negative transfer**, not a reason to overwrite the historical
+record. The pre-2016 organizer convention really is one-based for those human textual
+coordinates, while this p50/p27 composition prefers zero-origin. Therefore the 2016
+prose does **not** inherit a demonstrated universal Cicada indexing origin. Its phrase
+“their numbers are the direction” is not itself a coordinate syntax, and the earlier
+organizer examples cannot authenticate zero-origin word indexing.
+
+**Decision:** close the search for a transferable first-party origin here. Preserve
+one-based as the historical human-coordinate precedent and zero-origin as the stronger
+**local p50 working hypothesis** under the separately inferred ROAD→radix semantics.
+Do not upgrade DIRECTION29, ROAD23, or project-page dereferences to first-party
+coordinates until an original clue explicitly bridges these two conventions.
+
+Reproducer:
+[\`sims/lp2_p50_firstparty_origin_prior_transfer_sft.cjs\`](../sims/lp2_p50_firstparty_origin_prior_transfer_sft.cjs).
+
 ## Consequence
 
 Preserve the p50 alphabets, base59/base60 values, prime ranks, adjacency/support geometry, the unique origin-invariant 17..24 numerical scaffold, its seven-word origin-invariant source overlap **THE MAP THEIR MEANING IS THE ROAD**, cell43 `1D` and its numeric values, and finite token censuses. Exact origin-specific signed-message rank↔word labels, including DIRECTION29→p29 and ROAD23/ROAD24 **word-number** labeling, remain hypotheses rather than authenticated coordinates. However, zero origin is now the stronger working interpretation for two materially different reasons: the signed hard wrap aligns with the scaffold's direct-cell→distance switch, and the independently frozen p27 pointer family selects base59 forward-at8, matching the zero-origin ROAD23 anchor's unique radix and rejecting the one-based ROAD24/base60 rival at the same fixed start/count. Neither observation is a published indexing rule, so DIRECTION29 remains conditional.
