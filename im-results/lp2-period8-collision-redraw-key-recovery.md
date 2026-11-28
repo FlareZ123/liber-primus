@@ -169,3 +169,27 @@ The initial soft EM/closure-rounding method recovered a uniform control but no l
 **Disposition:** retire this exact opposite-zero strict continuous q8 family as a direct native GP prose receiver. It is a genuine ciphertext-only all-key inversion with independent held plaintext control; the original full path compatibility by itself is not a solution. Different zero patterns, optional suppression, F holds, independent resets, longer periods and intermediate representations remain outside this exact exclusion. Do not infer authentic q8 or mandatory redraw from a weak mask likelihood.
 
 [Exact ring SFT](../sims/lp2_redraw_opposite_zero_exact_sft.cjs) · [Gibran raw](lp2-redraw-opposite-zero-exact-gibran.json) · [original raw](lp2-redraw-opposite-zero-exact-original.json) · [all-path plaintext SFT](../sims/lp2_redraw_opposite_zero_plaintext_sft.cjs) · [all-path raw](lp2-redraw-opposite-zero-plaintext.json). Exact core executed in connected V8, 19.15/16.959s enumeration; standalone Node wrapper not separately executed. Original 12,956 runes from pinned canonical corpus, physical p50 empty. No CI claim.
+
+
+## Exact sparse-zero extension by short-repeat clauses (Agent30, 28 November, draw5)
+
+The previous all-key inverse selected the opposite-zero mask from weak likelihood evidence. Its three other two-zero necklaces and the single-zero necklace were not enumerated. These are now closed by a different exact search, without dictionary, plaintext statistics, word segmentation, or a selected phase.
+
+Write the modular key difference ring D, and let Z mark precisely its zero entries. Immediately after an observed repeat the admissible phase is ROL2(Z). Between consecutive repeats, every nonzero ciphertext delta x admits a normal phase advance of one; a redraw advances two only when D[j]=x. At the next repeat the incoming phase must lie in Z. For a short repeat interval, enumerate all paths between those endpoint phase sets, storing only the exact D[j]=x assignments introduced by redrawn steps. Reject conflicting assignments and any positive assignment on a zero edge. Every feasible full ring must extend at least one resulting partial-assignment clause. Remove duplicate/subsumed clauses. Enumerate only their nonzero completions, using modular closure to determine the last free edge, with canonical first-clause ownership. This preserves every legal ring and avoids enumeration of hundreds of millions of irrelevant rings. Independent gap filters are followed by one connected phase propagation in chronological order. The full book, rather than a prefix, is used for exact exclusion; there is no predictive likelihood claim.
+
+Four previously unexhausted sparse masks (rotation representatives) on the exact original 12,956-rune tape:
+
+| Zero mask | Positions (zero-based) | Seed clauses | Closed candidate rings from seed | Survive independent intervals | Survive connected full tape |
+|---:|---|---:|---:|---:|---:|
+| 1 | 0 | 36 | 914 | 0 | 0 |
+| 3 | 0,1 | 25 | 634 | 0 | 0 |
+| 5 | 0,2 | 35 | 24,054 | 0 | 0 |
+| 9 | 0,3 | 8 | 4,228,839 | 842 | 0 |
+
+For the single-zero necklace the 9-interior-rune gap between repeat endpoints 2016 and2026 forces five redraws; intersecting the 5-interior-rune gap at6611–6617 reduces 914 rings to 46, then the interval5825–5836 excludes all 46. The largest mask9 family cannot be excluded from independent intervals alone (842 survive); the exact connected phase graph is essential. Full original computation 16.746 s in connected V8.
+
+Three computationally convenient full-length native Gibran plants, selected independently of original from a deterministic key stream by seed-clause expansion estimate <=1,000,000, all uniquely recover the true D ring: adjacent zeros (23 attempts, 107 repeats, 573,993 completions), separation2 (3 attempts, 140 repeats, 486,376 completions), separation3 (13 attempts, 134 repeats, 163,253 completions). Single-zero plant was not run in this calibration because none of the 256 attempted keys met the cost criterion; no claim of universal control recovery. These are exact ring recoveries, not direct plaintext recovery or authentication. Full native controls 8.742 s in connected V8.
+
+Combined with the earlier opposite-zero decision, all strict continuous q8 mandatory-one-redraw families with one or two equal-key edges are now either infeasible on the original ciphertext or (the opposite mask's sole compatible ring) sharply nonnative by the exact all-path top-two bound. No equal-key edges cannot emit any repeat, so that family is immediately impossible. Three or more zero edges, optional suppression, F holds, independently reset chapters and other periods remain outside this extension. The rejection is of the exact conditional cipher architecture, not all periodic or stateful key models.
+
+[SFT](../sims/lp2_redraw_sparse_zero_clause_sft.cjs) code commit fa180db40d34dcd9fdd5dd1b928f2ee68f93e120; [original output](lp2-redraw-sparse-zero-original.json) 692c72f22c8974306a7925e64eb3aa11540b758c; [native control output](lp2-redraw-sparse-zero-controls.json) 436f41e402a7a954ddf09443097c14b11a053535. Standalone Node wrapper not separately executed.
