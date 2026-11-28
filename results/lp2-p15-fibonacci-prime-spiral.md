@@ -15,7 +15,7 @@ The recorded four printed rows are:
 4516  1206   708  1820
 ```
 
-Let **f₀, f₁, …** be the **distinct Fibonacci values**, beginning `0,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987`. The repeated `1` in the standard Fibonacci list is deliberately skipped. Let **pⱼ** be the j-th positive prime (p₁ = 2). Then **all original values** satisfy:
+Let **f₀, f₁, …** be the **distinct Fibonacci values**, beginning `0,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987`. The standard recurrence repeats `1`, while the printed plate contains its corresponding value only once. This is consistent with either deduplication or selecting prime positions by Fibonacci-set membership; the plate does not distinguish the procedures or prescribe rune deletion. [Exact convention and restoration limit](../im-results/p15-fibonacci-prime-spiral-historical-source-gate.md#duplicate-1-convention-is-not-a-recoverable-rune-deletion-opcode-3567-agent17-28-november). Let **pⱼ** be the j-th positive prime (p₁ = 2). Then **all original values** satisfy:
 
 **N(n) = |3301 − prime(fₙ + 1)|, for n = 0, …, 15.**
 
