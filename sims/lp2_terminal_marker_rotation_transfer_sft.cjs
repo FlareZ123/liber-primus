@@ -127,6 +127,10 @@ function descriptor(values) {
   ];
 }
 
+function H2(x, y) {
+  return [mod(x - y), mod(x + y)];
+}
+
 function zeroBasedTokens(values) {
   return values.map((value) => sourceWords[value]);
 }
@@ -210,6 +214,49 @@ const onePerfectLeading = leadingMarkerCandidates.filter((row) =>
 );
 assert.deepEqual(onePerfectLeading, []);
 
+const first29Words = sourceWords.slice(0, 29);
+const thePositions = first29Words
+  .map((word, index) => (word === 'THE' ? index : -1))
+  .filter((index) => index >= 0);
+assert.deepEqual(thePositions, [1, 7, 12, 17, 22, 28]);
+
+// Among strict leading13 candidates, only the two independently addressed
+// receivers p26:16 and p39:110 put a THE-index immediately before terminal WAY13.
+const terminalTheWayCandidates = leadingMarkerCandidates.filter((row) =>
+  row.mark === 13
+  && row.rotated.length >= 2
+  && row.rotated[row.rotated.length - 1] === 13
+  && thePositions.includes(row.rotated[row.rotated.length - 2])
+);
+assert.deepEqual(
+  terminalTheWayCandidates.map((row) => [row.page, row.start]),
+  [[26, 16], [39, 110]],
+);
+
+// Exact calibration for a pre-fixed four-distinct-value receiver under a
+// random bijection from GP0 values to the first29 authenticated source positions.
+let fourTokenBigramChains = 0;
+for (let i = 0; i < 29; i += 1) {
+  for (let j = 0; j < 29; j += 1) {
+    if (j === i) continue;
+    for (let k = 0; k < 29; k += 1) {
+      if (k === i || k === j) continue;
+      for (let l = 0; l < 29; l += 1) {
+        if (l === i || l === j || l === k) continue;
+        const tokens = [
+          first29Words[i],
+          first29Words[j],
+          first29Words[k],
+          first29Words[l],
+        ];
+        if (bigramScore(tokens) === 3) fourTokenBigramChains += 1;
+      }
+    }
+  }
+}
+assert.equal(fourTokenBigramChains, 644);
+assert.equal(29 * 28 * 27 * 26, 570024);
+
 const p39 = leadingMarkerCandidates.find((row) => row.page === 39 && row.start === 110);
 assert(p39);
 assert.deepEqual(p39.values, [13, 6, 17]);
@@ -225,6 +272,56 @@ assert.deepEqual(descriptor(p39Core), [2, 23, 15]);
 // Independent DH23 packet already established elsewhere in the repository.
 const DH = { p: 23, g: 5, a: 6, b: 15, A: 8, B: 19, K: 2, e: 3, q: 4 };
 assert.deepEqual(descriptor(p39Core), [DH.K, DH.p, DH.b]);
+
+// The older p39 route had already selected the g=5 word at offset105.
+// Its next canonical word boundary is therefore fixed at110 before this
+// marker-transfer interpretation is read.
+const p39Words = canonicalWords(39);
+const priorP39Index = p39Words.findIndex((word) => word.start === 105);
+assert(priorP39Index >= 0);
+const priorP39 = p39Words[priorP39Index];
+assert.deepEqual(priorP39.values, [8, 6, 4, 12, 16]);
+assert.equal(priorP39.values.length, DH.g);
+assert.equal(p39Words[priorP39Index + 1].start, 110);
+assert.deepEqual(p39Words[priorP39Index + 1].values, p39.values);
+
+// The raw p39 word is a symmetric DH packet before any English mapping.
+assert.deepEqual(
+  p39.values,
+  [mod(DH.b - DH.K), DH.a, mod(DH.b + DH.K)],
+);
+const p39Discriminant = mod(
+  p39Core[0] * p39Core[0]
+  - 2 * p39Core[0] * p39Core[1]
+  + p39Core[1] * p39Core[1],
+);
+assert.equal(p39Discriminant, DH.g);
+assert.deepEqual(H2(p39Core[0], p39Core[1]), [mod(DH.p - DH.g), DH.p]);
+
+// The pre-existing g=5 receiver supplies the subject under the already-audited
+// zero-based authenticated-source register.
+const p39ContinuousValues = [DH.g, ...p39.rotated];
+const p39ContinuousTokens = zeroBasedTokens(p39ContinuousValues);
+assert.deepEqual(p39ContinuousTokens, ['EPIPHANY', 'SEEKS', 'THE', 'WAY']);
+assert.equal(bigramScore(p39ContinuousTokens), 3);
+const p39ContinuousOneBased = oneBasedTokens(p39ContinuousValues);
+assert.deepEqual(p39ContinuousOneBased, ['EMPTY', 'EPIPHANY', 'ARE', 'THE']);
+
+// Original p39 visibly repeats red13 at the upper-block boundary and page end.
+const p39Red13Offsets = (annotationByPage.get(39)?.large_punctuation ?? [])
+  .filter(([, mark, ink]) => mark === 13 && ink === 'red')
+  .map(([offset]) => offset);
+assert.deepEqual(p39Red13Offsets, [119, 122, 240]);
+
+// A second already-documented p39 WAY codeword lives at the red mark boundary.
+const p39BoundaryCodeword = leadingMarkerCandidates.find(
+  (row) => row.page === 39 && row.start === 122,
+);
+assert(p39BoundaryCodeword);
+assert.deepEqual(
+  p39BoundaryCodeword.zeroTokens,
+  ['ROAD', 'WORDS', 'ARE', 'WAY'],
+);
 
 const dhAtoms = new Set(Object.values(DH));
 const languageFreeLeadingChecks = leadingMarkerCandidates.map((row) => {
@@ -374,9 +471,43 @@ console.log(JSON.stringify({
           descriptor: row.coreDescriptor,
         })),
     },
+    priorReceiver: {
+      page: 39,
+      start: priorP39.start,
+      values: priorP39.values,
+      type: 'g=5',
+      nextCanonicalWordStart: p39Words[priorP39Index + 1].start,
+    },
+    rawStatePacket: {
+      values: p39.values,
+      labels: ['b-K', 'a', 'b+K'],
+      discriminant: p39Discriminant,
+      H: H2(...p39Core),
+    },
+    continuousTypedReadout: {
+      values: p39ContinuousValues,
+      zeroBasedWords: p39ContinuousTokens,
+      oneBasedWords: p39ContinuousOneBased,
+      exactFourTokenBigramClass: {
+        successes: fourTokenBigramChains,
+        presentations: 29 * 28 * 27 * 26,
+      },
+    },
+    red13Offsets: p39Red13Offsets,
+    siblingP39WayCodeword: {
+      start: p39BoundaryCodeword.start,
+      values: p39BoundaryCodeword.rotated,
+      words: p39BoundaryCodeword.zeroTokens,
+    },
+    terminalTheWayCandidates: terminalTheWayCandidates.map((row) => ({
+      page: row.page,
+      start: row.start,
+      values: row.rotated,
+      words: row.zeroTokens,
+    })),
     priorTwoPageH: H(...incoming),
     independentlyAddressedByP26StyleH: false,
   },
   decision:
-    'The exact forward marker-to-terminal rule transfers from p26 to a second terminal-mark page: p39:110 is the sole perfect authenticated-2016 bigram chain among all 49 uniquely marker-bearing terminal-page words. Within the stricter 11 marker-leading candidates it is also uniquely selected by the language-free checksum start mod29 = stripped-core sum =23 and is the only stripped core whose full (length,sum,product) descriptor consists entirely of established DH atoms, [K,p,b]=[2,23,15]. Across all 2,896 complete words, that trailing-core descriptor occurs only at p39:110. This strengthens transfer but does not authenticate zero-based source-word origin; the p39 page is independently route-selected elsewhere, while this exact local checksum was recognized post-discovery, so keep both plaintext phrases conditional.',
+    'The frozen forward WAY-header rule now transfers onto a pre-existing p39 boundary: the older g=5 receiver at p39:105 fixes the next canonical word at110, whose raw [13,6,17]=[b-K,a,b+K] rotates to SEEKS THE WAY. Prefixing the already-typed g=5 receiver yields EPIPHANY SEEKS THE WAY. P39:110 is the sole perfect authenticated-2016 bigram chain among all 49 uniquely marker-bearing terminal-page words, its stripped-core descriptor [K,p,b]=[2,23,15] is unique over all 2,896 complete words, and among strict leading13 candidates only p26:16 and p39:110 terminate in THE WAY. P39 also contains the previously established sibling codeword ROAD WORDS ARE WAY at122. This materially upgrades the WAY-header layer, but the next-word continuation/cross-link was recognized post-discovery and the source/state readouts share the same authenticated register; keep the strings as strong candidate codewords rather than established unknown-page plaintext.',
 }, null, 2));
