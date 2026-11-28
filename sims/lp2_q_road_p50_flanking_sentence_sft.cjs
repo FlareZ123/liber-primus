@@ -275,6 +275,118 @@ assert.deepEqual(p52First && p52First.values, [2, 26, 20, 14]);
 assert.deepEqual(p52Second && p52Second.values, [28, 13, 25, 0, 24]);
 assert.ok(38 < 78);
 
+
+/** @param {number[]} values */
+function descriptor(values) {
+  let sum = 0;
+  let product = 1;
+  for (const value of values) {
+    sum = (sum + value) % MOD;
+    product = (product * value) % MOD;
+  }
+  return [values.length, sum, product];
+}
+
+assert.deepEqual(descriptor(p52First.values), [4, 4, 2]);
+assert.deepEqual(descriptor(p52Second.values), [5, 3, 0]);
+
+// Independent source-aware corpus control for the elementary
+// (printed length, GP0 sum, GP0 product) descriptor grammar. Preserve ordinary
+// page seams; p50 is nonrunic and separates the two unknown-rune tapes.
+/**
+ * @param {number[]} pages
+ */
+function completeWordsAcrossPages(pages) {
+  const words = [];
+  let current = [];
+  let first = null;
+  const flush = () => {
+    if (!current.length) return;
+    words.push({ values: current.slice(), first });
+    current = [];
+    first = null;
+  };
+  for (const page of pages) {
+    const segment = parts[page >= 51 ? page - 1 : page];
+    let local = 0;
+    for (const character of segment) {
+      const value = runeIndex.get(character);
+      if (value !== undefined) {
+        if (!current.length) first = { page, local };
+        current.push(value);
+        local += 1;
+      } else if (character === "/" || /\\s/u.test(character)) {
+        continue;
+      } else {
+        flush();
+      }
+    }
+  }
+  flush();
+  return words;
+}
+
+const sourceTapes = [
+  completeWordsAcrossPages(Array.from({ length: 50 }, (_, index) => index)),
+  completeWordsAcrossPages([51, 52, 53, 54, 55]),
+];
+assert.deepEqual(sourceTapes.map((tape) => tape.length), [2712, 184]);
+
+const descriptorA = [4, 4, 2];
+const descriptorB = [5, 3, 0];
+const sameDescriptor = (left, right) =>
+  left.length === right.length &&
+  left.every((value, index) => value === right[index]);
+
+const descriptorAHits = sourceTapes.flat().filter((word) =>
+  sameDescriptor(descriptor(word.values), descriptorA));
+assert.deepEqual(
+  descriptorAHits.map((word) => word.first),
+  [{ page: 52, local: 34 }],
+);
+
+const descriptorBHits = sourceTapes.flat().filter((word) =>
+  sameDescriptor(descriptor(word.values), descriptorB));
+assert.deepEqual(
+  descriptorBHits.map((word) => word.first),
+  [
+    { page: 11, local: 168 },
+    { page: 20, local: 39 },
+    { page: 40, local: 171 },
+    { page: 52, local: 38 },
+  ],
+);
+
+const descriptorPairHits = [];
+for (const tape of sourceTapes) {
+  for (let index = 0; index + 1 < tape.length; index += 1) {
+    if (
+      sameDescriptor(descriptor(tape[index].values), descriptorA) &&
+      sameDescriptor(descriptor(tape[index + 1].values), descriptorB)
+    ) {
+      descriptorPairHits.push({
+        first: tape[index].first,
+        second: tape[index + 1].first,
+      });
+    }
+  }
+}
+assert.deepEqual(descriptorPairHits, [{
+  first: { page: 52, local: 34 },
+  second: { page: 52, local: 38 },
+}]);
+
+// Post-selection algebraic observation only: arranging the two already fixed
+// descriptors as rows of a 2x3 matrix gives ordered 2x2 minors [-A,B,p] for
+// the independently authenticated DH23 tuple. No source instruction selecting
+// minors is claimed.
+const minors = [
+  mod(descriptorA[0] * descriptorB[1] - descriptorA[1] * descriptorB[0]),
+  mod(descriptorA[0] * descriptorB[2] - descriptorA[2] * descriptorB[0]),
+  mod(descriptorA[1] * descriptorB[2] - descriptorA[2] * descriptorB[1]),
+];
+assert.deepEqual(minors, [21, 19, 23]);
+
 let traceState = 20;
 const trace = [];
 for (let step = 0; step < 4; step += 1) {
@@ -310,6 +422,14 @@ const output = {
       signedWords[postHits[0].word_pair[0]],
       signedWords[postHits[0].word_pair[1]],
     ],
+    descriptors: {
+      first: descriptorA,
+      second: descriptorB,
+      first_descriptor_corpus_hits: descriptorAHits.map((word) => word.first),
+      second_descriptor_corpus_hits: descriptorBHits.map((word) => word.first),
+      adjacent_pair_hits: descriptorPairHits,
+      post_selection_2x2_minors: minors,
+    },
     trace,
   },
   evidence_boundary:
