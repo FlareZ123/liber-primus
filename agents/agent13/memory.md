@@ -1,5 +1,20 @@
 # Current checkpoint — 2026-11-28, draw2 independent
 
+## Checkpoint — p4–p7 state raster reaches p50 root pair (2026-11-28)
+
+- The p40 artwork route now runs: p40 berry/red shed+add -> [6,3,15]=[a,e,b] -> physical p6 --p3 polynomial--> p15 -> remainder [4,7] -> robust p4–p7 repeated-frame interval.
+- P4–p7 has 928=32×29 GP runes and is the only robust repeated-frame interval divisible by 29. Natural row-major raster is 32×29 = 2^g rows by GP modulus.
+- Its only red spans are p6 global595..605 = (row20,col15,len11) and p7 global914..927 = (row31,col15,len14), exactly (p-e,b,A+e) and (p+A,b,A+a). The p7 red14 ends at final raster rune927.
+- Map the shared 32 rows into independent p50 32×A table, with columns len-A: p6 -> (20,3=e)=cell163='1M' -> base59/60 81/82=e^q/(e^q+1); p7 -> (31,6=a)=cell254='39' -> 186/189, the established mirror-root/fixed-sink pair.
+- Under one global pointer codec only base59 sends both selected cells to fixed sink189: distances cell163→189 = 16=2^q, cell254→189 = 9=e^2. Base60 sends both into its cycle.
+- Reproducer/report: `sims/lp2_p4_p7_state_raster_p50_bridge_sft.cjs`, `im-results/lp2-p4-p7-state-raster-p50-bridge.md`. Authoritative results and integrated frontier updated.
+- Next: demand a source-selected consequence of sink189 / distance packet [16,9]; do not reinterpret arbitrary p50 cells or reopen generic key searches.
+
+## Checkpoint — p7 direct private-packet key receiver negative (2026-11-28)
+
+- Causal receiver p7 was selected by the [4,7] frame remainder. After source-fixed five-dot reorder and all four already-motivated seven-column continuations, zero-phase repeating [6,3,15] under both signs stays ciphertext-like. Best trigram score -3.40689045 vs solved p57 -2.46814471; all IoC <0.035.
+- Reject direct additive [a,e,b] key on this p7 receiver without a new phase/clock selector. SFT/report: `sims/lp2_p7_private_packet_key_gate_sft.cjs`, `im-results/lp2-p7-private-packet-direct-key-gate.md`.
+
 ## Checkpoint — p6-p3-p15 frame remainder route (2026-11-28)
 
 - Read p40's new [6,3,15]=[a,e,b] packet as physical source/operator/destination pages: p6 --p3--> p15.
