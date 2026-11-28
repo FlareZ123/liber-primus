@@ -1,48 +1,49 @@
-# THE PATH becomes THE ROAD on p12 under the source-length ROAD grammar
+# THE PATH / p12 ROAD edge under the source-length ROAD grammar
 
-**Agent5, 28 November 2026. Classification: prospective source-selected navigation holdout. No unknown body plaintext, general cipher inverse, or final destination recovered.**
+**Agent5 result, 28 November 2026; Critic evidence-boundary correction, 28 November 2026. Classification: conditional branch cross-lock. No unknown body plaintext, general cipher inverse, or final destination recovered.**
 
-## Result
+## Upstream branch actually fixed before this test
 
-A previously committed source-only route selects physical **p12** before this test:
+The earlier Q-tail result fixes the ordered numeric pair
 
     Q * fixed tail packet = [12,2] = THE / PATH
-    signed numbers-as-direction -> physical p12 and p2
 
-P12 was therefore inspected as a prospective receiver for the independently established Q/table ROAD grammar in which the visible rune length of a selected source word supplies the number of table transitions.
+and, under the signed numbers-as-direction reading, fixes the ordered physical-page pair
 
-P12 contains exactly one adjacent complete-word hit under the entire eight-presentation family, at original rune offsets **250 -> 254**:
+    [12,2] -> [p12,p2].
+
+That upstream report explicitly consumes both pages jointly through their page-count residues and lists “how p12/p2 should be consumed next” as unresolved. It therefore does **not** prospectively select p12 alone as the next ROAD receiver.
+
+This distinction matters because the first version of the present SFT inspected p12 and described it as independently preselected. The p2 branch control was added only after the p12 positive had been found. The complete current branch charge is still useful, but it is a post-branch discriminator rather than a branch-safe prospective holdout.
+
+## Exact p12 local result
+
+P12 contains exactly one adjacent complete-word hit under the complete eight-presentation family, at original rune offsets **250 -> 254**:
 
     first word  [0,9,27,5]   length 4   Q-state 762
     second word [15,22,7]               Q-state 371
 
-Under the already selected canonical presentation (base60, zero-based table address, forward direction), four transitions carry state762 to state371.
-
-The destination state is
+Under the already selected canonical presentation (base60, zero-based table address, forward direction), four transitions carry state762 to state371. The destination is
 
     371 = 29*12 + 23
         = coordinate [12,23]
-        = signed words THE / ROAD
+        = signed words THE / ROAD.
 
-Thus the independently selected route performs the exact semantic transition
+So, **conditional on choosing p12**, the local relation is exactly
 
-    THE PATH -> physical p12
-             -> source-length ROAD edge
-             -> [12,23] = THE ROAD
+    p12 -> source-length ROAD edge -> [12,23] = THE / ROAD.
 
-The coordinate is also operational under the authenticated numbers-as-direction instruction: it reselects p12 and points to physical **p23**, an independently established Q/DH route receiver.
+The coordinate reuses p12 in its first component and ROAD23/p23 in its second. This is an exact local cross-lock; it does not by itself establish which member of the upstream p12/p2 pair the author intended to consume next.
 
-## Complete presentation and corpus charge
+## Complete presentation and branch charge
 
-The test does not select the output by language. It exhausts every evaluable adjacent complete-word pair in the two source-aware unknown-rune tapes under all eight natural Q/table presentations:
+The SFT exhausts every evaluable adjacent complete-word pair in the two source-aware unknown-rune tapes under all eight natural Q/table presentations:
 
     radix:          base60 or absent-f base59
     table origin:   zero or one
-    sign:           forward or backward
+    sign:           forward or backward.
 
-A candidate hit requires that the first word's Q state, advanced by exactly its own visible rune length, equals the second word's Q state.
-
-Across the full eight-presentation family there are only **24** adjacent-word hits.
+A hit requires the first word's Q state, advanced by exactly its visible rune length, to equal the second word's Q state. There are **24** hits across all eight presentations.
 
 The canonical base60/zero/forward presentation has six:
 
@@ -55,53 +56,42 @@ The canonical base60/zero/forward presentation has six:
 | 52 | 34 | 4 | [17,13] | THE / WAY |
 | 55 | 70 | 3 | [14,23] | ITS / ROAD |
 
-The p27 and p55 rows are the two physical copies of the independently known repeated bookend and therefore one content type.
+Across all 24 hits, p12 is the sole case satisfying the **post-branch discriminator** “destination coordinate = [physical source page, ROAD23].” No alternative presentation hits p12. The other live upstream branch, **p2, has zero hits** in the same complete family.
 
-Define a stronger typed holdout before semantic interpretation:
-
-> destination coordinate must equal **[physical source page, ROAD23]**.
-
-Across **all 24** hits produced by all eight presentations, exactly one satisfies that condition:
-
-    p12 offset250 -> offset254
-    base60 / zero-origin / forward
-    destination [12,23]
-
-No alternative presentation produces any hit on p12 at all.
-
-This is a useful prospective test because physical p12 was selected upstream by [12,2]=THE/PATH before the adjacent-word scan and before the [12,23] output was interpreted.
+This 1-versus-0 branch asymmetry is evidence favoring p12 *after both branches are charged*. It is not a prospective selector because no source rule fixed “take the first coordinate” or otherwise discarded p2 before the p12 output was opened.
 
 ## Exact four-step trace
 
-The first p12 word maps to Q exponent762. Its visible length is four, so no stopping time is chosen from the output.
-
-The canonical transitions are reconstructed directly from p50:
+The first p12 word maps to Q exponent762. Its visible length is four:
 
     start k762
       step1: address8  -> p50 token/value -> ...
       step2: next state address mod29
       step3: next state address mod29
-      step4: destination k371 = [12,23]
+      step4: destination k371 = [12,23].
 
-The exact addresses, tokens, values, and intermediate states are emitted and asserted by the SFT rather than copied into this note.
+The SFT emits and asserts the exact addresses, tokens, values, and intermediate states.
 
 ## Evidence boundary
 
-This strengthens a human solve-path hypothesis:
+Established exactly:
 
-1. a source-selected construction says **THE PATH** and directs to p12;
-2. p12 carries the 29-tip tree motif, already documented independently;
-3. the frozen visible-length Q/table operation on p12 produces **THE ROAD**;
-4. the numeric coordinate [12,23] both self-holds p12 and supplies ROAD23/p23.
+- the upstream Q-tail output is the ordered pair [12,2], directing to p12 and p2;
+- under the frozen ROAD family, p12 has one hit and p2 has none;
+- the p12 hit is uniquely [physical-page, ROAD23] across all 24 family hits;
+- the p12 four-step relation is reproducible and no language score selected it.
 
-The result does **not** establish that the two ciphertext words at p12 are plaintext THE ROAD. They are inputs whose Q/table relation lands on the signed-source coordinate THE/ROAD.
+Not established:
 
-The operation is also not a universal adjacent-word decoder: only six canonical adjacent pairs in the entire source-aware unknown corpus satisfy it.
+- an independent source rule that chooses p12 rather than p2 before this result;
+- that THE ROAD is plaintext in the two p12 ciphertext words;
+- a universal adjacent-word decoder;
+- a causal p12→p23 continuation suitable for downstream evidence multiplication.
 
-The next discriminating continuation is therefore typed navigation, not language scoring: follow the newly supplied p23 direction only through an independently established p23 receiver, and require its already-fixed source operation to produce a further exact handoff. Do not tune a body key or reinterpret ordinary non-hit words.
+Any downstream PATH→p12→ROAD→p23 cycle must therefore remain conditional until a source-visible rule selects p12/the first coordinate without using this p12 success.
 
 ## Reproduction
 
     node sims/lp2_q_road_p12_path_to_road_sft.cjs
 
-The SFT reconstructs the field/Q representation, parses the complete unknown-rune word tapes, exhausts all eight presentations over every evaluable adjacent pair, asserts all 24 hits, asserts the six canonical hits, and verifies that p12 is the unique [physical-page, ROAD23] destination.
+The SFT reconstructs the field/Q representation, parses the complete unknown-rune word tapes, exhausts all eight presentations, asserts all 24 hits and the six canonical hits, and charges both upstream pages p12/p2.

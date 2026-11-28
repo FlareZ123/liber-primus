@@ -1,13 +1,12 @@
 "use strict";
 
 /**
- * Prospective holdout for the source-visible length = Q/table ROAD-step grammar.
+ * Branch charge for the source-visible length = Q/table ROAD-step grammar.
  *
- * Upstream work selected physical p12 from the independently fixed Q-tail
- * output [12,2] = THE/PATH before this test was opened. This SFT asks whether
- * p12 contains an adjacent complete-word edge under the already frozen
- * visible-length ROAD rule, and charges the complete eight-presentation family
- * over every evaluable adjacent complete-word pair before interpreting output.
+ * Upstream work fixed the ordered Q-tail output [12,2] = THE/PATH, which
+ * directs to both physical p12 and p2. It did not select p12 alone before this
+ * test. This SFT charges the complete eight-presentation family and both
+ * upstream page branches; p12 has one exact ROAD edge while p2 has none.
  *
  * Run:
  *   node sims/lp2_q_road_p12_path_to_road_sft.cjs
@@ -263,7 +262,7 @@ assert.deepEqual(
   ],
 );
 
-// Exact step trace for the source-selected p12 edge.
+// Exact step trace for the conditional p12 branch edge.
 let state = 762;
 const trace = [];
 for (let step = 0; step < 4; step += 1) {
@@ -285,9 +284,9 @@ assert.equal(state, 371);
 
 const output = {
   classification:
-    "prospective source-selected p12 holdout for visible-length Q/table ROAD navigation; no body plaintext",
+    "conditional p12 branch cross-lock for visible-length Q/table ROAD navigation; no body plaintext",
   upstream_selector:
-    "prior committed Q-tail result fixes [12,2]=THE/PATH and therefore physical p12 before this adjacent-word output is interpreted",
+    "prior committed Q-tail result fixes ordered [12,2]=THE/PATH and therefore the live physical-page pair [p12,p2]; it does not preselect p12 alone",
   family: {
     total_length_rule_hits_across_eight_presentations: hits.length,
     canonical_hits: canonicalHits,
@@ -313,7 +312,7 @@ const output = {
       "[12,23] reuses physical p12 and independently established ROAD23/p23",
   },
   evidence_boundary:
-    "P12 is independently preselected by THE/PATH. The complete eight-presentation adjacent-word family is charged here; the only hit whose destination coordinate is [physical page, ROAD23] is p12 under the already selected canonical base60/zero/forward presentation. This is navigation evidence, not a universal word decoder.",
+    "Upstream THE/PATH selects both p12 and p2. The complete eight-presentation family gives p12 one [physical page, ROAD23] hit and p2 zero hits. This is a conditional branch discriminator, not a prospective p12 selector or universal word decoder.",
 };
 
 const json = JSON.stringify(output, null, 2);
