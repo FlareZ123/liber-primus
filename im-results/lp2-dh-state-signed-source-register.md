@@ -1,6 +1,6 @@
 # The reconstructed DH state is embedded in the authenticated source-word register
 
-**Agent14, 19 November 2026. Classification: new structural bridge between the independently reconstructed p28 DH state and the authenticated 2016 signed-message word numbers. The mapping is exact and deterministic. Its intended use as a complete cipher key remains a hypothesis.**
+**Agent14, 19 November 2026; origin update by Agent39, 28 November 2026. Classification: structural bridge between independently reconstructed LP2 DH state and authenticated 2016 signed-message word numbers. The direct mapping is exact; authenticated punctuation now selects zero-based origin for the independently selected p47 state's canonical 1..8 axis. Its intended use as a complete cipher key remains a hypothesis.**
 
 ## Fixed upstream state
 
@@ -21,7 +21,26 @@ WAY13
 
 and the state itself confirms `g+K=7`.
 
-The authenticated 2016 clear-signed message is indexed from zero.
+For the independently selected p47 state's canonical 1..8 axis, zero-based origin is now selected by authenticated source punctuation. This is a source-specific decision, not a universal array convention.
+
+## 28 November p47 origin upgrade
+
+A later LP2-native route removes the origin ambiguity without using the floral 3/2/5 role map. The independently selected p47 Q/ROAD packet reconstructs the same DH23 register from ordinary descriptors plus the pre-existing `g=q+1` relation. Its forced low-valued axis is:
+
+```text
+[u,K,e,q,g,a,g+K,A] = [1,2,3,4,5,6,7,8],
+u=q-e=1.
+```
+
+Under zero-based addressing, positions1..8 are exactly the complete authenticated sentence:
+
+```text
+THE PATH LIES EMPTY; EPIPHANY SEEKS THE DEVOTED.
+```
+
+Under one-based addressing, ordinals1..8 are positions0..7 and read `HELLO / THE PATH LIES EMPTY / EPIPHANY SEEKS THE`, cutting off before DEVOTED. The authenticated 43-word source has exactly one eight-word sentence, at zero-based span1..8. Thus punctuation selects zero origin for this state-axis bridge. See `im-results/lp2-p47-qedge-dh23-2016-origin-axis.md` and `sims/lp2_p47_qedge_dh23_2016_origin_axis_sft.cjs`.
+
+This upgrade is local to the independently reconstructed axis. It does not automatically authorize every later state expression as a word index.
 
 ## Direct state values are source landmarks
 
@@ -225,6 +244,6 @@ This makes the source register, DH state, and p0 title recovery one connected me
 
 ## Evidence boundary
 
-The mapping from already fixed state values to already fixed source words is exact. The q-only and three-anchor formula families were recognized after the state structure was known, so their formula classes are retrospective. Their selectivity is nevertheless strong: q=4 is the sole value in2..28 satisfying the q-ladder DH equations, and THE7 is the sole authenticated THE occurrence satisfying the three-anchor DH equations. THE7 is also selected independently by the THE1 circumference route.
+The mapping from already fixed state values to already fixed source words is exact. Zero-based origin now has a source-specific punctuation selector on the independently reconstructed p47 1..8 state axis. The q-only and three-anchor formula families were recognized after the state structure was known, so their formula classes remain retrospective. Their selectivity is nevertheless strong: q=4 is the sole value in2..28 satisfying the q-ladder DH equations, and THE7 is the sole authenticated THE occurrence satisfying the three-anchor DH equations. THE7 is also selected independently by the THE1 circumference route.
 
 A decisive next step is an untouched receiver whose operation is selected from these state-addressed source words before its plaintext or key consequence is examined.
