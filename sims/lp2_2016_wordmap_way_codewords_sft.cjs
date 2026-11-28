@@ -218,6 +218,38 @@ assert.deepEqual(H(p39.values).map((value) => signedWords[value]), [
 const p39H3Words = H(p39.values).map((value) => signedWords[value]);
 assert.deepEqual(p39H3Words, ['THE', 'EPIPHANY', 'WAY']);
 
+const epiphanyWayTwins = completeWords
+  .filter((word) => word.values.length === 3)
+  .map((word) => ({ word, h: H(word.values) }))
+  .filter(({ h }) => h[1] === 5 && h[2] === 13);
+assert.deepEqual(
+  epiphanyWayTwins.map(({ word, h }) => [
+    word.first.page,
+    word.first.local,
+    word.values,
+    h,
+    h.map((value) => signedWords[value]),
+  ]),
+  [
+    [7, 191, [18, 5, 24], [23, 5, 13],
+      ['ROAD', 'EPIPHANY', 'WAY']],
+    [39, 119, [27, 5, 15], [12, 5, 13],
+      ['THE', 'EPIPHANY', 'WAY']],
+  ],
+);
+
+// Both manuscript-wide H3 suffix hits are independently source-marked by a
+// visible 13-dot punctuation boundary.
+for (const { word } of epiphanyWayTwins) {
+  const pageInk = ink.pages.find((entry) => entry.page === word.first.page);
+  const end = word.first.local + word.values.length;
+  assert.ok((pageInk.large_punctuation ?? []).some(
+    ([offset, count]) =>
+      count === 13 && (offset === word.first.local || offset === end)
+  ));
+}
+
+
 // Independent p5 WAY receiver: this fact predates the present codebook route.
 // Signed WAY's canonical GP indices are W,A,Y = [7,24,26].
 const canonicalWay = [7, 24, 26];
@@ -283,6 +315,13 @@ console.log(JSON.stringify({
     p3H3: H(p3.values),
     p39RedH3: H(p39.values),
     p39RedH3Words,
+    epiphanyWayH3Twins: epiphanyWayTwins.map(({ word, h }) => ({
+      page: word.first.page,
+      start: word.first.local,
+      values: word.values,
+      h,
+      words: h.map((value) => signedWords[value]),
+    })),
     p5WayTwin: {
       sourceWayIndices: canonicalWay,
       sourceWayOrdinalSum: ordinalSum(canonicalWay),
