@@ -65,6 +65,26 @@ Decision: retire **phase-zero forward H3 on the 81 consecutive black triples** a
 
 Reproducer: `sims/lp2_p8_blockwise_h3_body_gate_sft.cjs`.
 
+## Full 3^5 tensor-H3 is also directly negative
+
+P8's body is not merely divisible by3; it is exactly `3^5`. Combining that frozen geometry with p8's locally demonstrated H3 gives one stronger no-key/no-phase transform: view the body as a five-dimensional ternary tensor and apply the same forward H3 along all five base-3 axes (strides 1,3,9,27,81). The axis operations commute, so there is no axis-order search.
+
+The transform is exactly reversible and a planted solved-native 243-rune window recovers byte-for-byte under the inverse tensor transform.
+
+Original p8 result:
+
+| stream | mean GP trigram log score | percentile among 3,714 native 243-rune windows |
+| --- | ---: | ---: |
+| raw p8 black body | -10.469568 | 0 / 3,714 |
+| five-axis tensor-H3 | **-10.479034** | **0 / 3,714** |
+| solved-native range | -8.070953 .. -7.267580 | — |
+
+The full multiscale H transform is therefore also nonlinguistic and slightly worse than raw.
+
+Decision: retire exact forward **H3^⊗5** on the `3^5` body. Do not open inverse direction, partial-axis subsets, phase shifts, or hybrid H/INNER transforms without a new source clue.
+
+Reproducer: `sims/lp2_p8_tensor_h3_3pow5_body_gate_sft.cjs`.
+
 ## Adjacent p7 quartic is source-selected but fails the body domain gate
 
 The immediately preceding p7 page supplies one genuinely executable GF29 value function:
