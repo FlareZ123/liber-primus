@@ -1,0 +1,206 @@
+{
+  "sourceBlobs": [
+    {
+      "path": "sims/lp2_p50_twomode_plainprev_locator_sft.cjs",
+      "sha": "94f4174c54503623d73ffc1a271355e1591a8a13"
+    },
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-grid-256.json",
+      "sha": "2550eae357442912220e05dc51147523a61dd75a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/latin-vulgate-gp-wholewords.txt",
+      "sha": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+    }
+  ],
+  "controls": {
+    "mode": "controls",
+    "seed": "3543a91",
+    "plants": [
+      {
+        "book": "Gibran",
+        "off": 18000,
+        "fit": 9717,
+        "correctMask": [
+          {
+            "book": "Gibran",
+            "tests": 49537,
+            "survive": 1,
+            "maxChecked": 9716,
+            "examples": [
+              18000
+            ]
+          },
+          {
+            "book": "Shakespeare",
+            "tests": 204151,
+            "survive": 0,
+            "maxChecked": 82,
+            "examples": []
+          },
+          {
+            "book": "Emerson",
+            "tests": 308372,
+            "survive": 0,
+            "maxChecked": 80,
+            "examples": []
+          },
+          {
+            "book": "Latin",
+            "tests": 191847,
+            "survive": 0,
+            "maxChecked": 65,
+            "examples": []
+          }
+        ],
+        "wrongMask": [
+          {
+            "book": "Gibran",
+            "tests": 49537,
+            "survive": 0,
+            "maxChecked": 64,
+            "examples": []
+          },
+          {
+            "book": "Shakespeare",
+            "tests": 204151,
+            "survive": 0,
+            "maxChecked": 86,
+            "examples": []
+          },
+          {
+            "book": "Emerson",
+            "tests": 308372,
+            "survive": 0,
+            "maxChecked": 79,
+            "examples": []
+          },
+          {
+            "book": "Latin",
+            "tests": 191847,
+            "survive": 0,
+            "maxChecked": 65,
+            "examples": []
+          }
+        ],
+        "domains": {
+          "directEntries": 821,
+          "possibleEntries": 1682,
+          "held": 3239,
+          "certified": 75,
+          "correct": 75,
+          "firstAmbiguous": 9792,
+          "maxAmbiguousRun": 3164,
+          "meanDomain": 28.3451682618092,
+          "stationaryWitnessAmbiguous": 2731,
+          "completionHits": [
+            1972,
+            2394
+          ],
+          "sampleCompletions": 32
+        },
+        "repeat": 384
+      },
+      {
+        "book": "Emerson",
+        "off": 40000,
+        "fit": 9717,
+        "correctMask": [
+          {
+            "book": "Gibran",
+            "tests": 49537,
+            "survive": 0,
+            "maxChecked": 75,
+            "examples": []
+          },
+          {
+            "book": "Shakespeare",
+            "tests": 204151,
+            "survive": 0,
+            "maxChecked": 76,
+            "examples": []
+          },
+          {
+            "book": "Emerson",
+            "tests": 308372,
+            "survive": 1,
+            "maxChecked": 9716,
+            "examples": [
+              40000
+            ]
+          },
+          {
+            "book": "Latin",
+            "tests": 191847,
+            "survive": 0,
+            "maxChecked": 66,
+            "examples": []
+          }
+        ],
+        "wrongMask": [
+          {
+            "book": "Gibran",
+            "tests": 49537,
+            "survive": 0,
+            "maxChecked": 67,
+            "examples": []
+          },
+          {
+            "book": "Shakespeare",
+            "tests": 204151,
+            "survive": 0,
+            "maxChecked": 76,
+            "examples": []
+          },
+          {
+            "book": "Emerson",
+            "tests": 308372,
+            "survive": 0,
+            "maxChecked": 74,
+            "examples": []
+          },
+          {
+            "book": "Latin",
+            "tests": 191847,
+            "survive": 0,
+            "maxChecked": 61,
+            "examples": []
+          }
+        ],
+        "domains": {
+          "directEntries": 826,
+          "possibleEntries": 1682,
+          "held": 3239,
+          "certified": 70,
+          "correct": 70,
+          "firstAmbiguous": 9787,
+          "maxAmbiguousRun": 3169,
+          "meanDomain": 28.389008953380674,
+          "stationaryWitnessAmbiguous": 2501,
+          "completionHits": [
+            1827,
+            2518
+          ],
+          "sampleCompletions": 32
+        },
+        "repeat": 485
+      }
+    ]
+  }
+}
