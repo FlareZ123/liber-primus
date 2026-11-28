@@ -121,11 +121,11 @@ function gate(data){
   assert(z.basis.length<=4,"more than 29^4: explicit cap");
   const holes=data.packets.filter(p=>p.P.includes(null)).sort((a,b)=>b.P.length-a.P.length);
   const chapterFrames=makeFrames(data,data.chapterCuts),globalFrames=makeFrames(data,[0,data.C.length]);
-  const counts=Array(3+holes.length).fill(0),chapter=[],global=[],pageExamples=[];
+  const counts=Array(3+holes.length).fill(0),chapter=[],global=[],pageExamples=[],pageCandidates=[];
   function visit(x){
     counts[0]++;if(!x[4]||!x[5])return;counts[1]++;
     for(let i=0;i<holes.length;i++){if(!packetGate(data.C,holes[i],x))return;counts[2+i]++}
-    if(pageExamples.length<5)pageExamples.push(x.slice());
+    pageCandidates.push(x.slice());if(pageExamples.length<5)pageExamples.push(x.slice());
     if(!chapterFrames.every(f=>frameGate(data.C,f,x)))return;
     counts[2+holes.length]++;chapter.push(x.slice());
     if(globalFrames.every(f=>frameGate(data.C,f,x)))global.push(x.slice());
@@ -136,7 +136,7 @@ function gate(data){
     for(let k=0;k<29;k++){enumerate(i+1,a);for(let j=0;j<10;j++)a[j]=mod(a[j]+v[j])}
   }
   enumerate(0,z.x);
-  return {rank,free:z.basis.length,holes:holes.map(p=>p.p),counts,chapter,global,pageExamples};
+  return {rank,free:z.basis.length,holes:holes.map(p=>p.p),counts,chapter,global,pageExamples,pageCandidates};
 }
 function plant(data,clock){
   const x=[7,2,3,5,8,11,13,17,19,23],P=[],C=[],cuts=clock==="global"?[0,data.C.length]:data.chapterCuts;
@@ -164,7 +164,7 @@ function run(corpus,rows){
     return {skip,original,control:plant(data,"chapter")};
   });
 }
-module.exports={prepare,gate,plant,run,rref};
+module.exports={prepare,gate,plant,run,rref,makeFrames,decryptFrame};
 if(require.main===module){
   const fs=require("node:fs");
   const corpus=JSON.parse(fs.readFileSync("resources/liber-primus/lp2-corpus.json","utf8"));
