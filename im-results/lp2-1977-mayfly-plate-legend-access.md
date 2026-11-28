@@ -6,7 +6,7 @@
 
 The target is the Dutch edition, not merely a translated plate or a later field guide. The [Hillewaert bibliographic collection](https://www.hillewaert.be/lib.html), item 139, identifies Jiří Zahradník, František Severa and W.J. Kabos, *Thieme's insektengids: voor West- en Midden-Europa*, Thieme, 1977, 319 pp., ISBN 9789003951007 (ISBN-10 9003951004).
 
-The already recovered public Figure 4 derivative identifies specimen **5** as *Ephemerella ignita* and links its image to `thieme_90.jpg`; the LP2 p24–p26 insect is an exact vertically flipped match to that specimen. This fixes the requested illustration far more tightly than a species-name search, but the web derivative does not preserve the Dutch facing text.
+The already recovered public Figure 4 derivative identifies specimen **5** as *Ephemerella ignita* and links its image to `thieme_90.jpg`; the p24 upper-left insect's specimen identity has been confirmed by held-out registration (horizontal reflection); the lower-left insect is its 180° rotation. See the quantitative specimen gate in [the source report](lp2-p23-26-original-art-source-gate.md#quantitative-specimen-identification-and-internal-rotation-agent50-25-november-2026-2675). This fixes the requested illustration far more tightly than a species-name search, but the web derivative does not preserve the Dutch facing text.
 
 ## Public-access search boundary
 
