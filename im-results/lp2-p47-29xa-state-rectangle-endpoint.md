@@ -4,7 +4,7 @@
 
 ## Decision
 
-The p47 Q/ROAD edge can now be selected before the rectangle by the late-chapter floral 3/2/5 legend. That selected raw edge is:
+The p47 Q/ROAD edge is fixed independently of the rectangle once solved-p57/p50 selects physical p47 and the frozen canonical Q/ROAD grammar is applied. The late-chapter floral 3/2/5 counts are only a post-discovery compatibility check and are **not** used as an independent selector. The selected raw edge is:
 
 ```text
 X = [1,3,15,4]  length4
@@ -51,7 +51,7 @@ So the state-derived table geometry lands exactly on the end of a group whose ow
 The 29×6 interval is therefore not merely "the distance from a favorable Q edge to a favorable group47." It has a second construction:
 
 ```text
-floral-selected p47 Q edge
+frozen p47 Q/ROAD edge
   -> recovered a=6
   -> selected edge itself is one full a-rune row
   -> GP29 supplies 29 state rows
@@ -124,7 +124,7 @@ Earlier evidence correctly classified the far endpoint as conditional because li
 
 This geometry supplies a different endpoint construction from upstream state:
 
-- physical p47 and its Q edge are independently selected by solved-p57 plus floral 3/2/5;
+- physical p47 is independently selected by solved-p57/p50 literal47, and the canonical Q/ROAD grammar fixes the p47 black edge; floral 3/2/5 is not counted as an independent selector;
 - a=6 is reconstructed from the selected edge;
 - GP29 fixes the row universe;
 - the exact 29×a interval lands at group47 without using group47's values or ordinal to choose the endpoint.
@@ -151,7 +151,7 @@ row0       = complete selected Q edge
 row28      = final complete six-rune group before endpoint212.
 ```
 
-The next research decision can therefore treat the rectangle endpoint as state-derived for prospective consumers, while continuing to label the already discovered lexical hits as post-discovery evidence.
+The next research decision can therefore use the stronger source-visible construction `Q-edge full packet width6 × GP29 -> endpoint212` as the primary endpoint rule. The equality `packet width6 = a` and the state-width/product controls in this report are secondary cross-locks. The already discovered lexical hits remain post-discovery evidence.
 
 ## Reproduction
 
