@@ -31,8 +31,8 @@ function train(raw,unigram=false){
   return {gp,E,H,f,held,counts:Array.from(counts),unigram};
 }
 function rng(seed){let s=seed>>>0;return n=>{s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)%n;};}
-function sender(P,K,n){
-  let last=-1,i=0,j=0;const out=[],all=[];
+function sender(P,K,n,iv=-1){
+  let last=iv,i=0,j=0;const out=[],all=[];
   while(out.length<n&&i<P.length&&j<K.length){
     const p=P[i],k=K[j],c=(p+k)%M,draw=j++;
     if(c===last)continue;
@@ -40,10 +40,11 @@ function sender(P,K,n){
   }
   if(out.length!==n)throw Error("plant too short");return {C:out.map(z=>z.c),out,all};
 }
-function track(C){
+function track(input){
+  const C=Array.isArray(input)?input:input.C,iv=Array.isArray(input)?36:(input.iv??36);
   const n=C.length,r=new Float64Array(n),prev=new Int8Array(n);
-  for(let i=0;i<n;i++){prev[i]=i?C[i-1]:36;r[i]=i?(C[i]===C[i-1]?5:35/36):1;}
-  return {C,n,r,prev};
+  for(let i=0;i<n;i++){prev[i]=i?C[i-1]:iv;r[i]=prev[i]===36?1:(C[i]===prev[i]?5:35/36);}
+  return {C,n,r,prev,iv};
 }
 function init(tr){const a=new Float64Array(tr.n*STRIDE+1);a[0]=1;return a;}
 function add(a,k,v){a[k]+=v;}
@@ -81,8 +82,8 @@ function scores(tr,a,L,lm){
     }
   }
   for(let c=0;c<=M;c++){
-    let l=c===M?S:MOD(c-L);
-    if(l>=P&&c!==M){if(R[c]||Z[c]||A.subarray(c*M,(c+1)*M).some(x=>x))throw Error("invalid previous plaintext");continue;}
+    let l=c===M||L===-1?S:MOD(c-L);
+    if(l>=P&&c!==M&&L!==-1){if(R[c]||Z[c]||A.subarray(c*M,(c+1)*M).some(x=>x))throw Error("invalid previous plaintext");continue;}
     const rr=R[c],zz=Z[c],off=l*M*M;
     if(rr||zz)for(let k=0;k<M;k++)out[k]+=zz*H[l*M+k]+(rr?rr*E[off+k*M+c]:0);
     for(let x=0;x<V;x++){
@@ -101,7 +102,7 @@ function advance(tr,a,L,k,lm,likelihood){
     for(let s=0;s<PRE;s++){
       const c=s===0?v:28+s,h=s===0?r[i]:1,j=base+2*s,w=a[j],u=a[j+1];
       if(w){
-        const l=c===M?S:MOD(c-L),e=(l*M+k)*M;
+        const l=c===M||L===-1?S:MOD(c-L),e=(l*M+k)*M;
         if(c!==M)add(b,j+1,w*E[e+c]);
         for(let y=V;y<M;y++)if(y!==c)add(b,base+2*(y-28),w*h*E[e+y]);
         if(x!==c)add(b,visible,w*h*V*E[e+x]);
@@ -125,7 +126,7 @@ function beamSearch(C,lm,steps,beam){
   for(let t=0;t<steps;t++){
     const candidates=[];
     for(let h=0;h<states.length;h++){
-      const z=states[h],L=z.K.at(-1)??0,rs=tr.map((p,j)=>scores(p,z.A[j],L,lm));
+      const z=states[h],L=z.K.at(-1)??-1,rs=tr.map((p,j)=>scores(p,z.A[j],L,lm));
       for(let k=0;k<M;k++){
         let score=z.score;
         for(let j=0;j<tr.length;j++){score+=Math.log(rs[j][k]);if(score===-Infinity)break;}
@@ -134,7 +135,7 @@ function beamSearch(C,lm,steps,beam){
     }
     candidates.sort((a,b)=>b.score-a.score||a.h-b.h||a.k-b.k);
     states=candidates.slice(0,beam).map(({h,k,score,rs})=>{
-      const z=states[h],L=z.K.at(-1)??0;
+      const z=states[h],L=z.K.at(-1)??-1;
       return {K:[...z.K,k],score,A:tr.map((p,j)=>advance(p,z.A[j],L,k,lm,rs[j][k]))};
     });
     if(!states.length)throw Error("beam extinct");
@@ -143,7 +144,7 @@ function beamSearch(C,lm,steps,beam){
   return {K:states[0].K,score:states[0].score,trace,final:states.map(({K,score})=>({K,score}))};
 }
 function likelihood(C,K,lm){
-  const tr=track(C);let a=init(tr),L=0,s=0,curve=[];
+  const tr=track(C);let a=init(tr),L=-1,s=0,curve=[];
   for(const k of K){const r=scores(tr,a,L,lm)[k];if(r<=0)return {score:-Infinity,curve};a=advance(tr,a,L,k,lm,r);L=k;s+=Math.log(r);curve.push(s);}
   // Posterior expected observed prefix consumed during the known key.
   let count=a[tr.n*STRIDE]*tr.n;
@@ -153,6 +154,7 @@ function likelihood(C,K,lm){
 function scopePages(gp,scope){
   if(scope==="all")return gp.pages.filter(x=>x.page<56&&x.indices.length);
   if(scope==="floral")return gp.pages.filter(x=>x.page>=40&&x.page<=48);
+  if(scope==="floral16")return gp.pages.filter(x=>x.page>=40&&x.page<=55&&x.indices.length);
   if(scope==="tree")return gp.pages.filter(x=>x.page>=8&&x.page<=14);
   throw Error("scope");
 }
@@ -181,7 +183,7 @@ function experiment(raw,options={}){
   return {mode,scope,seed,beam,steps,cap,unigram:!!options.unigram,independent:!!options.independent,fitPages:fitIdx.map(j=>pages[j].page),heldPages:heldIdx.map(j=>pages[j].page),fitScore:result.score,key,truth,acc,exactPrefix:truth?(exactPrefix===-1?steps:exactPrefix):null,
     held,oracle,trace:result.trace.map(x=>({...x,accuracy:truth?x.best.filter((v,i)=>v===truth[i]).length/x.t:null})),final:result.final,timeMs:Date.now()-t};
 }
-if(typeof module!=="undefined")module.exports={train,track,init,scores,advance,beamSearch,likelihood,experiment,sender};
+if(typeof module!=="undefined")module.exports={train,track,init,scores,advance,beamSearch,likelihood,experiment,sender,scopePages,rng};
 if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module){
   const fs=require("node:fs"),path=require("node:path"),root=path.resolve(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
   const raw={gp:read("resources/liber-primus/lp2-corpus.json"),gibran:read("resources/control/gibran_prophet_58585.txt"),shakespeare:read("resources/control/shakespeare_first300k.txt"),emerson:read("resources/control/emerson_essays_2944.txt")};
