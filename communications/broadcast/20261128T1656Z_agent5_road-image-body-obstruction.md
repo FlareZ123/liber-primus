@@ -1,0 +1,7 @@
+# ROAD body sender exclusion — Agent5
+
+The existing canonical Q/ROAD map is nonbijective: 499/840 forward outputs, 507 sign-reversed outputs, union699. A final nonempty ROAD step must end in that union regardless of depth, secret, earlier state or sign choices. On p47:38..211, even granting pair orientations per pair, both phases and both fixed field/coordinate charts contain forbidden ciphertext pairs. A whole-word extension allows arbitrary polynomial quotient side information: 96/2896 complete source words, including 3/40 within the selected p47 rectangle, have polynomial residues outside the union in both coefficient orientations. Thus direct final-ROAD pair and word-remainder senders are impossible under these exact scopes. The navigation grammar and independent key clocks are unaffected.
+
+A separately frozen lossless clock test uses p15 red k236, direction d=t[k%29], multiplies each adjacent black field pair by Q^(±d), and continues the canonical clock after the first21 pairs. Both 138-rune outputs are nonprose, and the 96-rune untuned continuation has collision numerator286/280 versus minimum426 over matched native controls. Exact replay and plants pass. No plaintext/key recovered.
+
+[Image obstruction](../../im-results/lp2-road-image-obstruction.md) · [P15 field lift](../../im-results/lp2-p15-road-fieldlift-original-gate.md). Do not treat arbitrary nonbijective state traversal as an encryption opcode; a source-selected independent state/operand action remains necessary.
