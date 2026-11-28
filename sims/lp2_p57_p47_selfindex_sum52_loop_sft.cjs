@@ -175,7 +175,23 @@ const receive47 = receivingFragment(group47);
 assert.deepEqual(receive47, [1, 10, 27, 11, 3]);
 assert.equal(receive47.length, 5);
 assert.equal(rawSum(receive47), p57CoreSum);
-assert.equal(receive47[(receive47.length - 1) / 2], 27);
+const receive47Sum29 = rawSum(receive47) % 29;
+const receive47Product29 = receive47.reduce(
+  (product, value) => (product * value) % 29,
+  1,
+);
+const receive47Center = receive47[(receive47.length - 1) / 2];
+assert.equal(receive47Sum29, 23);
+assert.equal(receive47Product29, 7);
+assert.equal(receive47Center, 27);
+
+// Independently established DH state values supply a compact descriptor
+// interpretation without changing the source object.
+const dh = { p: 23, g: 5, K: 2, B: 19 };
+assert.equal(receive47.length, dh.g);
+assert.equal(receive47Sum29, dh.p);
+assert.equal(receive47Product29, (dh.g + dh.K) % 29);
+assert.equal(receive47Center, (29 - dh.K) % 29);
 
 // Under the authenticated numbers-as-direction reading, recursive SHED of the
 // source-fixed receiving fragment therefore points to physical p27. The exact
@@ -196,6 +212,7 @@ const prefix47 = group47.sites
   .filter((site) => site.line < group47.sites[group47.sites.length - 1].line)
   .map((site) => site.value);
 assert.deepEqual(prefix47, [19]);
+assert.equal(prefix47[0], dh.B);
 assert.equal(corpus.translit[19], "M");
 assert.equal(corpus.prime[19], 71);
 assert.equal(rawSum(fullValues), 71);
@@ -258,6 +275,61 @@ assert.deepEqual(
     .filter((row) => row.receiving.length === 5 && row.sum === p57CoreSum)
     .map((row) => [row.page, row.group]),
   [[47, 47]],
+);
+
+const fiveRuneReceiving = spanning
+  .filter((row) => row.receiving.length === 5)
+  .map((row) => ({
+    page: row.page,
+    group: row.group,
+    sum29: row.sum % 29,
+    product29: row.receiving.reduce(
+      (product, value) => (product * value) % 29,
+      1,
+    ),
+    center: row.receiving[2],
+  }));
+assert.equal(fiveRuneReceiving.length, 41);
+assert.deepEqual(
+  fiveRuneReceiving.filter((row) => row.sum29 === dh.p)
+    .map((row) => [row.page, row.group]),
+  [[47, 47]],
+);
+assert.deepEqual(
+  fiveRuneReceiving
+    .filter((row) =>
+      row.sum29 === dh.p
+      && row.product29 === (dh.g + dh.K) % 29
+      && row.center === (29 - dh.K) % 29)
+    .map((row) => [row.page, row.group]),
+  [[47, 47]],
+);
+
+// Complete five-rune groups provide an orthogonal framing control: none match
+// the p47 receiving packet's (sum,product,center) descriptor.
+const completeFive = [];
+for (let page = 0; page <= 55; page += 1) {
+  if (page === 50) continue;
+  for (const [index, group] of pageGroups(page).entries()) {
+    const lines = new Set(group.sites.map((site) => site.line));
+    if (lines.size !== 1 || group.sites.length !== 5) continue;
+    const values = group.sites.map((site) => site.value);
+    completeFive.push({
+      page,
+      group: index + 1,
+      sum29: rawSum(values) % 29,
+      product29: values.reduce((product, value) => (product * value) % 29, 1),
+      center: values[2],
+    });
+  }
+}
+assert.equal(completeFive.length, 277);
+assert.deepEqual(
+  completeFive.filter((row) =>
+    row.sum29 === dh.p
+    && row.product29 === (dh.g + dh.K) % 29
+    && row.center === (29 - dh.K) % 29),
+  [],
 );
 assert.deepEqual(
   selfIndexed.map((row) => [row.page, row.group, row.split, row.sum]),
@@ -332,7 +404,15 @@ console.log(JSON.stringify({
     split: [1, 5],
     receiving: receive47,
     receivingSum: rawSum(receive47),
-    shedCenterDirection: receive47[(receive47.length - 1) / 2],
+    stateDescriptor: {
+      length: receive47.length,
+      sum29: receive47Sum29,
+      product29: receive47Product29,
+      center: receive47Center,
+      roles: ["g", "p", "g+K", "-K"],
+    },
+    isolatedPrefixRole: "B",
+    shedCenterDirection: receive47Center,
     p27Marker,
     p55Marker,
     isolatedPrefix: prefix47,
@@ -344,6 +424,10 @@ console.log(JSON.stringify({
     spanningGroups: spanning.length,
     receivingSum52Count: spanning.filter((row) => row.sum === p57CoreSum).length,
     receivingLen5Sum52: [[47, 47]],
+    fiveRuneReceivingFragments: fiveRuneReceiving.length,
+    uniqueFiveRuneSumP: [[47, 47]],
+    completeFiveRuneGroups: completeFive.length,
+    completeFivePacketMatches: [],
     selfIndexedSpanningGroups: selfIndexed.length,
     selfIndexedReceivingSum52: [[47, 47]],
     oneRunePrefixGroups: oneRunePrefix.length,
