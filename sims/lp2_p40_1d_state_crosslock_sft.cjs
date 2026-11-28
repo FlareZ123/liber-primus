@@ -53,6 +53,26 @@ assert.equal(tokens[advance(186,state.e)],'1D');
 assert.equal(map59[advance(186,state.e)],advance(186,state.q));
 assert.deepEqual(occurrences.filter(cell=>rootPath.includes(cell)),[112]);
 
+// The independently fixed p40 Q red-span state is exponent153.
+// Its token class has exactly one root-path member, cell19 at depth1,
+// and the token's base59 value points to the K-depth node33.
+assert.equal(tokens[153],'0X');
+const p40QOccurrences=tokens.map((token,index)=>token==='0X'?index:null).filter(x=>x!==null);
+assert.deepEqual(p40QOccurrences,[19,153,191]);
+assert.equal(p40QOccurrences.length,state.e);
+assert.deepEqual(p40QOccurrences.filter(cell=>rootPath.includes(cell)),[19]);
+assert.equal(rootPath.indexOf(19),1);
+assert.equal(value59(tokens[153]),33);
+assert.equal(map59[19],33);
+assert.equal(sinkDepth(33),state.a);
+
+// Same Q mechanism's solved-p56 exponent121 is a disjoint source-selected control:
+// its token class has no occurrence on the mirror-root path.
+assert.equal(tokens[121],'3v');
+const p56QOccurrences=tokens.map((token,index)=>token===tokens[121]?index:null).filter(x=>x!==null);
+assert.deepEqual(p56QOccurrences,[5,121]);
+assert.deepEqual(p56QOccurrences.filter(cell=>rootPath.includes(cell)),[]);
+
 // Independent p49 recursive-core sum selects cell76 before token comparison.
 // Its token class has exactly one other member: the K-depth path node33.
 assert.equal(tokens[76],'1s');
@@ -68,13 +88,17 @@ assert.equal(map59[33],112);
 // The two independently selected off-path cells therefore map by exact token
 // identity onto consecutive K->e nodes of the same fixed path.
 const externalCrosslock=[
+  {source:'p40 Q red-span exponent',cell:153,token:tokens[153],pathNode:19,pathDepth:rootPath.indexOf(19)},
   {source:'p49 recursive-core sum',cell:76,token:tokens[76],pathNode:33,pathDepth:rootPath.indexOf(33)},
   {source:'p40 support intersection',cell:43,token:tokens[43],pathNode:112,pathDepth:rootPath.indexOf(112)},
 ];
 assert.deepEqual(externalCrosslock,[
+  {source:'p40 Q red-span exponent',cell:153,token:'0X',pathNode:19,pathDepth:1},
   {source:'p49 recursive-core sum',cell:76,token:'1s',pathNode:33,pathDepth:2},
   {source:'p40 support intersection',cell:43,token:'1D',pathNode:112,pathDepth:3},
 ]);
+assert.deepEqual(externalCrosslock.map(row=>row.pathDepth),[1,state.K,state.e]);
+assert.deepEqual(externalCrosslock.map(row=>row.pathNode),rootPath.slice(1,4));
 
 // Full-table charge: token multiplicity q and target-to-root depth q.
 const classes=new Map();
@@ -105,6 +129,28 @@ assert.deepEqual(both,[{
   occurrenceDepths:[5],
 }]);
 
+// The preceding 0X class has its own unique state signature:
+// multiplicity e=3 and token-target sink depth a=6.
+const multiplicityE=rows.filter(row=>row.multiplicity===state.e);
+const targetDepthA=rows.filter(row=>row.valueDepth===state.a);
+const eA=rows.filter(row=>row.multiplicity===state.e&&row.valueDepth===state.a);
+assert.equal(multiplicityE.length,14);
+assert.equal(targetDepthA.length,4);
+assert.deepEqual(eA,[{
+  token:'0X',
+  occurrences:[19,153,191],
+  multiplicity:3,
+  value:33,
+  valueDepth:6,
+  occurrenceDepths:[7],
+}]);
+
+// 1s's multiplicity K / target-depth g signature is not unique by itself;
+// 3o shares it, so the p49 evidence is the independently fixed cell76 and
+// its exact sole root-path duplicate at cell33, not this generic signature.
+const kG=rows.filter(row=>row.multiplicity===state.K&&row.valueDepth===state.g);
+assert.deepEqual(kG.map(row=>row.token).sort(),['1s','3o']);
+
 console.log(JSON.stringify({
   status:'PASS',
   frozenP40:{cell:43,token:'1D',base59Value:72,sinkDepth:sinkDepth(43)},
@@ -123,6 +169,12 @@ console.log(JSON.stringify({
     multiplicityQ:multiplicityQ.length,
     targetDepthQ:targetDepthQ.length,
     both,
+    predecessor0X:{
+      multiplicityE:multiplicityE.length,
+      targetDepthA:targetDepthA.length,
+      joint:eA,
+    },
+    p49_1s_signature_control:kG,
   },
-  decision:'The independently p40-selected 1D token uniquely has multiplicity q and target-depth q. Its root-path copy sits at depth e and points to the depth-q node; every copy is therefore depth g=1+q. This is a state/navigation cross-lock, not plaintext.',
+  decision:'Three independently fixed off-path cells (p40 Q-state153, p49 core-sum76, p40 support43) have token classes whose sole root-path copies are consecutive nodes19,33,112 at depths [1,K,e]. The p40-Q 0X class uniquely has multiplicity e and target-depth a; the p40-support 1D class uniquely has multiplicity q and target-depth q. The p49 1s generic signature is not unique, so its evidence is the independently fixed cell76 and exact sole root-path duplicate. This is a state/navigation cross-lock, not plaintext.',
 },null,2));
