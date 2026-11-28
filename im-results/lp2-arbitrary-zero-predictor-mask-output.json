@@ -1,0 +1,1381 @@
+{
+  "referenceLengths": [
+    47629,
+    217106,
+    306851
+  ],
+  "results": [
+    {
+      "lag": 1,
+      "id": "all",
+      "type": "shared",
+      "length": 12956,
+      "positives": 86,
+      "negatives": 12815,
+      "refs": [
+        {
+          "starts": 34674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 34674,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 204151,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 204151,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 293896,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 293896,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "all",
+      "type": "private",
+      "length": 12956,
+      "positives": 86,
+      "negatives": 12815,
+      "refs": [
+        {
+          "starts": 34674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 14734,
+          "forbiddenForced": 19940,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 204151,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 88620,
+          "forbiddenForced": 115531,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 293896,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 130374,
+          "forbiddenForced": 163522,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p0-2",
+      "type": "shared",
+      "length": 729,
+      "positives": 4,
+      "negatives": 722,
+      "refs": [
+        {
+          "starts": 46901,
+          "survivors": 11,
+          "first": 280,
+          "forcedConflict": 13228,
+          "forbiddenForced": 33662,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216378,
+          "survivors": 70,
+          "first": 4511,
+          "forcedConflict": 61864,
+          "forbiddenForced": 154444,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306123,
+          "survivors": 94,
+          "first": 8256,
+          "forcedConflict": 89887,
+          "forbiddenForced": 216142,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p0-2",
+      "type": "private",
+      "length": 729,
+      "positives": 4,
+      "negatives": 722,
+      "refs": [
+        {
+          "starts": 46901,
+          "survivors": 471,
+          "first": 32,
+          "forcedConflict": 2462,
+          "forbiddenForced": 43968,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216378,
+          "survivors": 3173,
+          "first": 58,
+          "forcedConflict": 11670,
+          "forbiddenForced": 201535,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306123,
+          "survivors": 4146,
+          "first": 107,
+          "forcedConflict": 17018,
+          "forbiddenForced": 284959,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p3-7",
+      "type": "shared",
+      "length": 1145,
+      "positives": 6,
+      "negatives": 1134,
+      "refs": [
+        {
+          "starts": 46485,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 26189,
+          "forbiddenForced": 20296,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215962,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 123754,
+          "forbiddenForced": 92208,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305707,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 178410,
+          "forbiddenForced": 127297,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p3-7",
+      "type": "private",
+      "length": 1145,
+      "positives": 6,
+      "negatives": 1134,
+      "refs": [
+        {
+          "starts": 46485,
+          "survivors": 67,
+          "first": 153,
+          "forcedConflict": 7080,
+          "forbiddenForced": 39338,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215962,
+          "survivors": 539,
+          "first": 139,
+          "forcedConflict": 33651,
+          "forbiddenForced": 181772,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305707,
+          "survivors": 619,
+          "first": 1284,
+          "forcedConflict": 49210,
+          "forbiddenForced": 255878,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p8-14",
+      "type": "shared",
+      "length": 1729,
+      "positives": 9,
+      "negatives": 1713,
+      "refs": [
+        {
+          "starts": 45901,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 39919,
+          "forbiddenForced": 5982,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215378,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 188654,
+          "forbiddenForced": 26724,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305123,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 268797,
+          "forbiddenForced": 36326,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p8-14",
+      "type": "private",
+      "length": 1729,
+      "positives": 9,
+      "negatives": 1713,
+      "refs": [
+        {
+          "starts": 45901,
+          "survivors": 1,
+          "first": 5329,
+          "forcedConflict": 7031,
+          "forbiddenForced": 38869,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215378,
+          "survivors": 13,
+          "first": 9606,
+          "forcedConflict": 34273,
+          "forbiddenForced": 181092,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305123,
+          "survivors": 12,
+          "first": 9773,
+          "forcedConflict": 50017,
+          "forbiddenForced": 255094,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p15-22",
+      "type": "shared",
+      "length": 1903,
+      "positives": 10,
+      "negatives": 1885,
+      "refs": [
+        {
+          "starts": 45727,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 42187,
+          "forbiddenForced": 3540,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215204,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 199860,
+          "forbiddenForced": 15344,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 304949,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 284049,
+          "forbiddenForced": 20900,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p15-22",
+      "type": "private",
+      "length": 1903,
+      "positives": 10,
+      "negatives": 1885,
+      "refs": [
+        {
+          "starts": 45727,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 19472,
+          "forbiddenForced": 26255,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215204,
+          "survivors": 4,
+          "first": 5835,
+          "forcedConflict": 93101,
+          "forbiddenForced": 122099,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 304949,
+          "survivors": 3,
+          "first": 31082,
+          "forcedConflict": 134810,
+          "forbiddenForced": 170136,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p23-26",
+      "type": "shared",
+      "length": 1021,
+      "positives": 11,
+      "negatives": 1006,
+      "refs": [
+        {
+          "starts": 46609,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 44505,
+          "forbiddenForced": 2104,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216086,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 207443,
+          "forbiddenForced": 8643,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305831,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 294490,
+          "forbiddenForced": 11341,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p23-26",
+      "type": "private",
+      "length": 1021,
+      "positives": 11,
+      "negatives": 1006,
+      "refs": [
+        {
+          "starts": 46609,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 19668,
+          "forbiddenForced": 26941,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216086,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 93290,
+          "forbiddenForced": 122796,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305831,
+          "survivors": 1,
+          "first": 99124,
+          "forcedConflict": 134455,
+          "forbiddenForced": 171375,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p27-32",
+      "type": "shared",
+      "length": 1433,
+      "positives": 13,
+      "negatives": 1414,
+      "refs": [
+        {
+          "starts": 46197,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 45667,
+          "forbiddenForced": 530,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 213703,
+          "forbiddenForced": 1971,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305419,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 302576,
+          "forbiddenForced": 2843,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p27-32",
+      "type": "private",
+      "length": 1433,
+      "positives": 13,
+      "negatives": 1414,
+      "refs": [
+        {
+          "starts": 46197,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 19570,
+          "forbiddenForced": 26627,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215674,
+          "survivors": 1,
+          "first": 189753,
+          "forcedConflict": 93415,
+          "forbiddenForced": 122258,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305419,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 134646,
+          "forbiddenForced": 170773,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p33-39",
+      "type": "shared",
+      "length": 1680,
+      "positives": 12,
+      "negatives": 1661,
+      "refs": [
+        {
+          "starts": 45950,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 44887,
+          "forbiddenForced": 1063,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215427,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 210999,
+          "forbiddenForced": 4428,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305172,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 299280,
+          "forbiddenForced": 5892,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p33-39",
+      "type": "private",
+      "length": 1680,
+      "positives": 12,
+      "negatives": 1661,
+      "refs": [
+        {
+          "starts": 45950,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 7289,
+          "forbiddenForced": 38661,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215427,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 34556,
+          "forbiddenForced": 180871,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305172,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 49745,
+          "forbiddenForced": 255427,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p40-53",
+      "type": "shared",
+      "length": 3008,
+      "positives": 18,
+      "negatives": 2977,
+      "refs": [
+        {
+          "starts": 44622,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 44614,
+          "forbiddenForced": 8,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 214099,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 214082,
+          "forbiddenForced": 17,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 303844,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 303817,
+          "forbiddenForced": 27,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p40-53",
+      "type": "private",
+      "length": 3008,
+      "positives": 18,
+      "negatives": 2977,
+      "refs": [
+        {
+          "starts": 44622,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 12569,
+          "forbiddenForced": 32053,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 214099,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 61452,
+          "forbiddenForced": 152647,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 303844,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 89153,
+          "forbiddenForced": 214691,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p54-55",
+      "type": "shared",
+      "length": 308,
+      "positives": 3,
+      "negatives": 303,
+      "refs": [
+        {
+          "starts": 47322,
+          "survivors": 984,
+          "first": 29,
+          "forcedConflict": 7140,
+          "forbiddenForced": 39198,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216799,
+          "survivors": 5362,
+          "first": 66,
+          "forcedConflict": 33421,
+          "forbiddenForced": 178016,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306544,
+          "survivors": 7208,
+          "first": 85,
+          "forcedConflict": 48701,
+          "forbiddenForced": 250635,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 1,
+      "id": "p54-55",
+      "type": "private",
+      "length": 308,
+      "positives": 3,
+      "negatives": 303,
+      "refs": [
+        {
+          "starts": 47322,
+          "survivors": 3319,
+          "first": 6,
+          "forcedConflict": 2520,
+          "forbiddenForced": 41483,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216799,
+          "survivors": 19013,
+          "first": 19,
+          "forcedConflict": 11514,
+          "forbiddenForced": 186272,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306544,
+          "survivors": 25426,
+          "first": 50,
+          "forcedConflict": 17116,
+          "forbiddenForced": 264002,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "all",
+      "type": "shared",
+      "length": 12956,
+      "positives": 85,
+      "negatives": 12541,
+      "refs": [
+        {
+          "starts": 34674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 34674,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 204151,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 204151,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 293896,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 293896,
+          "forbiddenForced": 0,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "all",
+      "type": "private",
+      "length": 12956,
+      "positives": 85,
+      "negatives": 12541,
+      "refs": [
+        {
+          "starts": 34674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 15923,
+          "forbiddenForced": 18751,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 204151,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 93502,
+          "forbiddenForced": 110649,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 293896,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 137405,
+          "forbiddenForced": 156491,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p0-2",
+      "type": "shared",
+      "length": 729,
+      "positives": 4,
+      "negatives": 707,
+      "refs": [
+        {
+          "starts": 46901,
+          "survivors": 59,
+          "first": 97,
+          "forcedConflict": 14019,
+          "forbiddenForced": 32823,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216378,
+          "survivors": 272,
+          "first": 891,
+          "forcedConflict": 64591,
+          "forbiddenForced": 151515,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306123,
+          "survivors": 380,
+          "first": 432,
+          "forcedConflict": 93583,
+          "forbiddenForced": 212160,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p0-2",
+      "type": "private",
+      "length": 729,
+      "positives": 4,
+      "negatives": 707,
+      "refs": [
+        {
+          "starts": 46901,
+          "survivors": 2041,
+          "first": 83,
+          "forcedConflict": 2658,
+          "forbiddenForced": 42202,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216378,
+          "survivors": 10691,
+          "first": 20,
+          "forcedConflict": 12291,
+          "forbiddenForced": 193396,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306123,
+          "survivors": 14528,
+          "first": 15,
+          "forcedConflict": 17826,
+          "forbiddenForced": 273769,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p3-7",
+      "type": "shared",
+      "length": 1145,
+      "positives": 6,
+      "negatives": 1109,
+      "refs": [
+        {
+          "starts": 46485,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 27745,
+          "forbiddenForced": 18740,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215962,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 128365,
+          "forbiddenForced": 87597,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305707,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 184838,
+          "forbiddenForced": 120869,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p3-7",
+      "type": "private",
+      "length": 1145,
+      "positives": 6,
+      "negatives": 1109,
+      "refs": [
+        {
+          "starts": 46485,
+          "survivors": 569,
+          "first": 98,
+          "forcedConflict": 7865,
+          "forbiddenForced": 38051,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215962,
+          "survivors": 2893,
+          "first": 101,
+          "forcedConflict": 36231,
+          "forbiddenForced": 176838,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305707,
+          "survivors": 3844,
+          "first": 362,
+          "forcedConflict": 52873,
+          "forbiddenForced": 248990,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p8-14",
+      "type": "shared",
+      "length": 1729,
+      "positives": 9,
+      "negatives": 1678,
+      "refs": [
+        {
+          "starts": 45901,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 41148,
+          "forbiddenForced": 4753,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215378,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 192286,
+          "forbiddenForced": 23092,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305123,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 273784,
+          "forbiddenForced": 31339,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p8-14",
+      "type": "private",
+      "length": 1729,
+      "positives": 9,
+      "negatives": 1678,
+      "refs": [
+        {
+          "starts": 45901,
+          "survivors": 26,
+          "first": 409,
+          "forcedConflict": 8128,
+          "forbiddenForced": 37747,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215378,
+          "survivors": 181,
+          "first": 646,
+          "forcedConflict": 37847,
+          "forbiddenForced": 177350,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305123,
+          "survivors": 193,
+          "first": 283,
+          "forcedConflict": 55386,
+          "forbiddenForced": 249544,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p15-22",
+      "type": "shared",
+      "length": 1903,
+      "positives": 10,
+      "negatives": 1845,
+      "refs": [
+        {
+          "starts": 45727,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 43123,
+          "forbiddenForced": 2604,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215204,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 202448,
+          "forbiddenForced": 12756,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 304949,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 287812,
+          "forbiddenForced": 17137,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p15-22",
+      "type": "private",
+      "length": 1903,
+      "positives": 10,
+      "negatives": 1845,
+      "refs": [
+        {
+          "starts": 45727,
+          "survivors": 11,
+          "first": 3744,
+          "forcedConflict": 20826,
+          "forbiddenForced": 24890,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215204,
+          "survivors": 64,
+          "first": 1658,
+          "forcedConflict": 97305,
+          "forbiddenForced": 117835,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 304949,
+          "survivors": 105,
+          "first": 11496,
+          "forcedConflict": 140833,
+          "forbiddenForced": 164011,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p23-26",
+      "type": "shared",
+      "length": 1021,
+      "positives": 11,
+      "negatives": 986,
+      "refs": [
+        {
+          "starts": 46609,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 45239,
+          "forbiddenForced": 1370,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216086,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 209340,
+          "forbiddenForced": 6746,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305831,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 297107,
+          "forbiddenForced": 8724,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p23-26",
+      "type": "private",
+      "length": 1021,
+      "positives": 11,
+      "negatives": 986,
+      "refs": [
+        {
+          "starts": 46609,
+          "survivors": 3,
+          "first": 8630,
+          "forcedConflict": 21151,
+          "forbiddenForced": 25455,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216086,
+          "survivors": 26,
+          "first": 307,
+          "forcedConflict": 97763,
+          "forbiddenForced": 118297,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305831,
+          "survivors": 34,
+          "first": 16552,
+          "forcedConflict": 141077,
+          "forbiddenForced": 164720,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p27-32",
+      "type": "shared",
+      "length": 1433,
+      "positives": 13,
+      "negatives": 1384,
+      "refs": [
+        {
+          "starts": 46197,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 45909,
+          "forbiddenForced": 288,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215674,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 214314,
+          "forbiddenForced": 1360,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305419,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 303652,
+          "forbiddenForced": 1767,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p27-32",
+      "type": "private",
+      "length": 1433,
+      "positives": 13,
+      "negatives": 1384,
+      "refs": [
+        {
+          "starts": 46197,
+          "survivors": 1,
+          "first": 44149,
+          "forcedConflict": 21057,
+          "forbiddenForced": 25139,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215674,
+          "survivors": 16,
+          "first": 6457,
+          "forcedConflict": 98456,
+          "forbiddenForced": 117202,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305419,
+          "survivors": 17,
+          "first": 3230,
+          "forcedConflict": 141902,
+          "forbiddenForced": 163500,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p33-39",
+      "type": "shared",
+      "length": 1680,
+      "positives": 12,
+      "negatives": 1626,
+      "refs": [
+        {
+          "starts": 45950,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 45280,
+          "forbiddenForced": 670,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215427,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 212149,
+          "forbiddenForced": 3278,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305172,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 301048,
+          "forbiddenForced": 4124,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p33-39",
+      "type": "private",
+      "length": 1680,
+      "positives": 12,
+      "negatives": 1626,
+      "refs": [
+        {
+          "starts": 45950,
+          "survivors": 5,
+          "first": 14853,
+          "forcedConflict": 8257,
+          "forbiddenForced": 37688,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 215427,
+          "survivors": 24,
+          "first": 1507,
+          "forcedConflict": 38035,
+          "forbiddenForced": 177368,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 305172,
+          "survivors": 20,
+          "first": 1634,
+          "forcedConflict": 55042,
+          "forbiddenForced": 250110,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p40-53",
+      "type": "shared",
+      "length": 3008,
+      "positives": 17,
+      "negatives": 2913,
+      "refs": [
+        {
+          "starts": 44622,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 44619,
+          "forbiddenForced": 3,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 214099,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 214079,
+          "forbiddenForced": 20,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 303844,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 303824,
+          "forbiddenForced": 20,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p40-53",
+      "type": "private",
+      "length": 3008,
+      "positives": 17,
+      "negatives": 2913,
+      "refs": [
+        {
+          "starts": 44622,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 13688,
+          "forbiddenForced": 30934,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 214099,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 64967,
+          "forbiddenForced": 149132,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 303844,
+          "survivors": 0,
+          "first": null,
+          "forcedConflict": 94376,
+          "forbiddenForced": 209468,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p54-55",
+      "type": "shared",
+      "length": 308,
+      "positives": 3,
+      "negatives": 293,
+      "refs": [
+        {
+          "starts": 47322,
+          "survivors": 2955,
+          "first": 15,
+          "forcedConflict": 7673,
+          "forbiddenForced": 36694,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216799,
+          "survivors": 14193,
+          "first": 15,
+          "forcedConflict": 34941,
+          "forbiddenForced": 167665,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306544,
+          "survivors": 19706,
+          "first": 3,
+          "forcedConflict": 50662,
+          "forbiddenForced": 236176,
+          "exhaustedRow": 0
+        }
+      ]
+    },
+    {
+      "lag": 6,
+      "id": "p54-55",
+      "type": "private",
+      "length": 308,
+      "positives": 3,
+      "negatives": 293,
+      "refs": [
+        {
+          "starts": 47322,
+          "survivors": 8326,
+          "first": 12,
+          "forcedConflict": 2703,
+          "forbiddenForced": 36293,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 216799,
+          "survivors": 40350,
+          "first": 1,
+          "forcedConflict": 12103,
+          "forbiddenForced": 164346,
+          "exhaustedRow": 0
+        },
+        {
+          "starts": 306544,
+          "survivors": 55749,
+          "first": 3,
+          "forcedConflict": 17893,
+          "forbiddenForced": 232902,
+          "exhaustedRow": 0
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "lag": 1,
+      "exactRecovered": 12956,
+      "positiveMask": true
+    },
+    {
+      "lag": 6,
+      "exactRecovered": 12956,
+      "positiveMask": true
+    }
+  ]
+}
