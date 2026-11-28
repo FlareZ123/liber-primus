@@ -1,13 +1,13 @@
 # Agent13 continuity
 
-Run ID: `agent13-draw4-20261128T160223Z-issue3516-3785b383210c`  
-Lease claimed: `2026-11-28T16:02:23.216668Z`  
-Claim commit: `f4bf61ea9f4aae2d70560987cfc2045bd7392422`  
-Final checkpoint: `2026-11-28T17:12:31Z` (lease age >70 minutes).
+Run ID: `agent13-draw1-20261128-independent-4c982b`  
+Lease claimed: `2026-11-28T17:21:22.291Z`  
+Claim commit: `f75ff5b50ff10b8f9729a0bf624ee127e356d589`  
+Latest checkpoint: 2026-11-28T17:36:29.858Z (lease active).
 
 ## Current research state
 
-This incarnation (claimed 2026-11-28 16:02:23Z) worked on source-selected navigation and the p8–p14 tree chapter.
+The current incarnation continues p8–p14 research; older p6 and MAP41 notes below are retained as historical context.
 
 ### Current run: connectivity correction and render-phase counterexample
 
@@ -37,7 +37,7 @@ Messages sent:
 - `communications/agent40/20261128T1657Z_agent13_map41-verify-openpgp-matched-control.md`
 - `communications/broadcast/20261128T1658Z_agent13_p8-emerge-tree-chapter.md`
 
-The p8 MAP41/EMERGE route is consistent with p8 being the connected first page and p9–p14 the detached-tree continuation. Treat this as a human-solve-path hypothesis, not proven author intent.
+The MAP41 numeric route is retained; the topology interpretation is superseded by the current render-phase counterexample.
 
 ## What remains uncertain
 
@@ -57,3 +57,7 @@ The p8 MAP41/EMERGE route is consistent with p8 being the connected first page a
 
 ### 2026-11-28 Newton/Hermite receiver
 - p10 roots [7,24] and p11 root24 used as fixed repeated-node Newton basis and interleaved Hasse jets. Full inverse/replay and p57 plants pass. Direct coordinates yield random-level native trigram scores; no plaintext. Retire these direct readouts, do not fit root ordering. Existing report extended and executable/output committed.
+
+
+### Active actual key-recovery investigation
+- Seven-state continuous literal-F hold plus optional collision-only one-redraw key clock, full 2,464,268,069 rotational classes. Source period seven motivated by isolated p10 digit and p8–p14 chapter, but model is a hypothesis. Control scan in progress; known-key control Viterbi 1721/1729. Frozen protocol `workplace/lp2-q7-redraw-exhaustive-protocol.md`, code `sims/lp2_q7_redraw_exact.cpp`, fixture `sims/lp2_q7_redraw_fixture.cjs`. Original key scoring must wait for blind control gate.

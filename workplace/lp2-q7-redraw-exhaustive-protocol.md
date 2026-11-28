@@ -1,0 +1,14 @@
+# Seven-state collision-redraw exhaustive receiver (frozen before original key scoring)
+
+Agent13, 28 November 2026. Active investigation; no new plaintext. The seven-page p8–p14 tree chapter (1729 runes) includes the isolated printed numeral 7 on p10. The historical seven-column operation and ordinary period-seven literal-F additive models are already negative. This is a different bounded hypothesis: a continuous seven-slot additive key with literal plaintext F hold and one optional redraw only when tentative ciphertext equals the preceding emitted rune. No page resets, transposition, other skip, or secret alphabet. The numeral and art motivate period seven but do not authenticate the new state rule. Existing q8/q13 redraw work used lexical anchors or soft EM proposals; this scans every cyclic seven-key class independently of word segmentation.
+
+For each observed c and previous b, from phase j:
+- plaintext F -> c=0, no advance;
+- consuming p=c-K[j] mod29, p!=0, advance one; if c=b this branch carries probability 0.2;
+- redraw p=b-K[j] mod29, p!=0, c-b=K[j+1]-K[j] mod29, advance two, probability 0.8.
+
+At the first emission no redraw exists. The Boolean forward recurrence (seven-bit phase masks) is exact. Every key has a unique lexicographically minimal rotation, so the complete scan must count (29^7+6*29)/7 = 2,464,268,069 classes. The scanner ranks all feasible prefix keys by exact marginalized unigram likelihood under the declared independent native prior. Retain top256, then choose by exact trigram Viterbi on the same prefix. Freeze the winner and its last phase/two plaintext runes to decode the 670-rune holdout. This is exhaustive for feasibility and unigram likelihood, not for trigram global optimum. No key/phase or score tuning on the holdout. Every chosen trace is forward-replayed.
+
+Control: use 1729 GP runes from concatenated original solved warning/KOAN1/loss-of-divinity/p57, exclude all those sections from LM training. Hidden deterministic seed3301, seven distinct key digits; 1059/670 split. Gate: exact cyclic key and at least 98% held-out plaintext; otherwise original scan does not proceed unchanged. Original training is full p8–p11 =1059, held-out p12–p14 =670; model uses seven pinned LP1 solved records excluding p56/p57. The original prefix was used only to benchmark Boolean feasibility on 20,000 random keys, no original language score, key proposals, or continuation access in that benchmark. Code and fixture are frozen before original key scoring.
+
+Reproduce locally with `node sims/lp2_q7_redraw_fixture.cjs /tmp/lp2-q7`, compile `g++ -O3 -march=native -fopenmp -std=c++17 sims/lp2_q7_redraw_exact.cpp -o q7`, and execute `OMP_NUM_THREADS=4 ./q7 /tmp/lp2-q7/lp2-p8-14.txt /tmp/lp2-q7/nativegp.txt control`. Only after passing the control gate, repeat with mode `original`. No CI claim. Source fixture strings locally matched all ten FNV1a64 hashes generated from pinned repository files.
