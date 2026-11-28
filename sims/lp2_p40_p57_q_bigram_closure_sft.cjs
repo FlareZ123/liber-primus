@@ -122,6 +122,27 @@ const sourceWords = (signedBody.match(/[A-Za-z0-9]+/g) || [])
   .map((word) => word.toUpperCase())
   .filter((word) => word !== "3301" && word !== "7A35090F");
 assert.equal(sourceWords.length, 43);
+
+const translitIndex = new Map(corpus.translit.map((token, index) => [token, index]));
+const gpDigraphs = ["TH", "EO", "NG", "OE", "AE", "IA", "EA"];
+
+/** @param {string} word @returns {number} */
+function gpLength(word) {
+  const normalized = word.toUpperCase().replaceAll("V", "U").replaceAll("K", "C");
+  let length = 0;
+  for (let index = 0; index < normalized.length;) {
+    const pair = normalized.slice(index, index + 2);
+    if (gpDigraphs.includes(pair)) {
+      assert(translitIndex.has(pair));
+      index += 2;
+    } else {
+      assert(translitIndex.has(normalized[index]), `unmapped GP letter in ${word}: ${normalized[index]}`);
+      index += 1;
+    }
+    length += 1;
+  }
+  return length;
+}
 assert.equal(sourceWords.slice(9, 19).join(" "), "LIBER PRIMUS IS THE WAY ITS WORDS ARE THE MAP");
 
 const adjacentLexicalBigrams = new Set(
@@ -279,6 +300,25 @@ const signedClauseWordLengths = [
 ];
 assert.deepEqual(signedClauseWordLengths, [3, 5]);
 assert.equal(signedClauseWordLengths.reduce((a, b) => a + b, 0), 8);
+
+const eightWordWindows = [];
+for (let start = 0; start + 8 <= sourceWords.length; start += 1) {
+  const windowWords = sourceWords.slice(start, start + 8);
+  const gpRuneCount = windowWords.reduce((total, word) => total + gpLength(word), 0);
+  eightWordWindows.push({
+    start,
+    endInclusive: start + 7,
+    gpRuneCount,
+    text: windowWords.join(" "),
+  });
+}
+const uniqueEightWordTwentyThreeRuneWindow = eightWordWindows.filter((row) => row.gpRuneCount === 23);
+assert.deepEqual(uniqueEightWordTwentyThreeRuneWindow, [{
+  start: 11,
+  endInclusive: 18,
+  gpRuneCount: 23,
+  text: "IS THE WAY ITS WORDS ARE THE MAP",
+}]);
 
 console.log(JSON.stringify({
   status: "PASS",
