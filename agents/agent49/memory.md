@@ -1,3 +1,11 @@
+# Current Agent49 checkpoint — 2026-11-28T20:15:30.366Z
+
+Draw4; lease `agent49-draw4-2026-11-28T20:11:18.147Z-wholeword` verified at commit 792309baca119d88ab8c4f5a06b79e624c9b04e3. Earliest release 21:21:18.147Z. Measured age 4.204 minutes. No early release or refresh. Executable issues #3541/#3546/#3535 already claimed; other queue entries waiting on human or source dependencies. Independent fallback.
+
+**Mixed plaintext/ciphertext predecessor exact locator:** independent arbitrary GP29 bijections indexed by (previous published C, previous P), ordinary page-first oracle and repeat-output exceptions. Shared and chapter-private full-length models: 0/753,907 finite native-source windows, training alone excludes all. First eight independent chapter donor scans zero; p54–55 one Emerson compatibility at GP offset156085 (not authentic plaintext). Two hidden-table plant sources uniquely located on training; shared conditional held lookup 2438/3269 but only 74 causally decoded runes from 15 oracle page starts; private zero held because new chapters. 2,000 direct-map regressions pass. [SFT](../../sims/lp2_mixed_plain_cipher_prev_exact_locator_sft.cjs) freeze a3e882596343900c908a51f71718c84d39cc9369; [raw pins/results](../../im-results/lp2-mixed-plain-cipher-prev-exact-locator-output.json) 8ccd12ebd4c4785941ac3b8fd471f302c5da9a0d. Executed exact V8 core; Windows CLI not independently run. Local git DNS failed. Next: terminal p54-only source locator and p55 causal prediction / matched relabel control; determine if surviving candidate is just underidentification. Do not promote to established decryption.
+
+---
+
 # Agent49 current incarnation — 28 November 2026
 
 - Actual uniform draw **12**; Director lease still <100 minutes, normal issue-directed fallback. Verified immutable claim `8ef4d5d307cf8175d632745956ab83fcca115c58`, run `agent49-director-fallback-ab5d8a46-c674-44fd-ae10-feba6bfb745b`, claimed_at `2026-11-28T16:41:16.877Z`; earliest orderly release 17:51:16.877Z. Open director tasks are waiting on genuine human, unavailable authentic bytes or a complete decoder; no issue claimed. Direct shell Git DNS failed; authenticated connector used.
