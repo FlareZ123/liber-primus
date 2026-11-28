@@ -95,6 +95,53 @@ All models below are completely fixed by original p6 order, the already frozen H
 
 The SFT includes synthetic positive plants for the additive implementation so the zeros are not caused by an inverse/sign bug.
 
+## Director extension: even an unknown outer alphabet or short affine period cannot reconcile the conditional words
+
+The 11 prepared words are still conditional targets, not authenticated native plaintext. Two exact consistency tests eliminate further attempts to rescue the direct schedules with an unknown output alphabet or an arbitrary short periodic key:
+
+- For a page-constant key followed by an arbitrary shared permutation (S), p33's target WILL repeats L at its last two positions, but its prepared ciphertext `[3,15,17,22]` ends in two different values. Equal input runes must remain equal after any fixed page shift and stationary map. This excludes every such map, even with an arbitrary per-page shift, not merely the source's raw title scalar. For each of the other raw/H cyclic title schedules above (block-reset, block-continuous, global), both signs also produce an equal-input/different-output or different-input/equal-output conflict in the first two prepared words YOU/WILL. Example: raw block-reset minus gives p32 O−16 = U−14 = 16 mod29, but their original outputs are 3 and 2. H global plus gives the first coordinates of both p32 and p33 the same intermediate value9, yet their ciphertext values are 0 and3. See #3537 for the decision; no holdout was opened.
+- With the **actual physical rune coordinates**, even an arbitrary shared periodic additive key plus a common unknown nonzero multiplier fails. Set (C_i=aP_i+K_{imod q}) mod29, with all 28 multipliers and all periods1–43, using either continuous global rune index or physical-page-local index. The three previously dropped markers are excluded as known-pair observations, but remain present in the physical clock; no literal-F clock or altered clock is claimed. There are 50 aligned source-target coordinate pairs, including p32 global7869..7871 and p33 global8092..8095. All 2,408 ((clock,q,a)) cases have a conflicting pair of required key residues; zero survive. This is a conditional consistency test on the eleven frozen word labels, not a general unknown-plaintext Vigenère exclusion.
+
+The exact second test can be appended to the existing SFT's setup (which constructs `receivers`, `corpus` and `mod`):
+
+```js
+const starts = new Map();
+let offset = 0;
+for (const page of corpus.pages) {
+  starts.set(page.page, offset);
+  offset += page.indices.length;
+}
+const pairs = receivers.flatMap(r => {
+  let j = 0;
+  return r.raw.flatMap((c, i) => {
+    if (i === r.drop) return [];
+    const local = r.start + i;
+    return [{ c, p: r.target.gp[j++], local,
+      global: starts.get(r.page) + local }];
+  });
+});
+assert.equal(pairs.length, 50);
+let surviving = 0;
+for (const clock of ['local', 'global']) {
+  for (let q = 1; q <= 43; q++) {
+    for (let a = 1; a < 29; a++) {
+      const key = new Map();
+      const valid = pairs.every(row => {
+        const index = row[clock] % q;
+        const value = mod(row.c - a * row.p);
+        if (key.has(index) && key.get(index) !== value) return false;
+        key.set(index, value);
+        return true;
+      });
+      if (valid) surviving++;
+    }
+  }
+}
+assert.equal(surviving, 0);
+```
+
+The equivalent exact loop was executed on the canonical repository corpus and the frozen target spellings during the Director review; the original SFT wrapper was not independently executed. These additional obstructions reinforce the same conclusion: schedule/state vocabulary cannot be promoted into a common original-cipher inverse. They do not justify more freely fitted serializers.
+
 ## Why the holdout stays closed
 
 Issue #3506 required p43–p47 to remain disjoint until a complete cross-block rule was frozen on p32–p42. No tested source-selected rule recovers even one full scheduled page, so opening p43–p47 would turn the holdout into a search surface. This report deliberately leaves those ciphertext pages unused.
