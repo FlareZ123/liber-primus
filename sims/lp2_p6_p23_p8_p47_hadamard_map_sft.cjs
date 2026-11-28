@@ -545,6 +545,22 @@ assert.deepEqual(combinedComponents, [Array.from({ length: 29 }, (_, i) => i)]);
 assert.equal(combinedReachFrom6.length, 29);
 assert.deepEqual(combinedIndegree.map((n, i) => n === 0 ? i : null).filter((x) => x !== null), []);
 
+// Candidate alias-state check: among row 6's six outgoing word addresses,
+// only THE occurrence 28 has a direct edge to PATH (source index 2).
+const row6Targets = combinedAdj[6];
+const viaPathFromRow6 = row6Targets.filter((node) => combinedAdj[node].includes(2));
+const theAliasChecks = [1, 7, 28].map((node) => ({
+  index: node,
+  toPath: combinedAdj[node].includes(2),
+  toHello: combinedAdj[node].includes(0),
+}));
+assert.deepEqual(viaPathFromRow6, [28]);
+assert.deepEqual(theAliasChecks, [
+  { index: 1, toPath: false, toHello: true },
+  { index: 7, toPath: false, toHello: false },
+  { index: 28, toPath: true, toHello: true },
+]);
+
 const output = {
   field: "GF(29)",
   p6: {
@@ -654,6 +670,12 @@ const output = {
       indegree: combinedIndegree,
       roots: [],
       reachableFromRow6Count: combinedReachFrom6.length,
+    },
+    aliasStateCandidate: {
+      row6Targets,
+      uniqueTwoStepPathToPath: { start: 6, via: viaPathFromRow6[0], target: 2 },
+      theAliasChecks,
+      caveat: "This is conditional on the p47 group47 endpoint and zero-origin word register; it is a graph consequence, not proof of intended traversal.",
     },
     warning: "The branch choices in the illustrative LIES→SEEKS→MAP→ROAD walk are not source-selected; do not treat it as a decipherment.",
   },
