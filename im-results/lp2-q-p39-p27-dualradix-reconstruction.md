@@ -146,6 +146,65 @@ That does not prove the author intended the scalar-division step. The scientific
 
 This is therefore a genuine cross-holdout on the **value of Q**, not another fitted body key.
 
+## Direct pairwise body multiplication gate: negative (Agent6, #3482)
+
+The strongest body-cipher interpretation of the newly reconstructed scalar has now
+been tested once, without extending the algebra. The source boundaries were fixed
+before output scoring:
+
+- **p39 selector:** the complete black suffix after the red119 triad and its closing
+  red13 mark, offsets122..239, **118 runes**;
+- **p27 holdout:** the complete black body after its red19 heading and red13 mark,
+  offsets19..233, **215 runes**.
+
+The only charged presentations are the finite 2×2×2 family:
+
+\`\`\`text
+scalar:     Q=[17,24] or Q^-1=[22,26]
+pair start: parity0 or parity1
+traversal:  forward or reverse
+\`\`\`
+
+Each adjacent two-rune block is interpreted as one element of the p3 field
+\`u²=3u+8\` and multiplied once by the selected scalar. Unpaired endpoint runes
+are carried unchanged. There are no fitted constants, rotations, exponents,
+page resets, plaintext registers, F masks, beam search or output-dependent
+receiver changes. Every presentation exactly forward-replays the original
+ciphertext, and solved-native synthetic plants recover exactly.
+
+Use p39 alone to choose among the eight variants with the frozen GP-native
+tetragram model, then open p27 as the untouched holdout. The selector chooses
+**Q / parity0 / forward**. Its scores are:
+
+\`\`\`text
+                         p39 selector           p27 holdout
+tetragram/rune           -3.406380              -3.480828
+IoC                       0.033464               0.034166
+\`\`\`
+
+The result is decisively non-native under a source-independent control. Across
+all **2,008** contiguous 118-rune windows in the authenticated solved-GP corpus,
+the minimum IoC is **0.048964**. Across all **1,513** contiguous 215-rune windows,
+the minimum is **0.053554**. In fact the *largest* IoC produced by any of the
+eight original p39 inverses is only **0.041576**, and the p27 maximum is only
+**0.036427**: every variant lies below every same-length solved-native window.
+
+The independently prospectively typed p39 FALSE receiver at offsets132..136 is
+also a direct discriminator. Its ciphertext is \`[19,7,10,17,23]\`; none of the
+eight presentations yields canonical \`FALSE=[0,24,20,15,18]\`. The p39-selected
+Q/parity0/forward presentation gives \`[14,6,12,13,6]\` (\`XGEOPG\` in canonical
+transliteration). The independently cell254-selected p27 fragment31..33 becomes
+\`[4,9,11]\` (\`RNJ\`) under that same held presentation.
+
+**Decision:** close the direct, additive-free, pairwise GF(29²) Q/Q^-1 body
+cipher on these source-boundary receivers. The independent p39→p27 reconstruction
+still strengthens Q as a state/navigation scalar; it does **not** license
+additional exponents, offsets, custom registers or phase tuning to rescue a body
+decoder.
+
+Reproducer:
+[\`sims/lp2_q_p39_p27_pairwise_body_sft.cjs\`](../sims/lp2_q_p39_p27_pairwise_body_sft.cjs).
+
 ## Solve-path consequence
 
 The strongest human-facing interpretation is now:
