@@ -116,6 +116,39 @@ function base59Value(token) {
   return 59 * high + low;
 }
 
+
+/** @param {string} word */
+function gpValues(word) {
+  const candidates = corpus.translit
+    .map((symbol, value) => ({ symbol, value }))
+    .sort((left, right) => right.symbol.length - left.symbol.length);
+  const normalized = word.toUpperCase()
+    .replace(/QU/g, "CW")
+    .replace(/[KQ]/g, "C")
+    .replace(/V/g, "U")
+    .replace(/Z/g, "S")
+    .replace(/[^A-Z]/g, "");
+  const values = [];
+  for (let offset = 0; offset < normalized.length;) {
+    if (normalized.startsWith("ING", offset)) {
+      values.push(21);
+      offset += 3;
+      continue;
+    }
+    if (normalized.startsWith("IO", offset)) {
+      values.push(27);
+      offset += 2;
+      continue;
+    }
+    const hit = candidates.find((candidate) =>
+      normalized.startsWith(candidate.symbol, offset));
+    assert.ok(hit, `unmapped GP token in ${word} at ${offset}`);
+    values.push(hit.value);
+    offset += hit.symbol.length;
+  }
+  return values;
+}
+
 // Source-selected p39 red triad and frozen H3 readout.
 const p39Red = page(39).indices.slice(119, 122);
 assert.deepEqual(p39Red, [27, 5, 15]);
@@ -228,6 +261,48 @@ const prime = (values) => values.reduce(
 const wayNumbers = [ordinal(wayValues), prime(wayValues)];
 assert.deepEqual(wayNumbers, [57, 219]);
 
+
+// The signed source itself supplies PATH=2. Use the original p50 map on each
+// distinct signed word's GP-prime coordinate and charge the exact relation
+// P50[GP-prime(word)] = GP0(word) + PATH. WAY is the sole hit, and because
+// token 0x has high digit zero this bridge is invariant under base59/base60.
+const uniqueSignedWords = [...new Set(signedWords)];
+const primeMapPathCharge = [];
+for (const word of uniqueSignedWords) {
+  const values = gpValues(word);
+  const gp0 = ordinal(values);
+  const gpPrime = prime(values);
+  if (gpPrime >= grid.bytes.length) continue;
+  const token = gridTokens[gpPrime];
+  const value60 = grid.bytes[gpPrime];
+  const value59 = base59Value(token);
+  primeMapPathCharge.push({
+    word,
+    gp0,
+    gpPrime,
+    token,
+    value60,
+    value59,
+    delta60: value60 - gp0,
+    delta59: value59 - gp0,
+  });
+}
+assert.equal(signedWords[2], "PATH");
+assert.deepEqual(
+  primeMapPathCharge
+    .filter((entry) =>
+      entry.delta60 === 2 && entry.delta59 === 2)
+    .map((entry) => [
+      entry.word,
+      entry.gp0,
+      entry.gpPrime,
+      entry.token,
+      entry.value60,
+      entry.value59,
+    ]),
+  [["WAY", 57, 219, "0x", 59, 59]],
+);
+
 const dualWayTwins = shared.words
   .map((word) => ({ word, values: wordValues(word.runes) }))
   .filter(({ values }) =>
@@ -286,6 +361,32 @@ assert.deepEqual(
   [[5, 263, 131, 130, [5, 28, 24]]],
 );
 
+
+// GP0=57 alone is not unique among center words: p3 also has a centered
+// word summing57. The p5 receiver is distinguished before the p57 handoff by
+// both independent locks above: exact dual-WAY totals (57,219) and the unique
+// center-word own-page prefix5.
+const center57 = oddPageCenterWords
+  .map((entry) => ({
+    ...entry,
+    gp0: ordinal(entry.values),
+    gpPrime: prime(entry.values),
+  }))
+  .filter((entry) => entry.gp0 === 57);
+assert.deepEqual(
+  center57.map((entry) => [
+    entry.page,
+    entry.start,
+    entry.values,
+    entry.gpPrime,
+    entry.beginsWithOwnPage,
+  ]),
+  [
+    [3, 105, [17, 23, 5, 12], 204, false],
+    [5, 130, [5, 28, 24], 219, true],
+  ],
+);
+
 // The literal "numbers are the direction" instruction now has a source-exact
 // consumer: the p5 centered WAY-twin's canonical GP0 total is 57, selecting
 // physical solved p57 under the same zero-based manuscript page numbering.
@@ -339,13 +440,25 @@ console.log(JSON.stringify({
     },
   },
   direction: {
+    signedPATH: 2,
     gp0: 57,
+    gpPrime: 219,
+    p50PrimeCoordinate: {
+      address: 219,
+      token: gridTokens[219],
+      base60: grid.bytes[219],
+      base59: base59Value(gridTokens[219]),
+    },
+    equation: "P50[GP-prime(WAY)=219]=59=GP0(WAY)57+PATH2",
+    sourceWordChargeHits: primeMapPathCharge
+      .filter((entry) => entry.delta60 === 2 && entry.delta59 === 2),
+    center57Control: center57,
     physicalTarget: 57,
     targetStatus: page(57).status,
     targetOperatorWords: ["SHED", "CIRCUMFERENCES", "WITHIN", "EMERGE"],
   },
   decision:
-    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; that twin's GP0=57 gives a numbers-as-direction handoff to solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
+    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; signed PATH2 then closes the original map equation P50[GP-prime(WAY)=219]=59=GP0(WAY)57+2, uniquely among distinct signed words. That typed value57 selects solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
 }, null, 2));
 
 console.log("SFT PASS: p39 EPIPHANY -> p5 WAY57 -> solved-p57 operator handoff");
