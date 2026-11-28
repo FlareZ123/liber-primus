@@ -109,6 +109,26 @@ assert.deepEqual(shedLayers, [
 ]);
 assert.equal(sourceWords[shed[0]], "PRIMUS");
 
+
+// Supplementary cross-object check only: the independently established p47
+// terminal/K descriptor is [8,9]=DEVOTED LIBER. P23's shed center10 is the
+// immediate next source index, completing DEVOTED LIBER PRIMUS.
+const mod29 = (value) => ((value % 29) + 29) % 29;
+const p47 = corpus.pages.find((page) => page.page === 47);
+const rectangle = p47.indices.slice(38, 212);
+assert.equal(rectangle.length, 174);
+const terminalRow = rectangle.slice(28 * 6, 29 * 6);
+const terminalK = terminalRow.slice(2, -2);
+const terminalDescriptor = [
+  mod29(terminalK.reduce((sum, value) => sum + value, 0)),
+  terminalK.reduce((product, value) => mod29(product * value), 1),
+];
+assert.deepEqual(terminalDescriptor, [8,9]);
+assert.deepEqual(
+  terminalDescriptor.concat(shed[0]).map((index) => sourceWords[index]),
+  ["DEVOTED","LIBER","PRIMUS"],
+);
+
 // Downstream physical-page self-lock was frozen before inspecting p10:
 // PRIMUS=10 would nominate physical p10; demand an authored large-10 mark.
 // The complete annotation census rejects that consequence.
@@ -143,6 +163,11 @@ console.log(JSON.stringify({
   },
   shedLayers,
   selectedCenter: [10, sourceWords[10]],
+  supplementaryP47Adjacency: {
+    terminalDescriptor,
+    sourceIndices: terminalDescriptor.concat(shed[0]),
+    words: terminalDescriptor.concat(shed[0]).map((index) => sourceWords[index]),
+  },
   downstreamFrozenChecks: {
     physicalP10Large10: false,
     large10Pages: large10,
