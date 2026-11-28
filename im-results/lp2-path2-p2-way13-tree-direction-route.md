@@ -133,6 +133,27 @@ This route resolves a different question from the p12 tree-selector work.
 
 These are compatible uses of the same source packet. Do not collapse them into a claim that one coordinate convention is globally mandatory.
 
+## Prospectively fixed p2 source-numbered H2 consumer is negative
+
+The same source-numbered-page convention gives one even simpler local body test:
+
+```text
+PATH2 -> physical p2 -> local one-based ordinal3.
+```
+
+Only the visible coordinates and length were inspected before preregistration: ordinal3 starts at offset3 and has length2. Commit `33946290bcb32c15cddb5c35d09e512d7b9e8dc5` froze the established H2 readout `[x0-x1,x0+x1] mod29` before values were reported.
+
+The selected word is:
+
+```text
+p2 ordinal3 = [8,16]
+H2 = [21,24] = IS / AND.
+```
+
+`IS AND` is not an adjacent phrase in the authenticated signed source and does not supply a typed receiver. Retire exact **PATH2→p2 ordinal3→H2**; do not reverse the word, move to a neighboring ordinal, or change transform after the miss.
+
+Reproducer: `sims/lp2_p2_path2_sourceordinal_h2_gate_sft.cjs`.
+
 ## Prospectively fixed p13 source-numbered H6 consumer is negative
 
 The PATH2→WAY13 route also creates one obvious local rune receiver under the source-numbered-page convention used independently on p10 and p14:
