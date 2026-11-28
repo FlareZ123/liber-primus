@@ -240,10 +240,7 @@ for (const character of Array.from(p40Transcription)) {
   if (runeToIndex.has(character)) {
     p40BufferLength += 1;
     p40RuneOffset += 1;
-  } else if ("-.const p40 = corpus.pages.find((page) => page.page === 40);
-assert(p40);
-assert.equal(p40.runic_count, 231);
-§".includes(character)) {
+  } else if ("-.$&§".includes(character)) {
     flushP40Word();
   }
 }
@@ -258,6 +255,28 @@ assert.deepEqual(p57.large_punctuation, [[7, 13, "red"], [95, 23, "red"]]);
 const p57TerminalDotCount = 23;
 const p57ColumnCount = 5;
 const p57OuterCircumference = 14;
+const p57InnerCircumference = 8;
+
+/** @param {number} base @param {number} exponent @param {number} modulus @returns {number} */
+function integerPowMod(base, exponent, modulus) {
+  let result = 1;
+  let factor = base % modulus;
+  let remaining = exponent;
+  while (remaining > 0) {
+    if (remaining & 1) result = (result * factor) % modulus;
+    factor = (factor * factor) % modulus;
+    remaining >>= 1;
+  }
+  return result;
+}
+const p57SecretExponentHits = [];
+for (let exponent = 1; exponent <= p57TerminalDotCount - 2; exponent += 1) {
+  if (integerPowMod(p57ColumnCount, exponent, p57TerminalDotCount) === p57InnerCircumference) {
+    p57SecretExponentHits.push(exponent);
+  }
+}
+assert.deepEqual(p57SecretExponentHits, [6]);
+const p57SecretExponent = p57SecretExponentHits[0];
 const p57Complement = p57TerminalDotCount - p57ColumnCount;
 assert.equal(p57Complement, 18);
 const sourceExponents = [p57ColumnCount, p57OuterCircumference, p57Complement, p40Residue];
@@ -318,6 +337,62 @@ assert.deepEqual(uniqueEightWordTwentyThreeRuneWindow, [{
   endInclusive: 18,
   gpRuneCount: 23,
   text: "IS THE WAY ITS WORDS ARE THE MAP",
+}]);
+
+const stateClauseLengths = [
+  p40RedWords[0].length,
+  p40RedWords[1].length,
+  p57ColumnCount,
+  p57SecretExponent,
+];
+assert.deepEqual(stateClauseLengths, [3, 5, 5, 6]);
+
+// Parse punctuation boundaries from the exact signed source register.
+const punctuationAfterSourceIndex = new Map();
+let latestSourceIndex = -1;
+for (const match of signedBody.matchAll(/[A-Za-z0-9]+|[;,.]/g)) {
+  const token = match[0];
+  if (/^[A-Za-z0-9]+$/.test(token)) {
+    const upper = token.toUpperCase();
+    if (upper === "3301" || upper === "7A35090F") {
+      latestSourceIndex = -1;
+      continue;
+    }
+    latestSourceIndex += 1;
+  } else if (latestSourceIndex >= 0) {
+    const marks = punctuationAfterSourceIndex.get(latestSourceIndex) || [];
+    marks.push(token);
+    punctuationAfterSourceIndex.set(latestSourceIndex, marks);
+  }
+}
+assert.deepEqual([...punctuationAfterSourceIndex.keys()], [0, 4, 8, 13, 18, 23, 29, 35, 37, 40]);
+
+const stateClauseCumulative = [];
+let stateClauseTotal = 0;
+for (const length of stateClauseLengths) {
+  stateClauseTotal += length;
+  stateClauseCumulative.push(stateClauseTotal);
+}
+assert.equal(stateClauseTotal, 19);
+
+const punctuationAlignedStateStarts = [];
+for (let start = 0; start + stateClauseTotal <= sourceWords.length; start += 1) {
+  const endIndices = stateClauseCumulative.map((count) => start + count - 1);
+  const marks = endIndices.map((index) => punctuationAfterSourceIndex.get(index) || []);
+  if (marks.every((row) => row.length > 0)) {
+    punctuationAlignedStateStarts.push({
+      start,
+      endIndices,
+      marks,
+      text: sourceWords.slice(start, start + stateClauseTotal).join(" "),
+    });
+  }
+}
+assert.deepEqual(punctuationAlignedStateStarts, [{
+  start: 11,
+  endIndices: [13, 18, 23, 29],
+  marks: [["."], [","], [","], ["."]],
+  text: "IS THE WAY ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD AND THEIR NUMBERS ARE THE DIRECTION",
 }]);
 
 console.log(JSON.stringify({
