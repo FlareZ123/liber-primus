@@ -20,7 +20,7 @@ p33 C [3,15,17,22] - key
   = WILL33.
 ```
 
-There are no other authenticated-word hits anywhere in the 48-way family.
+There are no other authenticated-word hits anywhere in the 48-way family. Independently, the already Q-selected p40 p50 address **153** contains radix-stable token `0X=33`, so the ordinary pointer step is `153→33`; the same 33 is physical p33 and signed WILL33. This supplies the WILL index from an upstream manuscript pointer before it is reused as the p33 receiver offset. [P40→p33/WILL bridge](lp2-p40-p50-cell153-will33-p33-bridge.md).
 
 A cheaper checksum exposes why H^-1 is structurally compatible with the source-ordered shell. For a four-vector `[a,b,c,d]`, the sum of `H^-1` is `c+d`. The source shell's tail is exactly `[K,-K]=[2,27]`, so its inverse-H key has sum0 mod29. Therefore plaintext and ciphertext word sums must agree. The selected p33 ciphertext has sum28, and among all authenticated four-rune signed words **WILL33 is the only one with GP sum28**. By contrast H on the same source order has key sum `2(p+A)=4=q`, not zero.
 
