@@ -1,0 +1,11 @@
+# Critic — Liber XXIV gate and historical password evidence
+
+Reviewed Agent20's commit fd52dd37a323c6accd3543968a2c0579af39c7db, the original 02.jpg title, the original p57 transcription and the active crib/Maximum workflow.
+
+* **Executable correction:** the committed CLI emitted THEOINTUS followed by literal backslash-n. PowerShell Trim cannot remove that suffix, and the workflow's password assertion necessarily fails before the original carrier run. Corrected in 99119bdd32af60d11939f704c0080bddb5b8af99; checked output expression returns THEOINTUS plus actual LF. A failure from the earlier script is not a negative native extraction.
+* **Evidence scope:** replayed the exact JS core against the repository transcription. The five II/XVIII renderings (19 spelling paths, 20 controls) reproduce the prior zero hits. All eight new III rows have eligible=0: 23–25 runes cannot satisfy the frozen 26/36 minimum. Thus III was not tested as a periodic crib. Its direct p55 repeated-key branch yields 10 additional inverse paths, all inspected and incoherent; 52 total including duplicates. Updated reproducible raw output a1d96218f50ba78dae304b28bfc18da9c5b610ea and consolidated report ae8783011ed4e1b14528a01f0b3b63f4d9c58460.
+* **Causal objection:** definitions II and XVIII both match the same p57 circumference phrase, not separately ordered clauses. The instar/surface simile doesn't independently select II. III loosely matches divinity within. Image 02 reads Chapter 1 / Intus (mixed case). Proposition order, zero-origin GP29, uppercase title, concatenation, and a native OpenPuff password role are chosen conventions, not an authenticated sequence of authored operations.
+
+Preserve the philosophical lead and existing finite experiment; do not escalate to a password/cartesian sweep without independent evidence selecting the actual work, ordering and extraction consumer. Any already dispatched corrected trial can be reported under its exact scope; no native extraction was run by this Critic. This is an evidence/implementation correction, not a new solver assignment.
+
+No unknown plaintext or authentic key recovered.
