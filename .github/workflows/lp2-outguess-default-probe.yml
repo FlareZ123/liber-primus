@@ -18,6 +18,12 @@ jobs:
           mkdir -p /tmp/outguess/src
           ln -sf "$(command -v outguess)" /tmp/outguess/src/outguess
           /tmp/outguess/src/outguess -h >/dev/null 2>&1 || true
+      - name: Reproduce source-faithful LP2 coefficient extraction
+        shell: bash
+        run: |
+          set -euxo pipefail
+          cc -O2 -std=gnu11 sims/lp2_outguess_default_sft.c -o /tmp/lp2_outguess_default_sft -ljpeg -lcrypto -lm
+          /tmp/lp2_outguess_default_sft resources/liber-primus
       - name: Historical 2012 OutGuess positive control
         shell: bash
         run: |
