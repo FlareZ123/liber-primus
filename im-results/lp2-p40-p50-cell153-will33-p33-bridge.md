@@ -26,7 +26,7 @@ So the standard p50 pointer semantics already present in the p56 route give a li
 Q(p40)=cell153 -> cell33 = p33 / WILL33.
 ```
 
-No p40 body rune is read to select 33.
+No p40 body rune is read to select 33. The next base59 pointer step is also typed: `cell33=112`, and p33:112 begins a complete four-rune printed word. Across all 256 table starts only eight satisfy the literal two-step page→complete-word-offset grammar; among the six frozen Q addresses, p40/153 is the sole hit. That selected word `[12,23,4,7]` has raw middle `[p,q]=[23,4]` and canonical H image `[5,19,27,19]=[g,B,-K,B]`, uniquely among all 524 complete four-rune words, and reconstructs the full DH register. [DH-state carrier](lp2-p40-p50-p33-statecarrier.md).
 
 ## Complete frozen Q-address charge
 
