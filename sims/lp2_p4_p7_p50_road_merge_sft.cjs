@@ -10,7 +10,7 @@ const alpha60=grid.alphabet;
 const alpha59=alpha60.replace('f','');
 const value=(token,alphabet)=>alphabet.length*alphabet.indexOf(token[0])+alphabet.indexOf(token[1]);
 const map59=tokens.map(token=>value(token,alpha59));
-const A=8,K=2,e=3,a=6,g=5;
+const A=8,K=2,e=3,a=6,g=5,q=4;
 const reds=[{row:20,col:15,length:11},{row:31,col:15,length:14}];
 const project=(feature,red)=>{
   if(feature==='start')return red.col%A;
@@ -51,7 +51,7 @@ assert.deepEqual(selected.merge,{node:33,depthLeft:A+K,depthRight:e});
 assert.equal(map59[254],186);
 const mirrorStateNodes={
   K: (()=>{let x=186;for(let i=0;i<K;i++)x=map59[x];return x;})(),
-  q: (()=>{let x=186;for(let i=0;i<g-1;i++)x=map59[x];return x;})(),
+  q: (()=>{let x=186;for(let i=0;i<q;i++)x=map59[x];return x;})(),
   A: (()=>{let x=186;for(let i=0;i<A;i++)x=map59[x];return x;})(),
 };
 assert.deepEqual(mirrorStateNodes,{K:33,q:72,A:189});
