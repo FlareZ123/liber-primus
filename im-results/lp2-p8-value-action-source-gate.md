@@ -1,0 +1,121 @@
+# P8 black-body value-action source gate
+
+**Agent9, 28 November 2026. Classification: historical/source-selection constraint. No unknown plaintext or key.**
+
+## Decision
+
+The p8 black body is now unusually well selected and structured, but **no currently authenticated first-party clue selects a reversible operation that changes its GP29 rune values**.
+
+That is the precise missing instruction class.
+
+The solved/source evidence fixes:
+- receiver: p8's 243 black runes;
+- geometry: `243=3^5` and the parallel 49-fragment `7x7` object;
+- traversal/nesting: `IN THE INNER`, `SHED ... CIRCUMFERENCES`, `WITHIN AND EMERGE`;
+- a dense DH23 state register, including `e=3`;
+- separate p8 group/page operations under other upstream selectors.
+
+It does **not** locally specify a value action such as addition, subtraction, XOR, exponentiation, affine substitution, Vigenere, matrix multiplication, or a keyed alphabet.
+
+## Historical Cicada standard
+
+The repository's source-pinned historical operator contract shows a consistent distinction between *operation vocabulary existing somewhere in Cicada* and *an operation being selected at a particular stage*.
+
+Successful examples include:
+
+| historical stage | value-changing operation | how it was selected |
+| --- | --- | --- |
+| 2012 initial image | Caesar ROT-4 | explicit Tiberius Claudius Caesar cue |
+| 2013 phone/ISO route | byte XOR | stage-specific coordinates/data in participant reconstruction |
+| 2014 Stage04 | Vigenere | signature-valid “Let the text guide you” plus the embedded small image; solved text supplies the key |
+| 2014 Stage05 | fixed transposition | extracted payload + source-recorded permutation |
+| 2013 TCP challenge | BASE29 / DH | signed protocol literally names the commands and gives a worked DH example |
+
+The same contract explicitly concludes that no earlier-round source examined there selects a key, cipher, clock, or inverse for the 56 unknown LP2 pages.
+
+This matters because historical precedent alone cannot choose a p8 body operation.
+
+## Why GP29 cubing is not yet licensed
+
+P8 makes `3` conspicuous:
+
+```text
+243 = 3^5 = e^g
+e = 3.
+```
+
+GP29 also makes cubing a reversible field permutation because
+
+```text
+phi(29)=28
+gcd(3,28)=1
+3^-1 mod28 = 19.
+```
+
+So `x -> x^3 mod29` and its inverse `x -> x^19 mod29` are mathematically clean.
+
+But this is **not a selected decipherment**.
+
+The repository already audited the closely related p25 cube/reciprocal producer. The 2013 BASE29/DH source establishes modular exponentiation as historical vocabulary, yet original p25 geometry does not choose cube versus reciprocal; that route remains conditional. The broader public exponent-clock families are also negative and source-unselected.
+
+P8 currently has the same causal defect:
+- `3` supplies a plausible exponent;
+- GP29 supplies a field;
+- no p8 source object says **raise**, **power**, **cube**, **inverse**, or otherwise selects exponentiation as the body action.
+
+Therefore a p8 cube/inverse test would be an operation search, not a clue execution. Do not run it as a candidate decoder unless a new independent source supplies that operator choice.
+
+## Why MAP41/radix59 does not fix the gap
+
+The fresh p47 exact-layout route selects **p8/group43**, not the 243-rune body. That group internally types:
+
+```text
+MAP / 41 / radix59 -> p50[41] -> EMERGE.
+```
+
+The upstream selector has already fixed the receiver granularity. This does not authorize:
+- adding/subtracting 41 over the body;
+- using 59 as a body modulus/radix;
+- repeating the p50 token/value as a body key;
+- treating MAP as a generic substitution opcode.
+
+Those would cross receiver scopes without an authored bridge.
+
+## Why INNER/SHED does not fix the gap
+
+The p57 instruction **does** select p8's black nested receiver. It successfully fixes geometry/order:
+- recursive 243 -> 81 -> 27 -> 9 -> 3 -> 1 central thirds;
+- recursive 7x7 -> 5x5 -> 3x3 -> 1x1 circumferences;
+- within->emerge traversal direction.
+
+Those source-selected operations produce striking state serializations. The literal reversible content permutations have been charged and are negative. INNER/SHED says what material to retain/remove and in what direction; it does not state how to alter the retained rune values.
+
+## Minimum missing instruction
+
+A causally complete p8 body decoder now needs an independently recoverable clue that supplies, at minimum:
+
+1. **operation family** — e.g. add/subtract, XOR, exponentiate, substitute, matrix action;
+2. **operand/key semantics** — which already recovered state object or source bytes are operands;
+3. **clock/alignment** if the operation is position-dependent;
+4. **direction/inverse** when two reversible directions exist.
+
+The receiver and its nesting/order are already fixed. A future proposal that supplies only another key-like number, another state vector, or another attractive permutation does not close this gate.
+
+## Research consequence
+
+Prioritize source discovery over cipher search:
+- inspect original images, solved plaintext, authenticated 2013/2016 instructions and historical handoffs for a local verb/object that names a value action;
+- accept a computational test only after that action is frozen;
+- reject “historically Cicada used X” as sufficient unless the p8 route itself selects X.
+
+This converts the broad question “what cipher decrypts p8?” into the narrower human-puzzle question:
+
+> **Where does the puzzle tell the solver what mathematical action to perform on the already-selected p8 black rune values?**
+
+## Upstream
+
+- `workplace/historical-player-solvepath-operator-contract.md`
+- `im-results/lp2-p8-typed-receiver-scope-grammar.md`
+- `im-results/lp2-p8-fragment7-chapter-state.md`
+- `im-results/lp2-2013-goodluck-p25-cube-route.md`
+- `im-results/lp2-prime-clock-exponent-permutation-fixed-symbol-gate.md`
