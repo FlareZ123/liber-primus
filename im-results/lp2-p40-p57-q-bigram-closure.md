@@ -166,6 +166,40 @@ In the established state labels this is also `[e,g]` with total `A`. The state l
 
 The `[3,5]` red-length pattern is not manuscript-unique (p33 is the other exact red-length-[3,5] page), so it does not select p40 by itself. Here p40 was already independently selected by the Q/base59 and red-feature routes. The value of this equality is as a **receiver-first semantic cross-lock**: once p40 is fixed, its visible two-word red geometry literally maps the word counts of the source clause that the downstream Q powers recover.
 
+### The p40/p57 receiver pair uniquely selects the same source interval by word/rune counts
+
+A stronger cross-modal control does not use the four Q-power lexical bigrams at all.
+
+The selected manuscript objects visibly supply:
+
+```text
+p40 red-span rune count = 8
+p57 terminal red ornament dot count = 23.
+```
+
+Interpret the first as a source **word-window length** and the second as a canonical GP **rune-count target**, both under the already established signed-source map. Charge every contiguous eight-word window of the exact 43-word signed message. There are 36 windows.
+
+Exactly one has canonical GP length23:
+
+```text
+indices 11..18
+IS THE WAY ITS WORDS ARE THE MAP
+GP lengths by word = [2,2,3,3,5,3,2,3]
+total = 23.
+```
+
+No other eight-word signed-source window has GP length23; the next totals begin at25.
+
+Thus the already selected physical receiver pair itself gives the ordered count packet
+
+```text
+[p40 red length, p57 terminal dots] = [8,23] = [A,p],
+```
+
+and that packet uniquely selects the same signed interval recovered independently by the Q-power clause endpoints.
+
+This is especially useful for the intended-solve-path question: it turns p40→p57 from a state-shaped endpoint into a direct finite source lookup with no English scoring inside the 36-window family. It was recognized after the interval was known, so preserve it as a post-discovery uniqueness control rather than a blind discovery probability.
+
 Thus the existing route now closes as
 
 ```text
