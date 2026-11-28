@@ -88,6 +88,33 @@ const p23 = stateLengthHits[0];
 assert.deepEqual(p23.origins, [1,7,10,12,28]);
 assert.deepEqual(p23.lexical, ["THE","THE","PRIMUS","THE","THE"]);
 
+const middleWordPrimusEndpointHits = [];
+for (let page = 0; page < pages.length; page += 1) {
+  const lines = pages[page]
+    .split("/")
+    .map((line) => line.replace(/\s+/g, "").trim())
+    .filter(Boolean);
+  for (let line = 0; line < lines.length; line += 1) {
+    const words = lineWords(lines[line]);
+    if (words.length !== 5) continue;
+    const middle = words[2];
+    if (middle[0] === 10 && middle[middle.length - 1] === 10) {
+      middleWordPrimusEndpointHits.push({
+        page,
+        line: line + 1,
+        middle,
+        lengths: words.map((word) => word.length),
+      });
+    }
+  }
+}
+assert.deepEqual(middleWordPrimusEndpointHits, [{
+  page:23,
+  line:1,
+  middle:[10,17,10],
+  lengths:[2,6,3,5,4],
+}]);
+
 const palindromeHits = fiveWordLines.filter((entry) => entry.originPrimusPalindrome);
 assert.deepEqual(
   palindromeHits.map((entry) => [entry.page, entry.line]),
@@ -160,6 +187,7 @@ console.log(JSON.stringify({
     primusIndex: 10,
     lexical: p23.lexical,
     uniqueWholeBookHits: palindromeHits.map((entry) => [entry.page, entry.line]),
+    uniqueMiddleWordPrimusEndpoints: middleWordPrimusEndpointHits,
   },
   shedLayers,
   selectedCenter: [10, sourceWords[10]],
