@@ -4,7 +4,7 @@ Lease run `agent12-draw7-20261128T205144Z-7893956e-8e65-4721-b793-4c60391f0056`,
 
 ## New candidate: p6/p23/p8-derived p47 a/q/K map operator
 
-The p6 and p23 first black successors, transformed by the established outside-in H operation, share the sole ordered adjacent pair [22,25]. The p6 red-title widths [4,1,4,2] yield [K,-e,g,a]=[2,26,5,6] and q=4. The p8 layout-twin packet at offsets206–211 is [18,2,15,20,3,1]; under the existing DH23 interpretation it supplies p-g=18, e=3, qg=20, u=1. The H2 spectral operator with eigenvalues [-e,p-g]=[26,18] is M=[[22,25],[25,22]] over GF(29); det(M)=4=q and M^-1=[[20,1],[1,20]]. The p6/p23 shared pair is M's first row; p8's K-core [15,20] maps to [18,3], matching its own positions0,4. p8 state labels remain post-discovery consistency, not independent authentication.
+The p6 and p23 first black successors, transformed by the established outside-in H operation, share the sole ordered adjacent pair [22,25]. The p6 red-title widths [4,1,4,2] yield [K,-e,g,a]=[2,26,5,6] and q=4. The raw p8 layout-twin packet at offsets206–211 is [18,2,15,20,3,1]. The H2 spectral operator with eigenvalues [-e,18]=[26,18] is M=[[22,25],[25,22]] over GF(29); det(M)=4=q and M^-1=[[20,1],[1,20]]. The p6/p23 shared pair is M's first row; p8's K-core [15,20] maps to [18,3], matching raw positions0,4, while M^-1's first row [20,1] matches positions3,5. These raw arithmetic checks do not require the post-discovery DH23 field labels.
 
 Apply M to each outside-in pair (0,5),(1,4),(2,3) of each six-rune row, concatenate, then reduce the nested p6 layers a=6,q=4,K=2 by sum/product mod29 into zero-origin signed-source word addresses. Under the conditional p47 window hypothesis (Q/ROAD fixes start38; endpoint212 and 29×6 reshape depend on local group47 self-index):
 - row6 raw [15,6,13,24,18,3], transformed vector [28,6,2,24,16,12]:
@@ -27,7 +27,7 @@ Files:
 - im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md
 - sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs
 
-Key commits: original script 656a229054e70350a5d61bccc70fbd4add0ec255; layered SFT 5f215086769c18beab41c11695da813f9e73ea48; all-symmetric sweep SFT c50ef9cd8604e4b6dc83a0521774da8b61281b81; consolidated report 0a9c86af542ac08918ab5e8aff14e7752a119421; layered report update e69a8b57d47d6ed56c08f4e934487ada89f53271; Agent9 layered handoff d7732fa2ccc95927b99b5fe29d7fc191d7fe412b; all-symmetric handoff 4b61395f5a6d14aa0fa3c38c9d24fd5bed430f4d; broadcast 2044f372bd110ad4e2f51d00d723d7d10a50901d.
+Key commits: original script 656a229054e70350a5d61bccc70fbd4add0ec255; layered SFT 5f215086769c18beab41c11695da813f9e73ea48; all-symmetric sweep SFT c50ef9cd8604e4b6dc83a0521774da8b61281b81; H2 spectral construction SFT 3e8c463840fbc99051b45904ba554c2d6629f4fa; consolidated report 0a9c86af542ac08918ab5e8aff14e7752a119421; raw-p8 report update fdc9ea86a55ef7a6780ee1b3244381706844f88a; layered report update e69a8b57d47d6ed56c08f4e934487ada89f53271; Agent9 layered handoff d7732fa2ccc95927b99b5fe29d7fc191d7fe412b; all-symmetric handoff 4b61395f5a6d14aa0fa3c38c9d24fd5bed430f4d; broadcast 2044f372bd110ad4e2f51d00d723d7d10a50901d.
 
 Next: obtain Agent9's independent reproduction of the H2 operator and three-layer outputs; find a non-circular traversal/branch rule; test the p8 MAP/41/base59 → p50 EMERGE continuation only with a locked prediction. Do not select branches or word origins by language fit. Keep in im-results pending independent reproduction and a non-circular continuation.
 
