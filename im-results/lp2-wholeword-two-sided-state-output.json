@@ -1,0 +1,2412 @@
+{
+  "source": {
+    "groups": 2896,
+    "maxL": 14,
+    "redWords": 50,
+    "afterMarkWords": 28,
+    "globalClasses": {
+      "ink": 2,
+      "chapter": 9,
+      "after": 2,
+      "inkChapter": 18,
+      "chapterAfter": 18,
+      "inkAfter": 4,
+      "joint": 34
+    }
+  },
+  "controls": {
+    "tests": 434,
+    "gaps": 6,
+    "firstGap": {
+      "a": [
+        3,
+        3
+      ],
+      "b": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "l": 2,
+      "e": 3,
+      "u": 3
+    }
+  },
+  "exactLength": [
+    {
+      "name": "Emerson",
+      "windows": 71817,
+      "match": 0,
+      "minL1": 534
+    },
+    {
+      "name": "Gibran",
+      "windows": 9647,
+      "match": 0,
+      "minL1": 652
+    },
+    {
+      "name": "Shakespeare",
+      "windows": 51294,
+      "match": 0,
+      "minL1": 314
+    },
+    {
+      "name": "Blake",
+      "windows": 1685,
+      "match": 0,
+      "minL1": 568
+    }
+  ],
+  "strata": [
+    {
+      "L": 1,
+      "n": 83,
+      "distinct": 28,
+      "maxC": 5,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 6
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 16
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 6
+        },
+        {
+          "name": "inkChapter",
+          "classes": 11,
+          "maxOne": 18
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 10,
+          "maxOne": 17
+        },
+        {
+          "name": "inkAfter",
+          "classes": 3,
+          "maxOne": 7
+        },
+        {
+          "name": "joint",
+          "classes": 11,
+          "maxOne": 18
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 2095,
+          "windows": 2013,
+          "lower": 12,
+          "witnessUpper": 13,
+          "minCount": 66,
+          "first": 340,
+          "minMax": 41,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 336,
+          "windows": 254,
+          "lower": 14,
+          "witnessUpper": 14,
+          "minCount": 86,
+          "first": 0,
+          "minMax": 42,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 2070,
+          "windows": 1988,
+          "lower": 9,
+          "witnessUpper": 10,
+          "minCount": 42,
+          "first": 0,
+          "minMax": 35,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 150,
+          "windows": 68,
+          "lower": 11,
+          "witnessUpper": 14,
+          "minCount": 2,
+          "first": 66,
+          "minMax": 42,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 13,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 10,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 28,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "n": 448,
+      "distinct": 354,
+      "maxC": 4,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 5
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 17
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 5
+        },
+        {
+          "name": "inkChapter",
+          "classes": 14,
+          "maxOne": 22
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 12,
+          "maxOne": 20
+        },
+        {
+          "name": "inkAfter",
+          "classes": 4,
+          "maxOne": 7
+        },
+        {
+          "name": "joint",
+          "classes": 16,
+          "maxOne": 24
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 20276,
+          "windows": 19829,
+          "lower": 31,
+          "witnessUpper": 39,
+          "minCount": 4,
+          "first": 11667,
+          "minMax": 65,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 2884,
+          "windows": 2437,
+          "lower": 42,
+          "witnessUpper": 54,
+          "minCount": 47,
+          "first": 148,
+          "minMax": 93,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 11424,
+          "windows": 10977,
+          "lower": 22,
+          "witnessUpper": 28,
+          "minCount": 78,
+          "first": 7185,
+          "minMax": 47,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 1186,
+          "windows": 739,
+          "lower": 55,
+          "witnessUpper": 65,
+          "minCount": 2,
+          "first": 587,
+          "minMax": 121,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 10,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 24,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 45,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 53,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 27,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 8,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 178,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "n": 720,
+      "distinct": 704,
+      "maxC": 3,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 4
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 11
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 4
+        },
+        {
+          "name": "inkChapter",
+          "classes": 14,
+          "maxOne": 16
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 13,
+          "maxOne": 15
+        },
+        {
+          "name": "inkAfter",
+          "classes": 4,
+          "maxOne": 6
+        },
+        {
+          "name": "joint",
+          "classes": 18,
+          "maxOne": 20
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 16331,
+          "windows": 15612,
+          "lower": 84,
+          "witnessUpper": 84,
+          "minCount": 5,
+          "first": 6342,
+          "minMax": 100,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 3426,
+          "windows": 2707,
+          "lower": 114,
+          "witnessUpper": 116,
+          "minCount": 6,
+          "first": 1804,
+          "minMax": 130,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 13016,
+          "windows": 12297,
+          "lower": 49,
+          "witnessUpper": 49,
+          "minCount": 14,
+          "first": 2888,
+          "minMax": 58,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 955,
+          "windows": 236,
+          "lower": 109,
+          "witnessUpper": 109,
+          "minCount": 14,
+          "first": 129,
+          "minMax": 125,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 7,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 38,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 66,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 38,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 11,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 175,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "n": 513,
+      "distinct": 513,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "inkChapter",
+          "classes": 14,
+          "maxOne": 14
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 14,
+          "maxOne": 14
+        },
+        {
+          "name": "inkAfter",
+          "classes": 4,
+          "maxOne": 4
+        },
+        {
+          "name": "joint",
+          "classes": 19,
+          "maxOne": 19
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 10888,
+          "windows": 10376,
+          "lower": 13,
+          "witnessUpper": 13,
+          "minCount": 103,
+          "first": 374,
+          "minMax": 13,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 24
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 2541,
+          "windows": 2029,
+          "lower": 45,
+          "witnessUpper": 45,
+          "minCount": 26,
+          "first": 0,
+          "minMax": 45,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 10530,
+          "windows": 10018,
+          "lower": 17,
+          "witnessUpper": 17,
+          "minCount": 3,
+          "first": 9388,
+          "minMax": 17,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 720,
+          "windows": 208,
+          "lower": 17,
+          "witnessUpper": 17,
+          "minCount": 12,
+          "first": 86,
+          "minMax": 17,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 14,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 25,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 25,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 30,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 17,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 6,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 131,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "n": 317,
+      "distinct": 317,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 14,
+          "maxOne": 14
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "inkAfter",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "joint",
+          "classes": 14,
+          "maxOne": 14
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 7300,
+          "windows": 6984,
+          "lower": 9,
+          "witnessUpper": 9,
+          "minCount": 8,
+          "first": 1423,
+          "minMax": 9,
+          "passes": {
+            "ink": 0,
+            "chapter": 8,
+            "after": 0,
+            "inkChapter": 386,
+            "chapterAfter": 8,
+            "inkAfter": 0,
+            "joint": 386
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 1349,
+          "windows": 1033,
+          "lower": 16,
+          "witnessUpper": 16,
+          "minCount": 1,
+          "first": 736,
+          "minMax": 16,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 0
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 5917,
+          "windows": 5601,
+          "lower": 11,
+          "witnessUpper": 11,
+          "minCount": 16,
+          "first": 4196,
+          "minMax": 11,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 623,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 623
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 543,
+          "windows": 227,
+          "lower": 11,
+          "witnessUpper": 11,
+          "minCount": 2,
+          "first": 0,
+          "minMax": 11,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 18,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 18
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 19,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 18,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 6,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 57,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 6,
+      "n": 256,
+      "distinct": 256,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "inkChapter",
+          "classes": 11,
+          "maxOne": 11
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 10,
+          "maxOne": 10
+        },
+        {
+          "name": "inkAfter",
+          "classes": 3,
+          "maxOne": 3
+        },
+        {
+          "name": "joint",
+          "classes": 12,
+          "maxOne": 12
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 5955,
+          "windows": 5700,
+          "lower": 5,
+          "witnessUpper": 5,
+          "minCount": 27,
+          "first": 1290,
+          "minMax": 5,
+          "passes": {
+            "ink": 0,
+            "chapter": 1153,
+            "after": 0,
+            "inkChapter": 2089,
+            "chapterAfter": 1626,
+            "inkAfter": 0,
+            "joint": 2797
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 878,
+          "windows": 623,
+          "lower": 7,
+          "witnessUpper": 7,
+          "minCount": 5,
+          "first": 244,
+          "minMax": 7,
+          "passes": {
+            "ink": 0,
+            "chapter": 204,
+            "after": 0,
+            "inkChapter": 427,
+            "chapterAfter": 358,
+            "inkAfter": 0,
+            "joint": 509
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 4055,
+          "windows": 3800,
+          "lower": 6,
+          "witnessUpper": 6,
+          "minCount": 17,
+          "first": 3351,
+          "minMax": 6,
+          "passes": {
+            "ink": 0,
+            "chapter": 454,
+            "after": 0,
+            "inkChapter": 773,
+            "chapterAfter": 594,
+            "inkAfter": 0,
+            "joint": 1014
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 399,
+          "windows": 144,
+          "lower": 6,
+          "witnessUpper": 6,
+          "minCount": 2,
+          "first": 58,
+          "minMax": 6,
+          "passes": {
+            "ink": 0,
+            "chapter": 144,
+            "after": 0,
+            "inkChapter": 144,
+            "chapterAfter": 144,
+            "inkAfter": 0,
+            "joint": 144
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 8,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 10,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 19,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 11,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 8,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 65,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 7,
+      "n": 216,
+      "distinct": 216,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "inkChapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 11,
+          "maxOne": 11
+        },
+        {
+          "name": "inkAfter",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "joint",
+          "classes": 11,
+          "maxOne": 11
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 4228,
+          "windows": 4013,
+          "lower": 5,
+          "witnessUpper": 5,
+          "minCount": 335,
+          "first": 451,
+          "minMax": 5,
+          "passes": {
+            "ink": 0,
+            "chapter": 3095,
+            "after": 0,
+            "inkChapter": 3095,
+            "chapterAfter": 3600,
+            "inkAfter": 0,
+            "joint": 3600
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 472,
+          "windows": 257,
+          "lower": 10,
+          "witnessUpper": 10,
+          "minCount": 48,
+          "first": 81,
+          "minMax": 10,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 0,
+            "chapterAfter": 47,
+            "inkAfter": 0,
+            "joint": 47
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 3026,
+          "windows": 2811,
+          "lower": 4,
+          "witnessUpper": 4,
+          "minCount": 3,
+          "first": 1870,
+          "minMax": 4,
+          "passes": {
+            "ink": 0,
+            "chapter": 410,
+            "after": 0,
+            "inkChapter": 410,
+            "chapterAfter": 607,
+            "inkAfter": 0,
+            "joint": 607
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 284,
+          "windows": 69,
+          "lower": 6,
+          "witnessUpper": 6,
+          "minCount": 69,
+          "first": 0,
+          "minMax": 6,
+          "passes": {
+            "ink": 0,
+            "chapter": 69,
+            "after": 0,
+            "inkChapter": 69,
+            "chapterAfter": 69,
+            "inkAfter": 0,
+            "joint": 69
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 8,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 11,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 10,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 5,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 47,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "n": 156,
+      "distinct": 156,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "inkChapter",
+          "classes": 13,
+          "maxOne": 13
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 11,
+          "maxOne": 11
+        },
+        {
+          "name": "inkAfter",
+          "classes": 3,
+          "maxOne": 3
+        },
+        {
+          "name": "joint",
+          "classes": 15,
+          "maxOne": 15
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 2710,
+          "windows": 2555,
+          "lower": 3,
+          "witnessUpper": 3,
+          "minCount": 289,
+          "first": 151,
+          "minMax": 3,
+          "passes": {
+            "ink": 0,
+            "chapter": 2207,
+            "after": 0,
+            "inkChapter": 2399,
+            "chapterAfter": 2323,
+            "inkAfter": 0,
+            "joint": 2449
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 318,
+          "windows": 163,
+          "lower": 10,
+          "witnessUpper": 10,
+          "minCount": 9,
+          "first": 154,
+          "minMax": 10,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 56,
+            "chapterAfter": 17,
+            "inkAfter": 0,
+            "joint": 84
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 2413,
+          "windows": 2258,
+          "lower": 12,
+          "witnessUpper": 12,
+          "minCount": 5,
+          "first": 1246,
+          "minMax": 12,
+          "passes": {
+            "ink": 0,
+            "chapter": 0,
+            "after": 0,
+            "inkChapter": 1,
+            "chapterAfter": 0,
+            "inkAfter": 0,
+            "joint": 19
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 165,
+          "windows": 10,
+          "lower": 9,
+          "witnessUpper": 9,
+          "minCount": 4,
+          "first": 0,
+          "minMax": 9,
+          "passes": {
+            "ink": 0,
+            "chapter": 4,
+            "after": 0,
+            "inkChapter": 10,
+            "chapterAfter": 10,
+            "inkAfter": 0,
+            "joint": 10
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 6,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 11,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 25,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 9,
+      "n": 78,
+      "distinct": 78,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "chapter",
+          "classes": 8,
+          "maxOne": 8
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 8,
+          "maxOne": 8
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 8,
+          "maxOne": 8
+        },
+        {
+          "name": "inkAfter",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "joint",
+          "classes": 8,
+          "maxOne": 8
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 2143,
+          "windows": 2066,
+          "lower": 2,
+          "witnessUpper": 2,
+          "minCount": 121,
+          "first": 95,
+          "minMax": 2,
+          "passes": {
+            "ink": 0,
+            "chapter": 1934,
+            "after": 0,
+            "inkChapter": 1934,
+            "chapterAfter": 1934,
+            "inkAfter": 0,
+            "joint": 1934
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 197,
+          "windows": 120,
+          "lower": 4,
+          "witnessUpper": 4,
+          "minCount": 19,
+          "first": 4,
+          "minMax": 4,
+          "passes": {
+            "ink": 0,
+            "chapter": 92,
+            "after": 0,
+            "inkChapter": 92,
+            "chapterAfter": 92,
+            "inkAfter": 0,
+            "joint": 92
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 691,
+          "windows": 614,
+          "lower": 2,
+          "witnessUpper": 2,
+          "minCount": 73,
+          "first": 160,
+          "minMax": 2,
+          "passes": {
+            "ink": 0,
+            "chapter": 600,
+            "after": 0,
+            "inkChapter": 600,
+            "chapterAfter": 600,
+            "inkAfter": 0,
+            "joint": 600
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 88,
+          "windows": 11,
+          "lower": 4,
+          "witnessUpper": 4,
+          "minCount": 3,
+          "first": 8,
+          "minMax": 4,
+          "passes": {
+            "ink": 0,
+            "chapter": 11,
+            "after": 0,
+            "inkChapter": 11,
+            "chapterAfter": 11,
+            "inkAfter": 0,
+            "joint": 11
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 4,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 16,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 10,
+      "n": 52,
+      "distinct": 52,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "chapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 9,
+          "maxOne": 9
+        },
+        {
+          "name": "inkAfter",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "joint",
+          "classes": 9,
+          "maxOne": 9
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 1317,
+          "windows": 1266,
+          "lower": 2,
+          "witnessUpper": 2,
+          "minCount": 245,
+          "first": 80,
+          "minMax": 2,
+          "passes": {
+            "ink": 0,
+            "chapter": 1202,
+            "after": 0,
+            "inkChapter": 1202,
+            "chapterAfter": 1202,
+            "inkAfter": 0,
+            "joint": 1202
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 68,
+          "windows": 17,
+          "lower": 5,
+          "witnessUpper": 5,
+          "minCount": 8,
+          "first": 0,
+          "minMax": 5,
+          "passes": {
+            "ink": 0,
+            "chapter": 17,
+            "after": 0,
+            "inkChapter": 17,
+            "chapterAfter": 17,
+            "inkAfter": 0,
+            "joint": 17
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 753,
+          "windows": 702,
+          "lower": 3,
+          "witnessUpper": 3,
+          "minCount": 6,
+          "first": 696,
+          "minMax": 3,
+          "passes": {
+            "ink": 0,
+            "chapter": 35,
+            "after": 0,
+            "inkChapter": 35,
+            "chapterAfter": 35,
+            "inkAfter": 0,
+            "joint": 35
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 54,
+          "windows": 3,
+          "lower": 4,
+          "witnessUpper": 4,
+          "minCount": 3,
+          "first": 0,
+          "minMax": 4,
+          "passes": {
+            "ink": 0,
+            "chapter": 3,
+            "after": 0,
+            "inkChapter": 3,
+            "chapterAfter": 3,
+            "inkAfter": 0,
+            "joint": 3
+          }
+        },
+        {
+          "name": "0_warning",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 9,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 11,
+      "n": 32,
+      "distinct": 32,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 8,
+          "maxOne": 8
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 10,
+          "maxOne": 10
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 8,
+          "maxOne": 8
+        },
+        {
+          "name": "inkAfter",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "joint",
+          "classes": 10,
+          "maxOne": 10
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 737,
+          "windows": 706,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 73,
+          "first": 0,
+          "minMax": 1,
+          "passes": {
+            "ink": 224,
+            "chapter": 706,
+            "after": 73,
+            "inkChapter": 706,
+            "chapterAfter": 706,
+            "inkAfter": 224,
+            "joint": 706
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 38,
+          "windows": 7,
+          "lower": 7,
+          "witnessUpper": 7,
+          "minCount": 6,
+          "first": 0,
+          "minMax": 7,
+          "passes": {
+            "ink": 0,
+            "chapter": 7,
+            "after": 0,
+            "inkChapter": 7,
+            "chapterAfter": 7,
+            "inkAfter": 0,
+            "joint": 7
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 186,
+          "windows": 155,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 1,
+          "first": 40,
+          "minMax": 1,
+          "passes": {
+            "ink": 29,
+            "chapter": 155,
+            "after": 1,
+            "inkChapter": 155,
+            "chapterAfter": 155,
+            "inkAfter": 29,
+            "joint": 155
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 23,
+          "windows": 0
+        },
+        {
+          "name": "0_warning",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 4,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 12,
+      "n": 18,
+      "distinct": 18,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "chapter",
+          "classes": 6,
+          "maxOne": 6
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 7,
+          "maxOne": 7
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 6,
+          "maxOne": 6
+        },
+        {
+          "name": "inkAfter",
+          "classes": 2,
+          "maxOne": 2
+        },
+        {
+          "name": "joint",
+          "classes": 7,
+          "maxOne": 7
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 439,
+          "windows": 422,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 15,
+          "first": 36,
+          "minMax": 1,
+          "passes": {
+            "ink": 109,
+            "chapter": 407,
+            "after": 15,
+            "inkChapter": 418,
+            "chapterAfter": 407,
+            "inkAfter": 109,
+            "joint": 418
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 32,
+          "windows": 15,
+          "lower": 3,
+          "witnessUpper": 3,
+          "minCount": 2,
+          "first": 7,
+          "minMax": 3,
+          "passes": {
+            "ink": 0,
+            "chapter": 13,
+            "after": 0,
+            "inkChapter": 15,
+            "chapterAfter": 13,
+            "inkAfter": 0,
+            "joint": 15
+          }
+        },
+        {
+          "name": "Shakespeare",
+          "available": 76,
+          "windows": 59,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 4,
+          "first": 9,
+          "minMax": 1,
+          "passes": {
+            "ink": 18,
+            "chapter": 59,
+            "after": 4,
+            "inkChapter": 59,
+            "chapterAfter": 59,
+            "inkAfter": 18,
+            "joint": 59
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 9,
+          "windows": 0
+        },
+        {
+          "name": "0_warning",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 2,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 13,
+      "n": 4,
+      "distinct": 4,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "chapter",
+          "classes": 4,
+          "maxOne": 4
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 4,
+          "maxOne": 4
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 4,
+          "maxOne": 4
+        },
+        {
+          "name": "inkAfter",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "joint",
+          "classes": 4,
+          "maxOne": 4
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 195,
+          "windows": 192,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 158,
+          "first": 0,
+          "minMax": 1,
+          "passes": {
+            "ink": 158,
+            "chapter": 192,
+            "after": 158,
+            "inkChapter": 192,
+            "chapterAfter": 192,
+            "inkAfter": 158,
+            "joint": 192
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 2,
+          "windows": 0
+        },
+        {
+          "name": "Shakespeare",
+          "available": 29,
+          "windows": 26,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 21,
+          "first": 0,
+          "minMax": 1,
+          "passes": {
+            "ink": 21,
+            "chapter": 26,
+            "after": 21,
+            "inkChapter": 26,
+            "chapterAfter": 26,
+            "inkAfter": 21,
+            "joint": 26
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 3,
+          "windows": 0
+        },
+        {
+          "name": "0_warning",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 2,
+          "windows": 0
+        }
+      ]
+    },
+    {
+      "L": 14,
+      "n": 3,
+      "distinct": 3,
+      "maxC": 1,
+      "classes": [
+        {
+          "name": "ink",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "chapter",
+          "classes": 3,
+          "maxOne": 3
+        },
+        {
+          "name": "after",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "inkChapter",
+          "classes": 3,
+          "maxOne": 3
+        },
+        {
+          "name": "chapterAfter",
+          "classes": 3,
+          "maxOne": 3
+        },
+        {
+          "name": "inkAfter",
+          "classes": 1,
+          "maxOne": 1
+        },
+        {
+          "name": "joint",
+          "classes": 3,
+          "maxOne": 3
+        }
+      ],
+      "rows": [
+        {
+          "name": "Emerson",
+          "available": 69,
+          "windows": 67,
+          "lower": 1,
+          "witnessUpper": 1,
+          "minCount": 53,
+          "first": 0,
+          "minMax": 1,
+          "passes": {
+            "ink": 53,
+            "chapter": 67,
+            "after": 53,
+            "inkChapter": 67,
+            "chapterAfter": 67,
+            "inkAfter": 53,
+            "joint": 67
+          }
+        },
+        {
+          "name": "Gibran",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "Shakespeare",
+          "available": 3,
+          "windows": 1,
+          "lower": 2,
+          "witnessUpper": 2,
+          "minCount": 1,
+          "first": 0,
+          "minMax": 2,
+          "passes": {
+            "ink": 0,
+            "chapter": 1,
+            "after": 0,
+            "inkChapter": 1,
+            "chapterAfter": 1,
+            "inkAfter": 0,
+            "joint": 1
+          }
+        },
+        {
+          "name": "Blake",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "0_warning",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_welcome",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_wisdom",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_koan_1",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg107-167",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "jpg229",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p56_an_end",
+          "available": 0,
+          "windows": 0
+        },
+        {
+          "name": "p57_parable",
+          "available": 1,
+          "windows": 0
+        },
+        {
+          "name": "solved-descriptive",
+          "available": 1,
+          "windows": 0
+        }
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "path": "resources/transcriptions/lp2-image-corrected.txt",
+      "sha": "f7b534a33edeb212d427329798438325307463d7"
+    },
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/external/blake-marriage-1906-gutenberg45315.txt",
+      "sha": "fc503b01bbedbec4e0c8b3d1ded311bed8e28874"
+    },
+    {
+      "path": "resources/liber-primus/lp2-ink-annotations.json",
+      "sha": "0614aca67969a14ae006e0c1ae6aee6dcd8136e6"
+    },
+    {
+      "path": "resources/liber-primus/lp2-punctuation-identity.json",
+      "sha": "96409ec38f8fbbb19f8e47aaf48ff2bf1788a99e"
+    }
+  ]
+}
