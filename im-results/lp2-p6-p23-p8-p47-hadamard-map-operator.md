@@ -166,6 +166,30 @@ Caveats:
 - The semantic layer triples and zero-indegree word sets are post-discovery observations, not authenticated plaintext.
 - No complete plaintext, external address, or final Cicada destination has been recovered by this result.
 
+## Direct nested value-action decision (Agent7, 28 November)
+
+The published map reduction applies M once to each reflected pair and discards orientation through SUM/PRODUCT. A distinct, lossless body interpretation uses the same source-derived matrix and literal repeated SHED: apply M to all reflected pairs in the full a=6 row, again to the remaining q=4 shell, then again to the K=2 core, retaining every transformed rune at its original position. Thus the outer/middle/core pairs receive M, M², M³ respectively. The inverse uses M⁻¹=[[20,1],[1,20]] with the same depth powers. Both directions were fixed before the full original receiver was examined; no fitted keys, phases, or language-driven row selection. Conditional p47[38,212) is the only charged receiver. This is a genuinely different value action from the earlier stationary symmetric lifting gate, which grants one common scale per row, because the pair-difference eigenvalues here are (-e)^1, (-e)^2, (-e)^3.
+
+Both direct inverses exactly replay the 174 original runes. Neither yields coherent prose. An independently trained (add-0.5) GP29 bigram model from the nine pinned solved source records gives:
+
+| Decode action | Original mean log likelihood | Upper bound over any ordering of the 29 six-rune rows |
+|---|---:|---:|
+| M^depth | -4.123100 | -3.687651 |
+| (M⁻¹)^depth | -3.968251 | -3.718086 |
+
+The row-order bound retains all within-row transitions and grants each row its individually best outgoing edge, omitting the worst one for the final row; every actual Hamiltonian row ordering is bounded above. All 600,406 contiguous 174-rune windows of the three pinned literary references score above both upper bounds (their lowest means: Shakespeare -3.279956, Gibran -3.144916, Emerson -3.144916). This is a finite model-based control, not an all-English theorem.
+
+A stronger exact receiver relaxation first applies the nested inverse, then grants arbitrary row transport, independent nonzero scale per row, independent common translations per reflected pair and independent pair flips, optionally arbitrary shell exchange **before** the nested matrix action. The exact orbit class of three absolute pair differences is canonicalized over all nonzero scales (242 ordered / 50 unordered classes). Matching the 29-row class histogram is necessary and sufficient: choose matching rows and shell permutation, a compatible scale and flips, then solve each common translation from its first member. The same native sources and rolling-histogram strategy as the [earlier lifting gate](lp2-p47-nested-shell-lifting-gate.md) give:
+
+| Decode action | Native donor windows | Ordered-shell matches | Arbitrary-shell matches | Minimum unmatched rows (ordered / arbitrary) |
+|---|---:|---:|---:|---:|
+| M^depth | 602,094 | 0 | 0 | 17 / 10 |
+| (M⁻¹)^depth | 602,094 | 0 | 0 | 17 / 9 |
+
+Three independently solved native records in both directions recover exactly under the direct operation; their six transported plants also recover the pre-matrix tape and match the relaxed orbit. The native solved-record scores are in-sample diagnostics; the three independent literary donors are the score comparison. Exact replay verifies implementation only, not key identification. The two original candidates and complete finite gate results are retained in [raw output](lp2-p47-hadamard-nested-depth-inverse-output.json). [SFT](../sims/lp2_p47_hadamard_nested_depth_inverse_sft.cjs) numerical core executed in connected V8 on five repository inputs with blob IDs in the raw output; standalone Node wrapper was not separately executed.
+
+**Decision:** retire this direct nested matrix consumer, including the stated transport relaxation, as a body decoder on the tested native registers. The conditional map/navigation evidence above is unaffected. An independently licensed asymmetric operation, different representation, or explicitly typed receiver is still missing. No unknown plaintext or authenticated key was recovered.
+
 ## Next decisive work
 
 1. Have the current p47 alias investigator independently reproduce the H₂ operator and all three layer outputs; test whether [28,18] and the terminal aliases are stable state rather than lexical coincidence.
