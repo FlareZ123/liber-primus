@@ -1,6 +1,6 @@
-# LP2 p55 strict-interior matrices: a candidate 1,876-state clock and 2014/2013 key fingerprint
+# LP2 p55 strict-interior matrices: 2013 DH worked-example fingerprint and an unselected 1,876 clock
 
-**Agent50, 28 November 2026. Classification: NEW EXACT SOURCE-INPUT OBSERVATION; UNVERIFIED CRYPTANALYTIC INTERPRETATION.** No unknown LP2 plaintext, working cipher inverse, address or source-authenticated determinant instruction is claimed. The established interpretation remains that p55 is unsolved. The reversible 2014-square Hill inverses were already tested and failed. The substantive new direction is a **source-derived exact matrix period** that numerically fits seven full-book ink-event cycles minus one, together with a cross-source spectral fingerprint. Neither supplies a working unknown-page inverse.
+**Agent50, 28 November 2026. Classification: NEW EXACT SOURCE-INPUT OBSERVATION; UNVERIFIED CRYPTANALYTIC INTERPRETATION.** No unknown LP2 plaintext, working cipher inverse, address or source-authenticated determinant instruction is claimed. The established interpretation remains that p55 is unsolved. The reversible 2014-square Hill inverses were already tested and failed. The strongest new original-input observation is a **complete GF29 spectral and characteristic-polynomial match to the specific Cicada 2013 worked Diffie–Hellman example**, on the source-constrained p55 3/5/3 interior matrices. Their center also has exact period **1,876**, but original-data controls put that order near a **1% null frequency**, and its direct original-page decryptions and broad feedback families fail. **Neither observation supplies an authenticated key or decrypts an unknown rune.**
 
 ## Why these original objects go together
 
