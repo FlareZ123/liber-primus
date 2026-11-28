@@ -91,6 +91,56 @@ The phrase length is the recovered field **e=3**.
 
 These are literal original-table edges. The high digit is zero in both tokens, so the low symbol directly carries the destination number. The observation does not rely on a language score over unknown ciphertext.
 
+### The complete NUMBERS/DIRECTION clause is an e+K=g state program
+
+The source phrase itself supplies a cleaner complete-clause construction than the long b-tail:
+
+```text
+THEIR NUMBERS ARE | THE DIRECTION
+       e=3        |      K=2
+```
+
+and:
+
+```text
+e + K = 3 + 2 = 5 = g.
+```
+
+So **THEIR NUMBERS ARE THE DIRECTION** is exactly a `g=5` word clause partitioned into an `e=3` prefix and a `K=2` tail.
+
+The p50 map respects both levels:
+
+```text
+ARE27 --1 MAP edge--> THEIR25
+```
+
+closes the e-word prefix, while the complete clause closes by exactly K map steps from its terminal word:
+
+```text
+DIRECTION29
+  -> 66
+  -> 25 = THEIR
+```
+
+or:
+
+```text
+P60^K(29) = P60^2(29) = 25.
+```
+
+Thus the signed instruction **THEIR NUMBERS ARE THE DIRECTION** carries its own recovered state geometry:
+
+```text
+prefix length  = e
+tail length    = K
+clause length  = g = e+K
+map depth from terminal DIRECTION back to THEIR = K.
+```
+
+This is a stronger causal read than treating the isolated word DIRECTION as an arbitrary map start.
+
+For completeness, charging all **81** recovered state-length × state-depth pairs over every contiguous signed-source window yields seven nonempty configurations. The `(length=g, depth=K)` configuration has exactly one hit, this clause. Because the 81-pair family is broad, this census is supporting specificity rather than a standalone probability claim.
+
 ### b=15 closes the entire signed tail from THE DIRECTION through OPENPGP
 
 The audited signed register continues after the prose through the explicit verification words:
@@ -190,7 +240,7 @@ WORDS ARE THE MAP    --q=4--> p50 closes MAP18 back to WORDS15
 THEIR NUMBERS ARE   --e=3--> p50 closes ARE27 back to THEIR25.
 ```
 
-This strongly favors reading p50 as the literal **MAP** named by the signed source and using signed **word numbers** as its addresses/directions. It is more constrained than treating “map” as a metaphor for an arbitrary later cipher.
+This strongly favors reading p50 as the literal **MAP** named by the signed source and using signed **word numbers** as its addresses/directions. The e/K/g decomposition of the complete NUMBERS/DIRECTION clause makes the relationship operational rather than merely lexical. It is more constrained than treating “map” as a metaphor for an arbitrary later cipher.
 
 The two closures also explain why MAP index18 is a useful continuation from the p47 terminal branch. The terminal transducer converges to lexical **THE MAP** with invariant MAP number18; applying the already established p50 map at that exact number immediately returns **WORDS15**, the first word of the q-length source instruction block.
 
