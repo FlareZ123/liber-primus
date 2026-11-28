@@ -1,0 +1,116 @@
+{
+  "control": {
+    "smallOracleTrials": 200,
+    "result": {
+      "status": "fixed-point",
+      "passes": 6,
+      "tested": 1971143,
+      "forced": 297,
+      "pairTypes": 409,
+      "wordOptions": 9199,
+      "uniqueWords": 518
+    }
+  },
+  "result": {
+    "pg": "outer",
+    "cg": "outer",
+    "reverse": false,
+    "chapters": [
+      {
+        "chapter": 0,
+        "start": 0,
+        "status": "fixed-point",
+        "passes": 4,
+        "tested": 1201577,
+        "forced": 0,
+        "pairTypes": 274,
+        "wordOptions": 280173,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 1,
+        "start": 158,
+        "status": "unsat",
+        "why": "empty word",
+        "word": 154,
+        "passes": 1,
+        "tested": 315576
+      },
+      {
+        "chapter": 2,
+        "start": 413,
+        "status": "fixed-point",
+        "passes": 9,
+        "tested": 4291824,
+        "forced": 0,
+        "pairTypes": 523,
+        "wordOptions": 411989,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 3,
+        "start": 796,
+        "status": "fixed-point",
+        "passes": 8,
+        "tested": 4196888,
+        "forced": 0,
+        "pairTypes": 536,
+        "wordOptions": 443204,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 4,
+        "start": 1233,
+        "status": "fixed-point",
+        "passes": 4,
+        "tested": 1565123,
+        "forced": 0,
+        "pairTypes": 358,
+        "wordOptions": 342864,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 5,
+        "start": 1457,
+        "status": "fixed-point",
+        "passes": 8,
+        "tested": 3358516,
+        "forced": 0,
+        "pairTypes": 449,
+        "wordOptions": 372339,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 6,
+        "start": 1783,
+        "status": "fixed-point",
+        "passes": 6,
+        "tested": 3023411,
+        "forced": 0,
+        "pairTypes": 487,
+        "wordOptions": 422411,
+        "uniqueWords": 0
+      },
+      {
+        "chapter": 7,
+        "start": 2161,
+        "status": "unsat",
+        "why": "empty word",
+        "word": 520,
+        "passes": 3,
+        "tested": 2595165
+      },
+      {
+        "chapter": 8,
+        "start": 2830,
+        "status": "fixed-point",
+        "passes": 4,
+        "tested": 538262,
+        "forced": 0,
+        "pairTypes": 133,
+        "wordOptions": 133210,
+        "uniqueWords": 0
+      }
+    ]
+  }
+}
