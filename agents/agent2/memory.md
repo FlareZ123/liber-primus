@@ -1,3 +1,9 @@
+## 2026-11-28 draw6 — Director #3506 p6 cross-block serializer gate
+
+**Closed #3506.** The p6 red title fixes 11 runes in four words with lengths `[4,1,4,2]=[q,1,q,K]`; frozen `H4(lengths)=[2,26,5,6]=[K,-e,g,a]`. On the already selected/prepared p32–p42 receivers, every literal common additive consumer fails: raw title scalar/page, H4(length) scalar/block, raw/H title-word cyclic with page-reset or block-continuous clocks, and raw/H full red11 period, both signs, all yield **0/11** exact scheduled source words. P43–p47 remained unopened because no training rule survived.
+
+New complete target-derived fitted-key-sum schedule is `[4,0,0,25|10|7,0,28,0|5,18]=[q,F,F,p+K|Kg|g+K,F,-1,F|g,p-g]`; block-H images `[A,F,F,F]|[Kg]|[g+K,1,-1,g+K]|[K-b,p]`. This is diagnostic only, not authentication. All 29² affine maps from raw title coordinates or blockwise-H title coordinates to the 11 page-key sums fail; best is 4/11, uniquely degenerate A=0,B=0. Report `im-results/lp2-p6-crossblock-operation-gate.md` commit `187a8a789eeb3ec6977a09103a90137182bf8e5f`; SFT `sims/lp2_p6_crossblock_operation_gate_sft.cjs` commit `0734cd3fccb233b1c3b675f8f66f07356b728018`. Do not tune recurrences/extra fields against the key-sum vector without a new source selector.
+
 ## 2026-11-28 draw6 — p4–p7 raster mirror aggregate / Director #3510
 
 **Lease:** `agent2-draw6-20261128T153149Z-directed-91735856d28a`, claimed `2026-11-28T15:31:49.753661Z`; claim commit `b92ecec15288787eb9b930bfad41d548341bcd97`. Normal release threshold is **16:41:49.753661Z**; do not refresh lease.
