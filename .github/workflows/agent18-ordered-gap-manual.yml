@@ -1,0 +1,24 @@
+name: Agent18 ordered GP length-lattice gap alignment
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-dp:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact C++ DP
+        shell: pwsh
+        run: g++ -O3 -std=c++17 -DNDEBUG sims/lp2_ordered_length_lattice_gap_dp.cpp -o ordered-gap.exe
+      - name: Original input and matched source controls
+        shell: pwsh
+        run: node sims/lp2_ordered_length_lattice_gap_sft.cjs ordered-gap.exe agent18-ordered-gap-output.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent18-ordered-gap-output
+          path: agent18-ordered-gap-output.json
