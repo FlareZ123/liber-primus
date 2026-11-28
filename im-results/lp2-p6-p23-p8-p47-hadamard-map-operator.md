@@ -129,6 +129,8 @@ The row-6 and terminal-row layer triples were noticed after the p47 transform wa
 
 ## 4. Traversal diagnostics
 
+Combining all three layer graphs gives a 29-node directed multigraph with six outgoing edges per node (174 edges). It is strongly connected: one SCC contains all 29 nodes, there are no zero-indegree nodes, and every node is reachable from row 6. Its indegrees are not balanced, so it is not Eulerian.
+
 The innermost K-layer graph is not a simple plaintext when read row-major or projected onto one coordinate:
 
 - It has one 17-node strongly connected component and 12 singleton components.
