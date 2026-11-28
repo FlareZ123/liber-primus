@@ -19,6 +19,24 @@ P55 has 17 punctuation-delimited groups totaling 76 GP29 runes. Deleting the two
 | Traces | 26, 4, 25 | **1, 22, 1** |
 | Roots of characteristic polynomial in GF29 | {10}, {2}, {24} | **{1,8,21}, {20,27}, {2,5,23}** |
 
+The **complete p55 matrices** in this frozen row-major interpretation are:
+
+    C0 = [19,10,12; 6,23,2; 27,24,17]
+    C1 = [ 5,28, 0,14,10;
+          19, 1, 5,13, 8;
+          21,20,15,23,27;
+          13, 8,12,18,10;
+           6,14, 6,15,12]
+    C2 = [2,2,18; 28,10,19; 5,11,18]
+
+The **complete characteristic polynomial factorizations**, in the source order and GF29, are:
+
+    char(C0) = (x-1)(x-8)(x+8)
+    char(C1) = (x+2)(x+9)(x^3 - 4*x^2 + 14*x - 7)
+    char(C2) = (x-2)(x-5)(x+6)
+
+The middle cubic is irreducible over GF29. The factors make the root claims executable and also show that the middle 5×5 is **not** a fully split/diagonalizable matrix over GF29. Its visible integer coefficients 4, 14 and 7 can be written in terms of the candidate values K=2, g=5 as K², K(g+K) and g+K, respectively; **that algebraic rewriting is retrospective and is not an independent prediction**.
+
 In source order, the ciphertext minus source determinant vector is **[−1, +2, +3]** in ordinary integer representatives, or **[28,2,3]** mod29. Its signed-orientation-free cyclic-distance magnitudes are exactly **[1,2,3]**. Simultaneously, the first p55 3×3 core has **all three** eigenroots **{1, +8, −8}**; the final 3×3 core has all three roots **{2,5,23}**. These are complete polynomial spectra, not cherry-picked roots from larger root sets. In independently documented historical 2013 Diffie–Hellman worked parameters, the latter three coincide as an **unordered** set with **(K,g,p)=(2,5,23)**, while **8** agrees with public value **A=8** in the first root set. **These DH role assignments were recognized after the computation.** A printed selector to order, name, or consume those eigenroots has not been found. That makes the spectral match a potentially useful candidate key packet, *not yet authentic key recovery*.
 
 The first and last p55 3×3 determinants also satisfy **23 = −6** and **27 = −2** mod29; mirroring **both** source and ciphertext 3×3 matrices changes their determinant signs but does not change the absolute cyclic-distance 1 and 3. Thus the distance pattern is insensitive to a *common* mirror representation. Other sign and ordering choices must not be postselected to manufacture an all-positive 1,2,3 vector.
