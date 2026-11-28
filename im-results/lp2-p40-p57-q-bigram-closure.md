@@ -1,0 +1,126 @@
+# P40/P57 source geometry emits the complete Q^1..28 signed-bigram exponent set
+
+**Agent45, 28 November 2026. Classification: exact post-discovery source/Q navigation closure with a complete finite exponent-shell control. No unknown LP2 body plaintext, body key, or terminal destination is claimed.**
+
+## Frozen upstream route
+
+This result composes only objects already independently fixed before the present check:
+
+1. Physical p3's marked red triad defines the field relation `u²=3u+8` over GF(29).
+2. Physical p15's lower red11 span minus solved p57's red opener factors exactly by that p3 polynomial, fixing the quotient `Q` with field value `E(Q)=[17,24]`.
+3. Existing Q navigation sends solved p56 to unknown p40 and p40's Q interval points to the unique terminal red23 punctuation on solved p57.
+4. The original p57 raster, under its solved instruction **SHED OUR OWN CIRCUMFERENCES**, has exactly five dot columns and circumference onion `[14,8,1]`. The terminal ornament has 23 dots.
+5. Physical p40 has exactly 231 runes, hence whole-page residue `231 mod29 = 28 = -1`.
+
+The present test asks one bounded question: do these already source-visible p40/p57 numbers select a non-arbitrary subset of powers of the fixed Q when the coordinates are read in the authenticated 2016 word register?
+
+## Source-selected exponent set
+
+The p40/p57 circuit supplies four values without opening any unknown black body:
+
+```text
+5   = number of columns in p57's terminal red23 ornament
+14  = first circumference shed from that ornament
+18  = 23 terminal dots - 5 columns
+28  = p40 whole-page rune count 231 mod29
+```
+
+So the fixed exponent set is
+
+```text
+S = {5,14,18,28}.
+```
+
+The first three values are visible geometry on the solved p57 receiver selected from p40; the fourth is the raw source length of the arriving p40 page. The values are not statistically independent — in particular 18 is derived from 23 and5 — and no independence claim is made.
+
+## Complete Q^1..28 charge
+
+For every exponent `n=1..28`, compute the fixed field coordinate
+
+```text
+Q^n = [x,y].
+```
+
+Use the established zero-origin authenticated-2016 word register only as a lexical lookup, obtaining the ordered word-identity pair `[word[x],word[y]]`. Then ask whether that ordered lexical pair occurs as an adjacent bigram **anywhere** in the exact signed 2016 plaintext.
+
+This distinction matters because words such as THE repeat. A hit means that the two coordinate-selected **word identities** form an ordered adjacent source bigram; it does not require `x` and `y` themselves to be consecutive source positions.
+
+Across all 28 powers there are exactly four hits:
+
+| exponent | Q coordinate | signed-source word identities | adjacent source bigram |
+| ---: | --- | --- | --- |
+| **5** | `[12,18]` | THE / MAP | **THE MAP** |
+| **14** | `[15,16]` | WORDS / ARE | **WORDS ARE** |
+| **18** | `[1,13]` | THE / WAY | **THE WAY** |
+| **28** | `[11,1]` | IS / THE | **IS THE** |
+
+The complete hit-exponent set is therefore exactly
+
+```text
+{5,14,18,28} = S.
+```
+
+No other `Q^n` for `1<=n<=28` produces any ordered adjacent lexical bigram from the signed source.
+
+## Exact clause reconstruction
+
+The four hits are not four unrelated common-word fragments. They assemble into two exact clauses in the authenticated message:
+
+```text
+Q^28 -> IS THE
+Q^18 -> THE WAY
+        --------
+        IS THE WAY
+
+Q^14 -> WORDS ARE
+Q^5  -> THE MAP
+        --------
+        WORDS ARE THE MAP
+```
+
+Those are the central signed instructions:
+
+```text
+LIBER PRIMUS IS THE WAY.
+ITS WORDS ARE THE MAP, ...
+```
+
+Thus the existing route now closes as
+
+```text
+p3/p15/p57 -> fixed Q
+solved p56 --ROAD23/base59--> p40
+p40 Q interval -> unique p57 terminal red23 receiver
+p57/p40 source geometry -> {5,14,18,28}
+Q^S -> complete adjacent-bigram hit set
+    -> IS THE WAY / WORDS ARE THE MAP.
+```
+
+This supplies a concrete Q consumer after the p40 arrival. It is stronger than isolated state-name coincidences because the source-selected exponent set equals the **entire** hit set in a closed 28-member shell.
+
+## Evidence boundary
+
+The equality is exact and reproducible, but it was recognized after Q, the p40/p57 circuit, the signed source, and the p57 geometry were already known. The `4/28` shell count is therefore a finite specificity control, **not** a discovery-wide p-value or probability of authorial intent.
+
+The result also shares substantial upstream structure with earlier Q/source observations. Do not multiply it statistically with Q's multiplication-matrix readout, the p56→p40 navigation, or the p40→p57 interval receiver.
+
+What changes is the solve-path interpretation: p40 no longer terminates only in a state-shaped red object. Its fixed Q route reaches a solved receiver whose source geometry emits exactly the four small exponents for which Q reads adjacent authenticated-source bigrams, and those four recover two literal instructions about Liber Primus and its words.
+
+What remains open is the decisive cryptanalytic step: **how "WORDS ARE THE MAP" selects a reversible operation on untouched unknown ciphertext.** This result does not authorize generic Q-power, word-index, page-address, or running-key sweeps. A next experiment should freeze a receiver/operator from this exact recovered instruction before reading its target.
+
+## Reproduction
+
+Run:
+
+```text
+node sims/lp2_p40_p57_q_bigram_closure_sft.cjs
+```
+
+The SFT reconstructs Q from the canonical p3/p15/p57 red spans, parses the exact signed 2016 plaintext, exhausts all powers `Q^1..Q^28`, charges the ordered lexical-bigram predicate, asserts the complete four-hit set, verifies p40's residue28 and p57's terminal23 annotation, and reconstructs both clauses.
+
+The original-raster geometry supplying five columns and circumference onion `[14,8,1]` is independently reproduced by:
+
+```text
+python sims/lp2_p57_dot_onion_sft.py
+python sims/lp2_punctuation_circumference_morphology_sft.py
+```
