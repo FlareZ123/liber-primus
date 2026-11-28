@@ -1,0 +1,9 @@
+# #3535 — exact occurrence/graph state gate
+
+The 43-word zero-origin register (HELLO at 0, no numeric signature) is conditional. All p47 SHED values live in 0..28. The previously published A/B/K cell outputs, lexical hit table, and terminal/K→rows8/9 convergence are discovery data, not a fresh blind target.
+
+Freeze the independent p50 base60 map and its existing clause-endpoint semantics. Test two distinct necessary conditions for a lossless occurrence handoff:
+1. The already closed q=4 WORDS ARE THE MAP block, e=3 THEIR NUMBERS ARE prefix, g=5 nested NUMBERS/DIRECTION clause and b=15 tail select exact literal signed indices. Enumerate all GP29-addressable lexical lifts (full 43 only for signed positions outside GP29), and count lifts surviving the *actual* frozen graph endpoint equations. Compare exact ordinal predictions from closed source intervals with the published p47 cells, not lexical matches.
+2. A word-only quotient can be a lossless map-state handoff only if its possible exact indices have identical subsequent map state, or a separately authorized restoration rule. Compute all same-word alias pairs in 0..28 and exact synchronous P60 orbit coalescence (pair-state repetition is the termination proof); report the distinct next addresses and whether ambiguity ever vanishes. Test the THE MAP branch explicitly; MAP18 is a singleton, THE aliases are not assumed interchangeable. Charge every occurrence of THE/IS/THEIR/ARE; include full-register aliases separately. No fitted phase, new radix, modulo reduction, graph-depth selection, or synonym substitution.
+
+If the source closure fixes an ordinal but p47 does not emit it, exact occurrence readout fails; if no source-selected restoration rule exists, preserve lexical navigation and quantify the missing information. Graph coalescence at a measured depth is a diagnostic, not permission to select that depth after the fact.
