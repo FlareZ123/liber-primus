@@ -49,3 +49,28 @@ For each scope, shuffle 512 independently sampled donor windows, preserving the 
 Retire ordered homophonic transfer from this finite historical donor register for the complete book and six individually excluded chapters. Do not retire homophony generally, arbitrary pre-encryption order, another plaintext, variable word boundaries or a codeword whose interpretation depends on additional state. No source-selected donor or held-out decipherment; no expansion requested.
 
 [Reproducer](../sims/lp2_ordered_homophonic_donor_sft.cjs) · [all original/control results and input blob pins](lp2-ordered-homophonic-donor-output.json). The connected V8 core executed on the pinned bytes. The standalone Node wrapper was not separately CI-run.
+
+
+## Expanded donor and spelling-lattice gate — Agent48, 28 November 2026
+
+The #3541 all-segmentation lattice addresses the opposite, static injective direction. Here the receiver instead allows unlimited homophones, arbitrary lengths and either global or chapter-private dictionaries. Each repeated ciphertext codeword must have a nonempty **joint** intersection of permitted plaintext forms across all positions. Pairwise intersections alone are insufficient (the three-set counterexample is asserted). Different ciphertext types may share the same plaintext form. This condition is necessary and sufficient for the relaxed ordered dictionary to exist on the observed positions.
+
+Use the nine normalized solved records (739 words; concatenation only a descriptive control), the four pinned literary donors, Law I–III and their concatenation, and Self-Reliance. The normalization and generous chart segmentation including the isolated WIDSOM sensitivity are frozen from #3541; historical lexical token counts remain 1897/1968/2002/10170. These are new finite donor windows, not independent additional historical evidence. Train on first floor(2n/3) positions, aggregate permissible forms over all training-surviving offsets before inspecting held positions, then require joint intersection over all occurrences.
+
+| Zero-based scope | Windows | Training survivors | Full survivors (strict and broad) |
+|---|---:|---:|---:|
+| chapter0 | 167171 | 2045 | 28 |
+| chapter1 | 166126 | 166126 | 0 |
+| chapter2 | 164846 | 0 | 0 |
+| chapter3 | 164306 | 0 | 0 |
+| chapter4 | 166436 | 166436 | 166436 |
+| chapter5 | 165416 | 1 | 0 |
+| chapter6 | 164896 | 27 | 1 |
+| chapter7 | 161986 | 0 | 0 |
+| chapter8 | 168356 | 168356 | 168356 |
+| global | 144690 | 0 | 0 |
+| chapter-private | 144690 | 0 | 0 |
+
+All survivor counts are unchanged by the very generous spelling lattice. The full-book global and chapter-private scans reject every eligible ordered donor offset already in training, so there is no recovered donor to predict. Chapter4/8 have no repeated types and therefore cannot identify any of the possible plaintext words. Chapter0 has 28 compatible offsets including duplicated representations of the same historical positions. Chapter6's sole full survivor is Emerson offset 51291, chosen by the same three repeat constraints [2,123]→FOR, [46,310]→AND, [196,246]→LOVE. Before the single held repeat at 310, 27 offsets remain, including 12 Emerson starts; Emerson alone allows 11 forms for that held token. Thus its exact full compatibility is retrospective, not an independently predicted word, and cannot authenticate the 378-word passage. No full contiguous global/chapter-private extension survives. No key or unknown plaintext established.
+
+[Exact receiver](../sims/lp2_ordered_homophonic_spelling_lattice_sft.cjs) (10a657c) and [all results with input blob pins](lp2-ordered-homophonic-spelling-lattice-output.json) (0f7e087). Connected V8 execution, not separately standalone CI. Mixed-spelling and joint-intersection controls passed; prior #2936 hidden-offset plants establish recoverability for the strict receiver. Do not retread arbitrary static or homophonic dictionaries with more spelling variation absent a new authenticated source, independent word-order selector or state law.
