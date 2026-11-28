@@ -137,6 +137,35 @@ signed indices 11..18
 
 This is a useful structural upgrade: the repeated-THE aliases are needed to identify the four lexical bigram hits, but the resulting clause reconstruction is independently coherent in the source's **actual contiguous coordinates**. It also gives the numbers-as-direction reading a literal interval interpretation rather than only four semantic labels.
 
+### P40's red-word geometry is the source-clause segmentation
+
+The coordinate envelope also closes back onto the independently selected p40 source object. P40's only red span is eight runes split into exactly two printed words of lengths
+
+```text
+[3,5].
+```
+
+The recovered signed interval11..18 has its original punctuation split at exactly the same word counts:
+
+```text
+IS THE WAY.              = 3 words
+ITS WORDS ARE THE MAP,   = 5 words
+                           --------
+                           8 words total.
+```
+
+So the p40 red object and the Q-recovered source interval share the exact segmentation
+
+```text
+p40 red word lengths = [3,5]
+signed clause blocks = [3,5]
+total                 = 8.
+```
+
+In the established state labels this is also `[e,g]` with total `A`. The state labels are not needed for the equality: the raw printed p40 word lengths and the raw signed-source punctuation already give it.
+
+The `[3,5]` red-length pattern is not manuscript-unique (p33 is the other exact red-length-[3,5] page), so it does not select p40 by itself. Here p40 was already independently selected by the Q/base59 and red-feature routes. The value of this equality is as a **receiver-first semantic cross-lock**: once p40 is fixed, its visible two-word red geometry literally maps the word counts of the source clause that the downstream Q powers recover.
+
 Thus the existing route now closes as
 
 ```text
