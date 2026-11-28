@@ -1,0 +1,599 @@
+{
+  "inputPins": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-transcription.txt",
+      "sha": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/latin-vulgate-gp-wholewords.txt",
+      "sha": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+    }
+  ],
+  "executionMs": 115320,
+  "output": {
+    "regressions": 2000,
+    "plants": [
+      {
+        "source": "Gibran",
+        "start": 18000,
+        "priv": false,
+        "seed": 301729,
+        "trainingEvents": 9532,
+        "fullEvents": 12801,
+        "training": [
+          {
+            "name": "Gibran",
+            "windows": 49537,
+            "hits": 1,
+            "examples": [
+              18000
+            ],
+            "maxFailure": 238,
+            "totalEvents": 2995834
+          },
+          {
+            "name": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 271,
+            "totalEvents": 13230623
+          },
+          {
+            "name": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 272,
+            "totalEvents": 19446320
+          },
+          {
+            "name": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 248,
+            "totalEvents": 10541785
+          }
+        ],
+        "conditionalKnown": 2438,
+        "conditionalHeld": 3269,
+        "causalRunes": 74,
+        "heldPages": 15
+      },
+      {
+        "source": "Shakespeare",
+        "start": 30000,
+        "priv": true,
+        "seed": 301730,
+        "trainingEvents": 9548,
+        "fullEvents": 12832,
+        "training": [
+          {
+            "name": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 252,
+            "totalEvents": 3851306
+          },
+          {
+            "name": "Shakespeare",
+            "windows": 204151,
+            "hits": 1,
+            "examples": [
+              30000
+            ],
+            "maxFailure": 278,
+            "totalEvents": 17267027
+          },
+          {
+            "name": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 269,
+            "totalEvents": 25468616
+          },
+          {
+            "name": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 245,
+            "totalEvents": 14003694
+          }
+        ],
+        "conditionalKnown": 0,
+        "conditionalHeld": 3284,
+        "causalRunes": 0,
+        "heldPages": 15
+      }
+    ],
+    "original": {
+      "shared": {
+        "trainEvents": 9535,
+        "fullEvents": 12815,
+        "scan": [
+          {
+            "name": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 266,
+            "totalEvents": 3415137
+          },
+          {
+            "name": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 326,
+            "totalEvents": 15119582
+          },
+          {
+            "name": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 301,
+            "totalEvents": 22285286
+          },
+          {
+            "name": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 235,
+            "totalEvents": 12398410
+          }
+        ],
+        "validation": [
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          }
+        ]
+      },
+      "private": {
+        "trainEvents": 9534,
+        "scan": [
+          {
+            "name": "Gibran",
+            "windows": 49537,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 266,
+            "totalEvents": 3415137
+          },
+          {
+            "name": "Shakespeare",
+            "windows": 204151,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 326,
+            "totalEvents": 15119582
+          },
+          {
+            "name": "Emerson",
+            "windows": 308372,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 301,
+            "totalEvents": 22285286
+          },
+          {
+            "name": "Latin Vulgate",
+            "windows": 191847,
+            "hits": 0,
+            "examples": [],
+            "maxFailure": 235,
+            "totalEvents": 12398410
+          }
+        ],
+        "validation": [
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          },
+          {
+            "fullHits": 0
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "k": 0,
+          "lo": 0,
+          "hi": 729,
+          "events": 722,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 61764,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 308,
+              "totalEvents": 4315484
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 216378,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 326,
+              "totalEvents": 16033410
+            },
+            {
+              "name": "Emerson",
+              "windows": 320599,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 308,
+              "totalEvents": 23186861
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 204074,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 235,
+              "totalEvents": 13180620
+            }
+          ]
+        },
+        {
+          "k": 1,
+          "lo": 729,
+          "hi": 1874,
+          "events": 1134,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 61348,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 266,
+              "totalEvents": 4666295
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 215962,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 303,
+              "totalEvents": 17487940
+            },
+            {
+              "name": "Emerson",
+              "windows": 320183,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 298,
+              "totalEvents": 25291238
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 203658,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 270,
+              "totalEvents": 14140988
+            }
+          ]
+        },
+        {
+          "k": 2,
+          "lo": 1874,
+          "hi": 3612,
+          "events": 1721,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 60755,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 264,
+              "totalEvents": 4324724
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 215369,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 314,
+              "totalEvents": 16623141
+            },
+            {
+              "name": "Emerson",
+              "windows": 319590,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 295,
+              "totalEvents": 23985571
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 203065,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 257,
+              "totalEvents": 13150260
+            }
+          ]
+        },
+        {
+          "k": 3,
+          "lo": 3612,
+          "hi": 5506,
+          "events": 1876,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 60599,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 277,
+              "totalEvents": 4062457
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 215213,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 312,
+              "totalEvents": 15323876
+            },
+            {
+              "name": "Emerson",
+              "windows": 319434,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 296,
+              "totalEvents": 22153849
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 202909,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 249,
+              "totalEvents": 12057267
+            }
+          ]
+        },
+        {
+          "k": 4,
+          "lo": 5506,
+          "hi": 6527,
+          "events": 1006,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 61472,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 260,
+              "totalEvents": 4699875
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 216086,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 301,
+              "totalEvents": 17668083
+            },
+            {
+              "name": "Emerson",
+              "windows": 320307,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 358,
+              "totalEvents": 25536986
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 203782,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 270,
+              "totalEvents": 14137130
+            }
+          ]
+        },
+        {
+          "k": 5,
+          "lo": 6527,
+          "hi": 7960,
+          "events": 1414,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 61060,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 262,
+              "totalEvents": 3988043
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 215674,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 311,
+              "totalEvents": 14953954
+            },
+            {
+              "name": "Emerson",
+              "windows": 319895,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 307,
+              "totalEvents": 21624378
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 203370,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 290,
+              "totalEvents": 11923503
+            }
+          ]
+        },
+        {
+          "k": 6,
+          "lo": 7960,
+          "hi": 9640,
+          "events": 1661,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 60813,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 261,
+              "totalEvents": 4747758
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 215427,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 286,
+              "totalEvents": 17969130
+            },
+            {
+              "name": "Emerson",
+              "windows": 319648,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 319,
+              "totalEvents": 26027586
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 203123,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 270,
+              "totalEvents": 14660924
+            }
+          ]
+        },
+        {
+          "k": 7,
+          "lo": 9640,
+          "hi": 12648,
+          "events": 2977,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 59485,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 287,
+              "totalEvents": 4519020
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 214099,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 310,
+              "totalEvents": 17476745
+            },
+            {
+              "name": "Emerson",
+              "windows": 318320,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 305,
+              "totalEvents": 25264317
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 201795,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 261,
+              "totalEvents": 14086381
+            }
+          ]
+        },
+        {
+          "k": 8,
+          "lo": 12648,
+          "hi": 12956,
+          "events": 303,
+          "scan": [
+            {
+              "name": "Gibran",
+              "windows": 62185,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 282,
+              "totalEvents": 4514718
+            },
+            {
+              "name": "Shakespeare",
+              "windows": 216799,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 299,
+              "totalEvents": 16999083
+            },
+            {
+              "name": "Emerson",
+              "windows": 321020,
+              "hits": 1,
+              "examples": [
+                156085
+              ],
+              "maxFailure": 295,
+              "totalEvents": 24408762
+            },
+            {
+              "name": "Latin Vulgate",
+              "windows": 204495,
+              "hits": 0,
+              "examples": [],
+              "maxFailure": 252,
+              "totalEvents": 13443324
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
