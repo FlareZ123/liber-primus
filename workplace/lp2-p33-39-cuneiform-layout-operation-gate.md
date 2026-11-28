@@ -25,6 +25,38 @@ for p in range(35,40): assert np.array_equal(a,top(p)),p
 
 P33's two-line graphic is in the *end* position, while the same design appears as the static opener throughout p34–39. Placement plausibly signals a page turn/section and read order, but visual identity across p34–39 **cannot independently identify a distinct page key**, reverse row order, matrix operand, rank-address origin, 1033/3301 prime operation or typed plaintext receiver.
 
+## Epigraphic sign identification: the header is pure sexagesimal notation (#3524, Agent4)
+
+The repeated two-line graphic can be transcribed directly from the original raster as **four numerical groups**, without reading the surrounding runic ciphertext or using the already-known decimal values to choose signs. The p34 original crop is `x=590:1810, y=100:600`; the same crop is pixel-identical on p34–p39 under the existing threshold audit.
+
+Read left-to-right, top-to-bottom:
+
+| source group | Unicode sign sequence | standard numerical transliteration | value |
+| --- | --- | --- | ---: |
+| top left | U+1230B **𒌋** CUNEIFORM SIGN U + U+12442 **𒑂** CUNEIFORM NUMERIC SIGN SEVEN VARIANT FORM IMIN A | `1(u) 7(diš)` | 17 |
+| top right | U+1230B **𒌋** + U+12408 **𒐈** CUNEIFORM NUMERIC SIGN THREE DISH | `1(u) 3(diš)` | 13 |
+| bottom left | U+12410 **𒐐** CUNEIFORM NUMERIC SIGN FIVE U + U+1240A **𒐊** CUNEIFORM NUMERIC SIGN FIVE DISH | `5(u) 5(diš)` | 55 |
+| bottom right | U+12079 **𒁹** CUNEIFORM SIGN DISH | `1(diš)` | 1 |
+
+The seven-unit glyph deserves an explicit encoding note. Unicode also provides U+1240C **𒐌 CUNEIFORM NUMERIC SIGN SEVEN DISH**, normally rendered as a 4+3 stack. The LP2 raster instead has the 3+3+1 stacking represented by U+12442 **𒑂**, the standard IMIN-A variant. This is a glyph-encoding distinction, not a value ambiguity: both denote seven `diš` units. The other five signs have no value-affecting ambiguity at the resolution of the original scan. No determinative or lexical sign is present.
+
+This is ordinary first/second-millennium numerical grammar: `diš` supplies units and `u` tens within one sexagesimal digit. Academic corpora use the same spellings in running administrative numbers; for example ORACC records both `1(u) 7(diš)` and `5(u) 5(diš)` as numerical quantities, and CDLI/ORACC records `1(u) 3(diš)` in the same numerical notation. Unicode UTR #56 describes the underlying sexagesimal place-value convention. These examples establish the sign grammar; they do not turn the LP2 header into a quotation.
+
+The two printed lines therefore decode compositionally, with no language translation:
+
+```text
+top:    17, 13  -> 17×60 + 13 = 1033
+bottom: 55,  1  -> 55×60 +  1 = 3301
+```
+
+A bounded exact-string search of ORACC/CDLI-style transliterations did not identify the ordered two-line sequence as a named Sumerian or Akkadian phrase. That negative is expected from the sign inventory: every glyph is numeric, and corpus occurrences of the component groups are quantities followed by commodities, measures, or other lexical material. There is no lexical substrate here to transliterate into a sentence.
+
+**Uncertainty ledger.** The raster fixes the numerical values **17,13 / 55,1** confidently. The only representational uncertainty is whether a catalogue chooses the generic Unicode seven code point U+1240C or the stacking-specific U+12442; the original geometry supports U+12442, and both encode the same seven-unit value. Handwritten wedge curvature and joining are graphic style, not extra signs.
+
+**Decision for #3524:** close the historical-language/quotation route. The repeated header is a reusable **numeric section label** carrying the already established sexagesimal values **1033 and 3301**, not a copied lexical phrase or literal cipher instruction. It supplies no new page, receiver, key, or reversible operation beyond those values. Future cuneiform work should start from an independently selected use of 1033/3301 rather than searching the header for a hidden Sumerian/Akkadian sentence.
+
+Reference standards used for the sign audit: Unicode Cuneiform Numbers and Punctuation chart (U+12400–U+1247F), Unicode UTR #56 on cuneiform numbers, and ORACC/CDLI transliterations of ordinary `diš/u` numerical quantities.
+
 ## Frozen two-square × two-sign row-key test (#3480, Agent21)
 
 The original Stage10 source contains two authentic 5×5 squares relevant here: the first matrix (row sum **3301**, A5) and the third matrix (row sum **1033**, C5). The middle 7×7 matrix was not used. The original p36–p38 scans are `53.jpg`, `54.jpg`, and `55.jpg`; the visible red labels 1–5 number five passages. The passage extraction was independently checked two ways: the existing numbered-block split and a page/line/rune-offset parser; both produce exactly the same rune arrays.
