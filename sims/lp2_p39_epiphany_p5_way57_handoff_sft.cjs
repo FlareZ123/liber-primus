@@ -559,7 +559,9 @@ assert.equal(p57ShedCount, 50);
 
 const B = signedWords.indexOf("THEIR");
 assert.equal(B, 19);
+assert.equal(gridTokens[B], "0X");
 assert.equal(grid.bytes[B], 33);
+assert.equal(base59Value(gridTokens[B]), 33);
 
 const p33FirstBody = pageWords(33)
   .filter((word) => word.start >= 10 && word.start < 91);
@@ -573,7 +575,23 @@ const p33ShedCount = p33FirstBody.reduce(
   0,
 );
 assert.equal(p33ShedCount, 39);
-assert.equal(p33ShedCount, 39);
+
+// Every p50 lookup used by the closed loop is a zero-high-digit cell. Thus
+// base59 and native base60 agree at every lookup; the route is radix-invariant.
+const loopMapCells = [
+  { address: B, token: gridTokens[B], value60: grid.bytes[B], value59: base59Value(gridTokens[B]) },
+  { address: 39, token: gridTokens[39], value60: grid.bytes[39], value59: base59Value(gridTokens[39]) },
+  { address: wayNumbers[1], token: gridTokens[wayNumbers[1]], value60: grid.bytes[wayNumbers[1]], value59: base59Value(gridTokens[wayNumbers[1]]) },
+];
+assert.deepEqual(
+  loopMapCells.map((entry) => [entry.address, entry.token, entry.value60, entry.value59]),
+  [
+    [19, "0X", 33, 33],
+    [39, "05", 5, 5],
+    [219, "0x", 59, 59],
+  ],
+);
+assert.ok(loopMapCells.every((entry) => entry.token[0] === "0"));
 
 console.log(JSON.stringify({
   schema: "lp2-p39-epiphany-p5-way57-handoff-v1",
@@ -614,6 +632,7 @@ console.log(JSON.stringify({
       runes: p33FirstBody.reduce((sum, word) => sum + word.values.length, 0),
       shedToPage: p33ShedCount,
     },
+    radixInvariantMapCells: loopMapCells,
     p39SelfPageToEpiphany: grid.bytes[39],
     p5WayGp0BackToPage: 57,
     route: [57, 50, 33, 39, 5, 57],
