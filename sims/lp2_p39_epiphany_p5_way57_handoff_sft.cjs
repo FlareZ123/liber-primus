@@ -167,6 +167,12 @@ assert.equal(grid.bytes[39], 5);
 assert.equal(base59Value(gridTokens[39]), 5);
 assert.equal(signedWords[grid.bytes[39]], "EPIPHANY");
 
+
+// Origin control is resolved upstream, before the final solved-page landing.
+// P50[39]=5 is zero-based EPIPHANY5; one-based EPIPHANY would be6.
+assert.equal(signedWords.indexOf("EPIPHANY"), 5);
+assert.notEqual(grid.bytes[39], signedWords.indexOf("EPIPHANY") + 1);
+
 // Charge the p39 self-page pointer against the already existing short
 // WAY-codeword family, reconstructed from original rune coordinates.
 const codewords = [
@@ -289,6 +295,13 @@ for (const word of uniqueSignedWords) {
   });
 }
 assert.equal(signedWords[2], "PATH");
+
+// The one-based PATH rival would be3 and would land on solved p56 (59-3).
+// It is retained explicitly, but upstream EPIPHANY and THEIR controls have
+// already selected zero origin before this arithmetic is evaluated.
+assert.equal(grid.bytes[wayNumbers[1]], 59);
+assert.equal(59 - 2, 57);
+assert.equal(59 - 3, 56);
 assert.deepEqual(
   primeMapPathCharge
     .filter((entry) =>
@@ -563,6 +576,44 @@ assert.equal(gridTokens[B], "0X");
 assert.equal(grid.bytes[B], 33);
 assert.equal(base59Value(gridTokens[B]), 33);
 
+
+// THEIR occurs twice. Charge both occurrences under zero- and one-based source
+// indexing against both live p50 radices. Only zero-based first-THEIR19 lands
+// inside the physical LP2 page range 0..57, at p33.
+const theirPositions = signedWords
+  .map((word, index) => word === "THEIR" ? index : -1)
+  .filter((index) => index >= 0);
+assert.deepEqual(theirPositions, [19, 25]);
+const bOriginCharge = [];
+for (const sourceIndex of theirPositions) {
+  for (const origin of [0, 1]) {
+    const address = sourceIndex + origin;
+    const token = gridTokens[address];
+    bOriginCharge.push({
+      sourceIndex,
+      origin: origin === 0 ? "zero" : "one",
+      address,
+      token,
+      base60: grid.bytes[address],
+      base59: base59Value(token),
+      bothPhysical:
+        grid.bytes[address] <= 57 && base59Value(token) <= 57,
+    });
+  }
+}
+assert.deepEqual(
+  bOriginCharge.filter((entry) => entry.bothPhysical),
+  [{
+    sourceIndex: 19,
+    origin: "zero",
+    address: 19,
+    token: "0X",
+    base60: 33,
+    base59: 33,
+    bothPhysical: true,
+  }],
+);
+
 const p33FirstBody = pageWords(33)
   .filter((word) => word.start >= 10 && word.start < 91);
 assert.equal(p33FirstBody.length, 21);
@@ -626,6 +677,7 @@ console.log(JSON.stringify({
   closedLoop: {
     p57ShedBodyToPage: p57ShedCount,
     signedB: B,
+    bOriginCharge,
     p50BToPage: grid.bytes[B],
     p33FirstBody: {
       words: p33FirstBody.length,
