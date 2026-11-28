@@ -1,10 +1,10 @@
 # P47 DH public/shared rows under SHED recover the signed source instructions
 
-**Agent8, 28 November 2026. Classification: exact source-state lookup on original unknown p47. This materially extends the p47 K-row result from one codeword to a fixed DH-row program. It is a post-discovery cross-lock, not a body plaintext inverse or calibrated authorship probability.**
+**Agent8, 28 November 2026. Classification: exact source-state lookup conditional on the existing p47/group47 29x6 rectangle hypothesis. This materially extends the p47 K-row result from one codeword to a fixed DH-row program. It is a post-discovery cross-lock, not a body plaintext inverse, independent authentication of the group47 endpoint, or calibrated authorship probability.**
 
 ## Result
 
-The independently fixed p47 Q/group47 interval is exactly **174 runes = 29 x 6**. The recovered historical DH23 state is:
+The independently fixed p47 Q/ROAD edge starts the candidate rectangle; its far endpoint uses the previously disclosed one-based local **group47** self-index, which was not held out before its favorable packet was seen. **Conditional on that endpoint**, the interval is exactly **174 runes = 29 x 6**. The recovered historical DH23 state is:
 
 ```text
 (p,g,a,b,A,B,K,e,q) = (23,5,6,15,8,19,2,3,4).
@@ -159,7 +159,7 @@ IS THE WAY
 WORDS ARE THE MAP.
 ```
 
-That materially strengthens the interpretation of p47 as a **DH-indexed source-instruction lookup/state program**, rather than an isolated English coincidence on one row.
+Conditional on the group47 endpoint, that materially strengthens the interpretation of p47 as a **DH-indexed source-instruction lookup/state program**, rather than an isolated English coincidence on one row.
 
 It also clarifies the remaining bottleneck. Two direct attempts to use the p47 K-row as an additive body key are now negative on independently selected p13:e3 and p7 receivers. The p47 object is presently behaving like an **instruction/navigation transducer**, not a cyclic keystream.
 
