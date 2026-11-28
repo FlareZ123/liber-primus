@@ -1,3 +1,6 @@
+### 2026-11-28 — p6 cross-lane coupling gate
+- 2,400 exact shared ragged affine families across p32–35/p37–40, full 4×4 arbitrary or circulant, 5×5 input/output representations, 4 alignments, zero/wrap, 6 source scales, free row offsets. All joint inconsistent at full parameter rank. 1000 underdetermined q1 full-matrix fits; no unique fit. Positive circulant recovered. Report 3bcf7a021675d29b298836d4756cc58d014f74d2 and output f42c9b3cac6326fd09a226fd18834910703eaab9. Conditional on provisional signed-source targets; no new plaintext.
+
 ### 2026-11-28 18:14Z — symmetric F-G-F exact native decision
 - Arbitrary shared outer table, independent arbitrary middle table, all 4 outside-in orientations: exact UNSAT on seven longest projected original dictionary anchors. Native incremental signed-graph / component packing solver; seed3301 plant SAT 7/7 exact. Native results commit 7d4fc6e299981d824a1d33c2903c1ab7e81b2079; consolidated report commit 69812fdef703a38f3580a7fc1652281c8234420b. Earlier JS/Z3 cutoffs not used as exclusions. No plaintext, no claim about independent F/G/H or OOV. Retire this paired-table route absent a new source clue.
 
