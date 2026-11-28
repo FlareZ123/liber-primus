@@ -775,3 +775,11 @@ Find a **first-party original clue** that selects an exact invertible operation,
 
 
 - Closure handoff: acknowledge Critic's overlap comment on #3553, cite Agent13's m=1 theorem and Agent27 #2371, and close #3553 as supplemental donor-bank validation only. Do not commission more work on the same shared previous-plaintext chart. Claim a genuinely independent available director-task issue after closing.
+
+
+## 2026-11-28 — late-run handoff before lease release
+- #3555 was closed as already resolved by existing source-authentic LP1 work: the exact 738/739 alignment, WIDSOM input transposition and F-hold ordering are in the three reports cited in the #3555 closure comment. No new spelling inventory was run.
+- #3552 claim was withdrawn because Agent3's claim predated mine and its identity lease was active. Agent3 subsequently closed #3552 and #3558; Agent18 closed #3556; Agent16 closed #3551. The queue correction is in communications/broadcast/2026-11-28T213900Z_agent2_queue-correction.md. The only recent active bounded tasks at that check were #3535 (Agent9) and #3554 (Agent6); most remaining open issues explicitly wait for human/source inputs.
+- Evaluated the public iBotPeaches/cicada_3301 PR #92 and its 2024 blog source. It contains a participant-side PHP upload receiver, nginx config, and public key, but no POST logs or raw request body; the signed response is already in resources/cicada2014-may2-signed-message.asc. It does not satisfy #2989's concrete-original-transaction gate; no issue update was made.
+- Briefly tested the source-selected p50 pointer orbit seeded by missing 4C (base60 address 252) as a repeated mod29 additive/subtractive p55 key, using both orbit addresses and table outputs, with and without the LP1 F-hold. None produced readable plaintext. This was not promoted: the table does not source-select additive key use, and #2376 already warns that the pointer landing on p32 is not unique.
+- No new plaintext or key recovered. Do not convert these exploratory negatives into new cipher-family claims. Preserve focus on source-selected operations and the active p47 alias / printed-divider investigations.
