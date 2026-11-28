@@ -72,6 +72,34 @@ solved p57 SHED -> 52
 
 This is a checksum/navigation loop, not a decryption. Its value is that the downstream p47 consumer is now a plain source-framing statistic—**receiving-fragment raw sum**—rather than the un-authenticated H serializer.
 
+## The receiving fragment is also a compact DH-state descriptor packet
+
+The same source-fixed five-rune receiving fragment has canonical page-local descriptors
+
+```text
+values        [1,10,27,11,3]
+length         5
+SUM mod29     23
+PRODUCT mod29  7
+center        27
+```
+
+Against the independently established 2013 state `(p,g,B,K)=(23,5,19,2)`, this is exactly
+
+```text
+length  = g       = 5
+SUM     = p       = 23
+PRODUCT = g + K   = 7
+center  = -K      = 27 mod29
+prefix  = B       = 19
+```
+
+The last two algebraic labels are derived from the same `g,K` pair and are therefore consistency checks rather than independent parameters. The important source facts are that the line wrap isolates prefix19 and a five-rune receiver, while the receiver's canonical SUM is23.
+
+The manuscript-wide framing charge is strong. Across all **41 five-rune receiving fragments**, p47/group47 is the **only** one with GP29 SUM23. It is consequently also the only one with the full `(SUM23, PRODUCT7, center27)` packet. Across **277 complete five-rune groups**, none match that three-field descriptor. No receiver contents were used to choose p47/group47: literal47 selected the page and the existing self-index grammar selected group47 first.
+
+This does not turn the packet into a decryption key. It does, however, make the independently isolated `M=19` much less arbitrary: the source-fixed p47 object simultaneously exposes the historical public state value **B=19** and a receiving packet whose first-order descriptor is **(g,p)**. Together with the five-core p49/p55 middles `[19,2]=[B,K]`, the closed navigation cycle is carrying a coherent DH-state vocabulary through source-selected structures.
+
 ## The same receiver has a deterministic forward SHED direction
 
 The five-rune receiving fragment is odd-length. Apply the exact recursive circumference operation that selected the p57 route in the first place:
