@@ -56,3 +56,8 @@ g++ -std=c++17 -O3 -march=native sims/lp2_p47_palindromic_feistel_allsecret_nati
 ```
 
 Results: [native output](lp2-p47-palindromic-feistel-allsecret-native-output.json); [earlier bounded JS output](lp2-p47-palindromic-feistel-allsecret-output.json). This rules out seven-anchor dictionary coverage for symmetric F–G–F outside-in ordinary-consumption substitution, not unrestricted three independent rounds, arbitrary out-of-vocabulary words, different pairings or literal-F interruptions. No unknown plaintext claimed.
+
+
+## Broader subsequent result
+
+The round-count-specific exclusions above are now subsumed for stationary ordinary pair networks by the [arbitrary pair-bijection native/state decision](lp2-arbitrary-pair-bijection-native-decision.md), which grants any 841-way permutation, arbitrary short periodic keys and several other state partitions. This stronger result does not charge F holds or arbitrary individual-rune transport.
