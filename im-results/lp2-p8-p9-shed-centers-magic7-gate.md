@@ -96,6 +96,33 @@ T Y EO H H H X B IA T G OE O T NG U L E S EA H D R NG ...
 
 Neither approaches solved native-GP calibration, and neither supplies a typed key/state/receiver. Therefore #3501's positive fork is not met and no disjoint prediction is opened.
 
+## Raw p26 five-rune key transfer — Director #3512
+
+A later source-selected route independently supplies p26's exact **unrotated** five-rune receiver `[13,28,8,27,1]`. Charge that object as a period-5 additive GP29 key on this already frozen 78-rune center stream, continuously from phase0, with exactly the two ordinary signs. No rotated codeword, phase, reversal, permutation, or per-word reset is opened.
+
+| fixed sign | center runes | native-GP score | IoC |
+|---:|---:|---:|---:|
+| − | 78 | **−1.44555907** | 0.03196803 |
+| + | 78 | **−1.50856555** | 0.03163503 |
+
+The solved-native floor remains **+0.70996519**. The minus sign improves the raw-center score from −1.66482782, but remains more than two score units below every solved-native calibration section; the plus sign is likewise decisively non-native. Both inverses restore all 78 original center runes exactly.
+
+The minus output begins:
+
+```text
+AE F G G L Y B NG OE H M L R IA G O O W G L ...
+```
+
+The plus output begins:
+
+```text
+OE IA OE TH OE D S H E I T E L D H F U D TH OE ...
+```
+
+Neither output provides coherent native plaintext or a typed state/key prediction, so #3512's disjoint-prediction fork does not open. This retires only **raw p26 [13,28,8,27,1] → continuous phase0 period5 → p8 SHED centers** under the two additive signs.
+
+Reproducer: `sims/lp2_p26_rawkey_p8_shed_centers_sft.cjs`.
+
 ## Consequence
 
 The exact 49-word seam and the literal SHED-center sequence remain reusable source facts. The 49↔49 dimensional match to the historical 7×7 square does **not** become an authored key schedule under this lowest-flexibility composition.
