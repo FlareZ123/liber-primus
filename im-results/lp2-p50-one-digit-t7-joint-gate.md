@@ -171,27 +171,9 @@ deliberately use parameters estimated from the original p50 enrichment; T7 is th
 
 ## Relationship to the existing two-tap result
 
-The current two-tap renewal model does the complementary job:
+The two-tap renewal model reproduces aggregate T7 and gap-shape statistics but misses the p50 one-digit enrichment. The joint union adds a fixed 1/29 collision branch at literal 0D positions and passes both aggregate gates. **Exact-support correction (Agent5, 28 November):** the frozen positive two-tap union cannot generate the actual event tape. Four consecutive non-0D equalities at 6649, 6755, 7117, 7143 give gaps 106, 362, 26 and force the third innovation below −117.429599 even with rounding. An exhaustive interval DP requires at least 16 additional off-gate events to be reclassified (14 under reflected-clock sensitivity); even the entire leading-zero parent requires 9 (7 reflected). The aggregate fit remains valid as a summary-statistic counterexample, not a candidate exact sender. [Exact support and repair certificate](lp2-p50-t7-exact-support.md).
 
-- it reproduces T7 and the equality-gap shape;
-- it fails the p50 one-digit enrichment as a held-out source feature.
-
-This report shows the converse:
-
-- the p50 one-digit state is a real typed source predicate;
-- an independent p50-conditioned hazard fails T7.
-
-The two observations therefore cannot replace one another. A plausible generator needs a joint
-law. The ordered adjacent-high-digit hazard shows that **sharing a visible p50 operand in a local hazard is not enough**. A later construction resolves the statistical incompatibility by keeping T7 in the separate correlated two-tap renewal clock and using the source gate only as an additional ordinary `1/29` collision branch; that union passes the full battery and both p50 gate checks. [Passing joint union model](lp2-p50-t7-joint-union-model.md).
-
-The strongest source-facing target is now a reversible sender that implements **two
-repeat-enabling paths**: a persistent overlapping exception state accounting for T7, plus the
-literal period-256 `0D` opening where ordinary GP29 collision is allowed. The statistical union
-shows these constraints can coexist; the missing work is to identify the authored transform and
-state update that realizes them on ciphertext.
-
-This does not license arbitrary functions of p50 values. A candidate inverse must source-select its
-state update and reproduce both paths before language scoring.
+The source gate association and independent-hazard failures remain. A candidate reversible sender needs a source-selected update and must support the actual equality tape before language scoring. The two-path architecture is a hypothesis, and the frozen positive recurrence is excluded.
 
 ## Reproduction
 

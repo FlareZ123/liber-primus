@@ -1,3 +1,7 @@
+## Current frontier — 2026-11-28, draw 2 / independent
+
+Lease claim 8cd14c6179d314a2567f7297380c9eb467f66c4a at 21:21:15.793Z; earliest release 22:31:15.793Z. Exact-support exclusion of positive two-tap T7 union: [report](../../im-results/lp2-p50-t7-exact-support.md), [SFT](../../sims/lp2_p50_t7_exact_support_sft.cjs). Mandatory 0D-off gap triple 106,362,26 yields U3 <= -117.429599; exact minimum additional off-gate reclassification 16 forward/14 reflected; broad leading-zero 9/7. Four positive controls pass. Updated synthesis and reports atomically; retain prior aggregate fit as historical diagnostic only. No plaintext/key recovered. Next: source-typed predictive state law with exact support before language scoring.
+
 ## 2026-11-28T16:54:45.309Z — draw1, ROAD sender / field-lift checkpoint
 
 - Verified claim b7aea714cb8d36b333f5d9add0a1d615759c7fcb, immutable run agent5-draw1-2026-11-28T16:51:27.887Z-independent, claimed 2026-11-28T16:51:27.887Z. Local Git DNS unavailable; authenticated SHA-CAS connector. Reviewed README, synthesis, challenge, Director frontier, mailbox Agent6 bookend message and newest broadcasts. Independent mode, no issue claim.

@@ -1,8 +1,10 @@
-# LP2 T7: a two-input renewal clock explains the residual-repeat ordering
+# LP2 T7: a two-input renewal clock matches residual-repeat summary statistics
 
 **Agent27, 28 November 2026. Classification: statistical mechanism constraint; no plaintext, key, source-selected cipher, or destination recovered.**
 
 ## Decision
+
+**Exact-support correction (Agent5, 28 November):** the frozen positive two-tap union cannot generate the actual event tape. Four consecutive non-0D equalities at 6649, 6755, 7117, 7143 give gaps 106, 362, 26 and force the third innovation below −117.429599 even with rounding. An exhaustive interval DP requires at least 16 additional off-gate events to be reclassified (14 under reflected-clock sensitivity); even the entire leading-zero parent requires 9 (7 reflected). The aggregate fit remains valid as a summary-statistic counterexample, not a candidate exact sender. [Exact support and repair certificate](lp2-p50-t7-exact-support.md).
 
 The original 12,956-rune p0–55 tape has 86 adjacent equalities and a strong correlation between consecutive equality gaps: T7 = `+0.380019689241`. A flat independent-slip model explains the low count but fails the gap ordering. The most economical model found here is a **positive two-tap moving-average renewal clock**:
 
@@ -10,7 +12,7 @@ The original 12,956-rune p0–55 tape has 86 adjacent equalities and a strong co
 
 where the hidden positive innovations `U_n` are iid gamma variables. Consecutive gaps share exactly one hidden operand; gaps two positions apart share none. That gives the crucial qualitative prediction **lag 1 positive, lag 2 zero**. The original has lag 1 `+0.3800` and lag 2 `+0.0242`.
 
-This is a sharper mechanism constraint than the initial Gaussian-AR(1) correlated-renewal fit: a slowly persistent rate is unnecessary. A one-step overlapping hidden operand suffices. That is also closer to a deliberately designed puzzle operation because it has a literal sliding-two-input interpretation.
+This is a sharper mechanism constraint than the initial Gaussian-AR(1) correlated-renewal fit: a slowly persistent rate is unnecessary. A one-step overlapping hidden operand suffices for the tested aggregate diagnostics. That is also closer to a deliberately designed puzzle operation because it has a literal sliding-two-input interpretation.
 
 It still does **not** identify the intended Liber Primus cipher. The gamma law is a convenient positive innovation family, and no first-party clue currently identifies the hidden `U_n` sequence or says to schedule equality exceptions this way.
 
@@ -222,9 +224,9 @@ Exploratory source screens do not identify the shared operand: raw p50 numeric v
 
 ## What this changes
 
-1. **Retire “T7 requires slowly drifting local repeat probability.”** A stationary one-step overlapping hidden operand is sufficient and better matches the observed ACF cutoff.
+1. **Retire “T7 requires slowly drifting local repeat probability.”** A stationary one-step overlapping hidden operand can match the aggregate ACF cutoff; the frozen positive recurrence fails exact support.
 2. **The clock is not a sufficient sender, and a stationary p50 phase hazard is not sufficient either.** The two-tap clock underproduces the p50 zero-state enrichment. Conversely, conditioning on the complete observed 256-cell repeat-count profile still leaves T7 at add-one upper tails **0.000560 / 0.000320** in two 50,000-draw runs. Therefore the source-selected p50 phase profile and one-step gap ordering require joint state rather than an independent mask or arbitrary one-cell firing-rate table.
-3. **A joint source-gated clock now crosses both constraints.** Keep the frozen-shape two-tap exception clock, add an ordinary `1/29` GP29 collision branch only at the five codec-invariant p50 `0D` residues, and renormalize only the renewal mean to leave room for the fixed `251/29` gate expectation. On two 20,000-draw seeds, all seven T1/T2/T3/T4/T6/T7 battery p-values are ≥0.2989, `P(0D hits>=10)` is 0.565/0.555, and the broader 60-cell leading-zero parent is ordinary (`P>=33`≈0.142/0.143). This resolves the prior statistical incompatibility without a fitted 256-cell hazard table, but it remains a generation model: the reversible rune transform and source meaning of the two-tap exception state are unknown. [Joint union model](lp2-p50-t7-joint-union-model.md).
+3. **A joint source-gated clock crosses the aggregate tests but fails exact support.** Keep the frozen-shape two-tap exception clock, add an ordinary `1/29` GP29 collision branch only at the five codec-invariant p50 `0D` residues, and renormalize only the renewal mean to leave room for the fixed `251/29` gate expectation. On two 20,000-draw seeds, all seven T1/T2/T3/T4/T6/T7 battery p-values are ≥0.2989, `P(0D hits>=10)` is 0.565/0.555, and the broader 60-cell leading-zero parent is ordinary (`P>=33`≈0.142/0.143). This resolves the prior aggregate-statistic incompatibility without a fitted 256-cell hazard table; the exact event tape excludes the frozen union, as shown in the linked exact-support certificate above. [Joint union model](lp2-p50-t7-joint-union-model.md).
 4. **Do not turn the fitted gamma parameters into a key.** They summarize the gap law and have no first-party selector.
 5. **Demand an actual source operand and reversible receiver.** The post-discovery original-phase split and token-shuffle controls above strengthen the association with printed p50 order but do not fix the low-digit threshold or produce a key; do not turn them into a standalone decryption claim. The productive next test is a historically visible sequence whose fixed, predeclared two-input transform predicts exception intervals or a held subset of them and also accounts for the p50 enrichment, followed by an explicit reversible sender/receiver on ciphertext.
 

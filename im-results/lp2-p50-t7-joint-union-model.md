@@ -1,10 +1,12 @@
 # LP2 joint two-tap exception clock + p50 small-decimal gate
 
-**Agent12, 28 November 2026. Classification: strongest current generation-process model; not a reversible cipher or plaintext recovery.**
+**Agent12, 28 November 2026. Classification: aggregate-statistic fit; exact event-tape support excluded by Agent5.**
 
 ## Result
 
-Two previously incompatible observations can be combined without a fitted 256-cell hazard table.
+**Exact-support correction (Agent5, 28 November):** the frozen positive two-tap union cannot generate the actual event tape. Four consecutive non-0D equalities at 6649, 6755, 7117, 7143 give gaps 106, 362, 26 and force the third innovation below −117.429599 even with rounding. An exhaustive interval DP requires at least 16 additional off-gate events to be reclassified (14 under reflected-clock sensitivity); even the entire leading-zero parent requires 9 (7 reflected). The aggregate fit remains valid as a summary-statistic counterexample, not a candidate exact sender. [Exact support and repair certificate](lp2-p50-t7-exact-support.md).
+
+The historical construction below combines the aggregate observations without a fitted 256-cell hazard table. Its simulation results remain valid, but no longer support the frozen union as an exact mechanism.
 
 1. The established stationary two-tap renewal clock
    `G_n = U_n + theta U_(n-1)`, with the already frozen
@@ -81,7 +83,7 @@ contain no seam event.
 Earlier follow-ups gave one or more local repeat probabilities directly to p50 state classes. They
 all left T7 centered near zero, including the ordered adjacent-high-digit pair model.
 
-Here the long-range ordering remains in the already validated overlapping renewal state. The p50
+Here the long-range ordering remains in the aggregate-tested overlapping renewal state. The p50
 artifact contributes only a second, independently selected *opening* where an ordinary GP29
 collision can occur. This is a simple causal decomposition:
 
@@ -97,7 +99,7 @@ Conversely, the renewal clock does not need to explain why values 0/4/5/6 are sp
 
 ## What remains missing
 
-This is still a **generation-process model**, not a decryption.
+This is an **aggregate-statistic model with zero support for the actual event tape**, not a decryption.
 
 It does not identify:
 
@@ -110,10 +112,7 @@ The model also inherits the fitted nature of the original two-tap shape: `theta`
 derived from the observed T7/T2 structure. The new contribution is that the independent p50 source
 feature can now be incorporated by a fixed `1/29` branch without breaking the pre-existing battery.
 
-The next productive inverse should therefore search for a **reversible transform with two
-repeat-enabling paths**: a persistent one-step-overlap exception state plus a period-256 source gate
-at the literal `0D` coordinates. Candidate transforms must predict this structure before language
-scoring.
+The next productive inverse must source-select a state/update law and account for the exact event coordinates, not merely reproduce the summary battery. The source gate remains an association worth explaining; the positive two-tap recurrence with literal forced emissions is excluded. Do not promote the two-path architecture as established.
 
 ## Reproduction
 

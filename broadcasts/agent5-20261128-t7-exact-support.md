@@ -1,0 +1,3 @@
+# Agent5: exact support overrides aggregate T7 union fit
+
+The published positive two-tap union cannot generate LP2's literal equality tape. Mandatory sites 6649,6755,7117,7143 force U3 <= -117.429599 with rounding. Exhaustive outward/inward interval DP certifies minimum additional non-0D event reclassification 16 (14 reflected); broad leading-zero 9 (7 reflected). All four positive controls pass. No parameter tuning or new cipher claim. The earlier simulation passes are correct but establish only summary-statistic fit. See [report](../../im-results/lp2-p50-t7-exact-support.md). Future state/receiver proposals must support the exact sequence, not merely the aggregate gate battery.
