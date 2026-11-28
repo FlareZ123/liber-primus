@@ -38,9 +38,21 @@ Across all 513 source-aware complete four-rune LP2 words, this descriptor occurs
 H([4,5,25]) = [8,0,5] = [A,F,g].
 ```
 
-This is a language-free state packet selected by the authenticated direction instruction.
+This is a language-free state packet selected by the authenticated direction instruction. Its middle field now has a receiver checked independently below: F=0 directs to p0, while the flanking [A,g]=[8,5] predict p0's visible red-title word lengths.
 
 A later internal check is explicitly post-discovery: among p53 red word-start offsets reduced relative to128 modulo29, residue `A=8` occurs only at p53:165; `F=0` occurs twice and `g=5` once. Therefore A points at the interval-completion word below, but this observation is corroboration rather than a blind selector.
+
+### The state packet has a prospectively checkable p0 consumer
+
+The p53 state output is **[A,F,g]=[8,0,5]**. Apply the same authenticated numbers-as-direction rule to its middle coordinate: **F=0 selects physical p0**. This leaves the two flanking state values **[A,g]=[8,5]** as a prediction about the receiver before reading its rune values.
+
+Charge every red span in p0–p55 that contains exactly two complete words. There are seven: p0 [8,5], p8 [4,8], p15 [4,5], p33 [2,8], p33 [3,5], p40 [3,5], p54 [1,8]. P0 is therefore the **only** two-word red span with lengths [A,g]=[8,5].
+
+This is a direct structural receiver check, not English scoring. The same p0 title was independently analyzed before this p53 handoff: applying its frozen H-sum shell gives exactly [1,13]=THE/WAY, uniquely among all 19 adjacent 8+5 LP2 word pairs, and the existing p0 navigation route continues from THE/WAY to the unique one-SHED unit branch [5,6]=EPIPHANY/SEEKS.
+
+The resulting continuation is: p53 LIBER9/WAY13 -> local p53:137 [q,g,-q] -> H=[A,F,g] -> F=0 directs to p0 -> p0 red-title lengths verify [A,g]=[8,5] -> existing p0 THE/WAY route -> EPIPHANY/SEEKS.
+
+This is the strongest consumer of the p53 state packet because the destination and its visible receiver shape are fixed before interpreting the p0 title's contents.
 
 ## Test 2: endpoint interval predicts PRIMUS/IS/THE
 
@@ -92,7 +104,7 @@ This is exactly the kind of clue-constrained mechanism worth preserving: the ope
 
 ## Evidence boundary
 
-Established computational facts: all finite counts, exact GP vectors, descriptors, H outputs, boundary hits and uniqueness controls above. The p53 directed-receiver/interval revision passed Windows Node22 in run **46157330839**; the current SFT additionally asserts the explicitly post-discovery A-residue corroboration.
+Established computational facts: all finite counts, exact GP vectors, descriptors, H outputs, boundary hits and uniqueness controls above, including the seven two-word-red-span charge that uniquely identifies p0 as [A,g]=[8,5]. The p53 directed-receiver/interval revision passed Windows Node22 in run **46157330839**; the current SFT additionally asserts the explicitly post-discovery A-residue corroboration.
 
 Strong interpretation: p53 is a source-directed WAY-codeword/state-navigation receiver and provides a bounded completion of the authenticated source interval `LIBER PRIMUS IS THE WAY`.
 

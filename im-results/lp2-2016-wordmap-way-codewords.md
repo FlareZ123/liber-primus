@@ -441,6 +441,8 @@ H([q,g,-q]) = [8,0,5] = [A,F,g].
 
 The first component also gives a post-discovery internal cross-lock: among the 12 word starts in the same red block, local start residue `A=8 mod29` occurs only at **p53:165**. `F=0` remains ambiguous (two starts) and `g=5` has one different start, so the route does not hide those controls.
 
+More importantly, the full state output has a prospective external consumer. Read its middle state value under the already authenticated direction rule: **F=0 selects p0**. The remaining flanks predict receiver shape **[A,g]=[8,5]**. Across all seven red spans containing exactly two complete words, p0 alone has word lengths [8,5]. Its pre-existing H-sum shell then reads [1,13]=THE/WAY, uniquely among all 19 adjacent 8+5 LP2 pairs, and the older p0 route continues to [5,6]=EPIPHANY/SEEKS. Thus p53 now hands off to an independently characterized p0 receiver without choosing p0 for semantic quality.
+
 ### The same endpoints predict the authenticated source interval
 
 Independently of that state readout, source positions9 and13 bound the already authenticated five-word clause
