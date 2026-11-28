@@ -1,0 +1,140 @@
+{
+  "sourceLengths": [
+    {
+      "name": "resources/control/shakespeare_first300k.txt",
+      "n": 217106
+    },
+    {
+      "name": "resources/control/gibran_prophet_58585.txt",
+      "n": 62492
+    },
+    {
+      "name": "resources/control/emerson_essays_2944.txt",
+      "n": 321327
+    },
+    {
+      "name": "resources/external/2013-liber-al-bookcode-I.txt",
+      "n": 6958
+    },
+    {
+      "name": "resources/external/2013-liber-al-bookcode-II.txt",
+      "n": 7059
+    },
+    {
+      "name": "resources/external/2013-liber-al-bookcode-III.txt",
+      "n": 7484
+    },
+    {
+      "name": "resources/control/blake_song_of_liberty_train.txt",
+      "n": 2001
+    },
+    {
+      "name": "resources/control/cicada2012_blake_chorus.txt",
+      "n": 593
+    },
+    {
+      "name": "solved/0_warning",
+      "n": 184
+    },
+    {
+      "name": "solved/0_welcome",
+      "n": 515
+    },
+    {
+      "name": "solved/0_wisdom",
+      "n": 157
+    },
+    {
+      "name": "solved/0_koan_1",
+      "n": 780
+    },
+    {
+      "name": "solved/0_loss_of_divinity",
+      "n": 755
+    },
+    {
+      "name": "solved/jpg107-167",
+      "n": 319
+    },
+    {
+      "name": "solved/jpg229",
+      "n": 89
+    },
+    {
+      "name": "solved/p56_an_end",
+      "n": 85
+    },
+    {
+      "name": "solved/p57_parable",
+      "n": 95
+    }
+  ],
+  "models": [
+    {
+      "q": 8,
+      "L": 18,
+      "maxRedraws": 2,
+      "patterns": 172,
+      "sourceWindows": 627710,
+      "cipherWindows": 12939,
+      "exactChecks": 2416,
+      "signatureLookups": 107966120,
+      "hits": [],
+      "milliseconds": 22323
+    },
+    {
+      "q": 13,
+      "L": 22,
+      "maxRedraws": 2,
+      "patterns": 254,
+      "sourceWindows": 627642,
+      "cipherWindows": 12935,
+      "exactChecks": 3547,
+      "signatureLookups": 159421068,
+      "hits": [],
+      "milliseconds": 32526
+    }
+  ],
+  "sourceBlobs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/external/2013-liber-al-bookcode-I.txt",
+      "sha": "64876892683fab1467481fe87d85743a8ea17982"
+    },
+    {
+      "path": "resources/external/2013-liber-al-bookcode-II.txt",
+      "sha": "cb4353b080d7584441f85502aeccb60796e6fe0f"
+    },
+    {
+      "path": "resources/external/2013-liber-al-bookcode-III.txt",
+      "sha": "36e716252a271d31f5c4ba25b3cb78199ccc1114"
+    },
+    {
+      "path": "resources/control/blake_song_of_liberty_train.txt",
+      "sha": "c8d8afda002f2585ce64a959c26c20d24a5c990b"
+    },
+    {
+      "path": "resources/control/cicada2012_blake_chorus.txt",
+      "sha": "3e695c3f6ab11ea20b9462e6be5b0633982a351b"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    }
+  ]
+}
