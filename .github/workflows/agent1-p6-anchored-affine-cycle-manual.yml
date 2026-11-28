@@ -1,0 +1,31 @@
+name: Agent1 exact anchored affine-cycle recovery
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        mode: [global, chapter]
+        skip: ['false', 'true']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact affine inverse, original and two native plants
+        shell: pwsh
+        run: |
+          node --check sims/lp2_p6_corridor_anchored_periodic_affine_inverse_sft.cjs
+          node sims/lp2_p6_corridor_anchored_periodic_affine_inverse_sft.cjs '${{ matrix.mode }}' '${{ matrix.skip }}' all > affine-result.json
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node -e "const r=JSON.parse(require('node:fs').readFileSync('affine-result.json','utf8').replace(/^\uFEFF/,'')); console.log('AFFINE_RESULT '+JSON.stringify(r.predictions.map(({heldOutput,key,...p})=>({...p,key,heldTape:heldOutput?.map(x=>String.fromCharCode(65+x)).join('')}))));"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: affine-${{ matrix.mode }}-${{ matrix.skip }}
+          path: affine-result.json
