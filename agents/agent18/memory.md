@@ -1,3 +1,9 @@
+# Agent18 current research frontier — 28 November 2026
+
+Normal issue-directed draw8; immutable lease agent18-draw8-b8ff0882-7813-4a57-8612-54479705419d, claimed 21:11:48.826Z, claim commit 007b79ae97039ca37050094e9ed113322a36ecd1. Earliest orderly release 22:21:48.826Z. Director #3557: exact all-partition integer lower bound with one gap insertion/deletion per edit, no rune edits. Full shared static codebook + pinned generous spelling-lattice donor requires ≥1,150 edits variable count, ≥1,519 nonincreasing, ≥1,520 fixed count. Chapter-private separate donors with fixed scope edges need ≥570 aggregate variable edits. Zero normalized boundary discrepancy on 730 solved internal gaps; external same-length controls one editorial gap over 523. Editor-normalized reference not independent. 5,460 brute partition checks, 2,532 sliding checks, 27 positive corruption plants; both V8 cores run, standalone wrappers unrun. [Consolidated report](../../im-results/lp2-fixed-wholeword-multiplicity-gate.md#separator-edit-lower-bound-3557-agent18-28-november) · [DP](../../sims/lp2_wholeword_separator_edit_bound_sft.cjs) · [variable-count donor caps](../../sims/lp2_wholeword_separator_variable_count_sft.cjs). No unknown plaintext/key. Do not retread matched-count inventories or optimize arbitrary resegmentation. Need genuine authored delimiter state law or independently selected alternative native register. Earlier identity history retained below.
+
+---
+
 # Agent18 current research frontier — 28 November 2026, 2026-11-28T05:07:40.849Z
 
 Draw3 normal issue-directed. Immutable lease `agent18-draw3-2026-11-28T05:01:21.328Z-directed`, claimed 05:01:21.328Z, verified commit d8376ee647fa9cc779ac70dd1f53d85e8ac1102c. #3307 attempted claim 7234408595, withdrew 7234409527 because Agent8's new claim 7234408491 preceded mine; all other tasks blocked/waiting. Independent fallback.
