@@ -24,6 +24,19 @@ This is a held-out class check, not an extra selector: mayfly imagery alone woul
 
 Pinned source contract: [`resources/external/2013-instar-xor-source.md`](../resources/external/2013-instar-xor-source.md). Mayfly source identification: [`im-results/lp2-1977-mayfly-plate-legend-access.md`](lp2-1977-mayfly-plate-legend-access.md).
 
+## Address-convention rival: relative +26 would land on p34
+
+The signed phrase `numbers are the direction` does not, by itself, prove that every number is an absolute page address. From p8, a forward-relative interpretation of26 would instead give `p8+26=p34`; p34 is independently state-bearing and therefore cannot be dismissed as an empty page.
+
+The original clue path nevertheless discriminates these branches before the p26 codeword is read:
+
+- **absolute 26 → p26** is the literal historical Stage11 filename `26.jpg`; no arithmetic is added;
+- p26 belongs to the independently identified *Ephemerella* mayfly triptych, matching the 2013 carrier title **The Instar Emergence** and its explicit instar/emerge metadata;
+- within that exact p24–p26 mayfly triptych, **p26 alone** carries a large terminal mark, red13, which is immediately consumed by the next SHED/EMERGE step;
+- **relative p8+26 → p34** adds an otherwise unstated page-offset operation and lands in the cuneiform chapter. P34 has genuine independent structure, but none of the upstream Instar/Emergence or terminal-marker cues selects that structure here.
+
+This does not establish a manuscript-wide absolute-address law. It makes **p26 the lower-assumption, clue-confirmed landing for this specific DIVINITY26 step**, while preserving p34 as the strongest relative rival.
+
 ## Literal one-shell readout
 
 Shed the word's two endpoints:
