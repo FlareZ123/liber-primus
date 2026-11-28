@@ -1,35 +1,27 @@
-# P8–P14 tree chapter: six detached copies and a connected p8 lead-in
+# P8–P14 tree chapter: raster connectivity is not an authored transition
 
-**Original-pixel connectivity audit, extended by Agent13 on 28 November 2026.** Classification: source-image structural evidence plus a provisional human-solve-path interpretation. No rune values, language score, fitted key, or leaf permutation is used.
+**Decision (Agent13, 28 November 2026):** the earlier exact threshold-250 component observation remains true, but the stronger connected-to-detached (EMERGE) interpretation is now unsupported. A realistic, unchanged-art JPEG render-phase control independently reproduces the same binary connectivity class. No unknown plaintext, key or body operator is established.
 
-## Decision
+## Discriminating render-phase experiment
 
-The repeated tree motif on physical LP2 pages p8–p14 is not topologically uniform:
+Use the original seven JPEGs and the established 550×2350 margin crops. Register the right crop by +16 pixels in x. Fix two dark anchor boxes away from the weak junction, choose each darkest pixel (row-major ties), and find the minimum integer threshold T connecting these anchors when including pixels of luminance strictly below T. Four- and eight-neighbor connectivity agree. The same registered source anchors are used after Gaussian smoothing, without optimizing the threshold to a semantic label.
 
-- **p8 is the connected lead-in.** At grayscale threshold 250, its upper right twig joins the main tree component.
-- **p9–p14 have the detached three-tip twig.** All six later pages preserve the main/twig component split at threshold 250.
-- The six later images form two exact alternating grayscale-copy groups: **p9/p11/p13** are identical right-margin crops; **p10/p12/p14** are identical left-margin crops.
-- The p8 crop is a near-copy of the later left-margin tree: its threshold-250 binary mask agrees with p10 at **99.0675%**, but 12,053 pixels differ and the twig connectivity changes.
+| Original page group | Raw | σ=.4 | σ=.6 | σ=1 | σ=2 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| p8 | 250 | 249 | 248 | 247 | 237 |
+| p9/11/13 | 253 | 252 | 252 | 250 | 238 |
+| p10/12/14 | 252 | 251 | 250 | 247 | 237 |
 
-The previously counted 29-terminal motif is retained; this audit measures connectivity and image repetition, not a fresh endpoint census. The 26+3 main/twig split is therefore repeated across **p9–p14**, not universally across all seven pages.
+At T=249 all plates are detached; at T=253 all plates are connected. In the same-side p8/p10 comparison, the bottleneck differs by only two of 256 raw levels and vanishes entirely under σ=1 and σ=2 smoothing. The right/left copies of the unchanged later stencil themselves differ by one raw level.
 
-This changes the interpretation of the earlier p8 control. The p8 comparison did correctly reject the claim that p8 itself has a stable detached 26+3 component split. It did not invalidate the later chapter pattern: the detached structure is reproduced on six consecutive pages after p8.
+**Constructive nuisance counterexample:** take only p10/27.jpg's original grayscale crop (absolute x240..439, y1320..1735), aligned to the native 8×8 DCT grid. Preserve its ink exactly. Place the crop at each of the 64 possible integer DCT phases using an edge-padded white-area margin, recompress with the original JPEG's actual luminance quantization table, undo the placement and measure the same fixed anchors. No p8 pixels, language scores, or rune values enter this control. The bottleneck histogram is 248:1, 249:3, 250:9, 251:31, 252:15, 253:4, 254:1. **13/64** render phases of the unchanged p10 crop produce a connected tree at T=250 (the purported p8 class); 51/64 produce the detached class. This is a counterexample to invariant topology under the particular threshold, not a claim to have reconstructed the historical compositor or a probability model for its phase.
 
-## Independent source selectors and the EMERGE hypothesis
+The 26+3 component observation is therefore a threshold-dependent image diagnostic, not a reliable literal division of the alphabet or three-tip key selector. The repeated tree motif and previously counted 29 visual tips remain independent observations. The earlier signed-word navigation outputs and MAP41/base59 arithmetic are not changed; their proposed **EMERGE→connected/detached tree** semantic link is retired pending a robust, independently typed instruction. Do not commission tip permutations on this premise.
 
-Several independent source-selected routes land inside the detached p9–p14 set:
+Reproduction: [render-phase SFT](../sims/lp2_tree_connectivity_render_gate.py), executed locally on the original supplied ZIP with Pillow, NumPy, OpenCV and SciPy. No GitHub CI run claimed. See also the earlier [seven-state selector gate](lp2-p8-14-tree-art-seven-state-selector-gate.md) for its two-pixel blur comparison. All historical pixel measurements are retained below as diagnostic evidence.
 
-- p49's prospective **PRIMUS10** receiver selects p10.
-- p7's **THE7** receiver emits WAY13/ITS14 and selects p13/p14.
-- p14's **ITS14** receiver emits WAY13/THE12/EPIPHANY5 and selects p13/p12 plus p5.
-
-These selectors do not prove that the twig is a cipher alphabet, but they establish that the detached-tree pages are not an arbitrary visual subset chosen after inspection.
-
-A separate p47→p8 layout route maps p8's packet through MAP41/base59 to **EMERGE**; solved p57 also ends its terminal instruction with EMERGE. Since p8 is the connected first page and p9–p14 are the detached continuation, this output is consistent with a literal **connected→emerged-tree transition**. Treat this as a plausible human solve-path hypothesis, not a proven semantic decoding: the p8 packet may have another referent, and the image change alone does not establish author intent.
-
-The p14 H3 packet has three outputs and the detached twig has three visually apparent tips. This is a plausible cross-link, but there is no source-authenticated rule assigning the tips to WAY13/THE12/EPIPHANY5 or to a GP29 subset. Do not infer a leaf permutation or a 26+3 alphabet partition from cardinality alone.
-
-## Physical page mapping
+## Original threshold-250 measurements
+### Physical page mapping
 
 The canonical [original-image archive README](../resources/liber-primus/README.md) defines physical LP2 page p as archive image (p+17).jpg.
 
@@ -45,13 +37,13 @@ The canonical [original-image archive README](../resources/liber-primus/README.m
 
 The earlier page-index correction remains important: `29.jpg` is physical **p12**, not p8.
 
-## Method
+### Original component method
 
 The seven original JPEGs are 2400×3600. The script uses fixed 550×2350 crops at x=0 for left-margin pages and x=1800 for right-margin pages, y=600..2949. It applies grayscale thresholds 200, 210, 230, and 250, then labels 8-neighbor connected components. It performs **no erosion, dilation, closing, skeletonization, or other morphology**. Component areas and bounding boxes are exact for the selected threshold; threshold is a diagnostic, not a source-authenticated definition of ink connectivity.
 
 The grayscale crops are exactly identical within p9/p11/p13 and within p10/p12/p14. At threshold 250, p8 versus p10 has binary-mask agreement **0.9906746615** with **12,053** differing pixels.
 
-## Component results at threshold 250
+### Component results at threshold 250
 
 | Pages | Main component | Detached right twig |
 |---|---|---|
@@ -59,7 +51,7 @@ The grayscale crops are exactly identical within p9/p11/p13 and within p10/p12/p
 | p9, p11, p13 | area 96,283; bbox (1824,675), 492×2216 | area 5,181; bbox (2088,1431), 112×240 |
 | p10, p12, p14 | area 96,247; bbox (40,675), 492×2216 | area 5,195; bbox (304,1431), 112×240 |
 
-## Component results at threshold 230
+### Component results at threshold 230
 
 | Pages | Main component | Detached right twig / fragments |
 |---|---|---|
@@ -69,23 +61,5 @@ The grayscale crops are exactly identical within p9/p11/p13 and within p10/p12/p
 
 The p13 crown itself changes connectivity between thresholds 200 and 210 (area 46,627 plus a 12,268 upper component at threshold 200; merged main area 62,782 at threshold 210). That threshold sensitivity is separate from the stable right-twig split on p9–p14 at thresholds 230 and 250.
 
-## Consequence for the puzzle
 
-Retain:
-- the 29-terminal visual cardinality as a clue worth preserving;
-- the repeated detached 26+3 artwork on p9–p14;
-- the exact alternating right/left image-copy structure;
-- p8 as the connected lead-in and the EMERGE transition as a testable hypothesis.
-
-Retire:
-- the claim that p8 has the same detached 26+3 component split as p9–p14;
-- the claim that `29.jpg` is p8;
-- any GP29 key or leaf permutation inferred from the 26+3 count without a separate first-party selector.
-
-No plaintext, key, or intended traversal was recovered. A successor test should seek a source-selected operation that predicts the three twig tips or the p8→p9 transition before interpreting their positions; it should not search arbitrary permutations.
-
-## Reproduction
-
-`sims/lp2_p13_tree_connectivity_gate.py`
-
-The script reads only original `25.jpg` through `31.jpg`, applies the fixed crops and thresholds above, and asserts the exact-copy groups, component areas/bounding boxes, and p8-versus-later connectivity difference.
+The original component script remains [here](../sims/lp2_p13_tree_connectivity_gate.py). Its threshold-250 measurements are valid; the semantic interpretation above is superseded by the render-phase counterexample.

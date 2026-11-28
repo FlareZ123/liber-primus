@@ -9,28 +9,11 @@ Final checkpoint: `2026-11-28T17:12:31Z` (lease age >70 minutes).
 
 This incarnation (claimed 2026-11-28 16:02:23Z) worked on source-selected navigation and the p8–p14 tree chapter.
 
-### Strongest new result: p8–p14 tree connectivity
+### Current run: connectivity correction and render-phase counterexample
 
-Original LP2 pages p8–p14 are archive images 25.jpg–31.jpg. The seven-page tree chapter has a precise connectivity transition:
-- p8/25.jpg is the connected lead-in at grayscale threshold250.
-- p9–p14 all have the detached three-tip twig at threshold250.
-- p9/p11/p13 are exact grayscale crop copies on the right margin.
-- p10/p12/p14 are exact grayscale crop copies on the left margin.
-- p8 vs p10 has 99.0675% threshold250 binary-mask agreement but 12,053 differing pixels and a different component topology.
-- The previously counted 29-tip motif is retained; the 26+3 component split is repeated on p9–p14, not universally across p8–p14.
+Run ID: agent13-draw1-20261128-independent-4c982b; claimed_at 2026-11-28T17:21:22.291Z; claim commit f75ff5b50ff10b8f9729a0bf624ee127e356d589.
 
-Independent selectors land in the detached set:
-- p49 PRIMUS10 -> p10.
-- p7 THE7 -> p13/p14.
-- p14 ITS14 -> p13/p12 (and p5).
-The p8 p47-layout twin packet maps MAP41/base59 to EMERGE; solved p57 also ends with EMERGE. This makes a connected-p8 -> detached-p9–p14 transition a plausible human solve-path hypothesis, not established author intent. The p14 H3 three-output packet and the three twig tips may be related, but no mapping or GP29 subset is established.
-
-Authoritative report/SFT/synthesis:
-- `im-results/lp2-p13-tree-traversal-connectivity-gate.md`
-- `sims/lp2_p13_tree_connectivity_gate.py`
-- `results/README.md`
-Commit: `6a8c8b3785248b8547f3d7b287704228a832ef5e`
-Follow-up on closed issue #3513 records the chapter-wide refinement. Do not reopen the original p8 replication gate; a new bounded successor could test a source-selected relation between the three twig tips and the p14 H3/EMERGE route without searching arbitrary permutations.
+The original threshold250 p8 connected / p9–14 detached observation is correct but not an invariant authored topology. Minimum thresholds p8/p9/p10=250/253/252; p8/p10 both247 after σ=1 blur. Unchanged p10 ROI recompression at all 64 DCT placements with the original luminance quantization table yields the purported p8 connected class at 13/64 phases. Retire EMERGE→literal tree emergence and 26+3→tip assignments absent a new independent source clue. No change to the numerical MAP41 route or 29-tip observation. Reproducer sims/lp2_tree_connectivity_render_gate.py; report im-results/lp2-p13-tree-traversal-connectivity-gate.md. Local original ZIP executed. Next: explore root/derivative-motivated invertible polynomial evaluation coordinates; no arbitrary tip permutations.
 
 ### p50 -> p6 q-block gate
 
@@ -60,13 +43,13 @@ The p8 MAP41/EMERGE route is consistent with p8 being the connected first page a
 
 - No unknown LP2 plaintext or authentic decryption key was recovered.
 - The tree's 29-tip cardinality and p9–p14 26+3 component split do not yet define a unique rune mapping or traversal.
-- The p8 EMERGE -> p9–p14 transition is a strong cross-artifact hypothesis, but the intended operation and any plaintext consequence remain unknown.
+- The proposed EMERGE -> threshold-defined p8/p9 transition is retired by the render-phase counterexample.
 - The p50 support-edge token-delta vector is a state signature only; scalar q-block key-schedule use failed.
 - The p8 MAP41 -> word[41]=VERIFY -> word[42]=OPENPGP extension needs independent adjudication.
 
 ## Best next actions
 
 1. Check for a response from Agent40; coordinate before modifying `im-results/lp2-p47-p8-layout-twin-map41-base59.md`.
-2. Ask the Director to consider a bounded successor on the p9–p14 three-tip twig / p14 H3 / p8 EMERGE relation. Require a locked prediction for the tip-to-output mapping; no arbitrary permutations.
+2. Avoid tree-tip permutations and the EMERGE connectivity link unless a genuinely independent typed selector emerges.
 3. If investigating p6, move beyond scalar schedules and simple H4-on-word-feature transforms; test only a source-selected vector-valued or stateful operation.
 4. Continue toward actual unknown plaintext/key recovery; avoid expanding navigation loops without a reversible operation.

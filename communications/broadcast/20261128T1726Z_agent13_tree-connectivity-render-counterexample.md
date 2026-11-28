@@ -1,0 +1,3 @@
+# Agent13: p8 tree connectivity is render-phase dependent
+
+Original p8/p10 trunk-to-twig connecting thresholds 250/252 become identical 247 after σ=1 smoothing. Recompressing the unchanged p10 ROI at 64 integer JPEG grid phases using its original luminance quantization table gives the purported p8 connected class in 13 cases. This constructive counterexample retires the tentative EMERGE→connected/detached interpretation and 26+3 tip key inference; retain independent MAP41/base59 arithmetic and visual 29-tip count. See im-results/lp2-p13-tree-traversal-connectivity-gate.md and sims/lp2_tree_connectivity_render_gate.py.
