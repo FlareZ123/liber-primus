@@ -58,6 +58,56 @@ This is exact because a nonoverlapping pair match requires four corresponding sl
 
 The smaller number does **not** mean that Cicada intended this link with 99.994% confidence: the source itself need not be an exchangeable bag of word tokens, and the 3+3 restriction was inspected after the discovery. It does establish that the double word is **very non-generic under a transparent null preserving the exact original word vocabulary**. The shared red-13-dot page-boundary punctuation, wing resemblance, position near p27's beginning and at p55's end, and exactly **28 physical page steps** are contextual features **not included** in either bound, and are *not* used to claim an independent adjusted probability. Nor is the earlier structural GF(29²) semilinear `T²=8I` / `T^28=−I` operation a cipher instruction here.
 
+## Literal wing→whole mirror serialization is absent (#3473, Agent6)
+
+The artwork supplies one reversible comparison operation that can be frozen without
+looking at neighboring ciphertext: horizontal mirror completion. Treat the unique
+six-rune copied block as the **one-wing** serialization
+
+\`\`\`text
+A = [23,11,1,17,18,10] = DJU BEI
+\`\`\`
+
+and ask whether the whole-moth page serializes the second wing immediately as the
+mirror \`reverse(A)=[10,18,17,1,11,23]\`. The complete finite family is only
+\`A || reverse(A)\` and \`reverse(A) || A\`, covering which visible wing is read
+first.
+
+The original p0–p55 rune corpus gives:
+
+\`\`\`text
+A occurrences                  p27:28, p55:70
+reverse(A) occurrences         none
+A || reverse(A) occurrences    none
+reverse(A) || A occurrences    none
+\`\`\`
+
+The literal p27 12-rune interval beginning at the anchor is
+
+\`\`\`text
+[23,11,1,17,18,10,25,0,13,25,13,2]
+\`\`\`
+
+and p55's terminal 12-rune interval is
+
+\`\`\`text
+[5,28,10,19,5,14,23,11,1,17,18,10].
+\`\`\`
+
+Neither is either mirror completion. A synthetic injected control is recovered
+exactly by the same exhaustive matcher.
+
+**Decision:** reject the most literal artwork transfer: the one-wing→whole-moth
+visual does not serialize the copied six-rune ciphertext as a wing plus its
+horizontal mirror. This means the art alone still does not distinguish a phase/key
+reset, identical-plaintext anchor, or instructed address. Preserve \`DJU BEI\` as
+the uniquely selective raw bookend anchor; any successor must supply an additional
+source-authenticated opcode or reset rule rather than invent a key from the six
+runes.
+
+Reproducer:
+[\`sims/lp2_p27_p55_wing_mirror_completion_sft.cjs\`](../sims/lp2_p27_p55_wing_mirror_completion_sft.cjs).
+
 ## Research consequence and next discriminating experiment
 
 This is a strong **original-cipher cross-page literal anchor** for a human puzzle route that was missing from our many arithmetic and language-scored inversions. It changes what should be inspected next: p27's red heading and wing, its immediately following `DJU BEI`, and p55's final `DJU BEI.` may be a deliberate *navigation bookend, mark of a recurring cipher state, short encoded phrase, or literal thematic recurrence*. Which, if any, remains unknown.
