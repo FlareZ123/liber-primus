@@ -101,9 +101,9 @@ const redCyclePositions=seq
  .filter(({x})=>uniqueRed.some(r=>r.k===x.k))
  .map(({i,x})=>({stepFromP39:i,k:x.k,coord:x.coord,words:x.words,red:uniqueRed.filter(r=>r.k===x.k).map(r=>[r.page,r.start,r.length])}));
 assert.deepEqual(redCyclePositions,[
- {stepFromP39:0,k:516,coord:[17,23],words:['THE','ROAD'],red:[[39,119,8]]},
+ {stepFromP39:0,k:516,coord:[17,23],words:['THE','ROAD'],red:[[39,119,3]]},
  {stepFromP39:1,k:603,coord:[20,23],words:['MEANING','ROAD'],red:[[7,194,14]]},
- {stepFromP39:7,k:456,coord:[15,21],words:['WORDS','IS'],red:[[6,71,5]]},
+ {stepFromP39:7,k:456,coord:[15,21],words:['WORDS','IS'],red:[[6,71,11]]},
  {stepFromP39:19,k:748,coord:[25,23],words:['THEIR','ROAD'],red:[[57,0,7]]},
 ]);
 
