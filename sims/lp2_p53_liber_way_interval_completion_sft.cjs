@@ -59,6 +59,32 @@ const agRedSpans=twoWordRedSpans.filter(x=>x.lengths.join(',')==='8,5');
 assert.deepEqual(agRedSpans.map(x=>[x.page,x.start]),[[0,0]]);
 assert.deepEqual(agRedSpans[0].words.map(w=>hsum(w.values)),[1,13]); // THE / WAY
 assert.deepEqual([sourceWords[1],sourceWords[13]],['THE','WAY']);
+// Target-free manuscript-wide grammar charge: for every complete four-rune word,
+// compute H(descriptor)=[x,page,y] and ask whether that page has a two-word red
+// span with visible lengths [x,y]. P53:137 -> p0 is the unique hit.
+const twoRedByPage=new Map();
+for(const z of twoWordRedSpans){
+  if(!twoRedByPage.has(z.page))twoRedByPage.set(z.page,[]);
+  twoRedByPage.get(z.page).push(z);
+}
+const allForSelfAddress=[
+  ...seamWords(Array.from({length:50},(_,i)=>i)),
+  ...seamWords([51,52,53,54,55]),
+];
+const fourForSelfAddress=allForSelfAddress.filter(w=>w.values.length===4);
+assert.equal(fourForSelfAddress.length,513);
+const selfAddressHits=[];
+for(const w of fourForSelfAddress){
+  const d=desc(w.values), h=H(d), [x,page,y]=h;
+  for(const z of twoRedByPage.get(page)??[]){
+    if(z.lengths[0]===x&&z.lengths[1]===y){
+      selfAddressHits.push({sourcePage:w.first.page,start:w.first.local,values:w.values,descriptor:d,h,targetPage:page,targetStart:z.start,targetLengths:z.lengths});
+    }
+  }
+}
+assert.deepEqual(selfAddressHits,[{
+  sourcePage:53,start:137,values:[9,8,6,11],descriptor:[4,5,25],h:[8,0,5],targetPage:0,targetStart:0,targetLengths:[8,5],
+}]);
 const red53=pageWords(53).filter(w=>w.start>=span.start&&w.end<=span.start+span.length);assert.equal(red53.length,12);
 // Post-discovery internal cross-lock: H([q,g,-q])=[A,F,g]=[8,0,5].
 // Charge those as local word-start residues mod29 within the already-fixed red span.
@@ -112,4 +138,4 @@ assert.deepEqual(
   [[53,165]],
 );
 assert.deepEqual(H([6,5]),[1,11]); // THE / IS
-console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},directedReceiver:{variants:directionVariants,selected:{start:137,end:141,raw:directedWord.values,descriptor:desc(directedWord.values),descriptorH:H(desc(directedWord.values)),uniqueDescriptorHits:directedDescriptorHits.map(w=>[w.first.page,w.first.local])},p0Consumer:{state:H(desc(directedWord.values)),directedPage:0,predictedRedWordLengths:[8,5],twoWordRedSpans:twoWordRedSpans.length,uniqueAgSpan:agRedSpans.map(x=>[x.page,x.start]),p0ShellReadout:[1,13],p0ShellWords:['THE','WAY']},localResidueCrosslock:{A8:residueA.map(w=>w.start),F0:residueF.map(w=>w.start),g5:residueG.map(w=>w.start)}},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),epiphanySeeksEndpointHits:epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,red(w)])},decision:'LIBER9/WAY13 first acts literally as numbers-as-direction on the same red span: only red-start/zero-origin among the four ordinary local readings lands on two canonical word boundaries, selecting p53:137 [9,8,6,11]. Its descriptor [4,5,25]=[q,g,-q] is unique among all 513 complete four-rune words and H(descriptor)=[8,0,5]=[A,F,g]. Taking the middle state value literally as direction F=0 selects p0, while the remaining [A,g]=[8,5] uniquely predict p0's two-word red-title lengths among all seven two-word red spans; that title independently reads THE/WAY under its established H-sum shell. As a post-discovery internal cross-lock, A=8 uniquely selects p53:165 by local red-span word-start residue mod29, while F=0 remains ambiguous and g=5 has one separate start. Independently, LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}; independently, it is the sole red five-rune word whose raw endpoints are {5,6}=EPIPHANY/SEEKS, cross-linking the p39 typed pair. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
+console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},directedReceiver:{variants:directionVariants,selected:{start:137,end:141,raw:directedWord.values,descriptor:desc(directedWord.values),descriptorH:H(desc(directedWord.values)),uniqueDescriptorHits:directedDescriptorHits.map(w=>[w.first.page,w.first.local])},p0Consumer:{state:H(desc(directedWord.values)),directedPage:0,predictedRedWordLengths:[8,5],twoWordRedSpans:twoWordRedSpans.length,uniqueAgSpan:agRedSpans.map(x=>[x.page,x.start]),p0ShellReadout:[1,13],p0ShellWords:['THE','WAY'],manuscriptWideSelfAddressHits:selfAddressHits},localResidueCrosslock:{A8:residueA.map(w=>w.start),F0:residueF.map(w=>w.start),g5:residueG.map(w=>w.start)}},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),epiphanySeeksEndpointHits:epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,red(w)])},decision:'LIBER9/WAY13 first acts literally as numbers-as-direction on the same red span: only red-start/zero-origin among the four ordinary local readings lands on two canonical word boundaries, selecting p53:137 [9,8,6,11]. Its descriptor [4,5,25]=[q,g,-q] is unique among all 513 complete four-rune words and H(descriptor)=[8,0,5]=[A,F,g]. Taking the middle state value literally as direction F=0 selects p0, while the remaining [A,g]=[8,5] uniquely predict p0's two-word red-title lengths among all seven two-word red spans. More strongly, charging this exact H(descriptor)=[x,page,y] -> two-red-word-lengths [x,y] grammar over all 513 complete four-rune words yields exactly one manuscript-wide hit, p53:137 -> p0; that title independently reads THE/WAY under its established H-sum shell. As a post-discovery internal cross-lock, A=8 uniquely selects p53:165 by local red-span word-start residue mod29, while F=0 remains ambiguous and g=5 has one separate start. Independently, LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}; independently, it is the sole red five-rune word whose raw endpoints are {5,6}=EPIPHANY/SEEKS, cross-linking the p39 typed pair. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
