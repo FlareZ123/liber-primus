@@ -150,6 +150,12 @@ drops: -g, q, qg.
 
 No cipher operation or language score is used. This does not decrypt p40, but it materially constrains its role: p40 is not just an arbitrary Q destination; it is the unique `A^-1` page paired morphologically with the p8 `A` receiver, and the pair's black-body lengths differ by the exact state product `qg`.
 
+### Literal qg-shed transfer is negative
+
+The exact black-body drop `243-223=qg=20` licenses one minimal direct-transfer test. If p40 were literally p8 after "shedding" 20 boundary runes, there are only 21 possible two-end trims of the 243-rune p8 body. Exhausting all 21 against the 223-rune p40 body gives **no exact match**; the best unshifted alignments match 15/223 runes. The only source-forced scalar transition, `q->g=q+1`, was also tested as fixed ±1 GP29 shifts on those same 21 windows; the best shifted alignment is 13/223.
+
+Thus the visible selector and length identities do **not** support a literal substring/copy interpretation of p40. Preserve the p8/p40 role link, but reject direct qg boundary shedding of the ciphertext.
+
 ## Packet-derived p23 and p8 receivers
 
 The repeated gap value `K=2` occurs `e=3` times and gives a natural visible parsing:
