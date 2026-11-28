@@ -70,7 +70,7 @@ p23 -- five isolated dots --> p5
 p5  -- eight spiral curls --> p8.
 ```
 
-Those visible counts reconstruct `[23,5,8]=[p,g,A]`; p8 independently carries the complete DH-state receiver and ordinary DH arithmetic forces `a=6`.
+Those visible counts reconstruct `[23,5,8]=[p,g,A]`; p8 independently carries the complete DH-state receiver and ordinary DH arithmetic forces `a=6`. P8 is also a fixed copy of the same 29-tip tree motif, so applying the already established tree opcode sends `p8 -> DIRECTION29 -> p29 -> ROAD23 -> p23`. The art/state branch therefore closes the visible cycle **`p23 -> p5 -> p8 -> p29 -> p23`** without changing any local rule.
 
 Combining the existing components gives a human-facing solve-path hypothesis:
 

@@ -24,13 +24,26 @@ Q-tail
   -> physical p8
 ```
 
-The final image-only walk is therefore
+The final image-only walk first gives
 
 ```text
 23 -> 5 -> 8
 ```
 
-which is exactly the already reconstructed DH public tuple
+P8 is itself one of the fixed p8–p14 copies of the same 29-terminal tree. Consuming that already-established visual opcode yields:
+
+```text
+p8 -> tree29 / DIRECTION29 -> p29 -> THE ROAD23 -> p23.
+```
+
+So the original-art/state subroute closes exactly:
+
+```text
+p23 -> p5 -> p8 -> p29 -> p23
+ 23     5     8     29     23
+```
+
+The first three numbers are exactly the already reconstructed DH public tuple
 
 ```text
 [p,g,A] = [23,5,8].
