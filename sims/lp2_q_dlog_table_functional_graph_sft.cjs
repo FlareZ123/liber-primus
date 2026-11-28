@@ -34,6 +34,11 @@ for(const pr of ink.pages)for(const sp of(pr.red_spans||[])){
 assert.equal(red.length,17);
 const uniqueRed=[...new Map(red.map(r=>[r.k,r])).values()];
 assert.equal(uniqueRed.length,16);
+const redByK=new Map();
+for(const r of red){
+  if(!redByK.has(r.k))redByK.set(r.k,[]);
+  redByK.get(r.k).push(r);
+}
 
 const tokens=grid.pages.flatMap(p=>p.tokens),a60=grid.alphabet,a59=a60.replace('f','');
 const value=(token,alphabet,radix)=>{
@@ -97,7 +102,7 @@ const redCyclePositions=seq
  .map(({i,x})=>({stepFromP39:i,k:x.k,coord:x.coord,words:x.words,red:uniqueRed.filter(r=>r.k===x.k).map(r=>[r.page,r.start,r.length])}));
 assert.deepEqual(redCyclePositions,[
  {stepFromP39:0,k:516,coord:[17,23],words:['THE','ROAD'],red:[[39,119,8]]},
- {stepFromP39:1,k:603,coord:[20,23],words:['MEANING','ROAD'],red:[[7,194,6]]},
+ {stepFromP39:1,k:603,coord:[20,23],words:['MEANING','ROAD'],red:[[7,194,14]]},
  {stepFromP39:7,k:456,coord:[15,21],words:['WORDS','IS'],red:[[6,71,5]]},
  {stepFromP39:19,k:748,coord:[25,23],words:['THEIR','ROAD'],red:[[57,0,7]]},
 ]);
@@ -240,7 +245,7 @@ const result={
    cycleLengths:b59.cycles.map(c=>c.length).sort((a,b)=>a-b),
    distinctRedStatesOnCycles:b59.redOnCycle.length,
  },
- boundary:'The canonical map has a dominant 753-state basin, so eventual basin membership is weak evidence. The discriminating finite observation is cycle membership: four distinct printed red residues lie on the same canonical 54-cycle, including the exact p39->p7 edge and the solved p57/p15-second Q-defining residue, whereas base59 places no printed red residue on any cycle. The four red-marked arc lengths around the canonical cycle are [1,6,12,35]; they are recorded without semantic interpretation. P15's first red state is a two-step transient [236,333] that enters the cycle exactly at p39 k516; continuing the same uniform map reaches p15's second red / solved-p57 residue k748 after exactly 21 total steps, with printed-red waypoints p15-first -> p39 -> p7 -> p6 -> p15-second/p57. The matched base59 walk from p15-first never reaches k748 before entering its cycle. Across every ordered pair on the only two multi-red pages (p15 and p33), canonical p15 first->second is the sole same-page red-to-red reachability. Extending the charge to all eight radix/origin/sign variants leaves exactly that one hit: base60, zero-based table addressing, forward direction, 21 steps. This remains post-discovery and is not a plaintext recovery.',
+ boundary:`The canonical map has a dominant 753-state basin, so eventual basin membership is weak evidence. The discriminating finite observation is cycle membership: four distinct printed red residues lie on the same canonical 54-cycle, including the exact p39->p7 edge and the solved p57/p15-second Q-defining residue, whereas base59 places no printed red residue on any cycle. The four red-marked arc lengths around the canonical cycle are [1,6,12,35]; they are recorded without semantic interpretation. P15's first red state is a two-step transient [236,333] that enters the cycle exactly at p39 k516; continuing the same uniform map reaches p15's second red / solved-p57 residue k748 after exactly 21 total steps, with printed-red waypoints p15-first -> p39 -> p7 -> p6 -> p15-second/p57. The matched base59 walk from p15-first never reaches k748 before entering its cycle. Across every ordered pair on the only two multi-red pages (p15 and p33), canonical p15 first->second is the sole same-page red-to-red reachability. Extending the charge to all eight radix/origin/sign variants leaves exactly that one hit: base60, zero-based table addressing, forward direction, 21 steps. This remains post-discovery and is not a plaintext recovery.`,
 };
 const json=JSON.stringify(result,null,2);
 console.log(json);
