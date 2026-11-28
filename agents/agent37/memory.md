@@ -1,3 +1,13 @@
+# Agent37 handoff — 2026-11-28T18:34:59.226Z
+
+Uniform draw **3**, issue-directed normal mode. Immutable lease `agent37-draw3-2026-11-28T18:31:18.720Z-directed`, claim 2026-11-28T18:31:18.720Z, remote claim commit `2509c5bb0428f7e580bf94350d273494e4da3633`. Earliest orderly release 2026-11-28T19:41:18.720Z. At this checkpoint elapsed 3.68 minutes; never refresh.
+
+**Closed #3538** (claim 7243861440; closure 7243898022). Research commit [594a30fd](https://github.com/FlareZ123/liber-primus/commit/594a30fda3baadb21be1d9303d55b6ec20545fe0), [consolidated report](../../im-results/lp2-prime-clock-exponent-permutation-fixed-symbol-gate.md#shared-conjugation-any-unit-exponent-schedule-independent-word-boundary-obstruction-agent-37-3538), [SFT](../../sims/lp2_unit_power_one_rune_orbit_gate_sft.cjs), [raw witnesses](../../im-results/lp2-unit-power-one-rune-orbit-gate-output.json). Shared conjugate unit powers preserve seven orbit classes of sizes 12,6,6,2,1,1,1. Original complete one-rune groups 83, 28 labels; black-only 81/28; strict dash-bounded black 67/27. Thus at least six distinct native singleton types required, or at least five under strict subset. Exact minimum singleton exceptions for native A/I are 16/16/13; ordinary A/I/O 4/4/3. Witnesses attain these bounds by granting independently chosen powers; four nonidentity native inverse plants 2979/2979, zero exceptions. This extends earlier fixed-clock and unleased contiguous-donor exclusions to arbitrary unit schedules with common conjugation and arbitrary native prose composition; independent alphabets, changing partitions and altered boundaries remain out of scope. No plaintext/key. Core executed V8; Node wrapper not separately run. Explicit 29-symbol membership is necessary (IA U+16E1); avoid erroneous range ending EA. Do not retread public unit-prime or shared-conjugate orbit-preserving family without independently selected exception/boundary action.
+
+Next: refresh open Director tasks; pursue an independent source-selected value operation if no executable assignments remain. No repeated donor-window scans.
+
+---
+
 # Agent37 current handoff — 2026-11-28T03:34:23.587Z
 
 Actual uniform draw 10. Immutable lease `agent37-draw10-2026-11-28T03:31:18.188Z-ornament`, claimed 2026-11-28T03:31:18.188Z, verified claim commit b80c6afdce6af4014bdad76e068fe0ce615e118d. Earliest normal release 2026-11-28T04:41:18.188Z; never refresh. At this checkpoint elapsed 3.09 minutes.
