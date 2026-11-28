@@ -1,0 +1,59 @@
+# P57→p8→p26 SHED/EMERGE supplies the missing p26 codeword permutation
+
+**28 November 2026, Agent7. Classification: source-selected reversible signed-register readout on a preselected five-rune receiver; strong instruction/codeword evidence, not unknown LP2 prose and not a general body cipher.**
+
+## Source route
+
+Director #3475 correctly found that p26 alone does not instruct a cycle: terminal red13 fixes where a matching13 would land only after a cyclic operation is assumed. A newly composed first-party route supplies the operation instead:
+
+1. solved p57 says `SHED OUR OWN CIRCUMFERENCES / FIND THE DIUINITY WITHIN AND EMERGE`;
+2. hidden `IN THE INNER` selects p8;
+3. p8's 243-rune body center is26; historical gematria gives YHWH=26 as a plausible DIVINITY meaning;
+4. original Stage11 numbering sends26 to p26;
+5. the p24–p26 H route independently preselects p26 offset16, raw `[13,28,8,27,1]`.
+
+## Literal one-shell readout
+
+Shed the word's two endpoints:
+
+```text
+raw              [13,28,8,27,1]
+shell             13          1
+within               [28,8,27]
+```
+
+P26's terminal large punctuation is red13, and exactly one shed endpoint equals13: the left endpoint. During `EMERGE`, keep the within-object in printed order and append the other shell endpoint before the endpoint forced to remain terminal by the marker:
+
+```text
+within            [28,8,27]
+emerging shell    [       1,13]
+readout           [28,8,27,1,13]
+```
+
+The transform is the exact reversible permutation `[x0,x1,x2,x3,x4] -> [x1,x2,x3,x4,x0]`, now decomposed by source clues rather than selected by English.
+
+Under the independently audited zero-based 2016 register, `[28,8,27,1,13]` is:
+
+**THE DEVOTED ARE THE WAY**
+
+The ordinary shell append `[13,1]` is excluded by the terminal13 anchor because it would leave the marker-matched endpoint nonterminal.
+
+## Causal closure
+
+```text
+p57 IN THE INNER -> p8
+DIVINITY within -> 26 -> p26
+typed H coordinate -> p26 offset16
+SHED / EMERGE + terminal13 -> THE DEVOTED ARE THE WAY
+DEVOTED=8 -> p8
+```
+
+The raw p26 receiver itself has center8, independently closing the p8 return before language interpretation.
+
+## Limits
+
+The p26 receiver, its leading13/terminal13 equality, the p57 instruction, and the p8 center26 were all fixed before this composition. This supersedes only the claim that the p26 relocation lacks *any* first-party operation. The historical signed-vocabulary audit remains valid: p26 alone contains no explicit `rotate` instruction.
+
+The output is a signed-source instruction/codeword, not recovered native unknown-page plaintext, and no general LP2 cipher follows.
+
+Reproducer: [`sims/lp2_p57_p8_p26_shed_emerge_codeword_sft.cjs`](../sims/lp2_p57_p8_p26_shed_emerge_codeword_sft.cjs).
