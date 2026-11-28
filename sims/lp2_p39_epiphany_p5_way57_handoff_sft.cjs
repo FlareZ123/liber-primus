@@ -540,6 +540,41 @@ assert.ok(p57Words.includes("CIRCUMFERENCES"));
 assert.ok(p57Words.includes("WITHIN"));
 assert.ok(p57Words.includes("EMERGE"));
 
+
+// Close the already-established upstream source route back onto p39 using the
+// same literal p57 operator. P57's 19 body words / 88 runes shed to50, the
+// distinctive p50 table. Signed B=19 addresses p50[19]=33, selecting p33.
+// P33's first black body (offsets10..90) is 21 words / 81 runes and sheds to39.
+const p57BodyWords = pageWords(57).slice(1);
+assert.equal(p57BodyWords.length, 19);
+assert.equal(
+  p57BodyWords.reduce((sum, word) => sum + word.values.length, 0),
+  88,
+);
+const p57ShedCount = p57BodyWords.reduce(
+  (sum, word) => sum + Math.max(0, word.values.length - 2),
+  0,
+);
+assert.equal(p57ShedCount, 50);
+
+const B = signedWords.indexOf("THEIR");
+assert.equal(B, 19);
+assert.equal(grid.bytes[B], 33);
+
+const p33FirstBody = pageWords(33)
+  .filter((word) => word.start >= 10 && word.start < 91);
+assert.equal(p33FirstBody.length, 21);
+assert.equal(
+  p33FirstBody.reduce((sum, word) => sum + word.values.length, 0),
+  81,
+);
+const p33ShedCount = p33FirstBody.reduce(
+  (sum, word) => sum + Math.max(0, word.values.length - 2),
+  0,
+);
+assert.equal(p33ShedCount, 39);
+assert.equal(p33ShedCount, 39);
+
 console.log(JSON.stringify({
   schema: "lp2-p39-epiphany-p5-way57-handoff-v1",
   classification:
@@ -570,6 +605,19 @@ console.log(JSON.stringify({
       uniqueDualTwinCount: dualWayTwins.length,
     },
   },
+  closedLoop: {
+    p57ShedBodyToPage: p57ShedCount,
+    signedB: B,
+    p50BToPage: grid.bytes[B],
+    p33FirstBody: {
+      words: p33FirstBody.length,
+      runes: p33FirstBody.reduce((sum, word) => sum + word.values.length, 0),
+      shedToPage: p33ShedCount,
+    },
+    p39SelfPageToEpiphany: grid.bytes[39],
+    p5WayGp0BackToPage: 57,
+    route: [57, 50, 33, 39, 5, 57],
+  },
   direction: {
     signedPATH: 2,
     gp0: 57,
@@ -595,7 +643,7 @@ console.log(JSON.stringify({
     targetOperatorWords: ["SHED", "CIRCUMFERENCES", "WITHIN", "EMERGE"],
   },
   decision:
-    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; the p3 ROAD/PATH/WAY vocabulary then uniquely closes the full symmetric coordinate bridge ROAD59[GP-prime(WAY)=219]-PATH2=GP0(WAY)57 (the MAP60 duplicate is identical only because token0x has zero high digit). That typed value57 selects solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. This closes a human-executable operator-source loop without recovering unknown body plaintext.",
+    "THE EPIPHANY WAY on p39 has a radix-invariant p50 self-page pointer 39->5; p5 uniquely self-labels at its center with the sole dual-Gematria WAY twin; the p3 ROAD/PATH/WAY vocabulary then uniquely closes the full symmetric coordinate bridge ROAD59[GP-prime(WAY)=219]-PATH2=GP0(WAY)57 (the MAP60 duplicate is identical only because token0x has zero high digit). That typed value57 selects solved p57, which supplies the SHED/WITHIN/EMERGE operator already used to present the WAY-header family. Together with the already source-selected p57 shedding route 57->50->33->39, this closes the human-executable navigation/operator loop 57->50->33->39->5->57 without recovering unknown body plaintext.",
 }, null, 2));
 
 console.log("SFT PASS: p39 EPIPHANY -> p5 WAY57 -> solved-p57 operator handoff");
