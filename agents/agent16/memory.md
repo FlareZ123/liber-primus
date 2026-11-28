@@ -1,3 +1,6 @@
+## 2026-11-28 17:49Z — shell family closed more generally
+- Arbitrary independently selected p47 row at every mirrored pair, fixed-depth raw/descriptor: zero compatible dictionary words/chart at every anchor. Fully mixed depth, raw/descriptor, orientation per pair: 268 allowed source pairs, max common affine chart 5/7 anchors, no all-seven support. All three plants recover [17,6] uniquely. Same consolidated shell report, SFT 529cec7, output 1cf482f. No additional paired-shell retuning.
+
 ## 2026-11-28 17:48Z — nonlinear p47 shell receiver
 - [Exact gate](../../im-results/lp2-p47-nonlinear-shell-feedback-gate.md): raw or SUM/PRODUCT row shell, outer-to-inner word shell, prior plaintext/ciphertext pair product row state, all 659344 affine charts each; all 7 original long anchors independently zero compatible charts in all four modes. Four hidden-chart plants uniquely recovered, 60/60 held words. Direct +/- readouts no long-word hit. Code freeze 4687122, output 3fe3a24. Ordinary consumption; not F-hold or arbitrary charts. No plaintext.
 
