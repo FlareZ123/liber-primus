@@ -72,9 +72,38 @@ solved p57 SHED -> 52
 
 This is a checksum/navigation loop, not a decryption. Its value is that the downstream p47 consumer is now a plain source-framing statistic—**receiving-fragment raw sum**—rather than the un-authenticated H serializer.
 
-## The receiving fragment is also a compact DH-state descriptor packet
+## The selected line-wrap is a candidate full DH-state packet
 
-The same source-fixed five-rune receiving fragment has canonical page-local descriptors
+The source-fixed p47/group47 object is
+
+```text
+[19 | 1,10,27,11,3]
+```
+
+and its **full-group** canonical descriptors are
+
+```text
+length       = 6
+SUM mod29    = 13
+PRODUCT mod29= 17
+first        = 19
+last         = 3
+```
+
+Against the independently authenticated/reconstructed 2013 state
+`(p,g,a,b,A,B,K,e)=(23,5,6,15,8,19,2,3)`, these equal
+
+```text
+length  = a        = 6
+SUM     = b-K      = 13
+PRODUCT = -aK      = 17 mod29
+first   = B        = 19
+last    = e        = 3
+```
+
+This exact five-field raw descriptor is **unique among all 2,928 page-local groups**. There are 252 six-rune groups; only nine have SUM13; only **one** has both length6, SUM13 and PRODUCT17; and only **one** has length6 with boundary values first19/last3: p47/group47.
+
+The line wrap then exposes the five-rune receiving suffix with descriptors
 
 ```text
 values        [1,10,27,11,3]
@@ -84,7 +113,7 @@ PRODUCT mod29  7
 center        27
 ```
 
-Against the independently established 2013 state `(p,g,B,K)=(23,5,19,2)`, this is exactly
+which equal
 
 ```text
 length  = g       = 5
@@ -94,11 +123,21 @@ center  = -K      = 27 mod29
 prefix  = B       = 19
 ```
 
-The last two algebraic labels are derived from the same `g,K` pair and are therefore consistency checks rather than independent parameters. The important source facts are that the line wrap isolates prefix19 and a five-rune receiver, while the receiver's canonical SUM is23.
+Across all **41 five-rune receiving fragments**, p47/group47 is the **only** one with SUM23, and therefore also the sole full `(SUM23, PRODUCT7, center27)` match. Across **277 complete five-rune groups**, none match the three-field suffix descriptor.
 
-The manuscript-wide framing charge is strong. Across all **41 five-rune receiving fragments**, p47/group47 is the **only** one with GP29 SUM23. It is consequently also the only one with the full `(SUM23, PRODUCT7, center27)` packet. Across **277 complete five-rune groups**, none match that three-field descriptor. No receiver contents were used to choose p47/group47: literal47 selected the page and the existing self-index grammar selected group47 first.
+The group was selected by the solved-p57 MAP route before any of these p47 values were opened: p57 fixes address52, source-local depth2, WITHIN115 and literal token47, and the pre-existing self-index rule then fixes group47. This makes the packet a **held-out state reconstruction**, not a search over 2,928 ciphertext groups for something that resembles the known DH transcript.
 
-This does not turn the packet into a decryption key. It does, however, make the independently isolated `M=19` much less arbitrary: the source-fixed p47 object simultaneously exposes the historical public state value **B=19** and a receiving packet whose first-order descriptor is **(g,p)**. Together with the five-core p49/p55 middles `[19,2]=[B,K]`, the closed navigation cycle is carrying a coherent DH-state vocabulary through source-selected structures.
+Standard arithmetic closes the remaining core state without another manuscript read:
+
+```text
+b = e^-1 mod(p-1) = 3^-1 mod22 = 15
+A = g^a mod p     = 5^6 mod23  = 8
+B^a mod p         = 19^6 mod23 = 2 = K
+```
+
+and the full-group descriptor checks `b-K=13`, `-aK=17`. Thus one source-fixed p47 line-wrap plus standard DH semantics reconstructs or checks the entire known core state `p,g,a,b,A,B,K,e`.
+
+**Evidence class:** this is strong navigation/state evidence and plausible authentic key-schedule material, but it is not yet an unknown-text decryption key. The role assignment of descriptor fields such as PRODUCT→`-aK` is interpretive and partly algebraically dependent on the same small state. Promotion to an established cipher mechanism requires a source-selected operation on unknown ciphertext that uses this state and predicts plaintext or another independent held-out object.
 
 ## The same receiver has a deterministic forward SHED direction
 
