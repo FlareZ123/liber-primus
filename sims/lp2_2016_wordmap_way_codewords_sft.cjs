@@ -328,6 +328,17 @@ assert.deepEqual(
   ['LIBER', 'WAY'],
 );
 
+const cube = (value) => Number((BigInt(value) ** 3n) % 29n);
+let wayCubeE = 13;
+for (let step = 0; step < 3; step += 1) wayCubeE = cube(wayCubeE);
+assert.equal(wayCubeE, 9);
+let liberCubeE = 9;
+for (let step = 0; step < 3; step += 1) liberCubeE = cube(liberCubeE);
+assert.equal(liberCubeE, 13);
+assert.equal(signedWords[9], 'LIBER');
+assert.equal(signedWords[13], 'WAY');
+
+
 
 console.log(JSON.stringify({
   signed2016RouteWords: {
@@ -357,6 +368,10 @@ console.log(JSON.stringify({
       uniqueLeading13Final: terminalWayHeaderFinals,
       orientedValues: p53Oriented,
       orientedWords: p53Oriented.map((value) => signedWords[value]),
+      preExistingCubeEClosure: {
+        way13ToLiber9: wayCubeE,
+        liber9ToWay13: liberCubeE,
+      },
     },
   },
   stateChecks: {
