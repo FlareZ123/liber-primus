@@ -39,7 +39,7 @@ The original Stage10 source contains two authentic 5×5 squares relevant here: t
 
 The p38 `&` line begins the independent trailing paragraph at rune offset 186; it is excluded. Passage 4 continues across the p37/p38 page boundary. The five lengths sum to **553** runes.
 
-The frozen operation is: for passage (j), use row (j) of one selected 5×5 square, reduce its five entries mod29, repeat those five offsets across the passage, and transform (C_i mapsto (C_i + sK_{j,i\bmod5})\bmod29), with (s\in\{-1,+1\}). Phase resets at each visible red label. No word reset, row permutation, reversal, phase search, extra sign, or 7×7 matrix is admitted.
+The frozen operation is: for passage j, use row j of one selected 5×5 square, reduce its five entries mod29, repeat those five offsets across the passage, and compute `out[i] = (C[i] + sign * (keyRow[i mod 5] mod 29)) mod 29`, with sign exactly −1 or +1. Phase resets at each visible red label. No word reset, row permutation, reversal, phase search, extra sign, or 7×7 matrix is admitted.
 
 The two fixed mod29 key tables are:
 
