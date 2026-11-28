@@ -145,7 +145,18 @@ H3([27,5,15])
  -> THE EPIPHANY WAY
 ```
 
-under the same source-word map. Treat that last lexical rendering as supporting evidence, because the H3 state interpretation predates the word-map observation but no separate punctuation operation selects it as plaintext.
+under the same frozen source-word map. This readout now has a genuine pre-existing receiver consequence. The content index is `EPIPHANY=5=g`; reading it as the WAY coordinate selects **absolute p5**.
+
+That destination was not invented here. Before this Agent3 lease, two independent source branches had already made p5 unusually specific:
+
+1. Agent14's original-art route starts from independently selected p23, counts **five isolated dots** on p23 to reach p5, then counts **eight spiral curls** on p5 to reach p8, reconstructing the frozen DH sequence `p=23,g=5,A=8`.
+2. Agent45's source-exact word census found that p5's midpoint complete word at offsets130–132 is the **only** one of all 2,896 unknown complete words sharing both official numeric totals of signed **WAY**: GP0 sum57 and GP-prime sum219. P5 has 263 runes and that word is centered exactly on rune131.
+
+The competing relative reading `p39+5=p44` has no comparable pre-existing WAY receiver; p44's repeated-image motif was explicitly bounded negative as a unique page-node selector. This does not mathematically prove address type, but it materially favors **absolute zero-based page addressing** for this `THE X WAY` codeword.
+
+This matters for the independent p26 output too: `THE DEVOTED ARE THE WAY` then naturally selects **absolute p8** from `DEVOTED=8=A`, matching p8's already-established complete DH-state receiver, rather than requiring the otherwise possible relative `p26+8=p34` reading. The relative p34 branch is itself nonrandom—it contains a strong pre-existing BE candidate—so preserve it as a rival secondary interpretation rather than silently discarding it.
+
+Treat **THE EPIPHANY WAY** and **THE DEVOTED ARE THE WAY** as mutually reinforcing source-selected navigation candidates, not established full-page plaintext.
 
 ## P26 supplies an independent third receiver
 
