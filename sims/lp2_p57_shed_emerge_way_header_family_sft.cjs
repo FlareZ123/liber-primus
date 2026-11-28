@@ -105,6 +105,37 @@ assert.equal(hasRed13Mark(39, page(39).runic_count), true);
 assert.equal(hasRed13Mark(26, page(26).runic_count), true);
 assert.equal(hasRed13Mark(53, page(53).runic_count), true);
 
+const directClosing = [];
+const directOpening = [];
+for (const entry of corpus.pages.filter((item) => item.page <= 55 && item.indices.length)) {
+  const red13Offsets = (ann(entry.page)?.large_punctuation ?? [])
+    .filter(([,count,ink]) => count === 13 && ink === 'red')
+    .map(([offset]) => offset);
+  for (const word of pageWords(entry.page)) {
+    if (
+      word.values.length < 2 ||
+      word.values[0] !== 13 ||
+      word.values.filter((value) => value === 13).length !== 1
+    ) {
+      continue;
+    }
+    if (red13Offsets.includes(word.end)) directClosing.push([entry.page,word.start,word.end,word.values]);
+    if (red13Offsets.includes(word.start)) directOpening.push([entry.page,word.start,word.end,word.values]);
+  }
+}
+assert.deepEqual(directClosing, [
+  [3,119,122,[13,23,2]],
+  [53,177,179,[13,9]],
+]);
+assert.deepEqual(directOpening, [
+  [3,119,122,[13,23,2]],
+  [39,122,126,[13,23,15,27]],
+]);
+const doublyAnchored = directOpening.filter((opening) =>
+  directClosing.some((closing) => opening[0] === closing[0] && opening[1] === closing[1] && opening[2] === closing[2])
+);
+assert.deepEqual(doublyAnchored, [[3,119,122,[13,23,2]]]);
+
 const terminalRed13Pages=corpus.pages
   .filter((entry)=>entry.page<=55&&hasRed13Mark(entry.page,entry.runic_count))
   .map((entry)=>entry.page);
@@ -128,6 +159,7 @@ console.log(JSON.stringify({
   sourceOperation:'SHED endpoint circumference; preserve WITHIN; EMERGE other endpoint then marker-matched 13',
   permutation:'[x0,x1,...,xn] -> [x1,...,xn,x0]',
   outputs,
+  directBoundaryControl:{directClosing,directOpening,doublyAnchored},
   terminalRed13Control:{pages:terminalRed13Pages,candidateCount:terminalHeaderCandidates.length,sourceBigramHits},
   decision:'One reversible p57 SHED/WITHIN/EMERGE presentation reproduces the five independently selected WAY-header codewords. This sources the presentation operator; it does not make arbitrary LP2 words a 2016-index codebook or recover native body plaintext.'
 }, null, 2));
