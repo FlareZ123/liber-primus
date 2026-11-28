@@ -1,0 +1,106 @@
+{
+  "sourceSha": "b1a2501d31ac26e05771812bdab17bcf6c223e47",
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "start": "2026-11-28T19:08:58.214Z",
+  "end": "2026-11-28T19:10:14.359Z",
+  "res": {
+    "kind": "original",
+    "drive": "plain",
+    "clock": "hold",
+    "transport": "cyclic",
+    "escape": 28,
+    "matrix": [
+      [
+        13,
+        22,
+        7,
+        0
+      ],
+      [
+        9,
+        0,
+        2,
+        6
+      ],
+      [
+        6,
+        4,
+        2,
+        5
+      ],
+      [
+        8,
+        23,
+        14,
+        9
+      ]
+    ],
+    "n": 1744,
+    "rankEvents": 1733,
+    "repeats": 10,
+    "fitRankEvents": 797,
+    "states": 614656,
+    "sourceFloor": [
+      {
+        "di": 0,
+        "windows": 215364,
+        "min": 146,
+        "off": 109230
+      },
+      {
+        "di": 1,
+        "windows": 60750,
+        "min": 170,
+        "off": 21511
+      },
+      {
+        "di": 2,
+        "windows": 319585,
+        "min": 166,
+        "off": 91232
+      }
+    ],
+    "maxMode": 107,
+    "maxModeSeed": [
+      26,
+      9,
+      24,
+      4
+    ],
+    "maxTrainMode": 60,
+    "maxTrainSeed": [
+      26,
+      9,
+      24,
+      4
+    ],
+    "bestTrainKey": [
+      25,
+      9,
+      19,
+      6
+    ],
+    "ties": 1,
+    "trainScore": -3.8698428482961402,
+    "holdScore": -4.199153637831945,
+    "holdPreview": "XDFNGXEAIAWNIAXOOETEOTUEAFRNGLFDJOEANGJUIAUEONTHFHGTCCNGEEOEAXRRHJREOPIUULEOOTHCRAEOFBDNWYMRHAEAEMIMEOETHAEXBMTHROESJUJOEUTHHH",
+    "replay": 1744
+  }
+}
