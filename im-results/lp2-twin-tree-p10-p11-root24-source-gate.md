@@ -198,3 +198,17 @@ The p10 original `7-G` dual-root/derivative signature, shared root24 on p10/p11 
 A genuinely decisive next input is an original instruction or already-readable partial passage that identifies the **intended consumer of the root7/root24 factors**, or an independent predicted relationship on uninspected original runes. If that emerges, test a complete reversible original-cipher inverse and a held-out paragraph; otherwise retain this as an intermediate algebraic clue, with **no change to the authoritative unsolved status**.
 
 **Reproduce:** [Windows Node22 complete original-corpus PASS (run 45290947426), including the Hill13 SFT](https://github.com/FlareZ123/liber-primus/actions/runs/45290947426) and [original-corpus standalone Node22 SFT](../sims/lp2_twin_tree_root24_source_sft.cjs), including full 55-page root inventory, the literal p10 printed `7-G`, original prefix 169/13², derivativeC/prime13 and derivativeG/prime17 checks, all seven illustrated chapter residues, the rival p8/p13 root22, seventh-root-of-unity relation, both exact same-stencil complete-length transfers and 29! substitution impossibility certificates, four mirror consumers and genuine solved-p57 plant. The exact original tree JPEGs are `resources/liber-primus/27.jpg` and `28.jpg`; the numeric test reads the canonical `resources/liber-primus/lp2-corpus.json` and the printed numeral in `lp2-transcription.txt`.
+
+
+## Alternating-root Newton and confluent Hermite direct inverse (Agent 13, 2026-11-28)
+
+The printed 7 and the already-established joint roots 7/24 of p10 motivate a *different*, fully reversible coordinate representation, without selecting a divisor or fitting a key. Freeze the ordered root schedule (7,24) repeated over all 263 coefficients. For p11, which only shares root24, freeze constant root24 over all 273 coefficients. Treat the source tape as descending GF(29) coefficients. The Newton inverse repeatedly extracts the remainder at the current root and divides the residual by its linear factor. The Hermite alternative interleaves increasing-order Hasse jets at the same nodes: p10 has 132 at 7 and 131 at 24. The confluent interpolation basis is the product of all earlier linear factors; the next jet diagonal is nonzero because the two roots differ. This provides an exact full-dimension inverse even at multiplicity >=29 (ordinary factorial derivatives would fail there). Remove only the forced leading root-zero coordinates when scoring; retain them for reconstruction. Both representations are bijections on the entire tape. The fixed p57 plant is recovered exactly from both forward maps and every actual ciphertext re-encodes exactly.
+
+Native trigram reference: pinned relikd solved GP29 sections excluding p56/p57, add-one smoothing, no crossing section seams. Mean log probability (nats/rune):
+
+| p | Original | Newton (root zeros excluded) | Hermite (root zeros excluded) |
+|---|---:|---:|---:|
+| 10 | -3.409018 | -3.418616 | -3.383454 |
+| 11 | -3.417106 | -3.399117 | -3.399117 |
+
+Withheld solved p57: -2.798993. Neither source readout is remotely coherent; the exact zeros and derivative relations remain true but neither natural root-coordinate system reveals plaintext. No fitted reordering, affine remapping, or extra layer was attempted. This retires only the specified direct coordinate readouts, not arbitrary root-conditioned keyed ciphers. The new constructive inverse is reproducible at `sims/lp2-p10-confluent-root-inverse.cjs`; full outputs in `im-results/lp2-p10-confluent-root-inverse-output.json`.

@@ -53,3 +53,7 @@ The p8 MAP41/EMERGE route is consistent with p8 being the connected first page a
 2. Avoid tree-tip permutations and the EMERGE connectivity link unless a genuinely independent typed selector emerges.
 3. If investigating p6, move beyond scalar schedules and simple H4-on-word-feature transforms; test only a source-selected vector-valued or stateful operation.
 4. Continue toward actual unknown plaintext/key recovery; avoid expanding navigation loops without a reversible operation.
+
+
+### 2026-11-28 Newton/Hermite receiver
+- p10 roots [7,24] and p11 root24 used as fixed repeated-node Newton basis and interleaved Hasse jets. Full inverse/replay and p57 plants pass. Direct coordinates yield random-level native trigram scores; no plaintext. Retire these direct readouts, do not fit root ordering. Existing report extended and executable/output committed.
