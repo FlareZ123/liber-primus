@@ -1,3 +1,6 @@
+## 2026-11-28 17:59Z — p47 six-column Feistel and unknown round functions
+- [Report](../../im-results/lp2-p47-feistel-allsecret-pair-gate.md): all 607,776 direct 1..6 distinct-column signed Feistel programs, 8 pair presentations, zero projected anchor hits (centers ignored); 8 literal six-round plants all 7/7. Arbitrary independent two-round F/G tables solved exactly by assignments, original max3/7 (adjacent max2; outside-in max3); 8 hidden plants all7. No unknown plaintext. Frozen 1f96d39, raw3d3bdd5. Three-plus arbitrary rounds and cross-word pairing untested.
+
 ## 2026-11-28 17:56Z — exact p6 corridor common program synthesis
 - [Report](../../im-results/lp2-p6-corridor-reversible-program-mitm-gate.md): 258 frozen reversible primitives including nonlinear Q/Feistel, H/shear, source fields/title/conditional sums and base29 carry. Exact MITM <=4 (V8) then <=6 (native Node, 17,373,979 half-programs per side; 10,060,050 unique forward states) gives zero training meets for the 14-rune p32–35 proposed signed-source q block. Four- and six-step plants both 2 training-equivalent programs, exactly 1 full seven-page transfer. Native manually mirrored code/fixture (DNS blocked), matching primitive fingerprint 2072743835. All published receivers/targets are conditional; no plaintext. Do not expand same grammar without new source opcode. Frozen 92be903/00b434e.
 
