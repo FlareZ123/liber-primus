@@ -1,3 +1,7 @@
+## 2026-11-28 19:32Z — historical matrix double-alphabet donor/key inverse
+
+[Decision](../../im-results/lp2-stage10-twoalphabet-hill-crib-decision.md): all 3 authentic Stage10 source matrices on intact p33–39, arbitrary common input/output GP29 permutations. Equal plaintext labels give difference rows, gauge beta(0)=0,beta(1)=1; rank27 uniquely identifies beta; zero original survivors/unresolved among595888 full windows each, first840 fit only. Native controls both 5-square full-bank uniquely located; 7-square Gibran bank uniquely located (full-bank control timed out). Exact outer keys, observed inner labels, held839/839,840/840,838/838. No original key/plaintext. Code 1b285973. Scope finite contiguous donor, stationary original layout. 
+
 ## 2026-11-28 19:13Z — driven p15 ordinal all-seed gate
 
 [Decision](../../im-results/lp2-p15-rank28-driven-ordinal-decision.md): exact all614656 seeds per 8 fixed configurations (cipher/plain block feedback, hold/consume, cyclic/log15). All original modal maxima106–109 vs floor146 among595699 matched native windows; arbitrary fixed label bijection cannot rescue. Both native plants exact1743/1743, held944/944, unique seeds. V8 frozen function and independent local Node agree on two original rows. No key/plaintext. Retire fixed driven model; no tuning matrices.
