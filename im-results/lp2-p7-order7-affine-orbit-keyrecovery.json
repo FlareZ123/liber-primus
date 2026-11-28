@@ -1,0 +1,1579 @@
+{
+  "orbitClasses": 121,
+  "donorLength": 63114,
+  "nativeControls": [
+    {
+      "name": "0_warning",
+      "plant": {
+        "length": 184,
+        "marginalLR": 0.1603082978301691,
+        "bestLR": 0.036453052296303134,
+        "mapPosterior": 1.2667895059062732e-10,
+        "accuracy": 0.6521739130434783,
+        "keyAccuracy": 0.6413043478260869
+      },
+      "uniform": {
+        "length": 184,
+        "marginalLR": -0.42162566043296357,
+        "bestLR": -0.6158858198897552,
+        "mapPosterior": 2.99664145893161e-16,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "0_welcome",
+      "plant": {
+        "length": 514,
+        "marginalLR": 0.20162598652851704,
+        "bestLR": 0.0830951903479269,
+        "mapPosterior": 3.472824618810275e-27,
+        "accuracy": 0.7431906614785992,
+        "keyAccuracy": 0.7315175097276264
+      },
+      "uniform": {
+        "length": 514,
+        "marginalLR": -0.3156941682025547,
+        "bestLR": -0.4903032526932378,
+        "mapPosterior": 1.0531115874832815e-39,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "plant": {
+        "length": 156,
+        "marginalLR": 0.040824914734327145,
+        "bestLR": -0.08020876355157025,
+        "mapPosterior": 6.309219802813242e-9,
+        "accuracy": 0.6602564102564102,
+        "keyAccuracy": 0.6538461538461539
+      },
+      "uniform": {
+        "length": 156,
+        "marginalLR": -0.4616202454768983,
+        "bestLR": -0.6389855067120398,
+        "mapPosterior": 9.627517998951762e-13,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "plant": {
+        "length": 780,
+        "marginalLR": 0.2866700011543317,
+        "bestLR": 0.188355893366424,
+        "mapPosterior": 4.9673628580884794e-34,
+        "accuracy": 0.791025641025641,
+        "keyAccuracy": 0.7794871794871795
+      },
+      "uniform": {
+        "length": 780,
+        "marginalLR": -0.3057756579050315,
+        "bestLR": -0.49301859815141613,
+        "mapPosterior": 3.7283007223592e-64,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "plant": {
+        "length": 754,
+        "marginalLR": 0.14434696149348447,
+        "bestLR": 0.020923515621841027,
+        "mapPosterior": 3.837076028114494e-41,
+        "accuracy": 0.6949602122015915,
+        "keyAccuracy": 0.6870026525198939
+      },
+      "uniform": {
+        "length": 754,
+        "marginalLR": -0.34302774521986423,
+        "bestLR": -0.5325272688440701,
+        "mapPosterior": 8.848253066982067e-63,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "plant": {
+        "length": 318,
+        "marginalLR": 0.3268433464583369,
+        "bestLR": 0.22649655615706754,
+        "mapPosterior": 1.3852934384468721e-14,
+        "accuracy": 0.7452830188679245,
+        "keyAccuracy": 0.7232704402515723
+      },
+      "uniform": {
+        "length": 318,
+        "marginalLR": -0.36346123936708974,
+        "bestLR": -0.538044391493929,
+        "mapPosterior": 7.7460648143351255e-25,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "jpg229",
+      "plant": {
+        "length": 88,
+        "marginalLR": 0.4354574236450821,
+        "bestLR": 0.34815694108329565,
+        "mapPosterior": 0.00046084791792468615,
+        "accuracy": 0.8181818181818182,
+        "keyAccuracy": 0.7954545454545454
+      },
+      "uniform": {
+        "length": 88,
+        "marginalLR": -0.3313296564666408,
+        "bestLR": -0.5038030199959769,
+        "mapPosterior": 2.561107188184191e-7,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "plant": {
+        "length": 84,
+        "marginalLR": 0.16461619949045003,
+        "bestLR": 0.03344776679331307,
+        "mapPosterior": 0.000016401326429461845,
+        "accuracy": 0.7738095238095238,
+        "keyAccuracy": 0.7619047619047619
+      },
+      "uniform": {
+        "length": 84,
+        "marginalLR": -0.4342201333321154,
+        "bestLR": -0.6395755765020561,
+        "mapPosterior": 3.224647099270425e-8,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    },
+    {
+      "name": "p57_parable",
+      "plant": {
+        "length": 94,
+        "marginalLR": 0.19797768741168653,
+        "bestLR": 0.09866692949545941,
+        "mapPosterior": 0.00008826108648707023,
+        "accuracy": 0.8297872340425532,
+        "keyAccuracy": 0.8085106382978723
+      },
+      "uniform": {
+        "length": 94,
+        "marginalLR": -0.38410342179829415,
+        "bestLR": -0.581877463901721,
+        "mapPosterior": 8.435979893726985e-9,
+        "accuracy": null,
+        "keyAccuracy": null
+      }
+    }
+  ],
+  "long": [
+    {
+      "i": 0,
+      "trueCenter": [
+        0,
+        0
+      ],
+      "selectedCenter": [
+        0,
+        0
+      ],
+      "trueRank": 1,
+      "plantFit": 0.09533371313468653,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.009532380267285756,
+        "bestLR": -0.1384584937847011,
+        "mapPosterior": 5.986583592799307e-27,
+        "accuracy": 0.6985294117647058,
+        "keyAccuracy": 0.6764705882352942
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.009532380267285756,
+        "bestLR": -0.1384584937847011,
+        "mapPosterior": 5.986583592799307e-27,
+        "accuracy": 0.6985294117647058,
+        "keyAccuracy": 0.6764705882352942
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.30846737722764095,
+        "bestLR": -0.46350059756417483,
+        "mapPosterior": 3.383222665321055e-28,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10413174379216539
+    },
+    {
+      "i": 1,
+      "trueCenter": [
+        26,
+        18
+      ],
+      "selectedCenter": [
+        26,
+        18
+      ],
+      "trueRank": 1,
+      "plantFit": 0.10900097499816308,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.18843103258485128,
+        "bestLR": 0.0790271594809635,
+        "mapPosterior": 4.1161638839546927e-20,
+        "accuracy": 0.5931372549019608,
+        "keyAccuracy": 0.5637254901960784
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.18843103258485128,
+        "bestLR": 0.0790271594809635,
+        "mapPosterior": 4.1161638839546927e-20,
+        "accuracy": 0.5931372549019608,
+        "keyAccuracy": 0.5637254901960784
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.286648360697761,
+        "bestLR": -0.46307887706383255,
+        "mapPosterior": 5.468871557053434e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09430833177580356
+    },
+    {
+      "i": 2,
+      "trueCenter": [
+        4,
+        0
+      ],
+      "selectedCenter": [
+        4,
+        0
+      ],
+      "trueRank": 1,
+      "plantFit": 0.0967696439991994,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.14930196741155166,
+        "bestLR": 0.021721299354078738,
+        "mapPosterior": 2.4757529486074262e-23,
+        "accuracy": 0.6691176470588235,
+        "keyAccuracy": 0.6421568627450981
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.14930196741155166,
+        "bestLR": 0.021721299354078738,
+        "mapPosterior": 2.4757529486074262e-23,
+        "accuracy": 0.6691176470588235,
+        "keyAccuracy": 0.6421568627450981
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.29824888231688984,
+        "bestLR": -0.45867057154658486,
+        "mapPosterior": 3.7543624772632653e-29,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09349379525078438
+    },
+    {
+      "i": 3,
+      "trueCenter": [
+        1,
+        24
+      ],
+      "selectedCenter": [
+        1,
+        24
+      ],
+      "trueRank": 1,
+      "plantFit": 0.12699602321958725,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.21607027459125394,
+        "bestLR": 0.10299924542764405,
+        "mapPosterior": 9.219373213929899e-21,
+        "accuracy": 0.7083333333333334,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.21607027459125394,
+        "bestLR": 0.10299924542764405,
+        "mapPosterior": 9.219373213929899e-21,
+        "accuracy": 0.7083333333333334,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2946556873643895,
+        "bestLR": -0.4683896526572955,
+        "mapPosterior": 1.6432566636359324e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10048120121893689
+    },
+    {
+      "i": 4,
+      "trueCenter": [
+        28,
+        11
+      ],
+      "selectedCenter": [
+        28,
+        11
+      ],
+      "trueRank": 1,
+      "plantFit": 0.1369250369751316,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.21329352501856969,
+        "bestLR": 0.1005171624865322,
+        "mapPosterior": 1.0397142822572349e-20,
+        "accuracy": 0.6911764705882353,
+        "keyAccuracy": 0.6617647058823529
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.21329352501856969,
+        "bestLR": 0.1005171624865322,
+        "mapPosterior": 1.0397142822572349e-20,
+        "accuracy": 0.6911764705882353,
+        "keyAccuracy": 0.6617647058823529
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2678885468308989,
+        "bestLR": -0.423254359895195,
+        "mapPosterior": 2.953913418026538e-28,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.1008557915039292
+    },
+    {
+      "i": 5,
+      "trueCenter": [
+        26,
+        6
+      ],
+      "selectedCenter": [
+        26,
+        6
+      ],
+      "trueRank": 1,
+      "plantFit": 0.11720336041405632,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.16212324935497158,
+        "bestLR": 0.04967818364725485,
+        "mapPosterior": 1.1901924909374526e-20,
+        "accuracy": 0.7181372549019608,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.16212324935497158,
+        "bestLR": 0.04967818364725485,
+        "mapPosterior": 1.1901924909374526e-20,
+        "accuracy": 0.7181372549019608,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.30362522086773724,
+        "bestLR": -0.48948132348342455,
+        "mapPosterior": 1.1688474777940344e-33,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10366844737033487
+    },
+    {
+      "i": 6,
+      "trueCenter": [
+        3,
+        17
+      ],
+      "selectedCenter": [
+        3,
+        17
+      ],
+      "trueRank": 1,
+      "plantFit": 0.1269869962733723,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.20423184235911762,
+        "bestLR": 0.09362020762608081,
+        "mapPosterior": 2.514703461887783e-20,
+        "accuracy": 0.6887254901960784,
+        "keyAccuracy": 0.6715686274509803
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.20423184235911762,
+        "bestLR": 0.09362020762608081,
+        "mapPosterior": 2.514703461887783e-20,
+        "accuracy": 0.6887254901960784,
+        "keyAccuracy": 0.6715686274509803
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2727501072913223,
+        "bestLR": -0.45388176865605523,
+        "mapPosterior": 8.033258464332834e-33,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09731149121732852
+    },
+    {
+      "i": 7,
+      "trueCenter": [
+        1,
+        12
+      ],
+      "selectedCenter": [
+        1,
+        12
+      ],
+      "trueRank": 1,
+      "plantFit": 0.13897193510054517,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.18251288328278292,
+        "bestLR": 0.06331912504153481,
+        "mapPosterior": 7.582315920814725e-22,
+        "accuracy": 0.6936274509803921,
+        "keyAccuracy": 0.6568627450980392
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.18251288328278292,
+        "bestLR": 0.06331912504153481,
+        "mapPosterior": 7.582315920814725e-22,
+        "accuracy": 0.6936274509803921,
+        "keyAccuracy": 0.6568627450980392
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.38622900842961805,
+        "bestLR": -0.5559786158404854,
+        "mapPosterior": 8.3503049502314e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.07856413730001366
+    },
+    {
+      "i": 8,
+      "trueCenter": [
+        20,
+        10
+      ],
+      "selectedCenter": [
+        20,
+        10
+      ],
+      "trueRank": 1,
+      "plantFit": 0.13353255978130196,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.25091593886300023,
+        "bestLR": 0.13605343726412755,
+        "mapPosterior": 4.4388099024880315e-21,
+        "accuracy": 0.7107843137254902,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.25091593886300023,
+        "bestLR": 0.13605343726412755,
+        "mapPosterior": 4.4388099024880315e-21,
+        "accuracy": 0.7107843137254902,
+        "keyAccuracy": 0.7009803921568627
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2942300491009262,
+        "bestLR": -0.4565500049074176,
+        "mapPosterior": 1.7305265524517243e-29,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10753748399587382
+    },
+    {
+      "i": 9,
+      "trueCenter": [
+        20,
+        9
+      ],
+      "selectedCenter": [
+        20,
+        9
+      ],
+      "trueRank": 1,
+      "plantFit": 0.10419503245629436,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.17300400483291023,
+        "bestLR": 0.06425389100165324,
+        "mapPosterior": 5.374445558187211e-20,
+        "accuracy": 0.6911764705882353,
+        "keyAccuracy": 0.6764705882352942
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.17300400483291023,
+        "bestLR": 0.06425389100165324,
+        "mapPosterior": 5.374445558187211e-20,
+        "accuracy": 0.6911764705882353,
+        "keyAccuracy": 0.6764705882352942
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.34366157312323775,
+        "bestLR": -0.5288131451908882,
+        "mapPosterior": 1.5580992754227428e-33,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.08555818772527601
+    },
+    {
+      "i": 10,
+      "trueCenter": [
+        19,
+        14
+      ],
+      "selectedCenter": [
+        19,
+        14
+      ],
+      "trueRank": 1,
+      "plantFit": 0.1138378517351879,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.18804757422143004,
+        "bestLR": 0.07209105623999212,
+        "mapPosterior": 2.8406349935196283e-21,
+        "accuracy": 0.6470588235294118,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.18804757422143004,
+        "bestLR": 0.07209105623999212,
+        "mapPosterior": 2.8406349935196283e-21,
+        "accuracy": 0.6470588235294118,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2840296018193458,
+        "bestLR": -0.4538668996086348,
+        "mapPosterior": 8.056831658722844e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.1013228362724159
+    },
+    {
+      "i": 11,
+      "trueCenter": [
+        19,
+        13
+      ],
+      "selectedCenter": [
+        19,
+        13
+      ],
+      "trueRank": 1,
+      "plantFit": 0.12810737795543226,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.13808492164221642,
+        "bestLR": 0.0008099409930109047,
+        "mapPosterior": 4.741887295057905e-25,
+        "accuracy": 0.6446078431372549,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.13808492164221642,
+        "bestLR": 0.0008099409930109047,
+        "mapPosterior": 4.741887295057905e-25,
+        "accuracy": 0.6446078431372549,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.3633261395867282,
+        "bestLR": -0.5358446903606322,
+        "mapPosterior": 2.6981575928316746e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.08106228007871419
+    },
+    {
+      "i": 12,
+      "trueCenter": [
+        9,
+        23
+      ],
+      "selectedCenter": [
+        9,
+        23
+      ],
+      "trueRank": 1,
+      "plantFit": 0.13151066365542796,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.15066749702239557,
+        "bestLR": 0.012087696488734423,
+        "mapPosterior": 2.7845010666581546e-25,
+        "accuracy": 0.6617647058823529,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.15066749702239557,
+        "bestLR": 0.012087696488734423,
+        "mapPosterior": 2.7845010666581546e-25,
+        "accuracy": 0.6617647058823529,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2858747421202783,
+        "bestLR": -0.4656570435279579,
+        "mapPosterior": 1.393117444153941e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09322918377504674
+    },
+    {
+      "i": 13,
+      "trueCenter": [
+        9,
+        22
+      ],
+      "selectedCenter": [
+        9,
+        22
+      ],
+      "trueRank": 1,
+      "plantFit": 0.10874282253147483,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.1898252860913816,
+        "bestLR": 0.06127525052949956,
+        "mapPosterior": 1.6670283823277738e-23,
+        "accuracy": 0.6397058823529411,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.1898252860913816,
+        "bestLR": 0.06127525052949956,
+        "mapPosterior": 1.6670283823277738e-23,
+        "accuracy": 0.6397058823529411,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.30710947303571867,
+        "bestLR": -0.4926032976119905,
+        "mapPosterior": 1.3550354843278387e-33,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09498407123897401
+    },
+    {
+      "i": 14,
+      "trueCenter": [
+        8,
+        27
+      ],
+      "selectedCenter": [
+        8,
+        27
+      ],
+      "trueRank": 1,
+      "plantFit": 0.14170652573669118,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.18246949769589893,
+        "bestLR": 0.06431573939681812,
+        "mapPosterior": 1.1589953668978794e-21,
+        "accuracy": 0.6666666666666666,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.18246949769589893,
+        "bestLR": 0.06431573939681812,
+        "mapPosterior": 1.1589953668978794e-21,
+        "accuracy": 0.6666666666666666,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.24357671037248618,
+        "bestLR": -0.3986127760962832,
+        "mapPosterior": 3.3792973001741767e-28,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.08961009741471493
+    },
+    {
+      "i": 15,
+      "trueCenter": [
+        8,
+        26
+      ],
+      "selectedCenter": [
+        8,
+        26
+      ],
+      "trueRank": 1,
+      "plantFit": 0.0963731970077637,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.15715263140997981,
+        "bestLR": 0.044751814420832314,
+        "mapPosterior": 1.2118747349555364e-20,
+        "accuracy": 0.7328431372549019,
+        "keyAccuracy": 0.7205882352941176
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.15715263140997981,
+        "bestLR": 0.044751814420832314,
+        "mapPosterior": 1.2118747349555364e-20,
+        "accuracy": 0.7328431372549019,
+        "keyAccuracy": 0.7205882352941176
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.4184893471061324,
+        "bestLR": -0.5982519714442427,
+        "mapPosterior": 1.40434674693173e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10587187399950482
+    },
+    {
+      "i": 16,
+      "trueCenter": [
+        24,
+        10
+      ],
+      "selectedCenter": [
+        24,
+        10
+      ],
+      "trueRank": 1,
+      "plantFit": 0.12060639956678187,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.17376669346257012,
+        "bestLR": 0.05995659154261146,
+        "mapPosterior": 6.819358252349885e-21,
+        "accuracy": 0.6372549019607843,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.17376669346257012,
+        "bestLR": 0.05995659154261146,
+        "mapPosterior": 6.819358252349885e-21,
+        "accuracy": 0.6372549019607843,
+        "keyAccuracy": 0.6225490196078431
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.359618930217386,
+        "bestLR": -0.5262984432318767,
+        "mapPosterior": 2.922126135471073e-30,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10763967463423896
+    },
+    {
+      "i": 17,
+      "trueCenter": [
+        24,
+        9
+      ],
+      "selectedCenter": [
+        24,
+        9
+      ],
+      "trueRank": 1,
+      "plantFit": 0.13369354248828413,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.16749067160269204,
+        "bestLR": 0.047306824921153456,
+        "mapPosterior": 5.06251097231536e-22,
+        "accuracy": 0.6568627450980392,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.16749067160269204,
+        "bestLR": 0.047306824921153456,
+        "mapPosterior": 5.06251097231536e-22,
+        "accuracy": 0.6568627450980392,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.32716612438718906,
+        "bestLR": -0.5010540923989835,
+        "mapPosterior": 1.5431826412485219e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10220456931258548
+    },
+    {
+      "i": 18,
+      "trueCenter": [
+        23,
+        14
+      ],
+      "selectedCenter": [
+        23,
+        14
+      ],
+      "trueRank": 1,
+      "plantFit": 0.13621946450864764,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.18328482149247405,
+        "bestLR": 0.05122517172584118,
+        "mapPosterior": 3.981685121579485e-24,
+        "accuracy": 0.6691176470588235,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.18328482149247405,
+        "bestLR": 0.05122517172584118,
+        "mapPosterior": 3.981685121579485e-24,
+        "accuracy": 0.6691176470588235,
+        "keyAccuracy": 0.6470588235294118
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.3377850048828481,
+        "bestLR": -0.5142142541898345,
+        "mapPosterior": 5.471699476375287e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.11027280751325952
+    },
+    {
+      "i": 19,
+      "trueCenter": [
+        23,
+        13
+      ],
+      "selectedCenter": [
+        23,
+        13
+      ],
+      "trueRank": 1,
+      "plantFit": 0.12319796007772066,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.20825958290603275,
+        "bestLR": 0.08281927671583977,
+        "mapPosterior": 5.928742974759559e-23,
+        "accuracy": 0.678921568627451,
+        "keyAccuracy": 0.6666666666666666
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.20825958290603275,
+        "bestLR": 0.08281927671583977,
+        "mapPosterior": 5.928742974759559e-23,
+        "accuracy": 0.678921568627451,
+        "keyAccuracy": 0.6666666666666666
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.25755585263296554,
+        "bestLR": -0.4184172108441313,
+        "mapPosterior": 3.137836490488364e-29,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.1147306708482354
+    },
+    {
+      "i": 20,
+      "trueCenter": [
+        13,
+        23
+      ],
+      "selectedCenter": [
+        13,
+        23
+      ],
+      "trueRank": 1,
+      "plantFit": 0.12871201186192005,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.17716500327138496,
+        "bestLR": 0.04639033666218939,
+        "mapPosterior": 6.725984140025436e-24,
+        "accuracy": 0.6274509803921569,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.17716500327138496,
+        "bestLR": 0.04639033666218939,
+        "mapPosterior": 6.725984140025436e-24,
+        "accuracy": 0.6274509803921569,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.3000281184703959,
+        "bestLR": -0.4691846969083482,
+        "mapPosterior": 1.0636100050664929e-30,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09978966455356364
+    },
+    {
+      "i": 21,
+      "trueCenter": [
+        13,
+        22
+      ],
+      "selectedCenter": [
+        13,
+        22
+      ],
+      "trueRank": 1,
+      "plantFit": 0.07150318945909939,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.14462377354634004,
+        "bestLR": 0.005939377718171546,
+        "mapPosterior": 2.668172622262871e-25,
+        "accuracy": 0.6666666666666666,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.14462377354634004,
+        "bestLR": 0.005939377718171546,
+        "mapPosterior": 2.668172622262871e-25,
+        "accuracy": 0.6666666666666666,
+        "keyAccuracy": 0.6323529411764706
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.2746299751178398,
+        "bestLR": -0.4466964768549171,
+        "mapPosterior": 3.2446424983533833e-31,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.09604002350893781
+    },
+    {
+      "i": 22,
+      "trueCenter": [
+        12,
+        27
+      ],
+      "selectedCenter": [
+        12,
+        27
+      ],
+      "trueRank": 1,
+      "plantFit": 0.11301559497225089,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.08975445627965906,
+        "bestLR": -0.05499551162772853,
+        "mapPosterior": 2.2461676820960393e-26,
+        "accuracy": 0.6421568627450981,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.08975445627965906,
+        "bestLR": -0.05499551162772853,
+        "mapPosterior": 2.2461676820960393e-26,
+        "accuracy": 0.6421568627450981,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.22186491083807036,
+        "bestLR": -0.37096560167537396,
+        "mapPosterior": 3.8065210022515394e-27,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.10172354986264276
+    },
+    {
+      "i": 23,
+      "trueCenter": [
+        12,
+        26
+      ],
+      "selectedCenter": [
+        12,
+        26
+      ],
+      "trueRank": 1,
+      "plantFit": 0.145773897619347,
+      "plant": {
+        "length": 408,
+        "marginalLR": 0.14528275637147692,
+        "bestLR": -0.007584491687790518,
+        "mapPosterior": 8.186982522885436e-28,
+        "accuracy": 0.6421568627450981,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "oracle": {
+        "length": 408,
+        "marginalLR": 0.14528275637147692,
+        "bestLR": -0.007584491687790518,
+        "mapPosterior": 8.186982522885436e-28,
+        "accuracy": 0.6421568627450981,
+        "keyAccuracy": 0.6078431372549019
+      },
+      "uniform": {
+        "length": 408,
+        "marginalLR": -0.35909923614345995,
+        "bestLR": -0.5365123909288974,
+        "mapPosterior": 3.662536072168872e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "nullFit": -0.0978865409869547
+    }
+  ],
+  "original": [
+    {
+      "start": 0,
+      "cut": 1320,
+      "selectedCenter": [
+        27,
+        12
+      ],
+      "fitLR": -0.10740352324266667,
+      "hold": {
+        "length": 408,
+        "marginalLR": -0.3369503789687611,
+        "bestLR": -0.5126755401213137,
+        "mapPosterior": 7.292578779905141e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "sourceCenters": [
+        {
+          "center": [
+            0,
+            0
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.2915324159856829,
+            "bestLR": -0.457740521789026,
+            "mapPosterior": 3.541837364645645e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 213
+        },
+        {
+          "center": [
+            3,
+            4
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.271928130566498,
+            "bestLR": -0.4350764057069587,
+            "mapPosterior": 1.2342598016657727e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 171
+        },
+        {
+          "center": [
+            4,
+            3
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.3207236798852926,
+            "bestLR": -0.49890203507379605,
+            "mapPosterior": 2.6803678937799934e-32,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 571
+        },
+        {
+          "center": [
+            8,
+            15
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.3186670024519316,
+            "bestLR": -0.487129043886962,
+            "mapPosterior": 1.4120462370610421e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 414
+        },
+        {
+          "center": [
+            15,
+            8
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.2821672858729207,
+            "bestLR": -0.45357174589390814,
+            "mapPosterior": 4.250846732430741e-31,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 111
+        }
+      ],
+      "full": {
+        "length": 1728,
+        "marginalLR": -0.28279470962142206,
+        "bestLR": -0.4524371565924521,
+        "mapPosterior": 4.89759141984913e-128,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "compact": "932044qhha9gr9oj1gq035ggon7i0oag82iaf4sf3jsg8on3ld4iqq8sifggri2in7lfhiogbin7i4837i4of9fsfdag7sn39222af2lha99naini9731og7i3jjigin73i24g1q372o1fak6jo5gklofg43f7o49i1ig34030o9s418on37gik0i2jo9i4g0n3jqhaf58g0ok25393145oj4lfs6839afa49idag9nh3901kkf99o7af348g1n019i2iajodo92ag0fik0o08ak32i4431jq8i7412aaf8o4in137a9gi9n78gikpda92l4qh1nq41fp2o51fi426i4qh4f09ka5i9515i2i7830kqq0a937k3jifagq3of8kk93o9ngqg3i46i2idffoq16682ohaf51o9h344ii168k64ai953h13hfo51j09g4ohknhk297o9h4932i1iqkq7ofr95953ok53olfoq8sgia41i92ojo27i93gdj001f7qdo614i2ikr9f1ii01foqqgkq71fik6871g3kna2afda58o0if2iih2lfn3jijdgko1r3ji7o9i95gqhigg101o16648s71k02i1f34i2434jofh1404ia15g00ij0sgaf239dd7akk93fi7a2gjs9hi44o9s419kkinggokid014f7fgid93d4g780g7fpin39j12ijq8a1r9541af58odgrof9jo9d2l2lg78g351afgik15a47sn645o9ii5i7ohid4ska473oa9a5ifj0i429akkl00i5a9og414iih2i4a1f30i4fi9afjgqo4ogk2a9i9ig3o431g3kiogrc4o9akkog1i4f9o02dakfgff514f9hikqogi7akkfi74362l03anaff1ajd41o4io4f7id4902lgi9qo0o53837a9goajdg3i43019gf8g4gonq8ak5gkkoj7323fik164agq364goh1r4f8igo9s8nq78n2ia1ko9q7a014dg7lgrik00ioff32ia2a28ojo58i31i2i15a44f7ih158sd72ai9qfi931oqd4joafin1g3gaf9a9ii5of8i467i9ohjij2a9395gr17i78askhgq2o1r7o932a951g2a9ninj2oj3640ig3q4o04154gqgajoj0af942oj4167iea416k23f30o6439f1i7li21fk47ki2k1441fo4g44qd9on78gq5gr1nid7k1idg73fid7lg3g83682i37k3fidokii1f37i417i008i16afnsi9q7ai4g8oj085oakkk2d3g7379ojoj8o1n7lfsn63idag415a443190o9nq03hf9q8g4skk1ji9og3g89317ia92dkk2lf2ink158kkik00ih1gkqq3572og71ofodogf8gin166k2ig32ogqqf19oj54agg42dakg41i39g4f9of38g9oj8i2os2iehihiid9oj3ji4qo9i0nqdo6rc55837hi8ijif0iok7399010i9n29n1lg334aj0i3ggl58o1k00sk37i599ojq01j15iqg3da4o03knhodak49f24io1frclon3lik5g81g41fkpi7akq0fi2q309afd4lgiafhoo49f7378af3081ff9fi4f78ha1ailq8snaojj1fr32l4q7idang42d1lfs5r7af9a9o4qo1n3",
+      "exponents": "26626305420356205143054313415412553235056441654121152010140236621651111305045461211211362110142144440065106041614436000634340643232301462336021346413231554653554201265264352446643543202223644241364122506114465235120052111304553055016364003335650535123415211365425603622611260400145053110403224124246114511425631011666441512526211521643035244413244361012301651633600123635446026536360625442342020352014043321461365653651130130222?442505502136651153214350334135663362021403015424305240331303624261665044441642305136636654465051001400122056356503335156636033316322131520410231241503001563246161530356105162400232441334320640556016655015514406465636312055620624322656153063043354531205425161224156300006465532203066162022020666342222246535015265242634302346111116?2234041353424215446323235056466343463002212164?122641535203132144554603203235565364465063026316532066202",
+      "preview": "NOTHFRRYBBINTIANAMUTYFOCTTADWEFAITHTHEISREASOMEATHADONGPREYYHEAESTTIAETHEDWNGSBEATJEDWERHOWERASNSEASPITWEADONTHTHTHISTHNGBINNDIEDENWOUATWEOMMETEDWOETHRTUYOWTHAUSILGMACTLNGASTROSWAR"
+    },
+    {
+      "start": 1,
+      "cut": 1318,
+      "selectedCenter": [
+        25,
+        10
+      ],
+      "fitLR": -0.10262937903429448,
+      "hold": {
+        "length": 410,
+        "marginalLR": -0.25643384817957315,
+        "bestLR": -0.4041941333292556,
+        "mapPosterior": 4.89434569720226e-27,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "sourceCenters": [
+        {
+          "center": [
+            0,
+            0
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.24859733454346866,
+            "bestLR": -0.4073058441694548,
+            "mapPosterior": 5.49851881812197e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 688
+        },
+        {
+          "center": [
+            3,
+            4
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.3641696036336741,
+            "bestLR": -0.5208695120321818,
+            "mapPosterior": 1.25284900321649e-28,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 560
+        },
+        {
+          "center": [
+            4,
+            3
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.2969158392968354,
+            "bestLR": -0.4615355181854772,
+            "mapPosterior": 4.871902147207125e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 711
+        },
+        {
+          "center": [
+            8,
+            15
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.3043008309795958,
+            "bestLR": -0.4662517611874857,
+            "mapPosterior": 1.4551170026638651e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 315
+        },
+        {
+          "center": [
+            15,
+            8
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.2847522637544069,
+            "bestLR": -0.44528254741035145,
+            "mapPosterior": 2.6053092909530365e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 10
+        }
+      ],
+      "full": {
+        "length": 1728,
+        "marginalLR": -0.2880680078124218,
+        "bestLR": -0.45199381253314286,
+        "mapPosterior": 9.552099505668e-124,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "compact": "kk218a2o9nq8so1adgq3a2lfnfdhifg3ha16k9n30nf1iogbo92f38if300qo7f31732i43g7i1i4qdkoj2fqg1a9gf7ih9okkfq31id4n9379no15i4685r14ifi24q8ihi511i93g9fna4ifig32lgai1na5a40og8o68snj4sk4g7i8hakk0ika1f353o9a95d41o4a5ifok4s49144fod2in2kkldogq5ogo9nofoafn13ag734j64sn8anik358g231o1fhigin6f30959nqon34j939fa302fpq8o9o0gbq8ilafhgohiq2ogid7ko9nq3l1n9fqf341ag33jj34ffa9afi9agl64oa2k64129kk0g2nqoqq32i7afh2ligifinj2fnjd3jo51og1i7i9g3q0gr51jgrgbkifn2lo7i03kiff30aifgi957gfainiaf309n7lfp2id7sgrofod4kk95affoqiohagbo768g9h231o0grdg3hiina13kka2i6oddifi1i9no6i5okg379nan597il29nao92li4iok64j364in6k4jio4ok3higoo4q3n23199ak0a6foq2af3jjadns541ik214j417a1igo51jdgq3lg7173a0gha9n4f5ggo9549o9fa931g3n8a2fpni9iq1642dhog32q73i4gqakki9gai9ga99qq37lii8i44124i93g2o8afdo9a68if2ijidi314af68g593g33l043jiida2a1687ijgr51o9i9ns5i2aj1r8i4sffikq79ni163lq37i9o6ok3548an2ierif01k7a98o5g8sk158353ff34a925i2a58hi58afqg7s4gq304i9giq3o95go49iqdi5r95oka97q3h1oki2o53ddg4124lfs5g3q3r9d4f3j153g8afoq7g1fi9o1fr9ji5o1ff68f8i4go4nn23lgglgj0o02a20o0afq7i4i0302ffo71kgbkkoddona954ijoganfo78iag034anaf9f17f8i44ieojookinio9g7skiokafh17qo9aojoa1a4sng412n1648s31ig1jlo715364i7a1g42ia9qgr4qqjskg4skak3nq71490aa2ikfan142oj0q8igrffani03hafol3g7ilq8ihhi5og3o7fo0gi8g0oggo643la1i9g8lg51i4a62iaf1knsf78fpk003akk6fg1ni9nq1gr368ka90if98odn78o9hi9fq8hgfo68178s0o7if8ni937l5ifg09h1jl317kka95783j3fg2afnk15i8og3ld4gr48sn9ago49d4ie3lhig3419533hgogk3d7fpa514fo537ia95i9g02ik53jj37f937i73jj141ofgr12ogadilaogb31knjofn81jo8ogbogi4ioqn2i0ogj466g1nfsfq30iqda9n2i6j9fgao4in2a49fg151a9o644s9o97fdko41ig4fdj3jgr95g854skqnq8kq31ogj07h1ggr30o60o1in23li9qgfo4hfpnfgbinfgin5od430n90o0fhiklj2lg3ddagaagq4sfoda2oak64no6gafiikaohfg19ggoa4566fo9797a1683oogd4in5grijodnf93hgri68i4agqi4ad4ino9ao54143gqopaf39f81fo1og7",
+      "exponents": "44464561101255202400335010104641501230065562121660413060153511534316244150556252062322123460112433414552122234104333024312346162246305203134204222032142026566166122466636141333110510232250643301142606552565222313036445620310634220464354054552361166350435625236124305631654103101320353466035555402223362421140203006222256045344534301145161122522022403402665605440665661356300253215305555325545164162314201066334562665232346565355525020213145212404035261261456116345552465613530520124135410103225023644344146160266431363336036502043166331145650640016114664350244551205036612153211300623525053542644224412550145311403153255366605400535431641101650300065622604435113563323506403524403000235360306165006114546661542442162001525350231304203204456520245016265354333153113636265033111542665261600210126455504434434632662315364024422235640541534033612144562324540205?061002",
+      "preview": "LLTHUHITHANDYHEAAUIPTYOITHNGSDSPBESTOBIUGLNDOFDSUEATJANTHSOHESOFFYAWSOUWOTHEROTWEUERYPLAMTHSYTUINTSWEBNALLSYOUEPRDNOWNDAUCERGHCIAURESETHRYHEBECUUENOTNSDIRESETOTHNGTIEUDICIRFATHAGHE"
+    },
+    {
+      "start": 12,
+      "cut": 1308,
+      "selectedCenter": [
+        27,
+        12
+      ],
+      "fitLR": -0.10580788481376446,
+      "hold": {
+        "length": 408,
+        "marginalLR": -0.3369503789687611,
+        "bestLR": -0.5126755401213137,
+        "mapPosterior": 7.292578779905141e-32,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "sourceCenters": [
+        {
+          "center": [
+            0,
+            0
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.2915324159856829,
+            "bestLR": -0.457740521789026,
+            "mapPosterior": 3.541837364645645e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 192
+        },
+        {
+          "center": [
+            3,
+            4
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.271928130566498,
+            "bestLR": -0.4350764057069587,
+            "mapPosterior": 1.2342598016657727e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 152
+        },
+        {
+          "center": [
+            4,
+            3
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.3207236798852926,
+            "bestLR": -0.49890203507379605,
+            "mapPosterior": 2.6803678937799934e-32,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 574
+        },
+        {
+          "center": [
+            8,
+            15
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.3186670024519316,
+            "bestLR": -0.487129043886962,
+            "mapPosterior": 1.4120462370610421e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 457
+        },
+        {
+          "center": [
+            15,
+            8
+          ],
+          "held": {
+            "length": 408,
+            "marginalLR": -0.2821672858729207,
+            "bestLR": -0.45357174589390814,
+            "mapPosterior": 4.250846732430741e-31,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 113
+        }
+      ],
+      "full": {
+        "length": 1716,
+        "marginalLR": -0.2805002764290889,
+        "bestLR": -0.450280766203353,
+        "mapPosterior": 2.9593994451724298e-127,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "compact": "r9oj1gq035ggon7i0oag82iaf4sf3jsg8on3ld4iqq8sifggri2in7lfhiogbin7i4837i4of9fsfdag7sn39222af2lha99naini9731og7i3jjigin73i24g1q372o1fak6jo5gklofg43f7o49i1ig34030o9s418on37gik0i2jo9i4g0n3jqhaf58g0ok25393145oj4lfs6839afa49idag9nh3901kkf99o7af348g1n019i2iajodo92ag0fik0o08ak32i4431jq8i7412aaf8o4in137a9gi9n78gikpda92l4qh1nq41fp2o51fi426i4qh4f09ka5i9515i2i7830kqq0a937k3jifagq3of8kk93o9ngqg3i46i2idffoq16682ohaf51o9h344ii168k64ai953h13hfo51j09g4ohknhk297o9h4932i1iqkq7ofr95953ok53olfoq8sgia41i92ojo27i93gdj001f7qdo614i2ikr9f1ii01foqqgkq71fik6871g3kna2afda58o0if2iih2lfn3jijdgko1r3ji7o9i95gqhigg101o16648s71k02i1f34i2434jofh1404ia15g00ij0sgaf239dd7akk93fi7a2gjs9hi44o9s419kkinggokid014f7fgid93d4g780g7fpin39j12ijq8a1r9541af58odgrof9jo9d2l2lg78g351afgik15a47sn645o9ii5i7ohid4ska473oa9a5ifj0i429akkl00i5a9og414iih2i4a1f30i4fi9afjgqo4ogk2a9i9ig3o431g3kiogrc4o9akkog1i4f9o02dakfgff514f9hikqogi7akkfi74362l03anaff1ajd41o4io4f7id4902lgi9qo0o53837a9goajdg3i43019gf8g4gonq8ak5gkkoj7323fik164agq364goh1r4f8igo9s8nq78n2ia1ko9q7a014dg7lgrik00ioff32ia2a28ojo58i31i2i15a44f7ih158sd72ai9qfi931oqd4joafin1g3gaf9a9ii5of8i467i9ohjij2a9395gr17i78askhgq2o1r7o932a951g2a9ninj2oj3640ig3q4o04154gqgajoj0af942oj4167iea416k23f30o6439f1i7li21fk47ki2k1441fo4g44qd9on78gq5gr1nid7k1idg73fid7lg3g83682i37k3fidokii1f37i417i008i16afnsi9q7ai4g8oj085oakkk2d3g7379ojoj8o1n7lfsn63idag415a443190o9nq03hf9q8g4skk1ji9og3g89317ia92dkk2lf2ink158kkik00ih1gkqq3572og71ofodogf8gin166k2ig32ogqqf19oj54agg42dakg41i39g4f9of38g9oj8i2os2iehihiid9oj3ji4qo9i0nqdo6rc55837hi8ijif0iok7399010i9n29n1lg334aj0i3ggl58o1k00sk37i599ojq01j15iqg3da4o03knhodak49f24io1frclon3lik5g81g41fkpi7akq0fi2q309afd4lgiafhoo49f7378af3081ff9fi4f78ha1ailq8snaojj1fr32l4q7idang42d1lfs5r7af9a9o4qo1n3",
+      "exponents": "05420356205143054313415412553235056441654121152010140236621651111305045461211211362110142144440065106041614436000634340643232301462336021346413231554653554201265264352446643543202223644241364122506114465235120052111304553055016364003335650535123415211365425603622611260400145053110403224124246114511425631011666441512526211521643035244413244361012301651633600123635446026536360625442342020352014043321461365653651130130222?442505502136651153214350334135663362021403015424305240331303624261665044441642305136636654465051001400122056356503335156636033316322131520410231241503001563246161530356105162400232441334320640556016655015514406465636312055620624322656153063043354531205425161224156300006465532203066162022020666342222246535015265242634302346111116?2234041353424215446323235056466343463002212164?122641535203132144554603203235565364465063026316532066202",
+      "preview": "IANAMUTYFOCTTADWEFAITHTHEISREASOMEATHADONGPREYYHEAESTTIAETHEDWNGSBEATJEDWERHOWERASNSEASPITWEADONTHTHTHISTHNGBINNDIEDENWOUATWEOMMETEDWOETHRTUYOWTHAUSILGMACTLNGASTROSWARNEUETORFOFANE"
+    },
+    {
+      "start": 13,
+      "cut": 1306,
+      "selectedCenter": [
+        25,
+        10
+      ],
+      "fitLR": -0.10184507559447242,
+      "hold": {
+        "length": 410,
+        "marginalLR": -0.25643384817957315,
+        "bestLR": -0.4041941333292556,
+        "mapPosterior": 4.89434569720226e-27,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "sourceCenters": [
+        {
+          "center": [
+            0,
+            0
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.24859733454346866,
+            "bestLR": -0.4073058441694548,
+            "mapPosterior": 5.49851881812197e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 643
+        },
+        {
+          "center": [
+            3,
+            4
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.3641696036336741,
+            "bestLR": -0.5208695120321818,
+            "mapPosterior": 1.25284900321649e-28,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 578
+        },
+        {
+          "center": [
+            4,
+            3
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.2969158392968354,
+            "bestLR": -0.4615355181854772,
+            "mapPosterior": 4.871902147207125e-30,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 652
+        },
+        {
+          "center": [
+            8,
+            15
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.3043008309795958,
+            "bestLR": -0.4662517611874857,
+            "mapPosterior": 1.4551170026638651e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 325
+        },
+        {
+          "center": [
+            15,
+            8
+          ],
+          "held": {
+            "length": 410,
+            "marginalLR": -0.2847522637544069,
+            "bestLR": -0.44528254741035145,
+            "mapPosterior": 2.6053092909530365e-29,
+            "accuracy": null,
+            "keyAccuracy": null
+          },
+          "fitRank": 6
+        }
+      ],
+      "full": {
+        "length": 1716,
+        "marginalLR": -0.28821782218125014,
+        "bestLR": -0.45224267306485855,
+        "mapPosterior": 5.762217146983651e-123,
+        "accuracy": null,
+        "keyAccuracy": null
+      },
+      "compact": "4fildgq3a2lfnfdhifg3ha16k9n30nf1iogbo92f38if300qo7f31732i43g7i1i4qdkoj2fqg1a9gf7ih9okkfq31id4n9379no15i4685r14ifi24q8ihi511i93g9fna4ifig32lgai1na5a40og8o68snj4sk4g7i8hakk0ika1f353o9a95d41o4a5ifok4s49144fod2in2kkldogq5ogo9nofoafn13ag734j64sn8anik358g231o1fhigin6f30959nqon34j939fa302fpq8o9o0gbq8ilafhgohiq2ogid7ko9nq3l1n9fqf341ag33jj34ffa9afi9agl64oa2k64129kk0g2nqoqq32i7afh2ligifinj2fnjd3jo51og1i7i9g3q0gr51jgrgbkifn2lo7i03kiff30aifgi957gfainiaf309n7lfp2id7sgrofod4kk95affoqiohagbo768g9h231o0grdg3hiina13kka2i6oddifi1i9no6i5okg379nan597il29nao92li4iok64j364in6k4jio4ok3higoo4q3n23199ak0a6foq2af3jjadns541ik214j417a1igo51jdgq3lg7173a0gha9n4f5ggo9549o9fa931g3n8a2fpni9iq1642dhog32q73i4gqakki9gai9ga99qq37lii8i44124i93g2o8afdo9a68if2ijidi314af68g593g33l043jiida2a1687ijgr51o9i9ns5i2aj1r8i4sffikq79ni163lq37i9o6ok3548an2ierif01k7a98o5g8sk158353ff34a925i2a58hi58afqg7s4gq304i9giq3o95go49iqdi5r95oka97q3h1oki2o53ddg4124lfs5g3q3r9d4f3j153g8afoq7g1fi9o1fr9ji5o1ff68f8i4go4nn23lgglgj0o02a20o0afq7i4i0302ffo71kgbkkoddona954ijoganfo78iag034anaf9f17f8i44ieojookinio9g7skiokafh17qo9aojoa1a4sng412n1648s31ig1jlo715364i7a1g42ia9qgr4qqjskg4skak3nq71490aa2ikfan142oj0q8igrffani03hafol3g7ilq8ihhi5og3o7fo0gi8g0oggo643la1i9g8lg51i4a62iaf1knsf78fpk003akk6fg1ni9nq1gr368ka90if98odn78o9hi9fq8hgfo68178s0o7if8ni937l5ifg09h1jl317kka95783j3fg2afnk15i8og3ld4gr48sn9ago49d4ie3lhig3419533hgogk3d7fpa514fo537ia95i9g02ik53jj37f937i73jj141ofgr12ogadilaogb31knjofn81jo8ogbogi4ioqn2i0ogj466g1nfsfq30iqda9n2i6j9fgao4in2a49fg151a9o644s9o97fdko41ig4fdj3jgr95g854skqnq8kq31ogj07h1ggr30o60o1in23li9qgfo4hfpnfgbinfgin5od430n90o0fhiklj2lg3ddagaagq4sfoda2oak64no6gafiikaohfg19ggoa4566fo9797a1683oogd4in5grijodnf93hgri68i4agqi4ad4ino9ao54143gqopaf39f81fo1og7",
+      "exponents": "54101255202400335010104641501230065562121660413060153511534316244150556252062322123460112433414552122234104333024312346162246305203134204222032142026566166122466636141333110510232250643301142606552565222313036445620310634220464354054552361166350435625236124305631654103101320353466035555402223362421140203006222256045344534301145161122522022403402665605440665661356300253215305555325545164162314201066334562665232346565355525020213145212404035261261456116345552465613530520124135410103225023644344146160266431363336036502043166331145650640016114664350244551205036612153211300623525053542644224412550145311403153255366605400535431641101650300065622604435113563323506403524403000235360306165006114546661542442162001525350231304203204456520245016265354333153113636265033111542665261600210126455504434434632662315364024422235640541534033612144562324540205?061002",
+      "preview": "RSENGPTYOITHNGSDSPBESTOBIUGLNDOFDSUEATJANTHSOHESOFFYAWSOUWOTHEROTWEUERYPLAMTHSYTUINTSWEBNALLSYOUEPRDNOWNDAUCERGHCIAURESETHRYHEBECUUENOTNSDIRESETOTHNGTIEUDICIRFATHAGHEADMREALRTWEHBI"
+    }
+  ],
+  "exact": [
+    {
+      "start": 0,
+      "eligibleWindows": 61387,
+      "firstCandidates": 370827,
+      "maxPrefix": 3,
+      "fullHits": []
+    },
+    {
+      "start": 1,
+      "eligibleWindows": 61387,
+      "firstCandidates": 369992,
+      "maxPrefix": 3,
+      "fullHits": []
+    },
+    {
+      "start": 12,
+      "eligibleWindows": 61399,
+      "firstCandidates": 375909,
+      "maxPrefix": 3,
+      "fullHits": []
+    },
+    {
+      "start": 13,
+      "eligibleWindows": 61399,
+      "firstCandidates": 643944,
+      "maxPrefix": 3,
+      "fullHits": []
+    }
+  ],
+  "summary": {
+    "centerRecovery": 24,
+    "centerRankRange": [
+      1,
+      1
+    ],
+    "plantHeldLR": [
+      0.009532380267285756,
+      0.25091593886300023
+    ],
+    "oracleHeldLR": [
+      0.009532380267285756,
+      0.25091593886300023
+    ],
+    "uniformHeldLR": [
+      -0.4184893471061324,
+      -0.22186491083807036
+    ],
+    "plantHeldAccuracy": [
+      0.5931372549019608,
+      0.7328431372549019
+    ],
+    "oracleHeldAccuracy": [
+      0.5931372549019608,
+      0.7328431372549019
+    ],
+    "plantHeldKeyAccuracy": [
+      0.5637254901960784,
+      0.7205882352941176
+    ]
+  },
+  "sourceBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10"
+  }
+}
