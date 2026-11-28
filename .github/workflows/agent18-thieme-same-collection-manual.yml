@@ -1,0 +1,21 @@
+name: Agent18 Thieme same-collection comparison
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 opencv-python-headless==4.11.0.86 Pillow==11.3.0
+      - run: python sims/lp2_thieme1977_same_collection_gate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent18-thieme-same-collection-metrics
+          path: out_agent18_thieme_collection/comparison.json
+          if-no-files-found: error
