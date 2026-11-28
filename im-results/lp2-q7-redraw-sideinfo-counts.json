@@ -1,0 +1,1128 @@
+{
+  "masks": {
+    "0": "none",
+    "1": "all literal F positions",
+    "2": "all redraw positions",
+    "3": "both event masks"
+  },
+  "rows": [
+    {
+      "name": "0_warning",
+      "k": 0,
+      "seed": 83301,
+      "n": 184,
+      "holdCount": 3,
+      "redrawCount": 4,
+      "counts": {
+        "0": {
+          "free": "9072",
+          "endPhase": "3564",
+          "bothTotals": "1094"
+        },
+        "1": {
+          "free": "40",
+          "endPhase": "20",
+          "bothTotals": "20"
+        },
+        "2": {
+          "free": "24",
+          "endPhase": "12",
+          "bothTotals": "12"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_warning",
+      "k": 1,
+      "seed": 148838,
+      "n": 184,
+      "holdCount": 3,
+      "redrawCount": 3,
+      "counts": {
+        "0": {
+          "free": "4105",
+          "endPhase": "2344",
+          "bothTotals": "62"
+        },
+        "1": {
+          "free": "666",
+          "endPhase": "422",
+          "bothTotals": "22"
+        },
+        "2": {
+          "free": "4",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_warning",
+      "k": 2,
+      "seed": 214375,
+      "n": 184,
+      "holdCount": 3,
+      "redrawCount": 4,
+      "counts": {
+        "0": {
+          "free": "146",
+          "endPhase": "86",
+          "bothTotals": "36"
+        },
+        "1": {
+          "free": "8",
+          "endPhase": "8",
+          "bothTotals": "8"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_welcome",
+      "k": 0,
+      "seed": 84310,
+      "n": 515,
+      "holdCount": 11,
+      "redrawCount": 16,
+      "counts": {
+        "0": {
+          "free": "342942851900",
+          "endPhase": "56350602910",
+          "bothTotals": "2862910501"
+        },
+        "1": {
+          "free": "2808",
+          "endPhase": "1170",
+          "bothTotals": "1170"
+        },
+        "2": {
+          "free": "32",
+          "endPhase": "16",
+          "bothTotals": "16"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_welcome",
+      "k": 1,
+      "seed": 149847,
+      "n": 515,
+      "holdCount": 11,
+      "redrawCount": 17,
+      "counts": {
+        "0": {
+          "free": "672566560128",
+          "endPhase": "100165612800",
+          "bothTotals": "3961263584"
+        },
+        "1": {
+          "free": "20736",
+          "endPhase": "6912",
+          "bothTotals": "6912"
+        },
+        "2": {
+          "free": "720",
+          "endPhase": "360",
+          "bothTotals": "360"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_welcome",
+      "k": 2,
+      "seed": 215384,
+      "n": 515,
+      "holdCount": 11,
+      "redrawCount": 16,
+      "counts": {
+        "0": {
+          "free": "365963360",
+          "endPhase": "76180128",
+          "bothTotals": "4003680"
+        },
+        "1": {
+          "free": "149112",
+          "endPhase": "31392",
+          "bothTotals": "31392"
+        },
+        "2": {
+          "free": "4",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "k": 0,
+      "seed": 85319,
+      "n": 157,
+      "holdCount": 5,
+      "redrawCount": 4,
+      "counts": {
+        "0": {
+          "free": "6891",
+          "endPhase": "2590",
+          "bothTotals": "907"
+        },
+        "1": {
+          "free": "14",
+          "endPhase": "6",
+          "bothTotals": "6"
+        },
+        "2": {
+          "free": "7",
+          "endPhase": "7",
+          "bothTotals": "7"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "k": 1,
+      "seed": 150856,
+      "n": 157,
+      "holdCount": 5,
+      "redrawCount": 8,
+      "counts": {
+        "0": {
+          "free": "38400",
+          "endPhase": "6450",
+          "bothTotals": "1700"
+        },
+        "1": {
+          "free": "66",
+          "endPhase": "18",
+          "bothTotals": "18"
+        },
+        "2": {
+          "free": "12",
+          "endPhase": "6",
+          "bothTotals": "6"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "k": 2,
+      "seed": 216393,
+      "n": 157,
+      "holdCount": 5,
+      "redrawCount": 3,
+      "counts": {
+        "0": {
+          "free": "4694",
+          "endPhase": "279",
+          "bothTotals": "96"
+        },
+        "1": {
+          "free": "18",
+          "endPhase": "11",
+          "bothTotals": "11"
+        },
+        "2": {
+          "free": "6",
+          "endPhase": "3",
+          "bothTotals": "3"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "k": 0,
+      "seed": 86328,
+      "n": 780,
+      "holdCount": 13,
+      "redrawCount": 22,
+      "counts": {
+        "0": {
+          "free": "38698593743856384",
+          "endPhase": "3293846348314608",
+          "bothTotals": "23984585332514"
+        },
+        "1": {
+          "free": "14848",
+          "endPhase": "4176",
+          "bothTotals": "4176"
+        },
+        "2": {
+          "free": "420",
+          "endPhase": "210",
+          "bothTotals": "210"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "k": 1,
+      "seed": 151865,
+      "n": 780,
+      "holdCount": 13,
+      "redrawCount": 22,
+      "counts": {
+        "0": {
+          "free": "19695360195000",
+          "endPhase": "4376746710000",
+          "bothTotals": "132093890296"
+        },
+        "1": {
+          "free": "672000",
+          "endPhase": "168000",
+          "bothTotals": "168000"
+        },
+        "2": {
+          "free": "112",
+          "endPhase": "56",
+          "bothTotals": "56"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "k": 2,
+      "seed": 217402,
+      "n": 780,
+      "holdCount": 13,
+      "redrawCount": 21,
+      "counts": {
+        "0": {
+          "free": "7240210490304",
+          "endPhase": "646392136896",
+          "bothTotals": "51184750428"
+        },
+        "1": {
+          "free": "405000",
+          "endPhase": "43200",
+          "bothTotals": "43200"
+        },
+        "2": {
+          "free": "108",
+          "endPhase": "72",
+          "bothTotals": "72"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "k": 0,
+      "seed": 87337,
+      "n": 755,
+      "holdCount": 8,
+      "redrawCount": 23,
+      "counts": {
+        "0": {
+          "free": "9855821073097648",
+          "endPhase": "1857020791224720",
+          "bothTotals": "4005263393080"
+        },
+        "1": {
+          "free": "28150560",
+          "endPhase": "6644400",
+          "bothTotals": "6644400"
+        },
+        "2": {
+          "free": "864",
+          "endPhase": "864",
+          "bothTotals": "864"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "k": 1,
+      "seed": 152874,
+      "n": 755,
+      "holdCount": 8,
+      "redrawCount": 17,
+      "counts": {
+        "0": {
+          "free": "6757928400",
+          "endPhase": "4054757040",
+          "bothTotals": "7191746"
+        },
+        "1": {
+          "free": "16128",
+          "endPhase": "10752",
+          "bothTotals": "10752"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "k": 2,
+      "seed": 218411,
+      "n": 755,
+      "holdCount": 8,
+      "redrawCount": 24,
+      "counts": {
+        "0": {
+          "free": "2552112640",
+          "endPhase": "560510720",
+          "bothTotals": "86907014"
+        },
+        "1": {
+          "free": "359856",
+          "endPhase": "102312",
+          "bothTotals": "62496"
+        },
+        "2": {
+          "free": "4",
+          "endPhase": "4",
+          "bothTotals": "4"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "k": 0,
+      "seed": 88346,
+      "n": 319,
+      "holdCount": 2,
+      "redrawCount": 3,
+      "counts": {
+        "0": {
+          "free": "56784",
+          "endPhase": "16224",
+          "bothTotals": "156"
+        },
+        "1": {
+          "free": "50",
+          "endPhase": "10",
+          "bothTotals": "10"
+        },
+        "2": {
+          "free": "3",
+          "endPhase": "3",
+          "bothTotals": "3"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "k": 1,
+      "seed": 153883,
+      "n": 319,
+      "holdCount": 2,
+      "redrawCount": 7,
+      "counts": {
+        "0": {
+          "free": "50876958",
+          "endPhase": "45477386",
+          "bothTotals": "90612"
+        },
+        "1": {
+          "free": "5216",
+          "endPhase": "5216",
+          "bothTotals": "5216"
+        },
+        "2": {
+          "free": "17",
+          "endPhase": "17",
+          "bothTotals": "17"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "k": 2,
+      "seed": 219420,
+      "n": 319,
+      "holdCount": 2,
+      "redrawCount": 9,
+      "counts": {
+        "0": {
+          "free": "1740",
+          "endPhase": "1740",
+          "bothTotals": "54"
+        },
+        "1": {
+          "free": "6",
+          "endPhase": "6",
+          "bothTotals": "6"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg229",
+      "k": 0,
+      "seed": 89355,
+      "n": 89,
+      "holdCount": 2,
+      "redrawCount": 4,
+      "counts": {
+        "0": {
+          "free": "344",
+          "endPhase": "138",
+          "bothTotals": "69"
+        },
+        "1": {
+          "free": "18",
+          "endPhase": "12",
+          "bothTotals": "12"
+        },
+        "2": {
+          "free": "3",
+          "endPhase": "3",
+          "bothTotals": "3"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg229",
+      "k": 1,
+      "seed": 154892,
+      "n": 89,
+      "holdCount": 2,
+      "redrawCount": 2,
+      "counts": {
+        "0": {
+          "free": "237",
+          "endPhase": "226",
+          "bothTotals": "86"
+        },
+        "1": {
+          "free": "14",
+          "endPhase": "13",
+          "bothTotals": "13"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "jpg229",
+      "k": 2,
+      "seed": 220429,
+      "n": 89,
+      "holdCount": 2,
+      "redrawCount": 4,
+      "counts": {
+        "0": {
+          "free": "35",
+          "endPhase": "7",
+          "bothTotals": "2"
+        },
+        "1": {
+          "free": "10",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "k": 0,
+      "seed": 90364,
+      "n": 85,
+      "holdCount": 1,
+      "redrawCount": 2,
+      "counts": {
+        "0": {
+          "free": "307",
+          "endPhase": "28",
+          "bothTotals": "2"
+        },
+        "1": {
+          "free": "24",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "2": {
+          "free": "8",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "k": 1,
+      "seed": 155901,
+      "n": 85,
+      "holdCount": 1,
+      "redrawCount": 2,
+      "counts": {
+        "0": {
+          "free": "24",
+          "endPhase": "4",
+          "bothTotals": "2"
+        },
+        "1": {
+          "free": "12",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "k": 2,
+      "seed": 221438,
+      "n": 85,
+      "holdCount": 1,
+      "redrawCount": 0,
+      "counts": {
+        "0": {
+          "free": "48",
+          "endPhase": "33",
+          "bothTotals": "4"
+        },
+        "1": {
+          "free": "2",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "2": {
+          "free": "5",
+          "endPhase": "4",
+          "bothTotals": "4"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p57_parable",
+      "k": 0,
+      "seed": 91373,
+      "n": 95,
+      "holdCount": 3,
+      "redrawCount": 3,
+      "counts": {
+        "0": {
+          "free": "2228",
+          "endPhase": "363",
+          "bothTotals": "125"
+        },
+        "1": {
+          "free": "6",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "2": {
+          "free": "4",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p57_parable",
+      "k": 1,
+      "seed": 156910,
+      "n": 95,
+      "holdCount": 3,
+      "redrawCount": 2,
+      "counts": {
+        "0": {
+          "free": "63",
+          "endPhase": "18",
+          "bothTotals": "12"
+        },
+        "1": {
+          "free": "3",
+          "endPhase": "3",
+          "bothTotals": "3"
+        },
+        "2": {
+          "free": "7",
+          "endPhase": "4",
+          "bothTotals": "4"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "p57_parable",
+      "k": 2,
+      "seed": 222447,
+      "n": 95,
+      "holdCount": 3,
+      "redrawCount": 2,
+      "counts": {
+        "0": {
+          "free": "26",
+          "endPhase": "9",
+          "bothTotals": "2"
+        },
+        "1": {
+          "free": "4",
+          "endPhase": "2",
+          "bothTotals": "2"
+        },
+        "2": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "protocol_concat",
+      "k": 0,
+      "seed": 83301,
+      "n": 1729,
+      "holdCount": 24,
+      "redrawCount": 52,
+      "counts": {
+        "0": {
+          "free": "788311824076359461692863284936685355008",
+          "endPhase": "172802252908509689683227301362587860992",
+          "bothTotals": "504580318026629537209686773694048"
+        },
+        "1": {
+          "free": "10099296829440",
+          "endPhase": "2473297182720",
+          "bothTotals": "1648864788480"
+        },
+        "2": {
+          "free": "11757312",
+          "endPhase": "11757312",
+          "bothTotals": "9797760"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "protocol_concat",
+      "k": 1,
+      "seed": 148838,
+      "n": 1729,
+      "holdCount": 24,
+      "redrawCount": 40,
+      "counts": {
+        "0": {
+          "free": "135171583445808308313748886976",
+          "endPhase": "23476050353575329695834330304",
+          "bothTotals": "1966599987758183986028736"
+        },
+        "1": {
+          "free": "591400009728",
+          "endPhase": "394266673152",
+          "bothTotals": "20554186752"
+        },
+        "2": {
+          "free": "34560",
+          "endPhase": "8640",
+          "bothTotals": "8640"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    },
+    {
+      "name": "protocol_concat",
+      "k": 2,
+      "seed": 214375,
+      "n": 1729,
+      "holdCount": 24,
+      "redrawCount": 43,
+      "counts": {
+        "0": {
+          "free": "57000871549989574458451200",
+          "endPhase": "16285963299997021273843200",
+          "bothTotals": "392016306561396977287968"
+        },
+        "1": {
+          "free": "1882718208000",
+          "endPhase": "537919488000",
+          "bothTotals": "365785251840"
+        },
+        "2": {
+          "free": "384",
+          "endPhase": "384",
+          "bothTotals": "384"
+        },
+        "3": {
+          "free": "1",
+          "endPhase": "1",
+          "bothTotals": "1"
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "group": "individual",
+      "mask": 0,
+      "condition": "free",
+      "cases": 27,
+      "nonunique": 27,
+      "minBits": 4.584962500721156,
+      "maxBits": 55.1031306598743
+    },
+    {
+      "group": "individual",
+      "mask": 0,
+      "condition": "endPhase",
+      "cases": 27,
+      "nonunique": 27,
+      "minBits": 2,
+      "maxBits": 51.54869468095674
+    },
+    {
+      "group": "individual",
+      "mask": 0,
+      "condition": "bothTotals",
+      "cases": 27,
+      "nonunique": 27,
+      "minBits": 1,
+      "maxBits": 44.44717273065706
+    },
+    {
+      "group": "individual",
+      "mask": 1,
+      "condition": "free",
+      "cases": 27,
+      "nonunique": 27,
+      "minBits": 1,
+      "maxBits": 24.746660286381587
+    },
+    {
+      "group": "individual",
+      "mask": 1,
+      "condition": "endPhase",
+      "cases": 27,
+      "nonunique": 26,
+      "minBits": 0,
+      "maxBits": 22.663707497026277
+    },
+    {
+      "group": "individual",
+      "mask": 1,
+      "condition": "bothTotals",
+      "cases": 27,
+      "nonunique": 26,
+      "minBits": 0,
+      "maxBits": 22.663707497026277
+    },
+    {
+      "group": "individual",
+      "mask": 2,
+      "condition": "free",
+      "cases": 27,
+      "nonunique": 20,
+      "minBits": 0,
+      "maxBits": 9.754887502163468
+    },
+    {
+      "group": "individual",
+      "mask": 2,
+      "condition": "endPhase",
+      "cases": 27,
+      "nonunique": 19,
+      "minBits": 0,
+      "maxBits": 9.754887502163468
+    },
+    {
+      "group": "individual",
+      "mask": 2,
+      "condition": "bothTotals",
+      "cases": 27,
+      "nonunique": 19,
+      "minBits": 0,
+      "maxBits": 9.754887502163468
+    },
+    {
+      "group": "individual",
+      "mask": 3,
+      "condition": "free",
+      "cases": 27,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    },
+    {
+      "group": "individual",
+      "mask": 3,
+      "condition": "endPhase",
+      "cases": 27,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    },
+    {
+      "group": "individual",
+      "mask": 3,
+      "condition": "bothTotals",
+      "cases": 27,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 0,
+      "condition": "free",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 85.55918635060591,
+      "maxBits": 129.21203401974446
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 0,
+      "condition": "endPhase",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 83.75183142854831,
+      "maxBits": 127.02238963247316
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 0,
+      "condition": "bothTotals",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 78.37525984926503,
+      "maxBits": 108.63678296914824
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 1,
+      "condition": "free",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 39.10534331095026,
+      "maxBits": 43.19932008136473
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 1,
+      "condition": "endPhase",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 38.520380810229106,
+      "maxBits": 41.16957273797068
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 1,
+      "condition": "bothTotals",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 34.25871324015922,
+      "maxBits": 40.58461023724953
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 2,
+      "condition": "free",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 8.584962500721156,
+      "maxBits": 23.487054927826854
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 2,
+      "condition": "endPhase",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 8.584962500721156,
+      "maxBits": 23.487054927826854
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 2,
+      "condition": "bothTotals",
+      "cases": 3,
+      "nonunique": 3,
+      "minBits": 8.584962500721156,
+      "maxBits": 23.224020521993058
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 3,
+      "condition": "free",
+      "cases": 3,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 3,
+      "condition": "endPhase",
+      "cases": 3,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    },
+    {
+      "group": "protocol_concat",
+      "mask": 3,
+      "condition": "bothTotals",
+      "cases": 3,
+      "nonunique": 0,
+      "minBits": 0,
+      "maxBits": 0
+    }
+  ]
+}
