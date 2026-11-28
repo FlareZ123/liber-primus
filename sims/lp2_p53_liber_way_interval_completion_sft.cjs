@@ -14,6 +14,7 @@ function seg(p){if(p===50)return '';return parts[p>=51?p-1:p]??'';}
 function pageWords(p){const o=[];let off=0,st=0,c=[];const f=()=>{if(c.length){o.push({page:p,start:st,end:off,values:c.slice()});c=[];}};for(const ch of seg(p)){const v=ri.get(ch);if(v!==undefined){if(!c.length)st=off;c.push(v);off++;}else if((ch==='-'||ch==='.')&&c.length)f();}f();return o;}
 function seamWords(ps){const o=[];let c=[],first=null,last=null;const f=()=>{if(c.length){o.push({values:c.slice(),first,last});c=[];first=null;last=null;}};for(const p of ps){const src=corpus.pages.find(x=>x.page===p).indices;let off=0;for(const ch of seg(p)){const v=ri.get(ch);if(v!==undefined){assert.equal(src[off],v);if(!c.length)first={page:p,local:off};last={page:p,local:off};c.push(v);off++;}else if(ch==='/'||/\s/u.test(ch)){}else f();}assert.equal(off,src.length);}f();return o;}
 function H(v){const o=[];for(let i=0,j=v.length-1;i<j;i++,j--){o.push(mod(v[i]-v[j]),mod(v[i]+v[j]));}if(v.length%2)o.push(v[(v.length-1)/2]);return o;}
+function desc(v){return [v.length,mod(v.reduce((a,b)=>a+b,0)),v.reduce((a,b)=>mod(a*b),1)];}
 const target=[10,11,12], has=(v)=>target.every(x=>v.includes(x));
 const terminal=[];
 for(const ip of ink.pages.filter(x=>x.page>=0&&x.page<=55)){const cp=corpus.pages.find(x=>x.page===ip.page);if(!(ip.large_punctuation??[]).some(([o,n,c])=>o===cp.runic_count&&n===13&&c==='red'))continue;terminal.push(pageWords(ip.page).at(-1));}
@@ -23,11 +24,30 @@ assert.deepEqual(headers.map(w=>[w.page,w.start,w.values]),[[53,177,[13,9]]]);
 const ep=[9,13];assert.deepEqual(ep.map(x=>sw[x]),['LIBER','WAY']);
 assert.deepEqual(target.map(x=>sw[x]),['PRIMUS','IS','THE']);
 const i53=ink.pages.find(x=>x.page===53), span=i53.red_spans[0];assert.equal(span.start,128);assert.equal(span.length,51);
+const p53Words=pageWords(53), boundaries=new Set(p53Words.flatMap(w=>[w.start,w.end]));
+const directionVariants=[
+  ['start-zero',span.start+9,span.start+13],
+  ['start-one',span.start+8,span.start+12],
+  ['end-zero',span.start+span.length-13,span.start+span.length-9],
+  ['end-one',span.start+span.length-12,span.start+span.length-8],
+].map(([name,a,b])=>({name,a,b,bothBoundaries:boundaries.has(a)&&boundaries.has(b),word:p53Words.find(w=>w.start===a&&w.end===b)?.values??null}));
+assert.deepEqual(directionVariants,[
+  {name:'start-zero',a:137,b:141,bothBoundaries:true,word:[9,8,6,11]},
+  {name:'start-one',a:136,b:140,bothBoundaries:false,word:null},
+  {name:'end-zero',a:166,b:170,bothBoundaries:false,word:null},
+  {name:'end-one',a:167,b:171,bothBoundaries:false,word:null},
+]);
+const directedWord=p53Words.find(w=>w.start===137&&w.end===141);assert(directedWord);
+assert.deepEqual(desc(directedWord.values),[4,5,25]);
+assert.deepEqual(H(desc(directedWord.values)),[8,0,5]);
 const red53=pageWords(53).filter(w=>w.start>=span.start&&w.end<=span.start+span.length);assert.equal(red53.length,12);
 const hit53=red53.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
 assert.deepEqual(hit53.map(w=>[w.start,w.values,w.h]),[[165,[6,0,12,19,5],[1,11,10,19,12]]]);
 assert.notDeepEqual(hit53[0].h.filter(x=>target.includes(x)),target);
 const all=[...seamWords(Array.from({length:50},(_,i)=>i)),...seamWords([51,52,53,54,55])];assert.equal(all.length,2896);
+const four=all.filter(w=>w.values.length===4);assert.equal(four.length,513);
+const directedDescriptorHits=four.filter(w=>desc(w.values).join(',')==='4,5,25');
+assert.deepEqual(directedDescriptorHits.map(w=>[w.first.page,w.first.local,w.values]),[[53,137,[9,8,6,11]]]);
 const five=all.filter(w=>w.values.length===5);assert.equal(five.length,317);
 const allHits=five.map(w=>({...w,h:H(w.values)})).filter(w=>has(w.h));
 assert.deepEqual(allHits.map(w=>[w.first.page,w.first.local,w.h]),[[0,117,[10,14,21,12,11]],[53,165,[1,11,10,19,12]]]);
@@ -64,4 +84,4 @@ assert.deepEqual(
   [[53,165]],
 );
 assert.deepEqual(H([6,5]),[1,11]); // THE / IS
-console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),epiphanySeeksEndpointHits:epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,red(w)])},decision:'LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}; independently, it is the sole red five-rune word whose raw endpoints are {5,6}=EPIPHANY/SEEKS, cross-linking the p39 typed pair. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
+console.log(JSON.stringify({terminal13Pages:9,terminalReceiver:{page:53,start:177,raw:[13,9],oriented:ep,words:ep.map(x=>sw[x])},predictedInterval:{indices:[9,10,11,12,13],words:sw.slice(9,14),interior:target},directedReceiver:{variants:directionVariants,selected:{start:137,end:141,raw:directedWord.values,descriptor:desc(directedWord.values),descriptorH:H(desc(directedWord.values)),uniqueDescriptorHits:directedDescriptorHits.map(w=>[w.first.page,w.first.local])}},p53RedSpan:{completeWords:red53.length,uniqueCompleter:{start:165,raw:[6,0,12,19,5],H:[1,11,10,19,12],words:[1,11,10,19,12].map(x=>sw[x])}},controls:{allComplete:all.length,fiveRune:five.length,allFiveHits:allHits.map(w=>[w.first.page,w.first.local]),redFive:rf.length,redFiveHits:rh.map(w=>[w.first.page,w.first.local]),redFiveWithAnyConsecutiveTriple:consecutiveRed.map(w=>[w.first.page,w.first.local,w.triples]),epiphanySeeksEndpointHits:epiphanySeeksEndpointHits.map(w=>[w.first.page,w.first.local,red(w)])},decision:'LIBER9/WAY13 first acts literally as numbers-as-direction on the same red span: only red-start/zero-origin among the four ordinary local readings lands on two canonical word boundaries, selecting p53:137 [9,8,6,11]. Its descriptor [4,5,25]=[q,g,-q] is unique among all 513 complete four-rune words and H(descriptor)=[8,0,5]=[A,F,g]. Independently, LIBER9/WAY13 fixes the missing source-index set {10,11,12}; p53:165 is the unique same-red-span H set-completer and sole hit among all nine red five-rune words. It is also the sole red five-rune H shell containing any consecutive source-index triple at all, and that triple is exactly {10,11,12}; independently, it is the sole red five-rune word whose raw endpoints are {5,6}=EPIPHANY/SEEKS, cross-linking the p39 typed pair. The authenticated source order reconstructs LIBER PRIMUS IS THE WAY, but H does not itself emit the interior in clause order, so classify this as source-interval completion rather than a standalone plaintext decoder.'},null,2));
