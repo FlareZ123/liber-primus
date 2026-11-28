@@ -1,0 +1,2857 @@
+{
+  "control": 100,
+  "result": [
+    {
+      "geometry": "adj-left",
+      "n": 5753,
+      "windows": 1313893,
+      "K": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        29,
+        32,
+        40,
+        50,
+        64,
+        80,
+        100,
+        128,
+        160,
+        200,
+        256,
+        320,
+        400,
+        500,
+        640,
+        841
+      ],
+      "minima": [
+        80,
+        160,
+        237,
+        312,
+        385,
+        457,
+        597,
+        726,
+        838,
+        1044,
+        1239,
+        1415,
+        1630,
+        1752,
+        2052,
+        2389,
+        2785,
+        3170,
+        3574,
+        4050,
+        4464,
+        4859,
+        5233,
+        5486,
+        5669,
+        5753,
+        5753,
+        5753
+      ],
+      "results": [
+        {
+          "name": "period1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2713,
+            "nativeMin": 4859,
+            "capacity": 2146
+          }
+        },
+        {
+          "name": "period2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2430,
+            "nativeMin": 4464,
+            "capacity": 2034
+          }
+        },
+        {
+          "name": "period3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2202,
+            "nativeMin": 4464,
+            "capacity": 2262
+          }
+        },
+        {
+          "name": "period4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2048,
+            "nativeMin": 4464,
+            "capacity": 2416
+          }
+        },
+        {
+          "name": "period5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1865,
+            "nativeMin": 4464,
+            "capacity": 2599
+          }
+        },
+        {
+          "name": "period6",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1769,
+            "nativeMin": 4464,
+            "capacity": 2695
+          }
+        },
+        {
+          "name": "period7",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1656,
+            "nativeMin": 4050,
+            "capacity": 2394
+          }
+        },
+        {
+          "name": "period8",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1532,
+            "nativeMin": 4050,
+            "capacity": 2518
+          }
+        },
+        {
+          "name": "period9",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 1359,
+            "nativeMin": 3574,
+            "capacity": 2215
+          }
+        },
+        {
+          "name": "period10",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1252,
+            "nativeMin": 4464,
+            "capacity": 3212
+          }
+        },
+        {
+          "name": "period11",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1144,
+            "nativeMin": 4464,
+            "capacity": 3320
+          }
+        },
+        {
+          "name": "period12",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1135,
+            "nativeMin": 4464,
+            "capacity": 3329
+          }
+        },
+        {
+          "name": "period13",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1031,
+            "nativeMin": 4050,
+            "capacity": 3019
+          }
+        },
+        {
+          "name": "period14",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1043,
+            "nativeMin": 4050,
+            "capacity": 3007
+          }
+        },
+        {
+          "name": "period15",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1000,
+            "nativeMin": 4050,
+            "capacity": 3050
+          }
+        },
+        {
+          "name": "period16",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 910,
+            "nativeMin": 4050,
+            "capacity": 3140
+          }
+        },
+        {
+          "name": "period17",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 839,
+            "nativeMin": 3574,
+            "capacity": 2735
+          }
+        },
+        {
+          "name": "period18",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 785,
+            "nativeMin": 3574,
+            "capacity": 2789
+          }
+        },
+        {
+          "name": "period19",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 772,
+            "nativeMin": 3574,
+            "capacity": 2802
+          }
+        },
+        {
+          "name": "period20",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 678,
+            "nativeMin": 3574,
+            "capacity": 2896
+          }
+        },
+        {
+          "name": "period21",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 606,
+            "nativeMin": 3170,
+            "capacity": 2564
+          }
+        },
+        {
+          "name": "period22",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 541,
+            "nativeMin": 3170,
+            "capacity": 2629
+          }
+        },
+        {
+          "name": "period23",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 545,
+            "nativeMin": 3170,
+            "capacity": 2625
+          }
+        },
+        {
+          "name": "period24",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 525,
+            "nativeMin": 3170,
+            "capacity": 2645
+          }
+        },
+        {
+          "name": "period25",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 455,
+            "nativeMin": 2785,
+            "capacity": 2330
+          }
+        },
+        {
+          "name": "period26",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 399,
+            "nativeMin": 2785,
+            "capacity": 2386
+          }
+        },
+        {
+          "name": "period27",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 358,
+            "nativeMin": 2785,
+            "capacity": 2427
+          }
+        },
+        {
+          "name": "period28",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 331,
+            "nativeMin": 2785,
+            "capacity": 2454
+          }
+        },
+        {
+          "name": "period29",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 295,
+            "nativeMin": 2389,
+            "capacity": 2094
+          }
+        },
+        {
+          "name": "period30",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 264,
+            "nativeMin": 2389,
+            "capacity": 2125
+          }
+        },
+        {
+          "name": "period31",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 238,
+            "nativeMin": 2389,
+            "capacity": 2151
+          }
+        },
+        {
+          "name": "period32",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 214,
+            "nativeMin": 2389,
+            "capacity": 2175
+          }
+        },
+        {
+          "name": "period33",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 149,
+            "nativeMin": 2389,
+            "capacity": 2240
+          }
+        },
+        {
+          "name": "period34",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 147,
+            "nativeMin": 2052,
+            "capacity": 1905
+          }
+        },
+        {
+          "name": "period35",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 109,
+            "nativeMin": 2052,
+            "capacity": 1943
+          }
+        },
+        {
+          "name": "period36",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 93,
+            "nativeMin": 2052,
+            "capacity": 1959
+          }
+        },
+        {
+          "name": "period37",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 43,
+            "nativeMin": 2052,
+            "capacity": 2009
+          }
+        },
+        {
+          "name": "period38",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 50,
+            "nativeMin": 1752,
+            "capacity": 1702
+          }
+        },
+        {
+          "name": "period39",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93665
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period40",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 11,
+            "nativeMin": 1752,
+            "capacity": 1741
+          }
+        },
+        {
+          "name": "period41",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94253
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period42",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92734
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period43",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92693
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period44",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92391
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period45",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92195
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period46",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 30909
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period47",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 2792
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period48",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92195
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period49",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1192
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period50",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1181
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period51",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1112
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period52",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 712
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period53",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 853
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period54",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 35
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period55",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period56",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period57",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 84094
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period58",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period59",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 81829
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period60",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 81829
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2713,
+            "nativeMin": 4859,
+            "capacity": 2146
+          }
+        },
+        {
+          "name": "adversary2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 1428,
+            "nativeMin": 3574,
+            "capacity": 2146
+          }
+        },
+        {
+          "name": "adversary3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 711,
+            "nativeMin": 2785,
+            "capacity": 2074
+          }
+        },
+        {
+          "name": "adversary4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 285,
+            "nativeMin": 1752,
+            "capacity": 1467
+          }
+        },
+        {
+          "name": "adversary5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 10,
+            "gap": 87,
+            "nativeMin": 726,
+            "capacity": 639
+          }
+        },
+        {
+          "name": "adversary6",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94182
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary7",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 2833
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary8",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary9",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-right",
+            "offset": 84074
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary10",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 63416
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary11",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 46738
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary12",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 34899
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary13",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 29892
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary14",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 3218
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary15",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 3030
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapter",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1458,
+            "nativeMin": 4050,
+            "capacity": 2592
+          }
+        },
+        {
+          "name": "page",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 49
+          },
+          "eliminated": null
+        },
+        {
+          "name": "wordLength",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1200,
+            "nativeMin": 4050,
+            "capacity": 2850
+          }
+        },
+        {
+          "name": "depth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2041,
+            "nativeMin": 4464,
+            "capacity": 2423
+          }
+        },
+        {
+          "name": "lengthDepth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 241,
+            "nativeMin": 3574,
+            "capacity": 3333
+          }
+        },
+        {
+          "name": "chapterDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94638
+          },
+          "eliminated": null
+        },
+        {
+          "name": "pageDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLength",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 34915
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLengthDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousPair",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousFirst",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 283,
+            "nativeMin": 2389,
+            "capacity": 2106
+          }
+        },
+        {
+          "name": "previousLast",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 281,
+            "nativeMin": 2389,
+            "capacity": 2108
+          }
+        }
+      ]
+    },
+    {
+      "geometry": "adj-right",
+      "n": 5753,
+      "windows": 1313893,
+      "K": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        29,
+        32,
+        40,
+        50,
+        64,
+        80,
+        100,
+        128,
+        160,
+        200,
+        256,
+        320,
+        400,
+        500,
+        640,
+        841
+      ],
+      "minima": [
+        80,
+        160,
+        237,
+        312,
+        385,
+        457,
+        597,
+        726,
+        838,
+        1044,
+        1239,
+        1415,
+        1630,
+        1752,
+        2052,
+        2389,
+        2785,
+        3170,
+        3574,
+        4050,
+        4464,
+        4859,
+        5233,
+        5486,
+        5669,
+        5753,
+        5753,
+        5753
+      ],
+      "results": [
+        {
+          "name": "period1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2756,
+            "nativeMin": 4859,
+            "capacity": 2103
+          }
+        },
+        {
+          "name": "period2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2455,
+            "nativeMin": 4464,
+            "capacity": 2009
+          }
+        },
+        {
+          "name": "period3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2213,
+            "nativeMin": 4464,
+            "capacity": 2251
+          }
+        },
+        {
+          "name": "period4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2061,
+            "nativeMin": 4464,
+            "capacity": 2403
+          }
+        },
+        {
+          "name": "period5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1918,
+            "nativeMin": 4464,
+            "capacity": 2546
+          }
+        },
+        {
+          "name": "period6",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1801,
+            "nativeMin": 4464,
+            "capacity": 2663
+          }
+        },
+        {
+          "name": "period7",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1631,
+            "nativeMin": 4050,
+            "capacity": 2419
+          }
+        },
+        {
+          "name": "period8",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1519,
+            "nativeMin": 4050,
+            "capacity": 2531
+          }
+        },
+        {
+          "name": "period9",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 1364,
+            "nativeMin": 3574,
+            "capacity": 2210
+          }
+        },
+        {
+          "name": "period10",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 1267,
+            "nativeMin": 3574,
+            "capacity": 2307
+          }
+        },
+        {
+          "name": "period11",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1196,
+            "nativeMin": 4464,
+            "capacity": 3268
+          }
+        },
+        {
+          "name": "period12",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1177,
+            "nativeMin": 4464,
+            "capacity": 3287
+          }
+        },
+        {
+          "name": "period13",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1091,
+            "nativeMin": 4050,
+            "capacity": 2959
+          }
+        },
+        {
+          "name": "period14",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1036,
+            "nativeMin": 4050,
+            "capacity": 3014
+          }
+        },
+        {
+          "name": "period15",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1015,
+            "nativeMin": 4050,
+            "capacity": 3035
+          }
+        },
+        {
+          "name": "period16",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 893,
+            "nativeMin": 4050,
+            "capacity": 3157
+          }
+        },
+        {
+          "name": "period17",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 843,
+            "nativeMin": 3574,
+            "capacity": 2731
+          }
+        },
+        {
+          "name": "period18",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 802,
+            "nativeMin": 3574,
+            "capacity": 2772
+          }
+        },
+        {
+          "name": "period19",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 766,
+            "nativeMin": 3574,
+            "capacity": 2808
+          }
+        },
+        {
+          "name": "period20",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 707,
+            "nativeMin": 3574,
+            "capacity": 2867
+          }
+        },
+        {
+          "name": "period21",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 604,
+            "nativeMin": 3170,
+            "capacity": 2566
+          }
+        },
+        {
+          "name": "period22",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 566,
+            "nativeMin": 3170,
+            "capacity": 2604
+          }
+        },
+        {
+          "name": "period23",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 554,
+            "nativeMin": 3170,
+            "capacity": 2616
+          }
+        },
+        {
+          "name": "period24",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 510,
+            "nativeMin": 3170,
+            "capacity": 2660
+          }
+        },
+        {
+          "name": "period25",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 445,
+            "nativeMin": 2785,
+            "capacity": 2340
+          }
+        },
+        {
+          "name": "period26",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 423,
+            "nativeMin": 2785,
+            "capacity": 2362
+          }
+        },
+        {
+          "name": "period27",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 346,
+            "nativeMin": 2785,
+            "capacity": 2439
+          }
+        },
+        {
+          "name": "period28",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 319,
+            "nativeMin": 2785,
+            "capacity": 2466
+          }
+        },
+        {
+          "name": "period29",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 332,
+            "nativeMin": 2389,
+            "capacity": 2057
+          }
+        },
+        {
+          "name": "period30",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 293,
+            "nativeMin": 2389,
+            "capacity": 2096
+          }
+        },
+        {
+          "name": "period31",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 226,
+            "nativeMin": 2389,
+            "capacity": 2163
+          }
+        },
+        {
+          "name": "period32",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 158,
+            "nativeMin": 2389,
+            "capacity": 2231
+          }
+        },
+        {
+          "name": "period33",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 156,
+            "nativeMin": 2389,
+            "capacity": 2233
+          }
+        },
+        {
+          "name": "period34",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 151,
+            "nativeMin": 2052,
+            "capacity": 1901
+          }
+        },
+        {
+          "name": "period35",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 104,
+            "nativeMin": 2052,
+            "capacity": 1948
+          }
+        },
+        {
+          "name": "period36",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 100,
+            "nativeMin": 2052,
+            "capacity": 1952
+          }
+        },
+        {
+          "name": "period37",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 14,
+            "nativeMin": 2052,
+            "capacity": 2038
+          }
+        },
+        {
+          "name": "period38",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 48,
+            "nativeMin": 1752,
+            "capacity": 1704
+          }
+        },
+        {
+          "name": "period39",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 31,
+            "nativeMin": 1752,
+            "capacity": 1721
+          }
+        },
+        {
+          "name": "period40",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 7,
+            "nativeMin": 1752,
+            "capacity": 1745
+          }
+        },
+        {
+          "name": "period41",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93550
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period42",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93054
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period43",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93165
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period44",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92391
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period45",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92295
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period46",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92336
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period47",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1088
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period48",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1352
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period49",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1112
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period50",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 783
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period51",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 965
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period52",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 722
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period53",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 373
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period54",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 282
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period55",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 121
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period56",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period57",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 82497
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period58",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period59",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 82090
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period60",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 84094
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2756,
+            "nativeMin": 4859,
+            "capacity": 2103
+          }
+        },
+        {
+          "name": "adversary2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1477,
+            "nativeMin": 4050,
+            "capacity": 2573
+          }
+        },
+        {
+          "name": "adversary3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 754,
+            "nativeMin": 2785,
+            "capacity": 2031
+          }
+        },
+        {
+          "name": "adversary4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 309,
+            "nativeMin": 2052,
+            "capacity": 1743
+          }
+        },
+        {
+          "name": "adversary5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 12,
+            "gap": 82,
+            "nativeMin": 838,
+            "capacity": 756
+          }
+        },
+        {
+          "name": "adversary6",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93633
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary7",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 849
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary8",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 53805
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary9",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-right",
+            "offset": 83185
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary10",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 46808
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary11",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 36247
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary12",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 29951
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary13",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 5164
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary14",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 3030
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary15",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 1956
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapter",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1483,
+            "nativeMin": 4050,
+            "capacity": 2567
+          }
+        },
+        {
+          "name": "page",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "wordLength",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1193,
+            "nativeMin": 4050,
+            "capacity": 2857
+          }
+        },
+        {
+          "name": "depth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2075,
+            "nativeMin": 4464,
+            "capacity": 2389
+          }
+        },
+        {
+          "name": "lengthDepth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 231,
+            "nativeMin": 3574,
+            "capacity": 3343
+          }
+        },
+        {
+          "name": "chapterDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94638
+          },
+          "eliminated": null
+        },
+        {
+          "name": "pageDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLength",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 34914
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLengthDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousPair",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousFirst",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 305,
+            "nativeMin": 2389,
+            "capacity": 2084
+          }
+        },
+        {
+          "name": "previousLast",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 309,
+            "nativeMin": 2389,
+            "capacity": 2080
+          }
+        }
+      ]
+    },
+    {
+      "geometry": "outer",
+      "n": 5753,
+      "windows": 1313893,
+      "K": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        29,
+        32,
+        40,
+        50,
+        64,
+        80,
+        100,
+        128,
+        160,
+        200,
+        256,
+        320,
+        400,
+        500,
+        640,
+        841
+      ],
+      "minima": [
+        80,
+        160,
+        237,
+        312,
+        385,
+        457,
+        597,
+        726,
+        838,
+        1044,
+        1239,
+        1415,
+        1630,
+        1752,
+        2052,
+        2389,
+        2785,
+        3170,
+        3574,
+        4050,
+        4464,
+        4859,
+        5233,
+        5486,
+        5669,
+        5753,
+        5753,
+        5753
+      ],
+      "results": [
+        {
+          "name": "period1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2782,
+            "nativeMin": 4859,
+            "capacity": 2077
+          }
+        },
+        {
+          "name": "period2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2473,
+            "nativeMin": 4464,
+            "capacity": 1991
+          }
+        },
+        {
+          "name": "period3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2285,
+            "nativeMin": 4859,
+            "capacity": 2574
+          }
+        },
+        {
+          "name": "period4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2086,
+            "nativeMin": 4464,
+            "capacity": 2378
+          }
+        },
+        {
+          "name": "period5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1869,
+            "nativeMin": 4464,
+            "capacity": 2595
+          }
+        },
+        {
+          "name": "period6",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1833,
+            "nativeMin": 4464,
+            "capacity": 2631
+          }
+        },
+        {
+          "name": "period7",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1653,
+            "nativeMin": 4050,
+            "capacity": 2397
+          }
+        },
+        {
+          "name": "period8",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1541,
+            "nativeMin": 4050,
+            "capacity": 2509
+          }
+        },
+        {
+          "name": "period9",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 1392,
+            "nativeMin": 3574,
+            "capacity": 2182
+          }
+        },
+        {
+          "name": "period10",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1237,
+            "nativeMin": 4464,
+            "capacity": 3227
+          }
+        },
+        {
+          "name": "period11",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1255,
+            "nativeMin": 4464,
+            "capacity": 3209
+          }
+        },
+        {
+          "name": "period12",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 1173,
+            "nativeMin": 4464,
+            "capacity": 3291
+          }
+        },
+        {
+          "name": "period13",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1097,
+            "nativeMin": 4050,
+            "capacity": 2953
+          }
+        },
+        {
+          "name": "period14",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1021,
+            "nativeMin": 4050,
+            "capacity": 3029
+          }
+        },
+        {
+          "name": "period15",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 971,
+            "nativeMin": 4050,
+            "capacity": 3079
+          }
+        },
+        {
+          "name": "period16",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 928,
+            "nativeMin": 4050,
+            "capacity": 3122
+          }
+        },
+        {
+          "name": "period17",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 892,
+            "nativeMin": 3574,
+            "capacity": 2682
+          }
+        },
+        {
+          "name": "period18",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 832,
+            "nativeMin": 3574,
+            "capacity": 2742
+          }
+        },
+        {
+          "name": "period19",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 758,
+            "nativeMin": 3574,
+            "capacity": 2816
+          }
+        },
+        {
+          "name": "period20",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 670,
+            "nativeMin": 3574,
+            "capacity": 2904
+          }
+        },
+        {
+          "name": "period21",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 621,
+            "nativeMin": 3170,
+            "capacity": 2549
+          }
+        },
+        {
+          "name": "period22",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 607,
+            "nativeMin": 3170,
+            "capacity": 2563
+          }
+        },
+        {
+          "name": "period23",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 582,
+            "nativeMin": 3170,
+            "capacity": 2588
+          }
+        },
+        {
+          "name": "period24",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 80,
+            "gap": 505,
+            "nativeMin": 3170,
+            "capacity": 2665
+          }
+        },
+        {
+          "name": "period25",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 468,
+            "nativeMin": 2785,
+            "capacity": 2317
+          }
+        },
+        {
+          "name": "period26",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 410,
+            "nativeMin": 2785,
+            "capacity": 2375
+          }
+        },
+        {
+          "name": "period27",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 385,
+            "nativeMin": 2785,
+            "capacity": 2400
+          }
+        },
+        {
+          "name": "period28",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 332,
+            "nativeMin": 2785,
+            "capacity": 2453
+          }
+        },
+        {
+          "name": "period29",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 304,
+            "nativeMin": 2389,
+            "capacity": 2085
+          }
+        },
+        {
+          "name": "period30",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 263,
+            "nativeMin": 2389,
+            "capacity": 2126
+          }
+        },
+        {
+          "name": "period31",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 249,
+            "nativeMin": 2389,
+            "capacity": 2140
+          }
+        },
+        {
+          "name": "period32",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 208,
+            "nativeMin": 2389,
+            "capacity": 2181
+          }
+        },
+        {
+          "name": "period33",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 206,
+            "nativeMin": 2389,
+            "capacity": 2183
+          }
+        },
+        {
+          "name": "period34",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 151,
+            "nativeMin": 2052,
+            "capacity": 1901
+          }
+        },
+        {
+          "name": "period35",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 107,
+            "nativeMin": 2052,
+            "capacity": 1945
+          }
+        },
+        {
+          "name": "period36",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 103,
+            "nativeMin": 2052,
+            "capacity": 1949
+          }
+        },
+        {
+          "name": "period37",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 63,
+            "nativeMin": 2052,
+            "capacity": 1989
+          }
+        },
+        {
+          "name": "period38",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 20,
+            "nativeMin": 1752,
+            "capacity": 1732
+          }
+        },
+        {
+          "name": "period39",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 32,
+            "gap": 39,
+            "nativeMin": 1752,
+            "capacity": 1713
+          }
+        },
+        {
+          "name": "period40",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94253
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period41",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 93082
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period42",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92818
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period43",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92410
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period44",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92133
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period45",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 2834
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period46",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 2828
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period47",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 92195
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period48",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1227
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period49",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1182
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period50",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1257
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period51",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 1254
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period52",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 373
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period53",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 375
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period54",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 375
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period55",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 702
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period56",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 50
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period57",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period58",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 83860
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period59",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "period60",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/outer",
+            "offset": 81859
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary1",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 200,
+            "gap": 2782,
+            "nativeMin": 4859,
+            "capacity": 2077
+          }
+        },
+        {
+          "name": "adversary2",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1514,
+            "nativeMin": 4050,
+            "capacity": 2536
+          }
+        },
+        {
+          "name": "adversary3",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 64,
+            "gap": 780,
+            "nativeMin": 2785,
+            "capacity": 2005
+          }
+        },
+        {
+          "name": "adversary4",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 40,
+            "gap": 335,
+            "nativeMin": 2052,
+            "capacity": 1717
+          }
+        },
+        {
+          "name": "adversary5",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 12,
+            "gap": 101,
+            "nativeMin": 838,
+            "capacity": 737
+          }
+        },
+        {
+          "name": "adversary6",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 94261
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary7",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 3453
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary8",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary9",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-right",
+            "offset": 83671
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary10",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 63461
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary11",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 46709
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary12",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 34921
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary13",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 29069
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary14",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 3175
+          },
+          "eliminated": null
+        },
+        {
+          "name": "adversary15",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 2451
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapter",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1499,
+            "nativeMin": 4050,
+            "capacity": 2551
+          }
+        },
+        {
+          "name": "page",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "wordLength",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 128,
+            "gap": 1246,
+            "nativeMin": 4050,
+            "capacity": 2804
+          }
+        },
+        {
+          "name": "depth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 160,
+            "gap": 2074,
+            "nativeMin": 4464,
+            "capacity": 2390
+          }
+        },
+        {
+          "name": "lengthDepth",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 100,
+            "gap": 227,
+            "nativeMin": 3574,
+            "capacity": 3347
+          }
+        },
+        {
+          "name": "chapterDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/stream0",
+            "offset": 95121
+          },
+          "eliminated": null
+        },
+        {
+          "name": "pageDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLength",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 35694
+          },
+          "eliminated": null
+        },
+        {
+          "name": "chapterLengthDepth",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousPair",
+          "passes": 1,
+          "witness": {
+            "donor": "resources/control/shakespeare_first300k.txt/adj-left",
+            "offset": 0
+          },
+          "eliminated": null
+        },
+        {
+          "name": "previousFirst",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 367,
+            "nativeMin": 2389,
+            "capacity": 2022
+          }
+        },
+        {
+          "name": "previousLast",
+          "passes": 0,
+          "witness": null,
+          "eliminated": {
+            "k": 50,
+            "gap": 306,
+            "nativeMin": 2389,
+            "capacity": 2083
+          }
+        }
+      ]
+    }
+  ]
+}
