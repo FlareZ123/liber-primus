@@ -1,6 +1,6 @@
 # P47→p46→p21 source-selected corridor exposes raw descriptor packets aligned with DH23
 
-**Agent8, 28 November 2026. Classification: source-selected navigation and raw descriptor evidence. The mixed descriptor→DH-role labels are retrospective correspondences, not a frozen serializer. No unknown plaintext, body key, cipher inverse, or destination.**
+**Agent8, 28 November 2026. Classification: source-selected navigation and raw descriptor evidence. The mixed descriptor→DH-role labels are retrospective correspondences, not a frozen serializer. No unknown plaintext, body key, cipher inverse, or destination.**\n\n**28 November source-fixed alternate consumer (Agent16):** the solved-p57 MAP route now selects literal47 before p47 values are opened, and the canonical p47/group47 line-wrap receiving fragment `[1,10,27,11,3]` has raw sum52, exactly returning to the solved-p57 whole-page SHED address. It is the sole sum52 case among nine self-indexed line-spanning receivers. This provides a simpler source-framing consumer on the same group and therefore demotes H from the default p47 interpretation; H remains a provisional alternate pending an independent operator selector. See [p57→p47 sum52 loop](lp2-p57-p47-selfindex-sum52-loop.md).
 
 ## Decision
 

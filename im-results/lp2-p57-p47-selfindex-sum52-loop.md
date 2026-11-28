@@ -1,0 +1,109 @@
+# Solved p57 MAP opcode closes through self-indexed p47/group47 back to sum52
+
+**Agent16, 28 November 2026. Classification: source-fixed navigation/framing checksum loop; no unknown plaintext, body key, or cipher inverse.** This result strengthens the solved-p57 → p47 route without using the provisional H serializer. The literal p57 instruction selects p50 address52 and a source-local pointer depth2; the calibrated p50 cell then prints literal47. On the independently selected physical p47/group47 receiver, the original line wrap exposes a five-rune receiving fragment whose raw sum is exactly52, returning to the solved-p57 MAP address.
+
+## Forward route is fixed before p47 values are read
+
+Solved p57 explicitly says:
+
+```text
+SHED OUR OWN CIRCUMFERENCES
+FIND THE DIVINITY WITHIN AND EMERGE
+```
+
+Recursive shedding of its 20 solved words leaves centers
+
+```text
+[24,9,0,1,7,2,9]
+raw sum = 52
+```
+
+and the exact phrase **FIND THE DIVINITY WITHIN** has GP rune arities `[4,2,8,5]`. The first three words shed completely; WITHIN alone survives with center value **2**. Under the independently source-constrained p50 base60 **MAP**:
+
+```text
+p50[52] = 1Q -> base60 start86
+P60^2(86) = 115
+GP-prime(WITHIN) = 115
+p50 cell115 token = 47
+```
+
+The address and radix choices already pass the finite controls documented in [the p55/p49 MAP report](lp2-p55-core-footer-maproad-crosslock.md): WITHIN is the sole odd solved-p57 word that self-checks its own GP-prime address; raw center-sum52+base60 is the sole hit in the frozen 5-descriptor×2-radix family; and p49 is the sole addressable unknown page whose frozen depth2 endpoint equals any solved-p57 word prime sum.
+
+Therefore literal `47` is available before any p47 receiver values are interpreted.
+
+## The source-fixed p47 receiver returns exactly to52
+
+The existing receiver grammar selects physical **p47/group47**. In the canonical transcription, that group is split by the original printed line boundary:
+
+```text
+full group47 = [19 | 1,10,27,11,3]
+lines        = [ 9 | 10,10,10,10,10 ]
+```
+
+The one-rune carry is on the preceding line; the **receiving line** contains exactly five runes:
+
+```text
+[1,10,27,11,3]
+raw sum = 52
+```
+
+Thus the selected receiver returns to the exact p50 address that began the solved-p57 MAP route:
+
+```text
+solved p57 SHED -> 52
+    -> p50 MAP + source-local2
+    -> address115 = GP-prime(WITHIN)
+    -> literal token47
+    -> physical p47 / self-index group47
+    -> receiving-line raw sum52
+    -> back to the solved-p57 MAP address
+```
+
+This is a checksum/navigation loop, not a decryption. Its value is that the downstream p47 consumer is now a plain source-framing statistic—**receiving-fragment raw sum**—rather than the un-authenticated H serializer.
+
+## Exhaustive framing controls
+
+The SFT enumerates every line-spanning page-local group in physical p0–p55 (excluding the p50 table). There are **388**.
+
+Exactly six receiving fragments have raw sum52:
+
+```text
+p17/g13 split4|2
+p20/g24 split1|3
+p37/g8  split4|2
+p41/g12 split2|4
+p42/g38 split1|4
+p47/g47 split1|5
+```
+
+Only **p47/group47** has both **receiving length5** and sum52.
+
+A tighter control uses the already established self-index receiver family `page = group number`. There are only **nine** self-indexed line-spanning groups:
+
+```text
+p15/g15 -> receiving sum26
+p18/g18 -> 71
+p33/g33 -> 22
+p36/g36 -> 8
+p39/g39 -> 37
+p40/g40 -> 25
+p43/g43 -> 45
+p46/g46 -> 39
+p47/g47 -> 52
+```
+
+P47/group47 is the **sole** self-indexed spanning receiver whose receiving-fragment sum returns to52.
+
+The target52 is fixed entirely on solved p57 before the p47 values are opened. The page47 receiver is fixed by the literal p50 token before the group contents are opened. The self-index/group-line framing existed independently in the p47 report. The return therefore does not depend on searching p47 for a convenient target.
+
+## Consequence for the H-dependent corridor
+
+The older p47→p46→p21 route uses an outside-in sum/difference serializer whose source authorship remains provisional. This new loop does not falsify every H-based observation, but it supplies a **simpler, source-fixed consumer on the same selected p47 receiver**. The default interpretation of p47/group47 should therefore be the raw receiving-line sum52 return loop unless an independent clue prospectively selects H and predicts a new consequence.
+
+A direct SHED continuation on p47 line10 was also tested separately and is non-discriminating: its complete-middle core sum36 returns to52 under base60/depth2, but p7 line2 shares that same return. The line-wrap raw-sum closure above is the cleaner source-fixed relation.
+
+## Reproduction
+
+`sims/lp2_p57_p47_selfindex_sum52_loop_sft.cjs`
+
+The CommonJS SFT reads only the canonical LP2 transcription, corpus, and p50 grid. It reconstructs the solved-p57 forward route, parses original line/group framing, verifies p47/group47's `1|5` split and receiving sum52, exhausts all 388 spanning groups, and exhausts the nine self-indexed spanning receivers.

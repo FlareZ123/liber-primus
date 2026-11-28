@@ -1,0 +1,267 @@
+"use strict";
+
+/**
+ * SFT: solved-p57 MAP opcode -> literal47 -> p47/group47 receiving-sum52 loop.
+ *
+ * Run:
+ *   node sims/lp2_p57_p47_selfindex_sum52_loop_sft.cjs
+ *
+ * Original-source navigation/framing test. No unknown plaintext is decoded.
+ */
+
+const fs = require("node:fs");
+const path = require("node:path");
+const assert = require("node:assert/strict");
+
+const ROOT = path.resolve(__dirname, "..");
+
+/** @param {string} relative */
+function read(relative) {
+  return fs.readFileSync(path.join(ROOT, relative), "utf8");
+}
+
+const raw = read("resources/lp2-transcription.txt").replace(/\r/g, "");
+const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
+const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
+
+const runeIndex = new Map(corpus.runes.map((rune, index) => [rune, index]));
+const physicalParts = raw.split(/^\s*%\s*$/m);
+const tokens = grid.pages.flatMap((page) => page.tokens);
+assert.equal(tokens.length, 256);
+
+/** @param {number} page */
+function physicalPart(page) {
+  return physicalParts[page <= 49 ? page : page - 1] || "";
+}
+
+/**
+ * @typedef {{line:number, offset:number, value:number}} Site
+ * @typedef {{start:number, sites:Site[]}} Group
+ */
+
+/** @param {number} page @returns {Group[]} */
+function pageGroups(page) {
+  const block = physicalPart(page);
+  /** @type {Group[]} */
+  const groups = [];
+  /** @type {Group | null} */
+  let current = null;
+  let line = 1;
+  let offset = 0;
+
+  function finish() {
+    if (current) groups.push(current);
+    current = null;
+  }
+
+  for (const character of block) {
+    const value = runeIndex.get(character);
+    if (value !== undefined) {
+      if (!current) current = { start: offset, sites: [] };
+      current.sites.push({ line, offset, value });
+      offset += 1;
+    } else if (character === "/") {
+      line += 1;
+    } else if (/\s/u.test(character)) {
+      // Printed whitespace/line wrapping remains inside the current group.
+    } else {
+      finish();
+    }
+  }
+  finish();
+  return groups;
+}
+
+/**
+ * Return the final printed-line fragment of a line-spanning group.
+ * @param {Group} group
+ */
+function receivingFragment(group) {
+  const finalLine = group.sites[group.sites.length - 1].line;
+  return group.sites.filter((site) => site.line === finalLine).map((site) => site.value);
+}
+
+/** @param {number[]} values */
+function rawSum(values) {
+  return values.reduce((sum, value) => sum + value, 0);
+}
+
+/** @param {number[]} map @param {number} start @param {number} depth */
+function advance(map, start, depth) {
+  let address = start;
+  for (let step = 0; step < depth; step += 1) {
+    assert.ok(address >= 0 && address < 256, `pointer left p50 at ${address}`);
+    address = map[address];
+  }
+  return address;
+}
+
+// Freeze the solved-p57 side from source text.
+const gpTokens = corpus.translit
+  .map((symbol, value) => ({ symbol, value }))
+  .sort((left, right) => right.symbol.length - left.symbol.length);
+
+/** @param {string} word */
+function gpValues(word) {
+  const normalized = word.toUpperCase()
+    .replace(/QU/g, "CW")
+    .replace(/[KQ]/g, "C")
+    .replace(/V/g, "U")
+    .replace(/Z/g, "S")
+    .replace(/[^A-Z]/g, "");
+
+  const values = [];
+  for (let offset = 0; offset < normalized.length;) {
+    if (normalized.startsWith("ING", offset)) {
+      values.push(21);
+      offset += 3;
+      continue;
+    }
+    if (normalized.startsWith("IO", offset)) {
+      values.push(27);
+      offset += 2;
+      continue;
+    }
+    const token = gpTokens.find((candidate) => normalized.startsWith(candidate.symbol, offset));
+    assert.ok(token, `unmapped GP token in ${word} at ${offset}`);
+    values.push(token.value);
+    offset += token.symbol.length;
+  }
+  return values;
+}
+
+/** @param {string} word */
+function gpPrime(word) {
+  return gpValues(word).reduce((sum, value) => sum + corpus.prime[value], 0);
+}
+
+const p57Words =
+  "PARABLE LIKE THE INSTAR TUNNELING TO THE SURFACE WE MUST SHED OUR OWN CIRCUMFERENCES FIND THE DIVINITY WITHIN AND EMERGE"
+    .split(/\s+/);
+const p57Centers = p57Words
+  .map(gpValues)
+  .filter((values) => values.length % 2 === 1)
+  .map((values) => values[(values.length - 1) / 2]);
+assert.deepEqual(p57Centers, [24, 9, 0, 1, 7, 2, 9]);
+const p57CoreSum = rawSum(p57Centers);
+assert.equal(p57CoreSum, 52);
+
+const findWithin = ["FIND", "THE", "DIVINITY", "WITHIN"].map((word) => ({
+  word,
+  values: gpValues(word),
+}));
+assert.deepEqual(findWithin.map((row) => row.values.length), [4, 2, 8, 5]);
+const sourceDepth = findWithin
+  .filter((row) => row.values.length % 2 === 1)
+  .map((row) => row.values[(row.values.length - 1) / 2]);
+assert.deepEqual(sourceDepth, [2]);
+
+const mapStart = grid.bytes[p57CoreSum];
+assert.equal(mapStart, 86);
+const withinAddress = advance(grid.bytes, mapStart, sourceDepth[0]);
+assert.equal(withinAddress, 115);
+assert.equal(gpPrime("WITHIN"), withinAddress);
+assert.equal(tokens[withinAddress], "47");
+
+// Literal47 selects physical p47 and the existing self-index receiver group47.
+const p47Groups = pageGroups(47);
+assert.ok(p47Groups.length >= 47);
+const group47 = p47Groups[46];
+const fullValues = group47.sites.map((site) => site.value);
+assert.deepEqual(fullValues, [19, 1, 10, 27, 11, 3]);
+assert.deepEqual(group47.sites.map((site) => site.line), [9, 10, 10, 10, 10, 10]);
+
+const receive47 = receivingFragment(group47);
+assert.deepEqual(receive47, [1, 10, 27, 11, 3]);
+assert.equal(receive47.length, 5);
+assert.equal(rawSum(receive47), p57CoreSum);
+
+// Exhaust all line-spanning groups and the narrower self-indexed family.
+const spanning = [];
+const selfIndexed = [];
+for (let page = 0; page <= 55; page += 1) {
+  if (page === 50) continue;
+  const groups = pageGroups(page);
+
+  for (let index = 0; index < groups.length; index += 1) {
+    const group = groups[index];
+    const firstLine = group.sites[0].line;
+    const lastLine = group.sites[group.sites.length - 1].line;
+    if (lastLine <= firstLine) continue;
+
+    const receiving = receivingFragment(group);
+    const row = {
+      page,
+      group: index + 1,
+      split: [group.sites.length - receiving.length, receiving.length],
+      receiving,
+      sum: rawSum(receiving),
+    };
+    spanning.push(row);
+    if (index + 1 === page) selfIndexed.push(row);
+  }
+}
+
+assert.equal(spanning.length, 388);
+assert.deepEqual(
+  spanning.filter((row) => row.sum === p57CoreSum).map((row) => [row.page, row.group, row.split]),
+  [
+    [17, 13, [4, 2]],
+    [20, 24, [1, 3]],
+    [37, 8, [4, 2]],
+    [41, 12, [2, 4]],
+    [42, 38, [1, 4]],
+    [47, 47, [1, 5]],
+  ],
+);
+assert.deepEqual(
+  spanning
+    .filter((row) => row.receiving.length === 5 && row.sum === p57CoreSum)
+    .map((row) => [row.page, row.group]),
+  [[47, 47]],
+);
+assert.deepEqual(
+  selfIndexed.map((row) => [row.page, row.group, row.split, row.sum]),
+  [
+    [15, 15, [1, 2], 26],
+    [18, 18, [5, 4], 71],
+    [33, 33, [1, 2], 22],
+    [36, 36, [1, 2], 8],
+    [39, 39, [5, 2], 37],
+    [40, 40, [2, 2], 25],
+    [43, 43, [3, 5], 45],
+    [46, 46, [2, 3], 39],
+    [47, 47, [1, 5], 52],
+  ],
+);
+assert.deepEqual(
+  selfIndexed.filter((row) => row.sum === p57CoreSum).map((row) => [row.page, row.group]),
+  [[47, 47]],
+);
+
+console.log(JSON.stringify({
+  classification: "source-fixed p57->p47 self-indexed navigation checksum loop; no plaintext",
+  solvedP57: {
+    recursiveCenters: p57Centers,
+    coreSum: p57CoreSum,
+    sourceLocalDepth: sourceDepth[0],
+    mapStart,
+    withinAddress,
+    withinPrime: gpPrime("WITHIN"),
+    literalReceiver: tokens[withinAddress],
+  },
+  p47Receiver: {
+    group: 47,
+    fullValues,
+    split: [1, 5],
+    receiving: receive47,
+    receivingSum: rawSum(receive47),
+  },
+  census: {
+    spanningGroups: spanning.length,
+    receivingSum52Count: spanning.filter((row) => row.sum === p57CoreSum).length,
+    receivingLen5Sum52: [[47, 47]],
+    selfIndexedSpanningGroups: selfIndexed.length,
+    selfIndexedReceivingSum52: [[47, 47]],
+  },
+}, null, 2));
