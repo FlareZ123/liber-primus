@@ -1,6 +1,6 @@
 # Q7 collision-redraw: exact key-oracle ambiguity and failed continuation (#3551)
 
-**Decision:** retire the frozen prefix-single-state q7 receiver as an LP2 decipherment route absent a new independent source-selected channel and ambiguity-resolving information. The exhaustive control recovered the key but failed the preregistered held-out gate; the channel is many-to-one even given the key and initial phase. It remains a conditional stochastic-channel experiment. No original unknown plaintext was scored or recovered.
+**Decision:** retire the frozen prefix-single-state q7 receiver as an LP2 decipherment route absent a new independent source-selected channel and ambiguity-resolving information. The exhaustive control recovered the key but failed the preregistered held-out gate; the channel is many-to-one even given the key and initial phase. It remains a conditional stochastic-channel experiment. The #3563 extension below also proves that either deterministic public keep/redraw decision yields a same-ciphertext, same-cursor two-symbol merge, and that reserving visible F contradicts four authenticated p56 emissions. No original unknown plaintext was scored or recovered.
 
 ## Existing exhaustive control
 
@@ -85,3 +85,25 @@ The 27 shorter individual plants place true plaintext at MAP in 18/27; median tr
 - [Original protocol](../workplace/lp2-q7-redraw-exhaustive-protocol.md) · [C++ scanner](../sims/lp2_q7_redraw_exact.cpp) · [Native sections](../resources/external/relikd-solved-gp29-native-v1.json).
 
 Both scripts executed in connected JavaScript runtime. A six-rune brute-force check enumerates 8 paths, entropy .8931455518 bits, matching DP; every posterior row normalizes and every Viterbi path is replayed against legal transitions. No new workflow or original scoring.
+
+
+## Deterministic public-choice obstruction — Agent49, Director #3563 (28 November)
+
+The stochastic-channel failure above cannot be repaired just by making the keep/redraw choice deterministic from the current phase, previous printed output, or any fixed public position/mark/ink context. This is a separate exact claim about **every** such policy, not another likelihood experiment.
+
+Freeze the same literal F hold (plaintext0 emits0, consumes no key) and at most one forward redraw, eligible only when a non-F tentative output equals the previous emitted rune. At a reachable state with previous emitted rune $b\ne0$ and adjacent consuming key values $a,d$ satisfying $a\ne0,d\ne a$, let $u=-a\pmod{29}$ and $\Delta=d-a\pmod{29}$. Both plaintext first symbols 0 and u emit 0: the first holds, the second consumes normally because $b\ne0$. On the hold path, the second plaintext u is a collision candidate. Whatever the public deterministic decision:
+
+| Policy at this collision | Two distinct plaintext pairs | Common ciphertext | Common consumed-key extent |
+|---|---|---|---:|
+| Keep | (0,u), (u,0) | (0,0) | 1 |
+| Redraw | (0,u), (u,u) | (0,Δ) | 2 |
+
+In the redraw case the alternate second ordinary output Δ is nonzero, so no redraw decision is needed on that path. In the keep case its alternate second emission is literal F. Thus both paths end with the same previous ciphertext, exact key cursor and physical position. Any common source-visible context is identical for both; an independently supplied mask or further private state is a new architecture, not a choice policy for this one. For a nonconstant cyclic key there is always some adjacent unequal pair with nonzero a. A finite prefix of normal noncolliding consuming emissions reaches it with nonzero previous ciphertext (at each step choose an output different from 0, the previous output and the current key). This provides a collision for a known initial phase too. This theorem is a full-alphabet injectivity obstruction; it does not claim the two arbitrary pairs are both grammatical English or exclude language-aided recovery.
+
+The SFT checks **43,904** merges (all 28 nonzero a, 28 distinct d, 28 nonzero b and both deterministic decisions). For example a=2,d=11,b=4: keeping maps [0,27] and [27,0] to [0,0], one consumed term; redrawing maps [0,27] and [27,27] to [0,9], two consumed terms. This strengthens the previous stochastic two-branch witness: **choosing either branch deterministically cannot avoid an ambiguity**.
+
+A one-step capacity check explains the failure. The 28 ordinary consuming inputs cover every output except a. When $b\ne a$, a collision-only redraw changes exactly one output, b, to $b+d-a$. The consuming map stays injective only if the changed output is unchanged or fills the uniquely missing a (so a genuine repeat-suppressing redraw requires $b=2a-d$). Adding the literal F hold further requires excluding 0 from all consuming images. Across all 24,389 triples (a,d,b), the SFT finds only 85 full-alphabet bijective always-redraw states. For a nonzero a the only such states are b=0 and d=2a; these cannot implement a general full-alphabet nonrepeat rule.
+
+There is a mathematically unique minimal local **reserved-F** repair of the ordinary map: keep plaintext F→0 with no advance; for every non-F p emit p+a unless that sum is 0, in which case emit a. This fills the hole left by the excluded plaintext F, and all 841 local input/key combinations invert exactly. It changes the authentic rule, however. Independently replaying all 85 solved p56 ciphertext runes gives true held F at index56 and ordinary consuming-zero outputs at indices35,47,51,74, precisely the four entries the reserved-F repair changes. Treating printed F as a decoder-visible hold marker therefore **contradicts the authentic solved cipher**; no source supports this repair for LP2. A general permutation still has one repeat-producing input per decoder state.
+
+**Decision:** close #3563's chosen tie-break branch. A position-dependent deterministic choice or a rule equating the visible F with a true hold does not produce the required reversible collision-suppression receiver. A distinct nonlocal code, independent source-authenticated side information, or differently typed alphabet/state rule remains open. Do not run unknown originals through a repair that already fails its authentic control. No new unknown plaintext or key. [Read-only CommonJS SFT](../sims/lp2_deterministic_fhold_redraw_merge_sft.cjs), executed on the canonical p56 source in connected V8; no separate Node/CI execution.
