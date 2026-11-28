@@ -60,6 +60,22 @@ Two-emission witnesses explain why counts alone fail: [1,2] versus [2,1] can pre
 
 [Exact count script](../sims/lp2_q7_redraw_sideinfo_counts.cjs) · [raw side-information counts](lp2-q7-redraw-sideinfo-counts.json). Reproduce with `node sims/lp2_q7_redraw_sideinfo_counts.cjs im-results/lp2-q7-redraw-sideinfo-counts.json`. No new original scoring.
 
+## Calibrate whole-plaintext recovery against the authentic p56 sender
+
+Non-injectivity alone does not disqualify a historical Cicada cipher: the solved p56 prime-minus-one/F-hold sender has [22 exact legal inverses](lp2-p56-shared-origin-outer-exact-gate.md#ciphertext-cannot-determine-the-amount-of-consumed-prime-key-on-solved-p56-agent30-3281-28-november-2026). The same trigram prior trained on the other eight solved-native sections ranks the authentic p56 truth first, 85/85, with whole-plaintext posterior .65472847 and entropy .92977409 bits. Even granting the correct 84-term count (three alternatives) barely changes that posterior. This reuses the previously established 22-path count as a calibration, not a new p56 discovery.
+
+In contrast, whole-plaintext posterior under the true q7 key and initial phase is far weaker than the impressive per-rune Viterbi accuracy:
+
+| Matched 1,729-rune plant | Viterbi rune hits | Exact true plaintext posterior | MAP plaintext posterior | Truth is MAP |
+|---|---:|---:|---:|---|
+| key0, seed83301 | 1,717 | .0000222325 | .0473101 | no |
+| key1, seed148838 | 1,727 | .00743824 | .1126301 | no |
+| key2, seed214375 | 1,722 | .00652480 | .1746722 | no |
+
+The 27 shorter individual plants place true plaintext at MAP in 18/27; median truth posterior .977978, minimum .004944. Under the frozen trigram model, none of the three protocol-length correct-key controls recovers its entire plaintext, despite ≥99.3% rune accuracy. This is stronger calibration than only path multiplicity or local confidence. The different message lengths and leave-one-out training sets mean the p56 and q7 probabilities are not directly comparable as per-rune error rates. The authenticated p56 example explicitly demonstrates that natural-language context can resolve non-injectivity in a real Cicada cipher. The reason to retire the q7 frozen receiver is the failed preregistered continuation and lack of source support, reinforced by the exact whole-plaintext and sidecar ambiguity—not a universal theorem that ambiguous ciphers cannot be solved.
+
+[Whole-plaintext posterior SFT](../sims/lp2_q7_vs_p56_whole_posterior.cjs) · [raw output](lp2-q7-vs-p56-whole-posterior.json). Reproduce with `node sims/lp2_q7_vs_p56_whole_posterior.cjs im-results/lp2-q7-vs-p56-whole-posterior.json`. True-path weights use the exact planted decisions, the independent forward marginal sums all legal paths, and the Viterbi probability is the maximum normalized whole-path weight.
+
 ## Reproduction
 
 - [Exact posterior controls](../sims/lp2_q7_redraw_oracle_posterior.cjs) · [raw data](lp2-q7-redraw-oracle-posterior.json)
