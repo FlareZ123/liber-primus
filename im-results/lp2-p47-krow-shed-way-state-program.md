@@ -170,52 +170,71 @@ There is exactly **one** hit: **p47 start38**. Adding the three SUM checks `[7,2
 
 This supplies a candidate authored row-navigation opcode rather than a post-hoc semantic choice. In particular, the first state-directed edge from K is unambiguously **13**, the same WAY13 receiver independently established on physical p13.
 
-## Full q-layer PRODUCT graph separates DH group parameters from the dynamic state
+## All three SHED depths define exact two-attractor state machines
 
-Agent4 extended the already frozen PRODUCT-as-direction opcode to **all 29 q-layer rows**, without changing the receiver, SHED depth, descriptor, or origin. The complete row transition function is:
+Agent4 extended the already frozen PRODUCT-as-direction opcode across **all 29 rows at all three nonempty SHED depths**. No receiver, row order, depth, descriptor, sign, or origin changes. Each depth defines a complete function from row index to the layer's PRODUCT residue.
+
+The attractors are:
+
+| SHED layer | exact PRODUCT attractors | recovered-state reading |
+| --- | --- | --- |
+| full length **a=6** | `26→26`; `1→22→15→1` | `-e→-e`; `1→(p-1)→b→1` |
+| inner length **q=4** | `2→13→7→2`; `1→24→1` | `K→(b-K)→(g+K)→K`; `1→(-g)→1` |
+| inner length **K=2** | `0→2→25→4→0`; `21→23→24→21` | `F→K→(p+K)→q→F`; `(p-K)→p→(-g)→(p-K)` |
+
+Thus every attractor node is either a recovered state value or a one-operation state expression already present elsewhere in the same p47 program. The K-layer is especially explicit: one cycle is exactly **F → K → p+K → q → F**, while the companion is **p-K → p → -g → p-K**.
+
+The full q-layer transition vector remains:
 
 ```text
 row:  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
 f:   13 24 13  0  0 24 27  2  3 17 26 18  0  7 22 11  0 24 13 13 18 24 26 26  1 21 21  0 12
 ```
 
-It has exactly two attractor cycles:
+The recovered DH/state fields also split into attractor basins in a repeatable way:
+
+| layer | first basin | second basin |
+| --- | --- | --- |
+| **a=6** | `{p,b,A,K}` → `{1,p-1,b}` | `{g,a,B,e,q}` → fixed `{-e}` |
+| **q=4** | `{p,g}` → `{1,-g}` | `{a,b,A,B,K,e,q}` → `{K,b-K,g+K}` |
+| **K=2** | `{p}` → `{p-K,p,-g}` | `{g,a,b,A,B,K,e,q}` → `{F,K,p+K,q}` |
+
+These role partitions are descriptive consequences of the frozen functions; they were not used to choose the receiver.
+
+### Complete matched-window control
+
+Charge every one of the **3,870** page-local 174-rune windows with the same 29×6 reshape and the same recursive SHED layers.
+
+For the **a-layer**, require exactly both authored-window relations:
 
 ```text
-2 -> 13 -> 7 -> 2
-1 -> 24 -> 1
+26→26
+1→22→15→1
 ```
 
-The basins partition all 29 rows as:
+There is **1 / 3,870** hit: **p47 start38**.
+
+For the **q-layer**, require:
 
 ```text
-cycle {2,7,13}:  0,2,3,4,6,7,8,11,12,13,15,16,18,19,20,27,28
-cycle {1,24}:    1,5,9,10,14,17,21,22,23,24,25,26
+2→13→7→2
+1→24→1
 ```
 
-The independently reconstructed DH/state values fall into those basins by **role**:
+The second 2-cycle by itself occurs in four windows (p31:79, p41:56, p47:38, p52:50), but the complete two-cycle signature occurs **1 / 3,870** times: **p47 start38**.
+
+For the **K-layer**, require:
 
 ```text
-group parameters:     p=23, g=5        -> {1,24}
-dynamic/state fields: a=6, b=15,
-                      A=8, B=19,
-                      K=2, e=3, q=4    -> {2,7,13}
+0→2→25→4→0
+21→23→24→21
 ```
 
-This split is not obtained by choosing a subset after following the graph: `p,g` are the historical DH group parameters, while `a,b,A,B,K` are the private/public/shared exchange values; `e,q` are already fixed derived state fields used elsewhere in the same p47 program.
+Again there is **1 / 3,870** hit: **p47 start38**.
 
-The second cycle is itself sparse in a complete matched-window charge. Among all **3,870** page-local 174-rune windows, the exact directed relation `1→24→1` occurs at only four windows:
+Requiring all three layer signatures jointly leaves the same sole hit. These are nested views of the same ciphertext rectangle, so do not multiply their uniqueness counts as independent probabilities. The important fact is structural: the independently selectable p47 rectangle is the only matched window where **each SHED depth closes into simple recovered-state cycles under the same PRODUCT-as-direction rule**.
 
-```text
-p31 start79
-p41 start56
-p47 start38
-p52 start50
-```
-
-The exact K-cycle `2→13→7→2` occurs at only **p47 start38**, as established above. Consequently p47 start38 is also the only window with both cycles and the only window in which `p,g` flow to `{1,24}` while all seven remaining recovered state fields flow to `{2,7,13}`.
-
-The source-word labels are secondary: `1=THE`, `24=AND`, while the established 3-cycle labels are `PATH/WAY/THE`. No sentence is claimed from the two-cycle. The new evidence is the **role-separated finite-state topology**, which strengthens the interpretation of the q-layer PRODUCT readout as a structured state machine rather than an isolated K-row codeword. It still does not specify a reversible body-cipher inverse.
+The source-word labels are secondary. The new evidence is the finite-state topology and its exact reuse of the recovered DH/state algebra. It materially strengthens the interpretation of the p47 rectangle as a state program, while still supplying no reversible body-cipher inverse.
 
 ## The direction cycle has a held-out physical-page state receiver
 
@@ -300,8 +319,9 @@ What is established computationally:
 - `[7,13]` maps to THE/WAY in the authenticated source register;
 - the full three-layer descriptor signature is unique across all3,870 same-sized page-local windows;
 - the q-layer PRODUCT map has the exact closed state cycle `2→13→7→2`, unique across all3,870 windows even before SUM checks;
-- the full q-layer PRODUCT map has a second exact cycle `1→24→1` (4/3,870 windows), and p47 start38 is the sole window carrying both cycles;
-- under the complete p47 map, historical group parameters `p,g` flow to the 2-cycle while all seven other recovered state fields `a,b,A,B,K,e,q` flow to the 3-cycle; this role split is unique across all3,870 windows;
+- every nonempty SHED depth has exactly two PRODUCT attractors composed entirely of recovered state values/one-operation expressions: a-layer `{-e}` plus `{1,p-1,b}`, q-layer `{K,b-K,g+K}` plus `{1,-g}`, and K-layer `{F,K,p+K,q}` plus `{p-K,p,-g}`;
+- each layer's exact two-attractor signature occurs only at p47 start38 among all3,870 same-sized windows; all three jointly leave the same sole hit (nested controls, not independent probabilities);
+- the DH/state fields split into deterministic basins at each layer, including q-layer `{p,g}` versus `{a,b,A,B,K,e,q}` and K-layer `{p}` versus all eight remaining recovered fields;
 - WAY13 already has an independently established source-visible p13 receiver.
 
 What remains interpretive:
@@ -320,4 +340,4 @@ This later selector fixes the same endpoint without opening group47's rune value
 
 ## Reproduction
 
-`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program and both q-layer PRODUCT cycles, checks the DH-role basin split, and charges every row, all101 p47 windows, and all3,870 page-local windows.
+`sims/lp2_p47_krow_shed_way_state_program_sft.cjs` reconstructs the selected rectangle from canonical corpus data, verifies the state-selected row/layer program, all six attractor cycles across the a/q/K SHED depths, the layer-specific DH/state basin partitions, and charges every row, all101 p47 windows, and all3,870 page-local windows.

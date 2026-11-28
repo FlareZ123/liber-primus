@@ -163,6 +163,36 @@ const qProductMap = qLayerDescriptors.map((d) => d.product);
 assert.deepEqual(qProductMap, [
   13,24,13,0,0,24,27,2,3,17,26,18,0,7,22,11,0,24,13,13,18,24,26,26,1,21,21,0,12,
 ]);
+const fullLayerDescriptors = rows.map((row) => descriptor(row));
+const kLayerDescriptors = rows.map((row) => descriptor(row.slice(2, -2)));
+const fullProductMap = fullLayerDescriptors.map((d) => d.product);
+const kProductMap = kLayerDescriptors.map((d) => d.product);
+assert.deepEqual(fullProductMap, [
+  6,22,23,0,0,26,26,6,1,24,19,0,0,0,6,1,0,7,22,12,8,2,15,15,6,17,26,0,17,
+]);
+assert.deepEqual(kProductMap, [
+  2,22,25,0,0,18,22,5,18,18,12,16,15,6,26,5,0,21,2,27,14,23,3,24,21,4,7,0,9,
+]);
+
+// Exact attractors at the three recursive SHED widths a=6, q=4, K=2.
+assert.equal(fullProductMap[26], 26);
+assert.equal(fullProductMap[1], 22);
+assert.equal(fullProductMap[22], 15);
+assert.equal(fullProductMap[15], 1);
+
+assert.equal(qProductMap[2], 13);
+assert.equal(qProductMap[13], 7);
+assert.equal(qProductMap[7], 2);
+assert.equal(qProductMap[1], 24);
+assert.equal(qProductMap[24], 1);
+
+assert.equal(kProductMap[0], 2);
+assert.equal(kProductMap[2], 25);
+assert.equal(kProductMap[25], 4);
+assert.equal(kProductMap[4], 0);
+assert.equal(kProductMap[21], 23);
+assert.equal(kProductMap[23], 24);
+assert.equal(kProductMap[24], 21);
 assert.equal(qProductMap[1], 24);
 assert.equal(qProductMap[24], 1);
 
@@ -197,6 +227,19 @@ assert.deepEqual(terminalCycleSet(qLayerDescriptors, state.p), [1,24]);
 assert.deepEqual(terminalCycleSet(qLayerDescriptors, state.g), [1,24]);
 for (const field of ["a","b","A","B","K","e","q"]) {
   assert.deepEqual(terminalCycleSet(qLayerDescriptors, state[field]), [2,7,13], field);
+}
+
+
+for (const field of ["p","b","A","K"]) {
+  assert.deepEqual(terminalCycleSet(fullLayerDescriptors, state[field]), [1,15,22], `a-layer ${field}`);
+}
+for (const field of ["g","a","B","e","q"]) {
+  assert.deepEqual(terminalCycleSet(fullLayerDescriptors, state[field]), [26], `a-layer ${field}`);
+}
+
+assert.deepEqual(terminalCycleSet(kLayerDescriptors, state.p), [21,23,24]);
+for (const field of ["g","a","b","A","B","K","e","q"]) {
+  assert.deepEqual(terminalCycleSet(kLayerDescriptors, state[field]), [0,2,4,25], `K-layer ${field}`);
 }
 
 // Numbers-as-direction sends the PRODUCT cycle to physical p2->p13->p7.
@@ -238,6 +281,9 @@ const productCycleHits = [];
 const fullCycleHits = [];
 const secondaryCycleHits = [];
 const roleSplitHits = [];
+const fullLayerCycleSignatureHits = [];
+const kLayerCycleSignatureHits = [];
+const allLayerCycleSignatureHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -254,11 +300,32 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
       fullSignatureHits.push({ page: page.page, start, rowK });
     }
 
+    const full = [];
     const q = [];
+    const k = [];
     for (let row = 0; row < 29; row += 1) {
       const values = page.indices.slice(start + row * 6, start + row * 6 + 6);
+      full[row] = descriptor(values);
       q[row] = descriptor(values.slice(1, -1));
+      k[row] = descriptor(values.slice(2, -2));
     }
+
+    const fullLayerCycleSignature =
+      full[26].product === 26
+      && full[1].product === 22
+      && full[22].product === 15
+      && full[15].product === 1;
+    if (fullLayerCycleSignature) fullLayerCycleSignatureHits.push({ page: page.page, start });
+
+    const kLayerCycleSignature =
+      k[0].product === 2
+      && k[2].product === 25
+      && k[25].product === 4
+      && k[4].product === 0
+      && k[21].product === 23
+      && k[23].product === 24
+      && k[24].product === 21;
+    if (kLayerCycleSignature) kLayerCycleSignatureHits.push({ page: page.page, start });
     const secondaryCycle = q[1].product === 24 && q[24].product === 1;
     if (secondaryCycle) secondaryCycleHits.push({ page: page.page, start });
 
@@ -284,6 +351,9 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
     ) {
       fullCycleHits.push({ page: page.page, start });
     }
+    if (fullLayerCycleSignature && productCycle && secondaryCycle && kLayerCycleSignature) {
+      allLayerCycleSignatureHits.push({ page: page.page, start });
+    }
   }
 }
 
@@ -304,6 +374,10 @@ assert.deepEqual(secondaryCycleHits, [
   { page: 52, start: 50 },
 ]);
 assert.deepEqual(roleSplitHits, [{ page: 47, start: 38 }]);
+
+assert.deepEqual(fullLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(kLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(allLayerCycleSignatureHits, [{ page: 47, start: 38 }]);
 
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
@@ -343,6 +417,15 @@ console.log(JSON.stringify({
         two_cycle: twoCycleBasin,
         state_role_split_hits: roleSplitHits,
       },
+      recursive_layer_product_state_machine: {
+        full_a_layer_map: fullProductMap,
+        q_layer_map: qProductMap,
+        inner_K_layer_map: kProductMap,
+        full_a_layer_cycle_signature_hits: fullLayerCycleSignatureHits,
+        q_layer_cycle_signature_hits: fullCycleHits,
+        inner_K_layer_cycle_signature_hits: kLayerCycleSignatureHits,
+        all_three_layer_signature_hits: allLayerCycleSignatureHits,
+      },
     },
     physical_page_receiver: {
       pages: directionPages,
@@ -351,6 +434,6 @@ console.log(JSON.stringify({
     },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. PRODUCT-as-direction closes the unique K-cycle 2->13->7->2 and a sparse second cycle 1->24->1; p,g alone among the recovered state roles flow to the second attractor while a,b,A,B,K,e,q flow to the K-cycle.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY. At every nonempty SHED depth, PRODUCT-as-direction defines exactly two attractors composed of recovered state values/expressions; each full two-attractor layer signature occurs only at p47 start38 across all 3,870 matched windows.",
 }, null, 2));
-console.log("SFT PASS: p47 row K -> SHED -> THE WAY -> two-attractor PRODUCT state graph");
+console.log("SFT PASS: p47 SHED layers -> THE WAY -> three exact two-attractor PRODUCT state graphs");
