@@ -28,3 +28,31 @@ Enumerate every nonempty ordered subset of the six source columns (no repeated c
 Scope: same-width, word-contained pairs, ordinary consumption, fixed global network; no F-hold, word resegmentation, cross-word pairing, repeated columns or arbitrary functions in three-plus rounds. The direct p47 column sequence is not an authenticated key. No unknown plaintext recovered.
 
 [SFT](../sims/lp2_p47_feistel_allsecret_pair_gate_sft.cjs) frozen 1f96d39af55eff14cd5f506db5f82dc4662e3dac; [raw](lp2-p47-feistel-allsecret-pair-output.json) 3d3bdd57c0b3fb49284aeca8265da857c21a415c. Exact committed core executed in V8.
+
+## Symmetric three-round F–G–F extension (completed native exact search)
+
+For an oriented GP29 pair (a,b) -> (x,y), three Feistel rounds with arbitrary shared outer table F and independent middle table G imply F(b)+F(x)=y-a and G(a+F(b))=x-b. The signed union-find represents the exact first relation; each component has either one fixed root value or 29 possibilities. The middle-table packer enumerates compatible component root assignments exactly. Incremental word-domain restriction removes inconsistent signed graphs and forced middle collisions, with full component packing at each selected branch. No language scoring or heuristic pruning.
+
+Native C++ decisions for all four outside-in plain/cipher flip combinations, ignoring odd centers, on the identical seven longest original words and 379 length-13 / 153 length-14 GP forms:
+
+| Plain flip | Cipher flip | Decision | Search nodes | Candidate checks |
+|---:|---:|---|---:|---:|
+| 0 | 0 | UNSAT | 7,763 | 2,930,785 |
+| 0 | 1 | UNSAT | 8,021 | 2,603,753 |
+| 1 | 0 | UNSAT | 11,297 | 3,370,333 |
+| 1 | 1 | UNSAT | 8,405 | 2,381,460 |
+
+Independent seed-3301 native plant: SAT, exact projected recovery 7/7, pair replay passed. Earlier JS seed-1234567 plants also recovered all seven projected anchors in all four modes but the first compatible completed tables recovered only 6/15 or 0/15 held words; table entries need not be uniquely determined. Original JS 2M-check cutoffs and native Z3 15s timeouts (including Z3 plant) were indeterminate. Optimized JS reproduction hit the tool execution timeout; the native engine above completed without cutoff. Local fixture was mirrored from the repo because direct GitHub network access was unavailable; the original and local FNV fingerprint 209276396 match. Native source hash recorded with output.
+
+Reproduce at repo root (Linux or Windows with Node and g++):
+```sh
+node sims/lp2_p47_palindromic_feistel_fixture.cjs > fgf-data.txt
+g++ -std=c++17 -O3 -march=native sims/lp2_p47_palindromic_feistel_allsecret_native.cpp -o fgf
+./fgf fgf-data.txt 0 0 1 60
+./fgf fgf-data.txt 0 0 0 60
+./fgf fgf-data.txt 0 1 0 60
+./fgf fgf-data.txt 1 0 0 60
+./fgf fgf-data.txt 1 1 0 60
+```
+
+Results: [native output](lp2-p47-palindromic-feistel-allsecret-native-output.json); [earlier bounded JS output](lp2-p47-palindromic-feistel-allsecret-output.json). This rules out seven-anchor dictionary coverage for symmetric F–G–F outside-in ordinary-consumption substitution, not unrestricted three independent rounds, arbitrary out-of-vocabulary words, different pairings or literal-F interruptions. No unknown plaintext claimed.
