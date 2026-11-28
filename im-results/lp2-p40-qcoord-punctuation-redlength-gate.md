@@ -48,6 +48,6 @@ The floral border repeats across p40–55 and therefore is not counted as indepe
 
 Treat `[5,8]` as a source-redundant p40 state/receiver label. It improves the intended human solve path because a solver arriving at p40 with Q[5,8] can verify both numbers on the page without touching its black ciphertext. It still does not say how to decrypt the black body.
 
-A body continuation should now require a rule that consumes this self-serialized pair or the already source-typed p40 first black word without fitting to HELLO or to language. Direct short periodic uses of `[5,8]` have already failed and should not be repeated.
+The first authentic p40 punctuation is itself at local offset **29**, uniquely so in the manuscript; signed word29 is **DIRECTION**, word30 is **SEEK**, and the established semilinear map satisfies `T^30(p40)=p7 terminal red`. This supplies a page-local source selector for the p40→p7 navigation edge. [DIRECTION/SEEK gate](lp2-p40-direction29-seek30-p7-gate.md).\n\nA body continuation should now require a rule that consumes this self-serialized pair or the already source-typed p40 first black word without fitting to HELLO or to language. Direct short periodic uses of `[5,8]` have already failed and should not be repeated.
 
 Reproducer: [`sims/lp2_p40_qcoord_punctuation_redlength_sft.cjs`](../sims/lp2_p40_qcoord_punctuation_redlength_sft.cjs).
