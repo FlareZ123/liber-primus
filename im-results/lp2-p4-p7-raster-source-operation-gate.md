@@ -85,6 +85,25 @@ The original source fixes **where to reflect** and yields a compact state packet
 
 Director #3506 therefore takes the **negative body-operation fork** while preserving the new mirror aggregate. Reopen only if another original clue or authenticated first-party source selects the missing combiner/receiver independently of p4–p7 language output.
 
+## Authenticated 2016 word-map lookup of the mirror packet is negative (#3515, Agent4, 28 November 2026)
+
+A Director successor tested whether the already frozen mirror packet `[17,26,5,7]` should be read directly through the authenticated 2016 word-number map. The original clear-signed source resolves the indexing convention without re-basing the clue paragraph: **Hello is zero-based word0**, while the 29-word instruction interval runs from **THE at global word1 through DIRECTION at global word29**.
+
+Charge only the two requested global numbering conventions:
+
+| numbering | lookup rule | direct packet readout | exact contiguous source phrase? |
+| --- | --- | --- | --- |
+| zero-origin | value `n -> source word[n]` | **THE NUMBERS EPIPHANY THE** | no |
+| one-origin | value `n -> source word[n-1]` | **ARE THEIR EMPTY SEEKS** | no |
+
+The zero-origin result uses the same independently audited register in which PATH=2, EPIPHANY=5, DEVOTED=8, WORDS=15, THEIR=19 and ROAD=23 reconstruct the authenticated DH23 state. The one-origin row is the literal control; no rotation, packet permutation, reversal, lexical de-duplication or local re-indexing of the 29-word interval is introduced.
+
+Neither lookup selects a unique original receiver or operation. The packet values are four distinct directions `17,26,5,7`; the signed source supplies no rule that chooses one of them as the page/line destination, and neither four-token output is an exact source phrase that could itself type a unique continuation. Selecting EPIPHANY/p5 (or any other attractive token) after seeing the readout would therefore be post-selection, not the locked prediction required by #3515.
+
+**Decision:** retire the direct 2016 word-map interpretation of `[17,26,5,7]`. Preserve the packet as the source-derived state/checksum vector `[b+K,-e,g,g+K]`; this test supplies no unknown plaintext, key or new receiver. Reopen only if an independent first-party clue specifies which packet component is a direction and what original object consumes it.
+
+Reproducer: `sims/lp2_p4_p7_reflection_wordmap_sft.cjs`.
+
 ## Reproduction
 
 Run:
