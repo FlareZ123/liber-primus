@@ -134,7 +134,106 @@ function experiment(texts){
   }
   return {name,windows:d.length-173,min,max,mean:sum/(d.length-173),belowRowOrderBound:below};
  });
- return {target,classes:{ordered:ordered.count,unordered:unordered.count},results,plants,literature};
+ return {target,classes:{ordered:ordered.count,unordered:unordered.count},results,plants,literature,allDepth:allDepthGate(target,donors,solved,ordered,unordered)};
+}
+
+/** @param {number[]} t @param {number[]} k @returns {number[]} */
+function depthScale(t,k){
+ return t.map((x,i)=>mod(x*k[Math.min(i%6,5-i%6)]));
+}
+/** A collision-free base-30 integer encoding of an orbit histogram. */
+function targetIndex(target,cls){
+ const weights=Array.from({length:cls.count},(_,i)=>30n**BigInt(i)),map=new Map();
+ for(let b=1;b<=14;b++)for(let c=1;c<=14;c++){
+  const k=[1,b,c],u=depthScale(target,k);let h=0n;
+  for(let i=0;i<174;i+=6)h+=weights[keyAt(u,i,cls.lut)];
+  if(!map.has(h))map.set(h,[]);
+  map.get(h).push(k);
+ }
+ return {weights,map};
+}
+/** Every sliding native window, in all six phases, against all fixed relative depth scales. */
+function locateDepth(d,cls,idx){
+ const {weights,map}=idx;let matchedWindows=0,matchedParameters=0;const examples=[];
+ for(let phase=0;phase<6;phase++){
+  const keys=[];
+  for(let i=phase;i+5<d.length;i+=6)keys.push(keyAt(d,i,cls.lut));
+  if(keys.length<29)continue;
+  let h=0n;for(let i=0;i<29;i++)h+=weights[keys[i]];
+  for(let start=0;start+29<=keys.length;start++){
+   if(start)h+=weights[keys[start+28]]-weights[keys[start-1]];
+   const ks=map.get(h);if(!ks)continue;
+   matchedWindows++;matchedParameters+=ks.length;
+   if(examples.length<20)examples.push({off:phase+6*start,scales:ks});
+  }
+ }
+ return {matchedWindows,matchedParameters,examples};
+}
+/** Construct exact forward and inverse witnesses for arbitrary row and optional shell transport. */
+function depthWitness(p,c,k,exchange,cls){
+ const u=depthScale(c,k),pool=new Map(),perms=exchange?[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]]:[[0,1,2]];
+ for(let r=0;r<29;r++){const id=keyAt(p,6*r,cls.lut);if(!pool.has(id))pool.set(id,[]);pool.get(id).push(r);}
+ const inv=x=>Array.from({length:28},(_,i)=>i+1).find(i=>mod(x*i)===1);
+ const recovered=Array(174),forward=Array(174),rows=[];
+ for(let r=0;r<29;r++){
+  const src=pool.get(keyAt(u,6*r,cls.lut))?.pop();if(src===undefined)return null;
+  let chosen;
+  for(let a=1;a<=28&&!chosen;a++)for(const perm of perms){
+   const flips=[],b=[];let ok=true;
+   for(let s=0;s<3;s++){
+    const t=perm[s],x=p[6*src+t],y=p[6*src+5-t],z=u[6*r+s],w=u[6*r+5-s];
+    const d=mod(a*(x-y)),e=mod(z-w);
+    if(d!==e&&mod(-d)!==e){ok=false;break;}
+    const flip=d!==e;flips.push(flip);b.push(mod(z-a*(flip?y:x)));
+   }
+   if(ok){chosen={src,a,perm,flips,b};break;}
+  }
+  check(chosen,"orbit witness");
+  const {a,perm,flips,b}=chosen,ia=inv(a);
+  for(let s=0;s<3;s++){
+   const t=perm[s],i=6*src+t,j=6*src+5-t,l=6*r+s,h=6*r+5-s;
+   const x=flips[s]?j:i,y=flips[s]?i:j;
+   forward[l]=mod(inv(k[s])*(a*p[x]+b[s]));forward[h]=mod(inv(k[s])*(a*p[y]+b[s]));
+   recovered[x]=mod(ia*(k[s]*c[l]-b[s]));recovered[y]=mod(ia*(k[s]*c[h]-b[s]));
+  }
+  rows.push(chosen);
+ }
+ check(same(forward,c)&&same(recovered,p),"forward/inverse witness");
+ return rows;
+}
+function allDepthGate(target,donors,solved,ordered,unordered){
+ const results=[];
+ for(const [name,cls,exchange] of [["ordered",ordered,false],["arbitrary",unordered,true]]){
+  const idx=targetIndex(target,cls);
+  const byDonor=donors.filter(x=>x[1].length>=174).map(([name,d])=>{
+   const result=locateDepth(d,cls,idx);
+   for(const e of result.examples)for(const k of e.scales)check(depthWitness(d.slice(e.off,e.off+174),target,k,exchange,cls),"original witness");
+   return {name,windows:d.length-173,...result};
+  });
+  const planted=[];
+  for(const [i,[source,d]] of solved.filter(x=>x[1].length>=174).slice(0,3).entries()){
+   const p=d.slice(0,174),k=[1,2+i,11-i];
+   let mixed;
+   if(exchange)mixed=transport(p,i);
+   else{
+    mixed=Array(174);
+    for(let row=0;row<29;row++){
+     const src=(row*7+3+i)%29,a=1+(row+3*i)%28;
+     for(let s=0;s<3;s++){
+      const flip=(row+s+i)%2,b=mod(row+s+i),x=6*src+s,y=6*src+5-s;
+      mixed[6*row+s]=mod(a*p[flip?y:x]+b);mixed[6*row+5-s]=mod(a*p[flip?x:y]+b);
+     }
+    }
+   }
+   const kinv=k.map(x=>Array.from({length:28},(_,j)=>j+1).find(y=>mod(x*y)===1));
+   const c=depthScale(mixed,kinv),res=locateDepth(p,cls,targetIndex(c,cls));
+   check(res.matchedWindows===1&&res.examples[0].scales.some(x=>same(x,k)),"hidden depth key admitted");
+   check(depthWitness(p,c,k,exchange,cls),"plant exact witness");
+   planted.push({source,k,matchedParameters:res.matchedParameters,exact:true});
+  }
+  results.push({name,uniqueHistograms:idx.map.size,parameters:196,byDonor,planted,totals:byDonor.reduce((a,x)=>({windows:a.windows+x.windows,matchedWindows:a.matchedWindows+x.matchedWindows,matchedParameters:a.matchedParameters+x.matchedParameters}),{windows:0,matchedWindows:0,matchedParameters:0})});
+ }
+ return results;
 }
 
 const paths=[
