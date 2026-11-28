@@ -120,6 +120,75 @@ p27/p55 duplicated bookend
 
 As a semantic checksum only, not plaintext, `690 = 23*29+23`, so the signed 2016 zero-based coordinate is `[ROAD,ROAD]`.
 
+## The second bookend word walks an e-spaced state ladder down the ROAD column
+
+The exact three-step continuation has more structure than the endpoint690 alone.
+
+The second bookend word has visible length **3=e** and starts at Q-state429. In 29×29 quotient coordinates:
+
+```text
+429 = [14,23].
+```
+
+Its table address is therefore23. The original p50 cell23 is:
+
+```text
+p50[23] = 1R
+base60(1R) = 87 = 3×29 = e×29.
+```
+
+So every canonical ROAD step from this column preserves column23 and adds exactly **e=3** to the row coordinate. The full visible-length walk is:
+
+```text
+429 -> 516 -> 603 -> 690
+[14,23] -> [17,23] -> [20,23] -> [23,23].
+```
+
+Against the independently recovered fixed state, the row values are exactly:
+
+```text
+[14,17,20,23]
+= [-b, -aK, qg, p].
+```
+
+Thus the copied word's own length is the row increment and the fixed ROAD column carries a four-state ladder:
+
+```text
+[-b, ROAD]
+ -> [-aK, ROAD]
+ -> [qg, ROAD]
+ -> [p, ROAD].
+```
+
+The intermediate states were independently typed before this composition:
+
+- **516** is the original p39 red3 span at offsets119..121;
+- **603** is the original p7 red14 span at offsets194..207;
+- **690** is the unique outgoing p47 black ROAD edge described above.
+
+The red lengths give a separate state echo: p39's red span has length **3=e**, while p7's red span has length **14=-b**.
+
+### Finite canonical-edge control
+
+Charge all six physical own-length ROAD edges and continue each edge's second word by that second word's own length. Exactly three physical edges remain in one table column with a constant row increment equal to that length: p12 and the two physical copies of the p27/p55 bookend. The two bookend copies are one duplicated edge type.
+
+P12 supplies the other distinct constant-column ladder:
+
+```text
+[12,23] -> [15,23] -> [18,23] -> [21,23]
+rows [12,15,18,21]
+   = [q+A, b, p-g, p-K].
+```
+
+So the only two distinct canonical edge types that exhibit this geometry are both ROAD-column, e-spaced, four-state ladders entirely expressible in the already recovered register:
+
+```text
+p12:       [q+A, b, p-g, p-K]
+p27/p55:   [-b, -aK, qg, p].
+```
+
+This does not by itself turn every state expression into an instruction. It does show that the p50 value at the already authenticated ROAD address23 acts as an exact **e-row step**, and the two live length-e ROAD edges traverse state-typed ladders rather than arbitrary coordinates.
+
 ## The selected p47 pair is a self-bracketed state packet
 
 The selected black words are:
