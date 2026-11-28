@@ -6,7 +6,7 @@
 - P4–p7 has 928=32×29 GP runes and is the only robust repeated-frame interval divisible by 29. Natural row-major raster is 32×29 = 2^g rows by GP modulus.
 - Its only red spans are p6 global595..605 = (row20,col15,len11) and p7 global914..927 = (row31,col15,len14), exactly (p-e,b,A+e) and (p+A,b,A+a). The p7 red14 ends at final raster rune927.
 - Map the shared 32 rows into independent p50 32×A table, with columns len-A: p6 -> (20,3=e)=cell163='1M' -> base59/60 81/82=e^q/(e^q+1); p7 -> (31,6=a)=cell254='39' -> 186/189, the established mirror-root/fixed-sink pair.
-- Under one global pointer codec only base59 sends both selected cells to fixed sink189: distances cell163→189 = 16=2^q, cell254→189 = 9=e^2. Base60 sends both into its cycle.
+- Under base59 the selected distances are cell163→189 = 16=2^q and cell254→189 = 9=e^2. Full-table control: all 256 starts reach fixed189 under base59, while none terminate there under base60, so convergence is not selector-specific; the exact selected distances are.
 - Reproducer/report: `sims/lp2_p4_p7_state_raster_p50_bridge_sft.cjs`, `im-results/lp2-p4-p7-state-raster-p50-bridge.md`. Authoritative results and integrated frontier updated.
 - Next: demand a source-selected consequence of sink189 / distance packet [16,9]; do not reinterpret arbitrary p50 cells or reopen generic key searches.
 
