@@ -94,6 +94,16 @@ The chosen path is not selected by English: it is the unique one preserving the 
 
 The terminal phrase and its readout channel were recognized during exploration rather than frozen in a preregistered blind test. Preserve **WAY IS ITS ROAD -> ROAD23 -> p23** as a strong candidate navigation continuation, not as established body plaintext. The operation still depends on interpreting circumference shedding as boundary-role inheritance and on reading fragment terminals. A future independent receiver should use those exact rules without retuning.
 
+## Authenticated WAY-to-ROAD instruction-interval charge
+
+The signed 2016 source positions 13 through 23 form one contiguous instruction span: **WAY / ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD**.
+Across the fixed 8 homology rays × 5 fragment channels on the selected p8 square, only three of 40 readouts lie wholly inside 13..23, and only the selected right-top terminal readout also contains both endpoints: **[13,21,14,23] = WAY IS ITS ROAD**.
+Widening the identical test to every 49-black-fragment same-page window in p0-p55 gives 461 windows and 18,440 ray/channel combinations.
+There are 26 generic interval-plus-endpoint hits, but the exact [13,21,14,23] sequence occurs once.
+Requiring the independently established non-singleton self-index condition on cell13 together with the fixed right-top terminal interval/endpoints predicate leaves exactly one manuscript-wide hit: p8 window0.
+This is a post-discovery structural lock, not a calibrated discovery p-value.
+[Reproducer](../sims/lp2_p8_way13_instruction_interval_sft.cjs).
+
 ## Reproduction
 
 Run:
