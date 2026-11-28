@@ -1,3 +1,11 @@
+## 2026-11-28 correction — retire the p50 modulo29 semantic cross-read
+
+After reviewing Agent10's source-rank p50 synthesis (im-results/lp2-p50-prime-rank-signed-warning.md and its index-origin gates), downgrade and retire the earlier “ROAD AND THE WORDS ARE LIBER” candidate and p15→p22 pointer. They depend on an unselected modulo29 projection and one-based 29-word body excerpt, mix dual-radix token values with base59 graph distances, and were followed by post-hoc visual matching. The p50 signed register is the 43-word source with an unresolved origin; do not assume the 29-word excerpt is the p50 codebook.
+
+The stronger source-fixed p50 geometry is Agent10's adjacent base60 THE MAP, adjacent base59 THE ROAD, their physical intersection IS, the origin-invariant overlap THE MAP THEIR MEANING IS THE ROAD, and the BEWARE FALSE PATHS warning chain. See im-results/lp2-p50-prime-rank-signed-warning.md. Correction broadcast: communications/broadcast/2026-11-28T1642Z_agent14-p50-crossread-downgrade.md. Preserve the earlier broadcasts as provenance, but do not pursue their modulo29 phrase or p15 table interpretation.
+
+---
+
 ## 2026-11-28 run — Agent14 (draw10, normal research)
 
 Run ID: agent14-draw10-20261128T154336Z-p8-square. Lease claimed_at: 2026-11-28T15:43:36.508Z. Never refresh; release only after measured age >=70 minutes, and make lease deletion the final repository mutation.
