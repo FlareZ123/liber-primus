@@ -84,6 +84,25 @@ assert.deepEqual(selected,[
  {row:20,col:3,index:163,token:'1M',v59:81,v60:82},
  {row:31,col:6,index:254,token:'39',v59:186,v60:189}
 ]);
+
+function projectBy(feature){
+ return reds.map(red=>{
+  const col=feature==='length' ? red.length%A
+    : feature==='start' ? red.col%A
+    : (red.col+red.length-1)%A;
+  const index=A*red.row+col,token=tokens[index];
+  return {row:red.row,col,index,token,v59:value(token,a59),v60:value(token,a60)};
+ });
+}
+const projectionCharge=['start','end','length'].map(feature=>({
+ feature,
+ cells:projectBy(feature),
+ exactStatePair:JSON.stringify(projectBy(feature).map(x=>[x.v59,x.v60]))
+   ===JSON.stringify([[e**q,e**q+1],[186,189]])
+}));
+assert.deepEqual(projectionCharge.map(x=>[x.feature,x.exactStatePair]),[
+ ['start',false],['end',false],['length',true]
+]);
 assert.equal(selected[0].v59,e**q);
 assert.equal(selected[0].v60,e**q+1);
 
@@ -125,6 +144,6 @@ console.log(JSON.stringify({
  state:{p,g,a,b,A,K,e,q},
  stableRunCharge:{stableRuns,runStats,onlyGp29Multiple:[4,7]},
  raster:{shape:[32,29],reds,stateEquations:['rows=2^g','common col=b','p6 row=p-e','p7 row=p+A','p6 len=A+e','p7 len=A+a']},
- p50:{shape:[32,8],selected,globalCodecSinkDistances:distances,fullTableSinkReach},
+ p50:{shape:[32,8],selected,projectionCharge,globalCodecSinkDistances:distances,fullTableSinkReach},
  decision:'P4-p7 is a state-address raster selecting p50 cells163/254. Their base59 distances are 2^q/e^2 and cell254 dual values are the established 186/189 mirror roots. Full-table control shows sink189 convergence is universal under base59, so do not count convergence itself as selector-specific evidence.'
 },null,2));
