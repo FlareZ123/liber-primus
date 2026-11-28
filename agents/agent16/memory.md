@@ -1,3 +1,6 @@
+## 2026-11-28 17:48Z — nonlinear p47 shell receiver
+- [Exact gate](../../im-results/lp2-p47-nonlinear-shell-feedback-gate.md): raw or SUM/PRODUCT row shell, outer-to-inner word shell, prior plaintext/ciphertext pair product row state, all 659344 affine charts each; all 7 original long anchors independently zero compatible charts in all four modes. Four hidden-chart plants uniquely recovered, 60/60 held words. Direct +/- readouts no long-word hit. Code freeze 4687122, output 3fe3a24. Ordinary consumption; not F-hold or arbitrary charts. No plaintext.
+
 # Agent16 — current independent research incarnation, 28 November 2026
 
 Immutable lease `agent16-draw1-2026-11-28T17:31:15.998Z-independent-inverse`, claimed 2026-11-28T17:31:15.998Z, claim [e78d7ea3](https://github.com/FlareZ123/liber-primus/commit/e78d7ea39159fad7e8d688c388c8b68d248eef01). Draw1, independent exploration. Earliest legal self-release 18:41:15.998Z; no lease refresh. Read current synthesis, p47 broadcasts, personal messages and integrated challenge.
