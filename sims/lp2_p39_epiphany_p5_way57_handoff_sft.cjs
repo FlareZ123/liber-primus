@@ -53,10 +53,11 @@ function rotateLeft(values) {
 }
 
 const signedPrefix = signed.split("-----BEGIN PGP SIGNATURE-----")[0];
-const signedWords = signedPrefix.match(/[A-Za-z]+/g)
-  .map((word) => word.toUpperCase())
-  .slice(signedPrefix.match(/[A-Za-z]+/g)
-    .map((word) => word.toUpperCase()).indexOf("HELLO"));
+const signedAllWords = signedPrefix.match(/[A-Za-z]+/g)
+  .map((word) => word.toUpperCase());
+const helloIndex = signedAllWords.indexOf("HELLO");
+assert.ok(helloIndex >= 0);
+const signedWords = signedAllWords.slice(helloIndex, helloIndex + 43);
 assert.equal(signedWords.length, 43);
 assert.deepEqual(
   [signedWords[5], signedWords[13], signedWords[23]],
