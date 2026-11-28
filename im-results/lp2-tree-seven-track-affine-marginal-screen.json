@@ -1,0 +1,1043 @@
+{
+  "inputBlobs": [
+    [
+      "resources/liber-primus/lp2-corpus.json",
+      "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    ],
+    [
+      "resources/external/relikd-solved-gp29-native-v1.json",
+      "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    ],
+    [
+      "resources/control/shakespeare_first300k.txt",
+      "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    ]
+  ],
+  "seed": 3545,
+  "counts": [
+    4424,
+    10970,
+    7072,
+    18180,
+    14582,
+    8185,
+    2646,
+    5779,
+    7562,
+    12854,
+    13789,
+    172,
+    122,
+    3126,
+    127,
+    15133,
+    12693,
+    3784,
+    25641,
+    6887,
+    9761,
+    1530,
+    66,
+    9092,
+    14493,
+    23,
+    6062,
+    746,
+    1634
+  ],
+  "pool": [
+    [
+      "0_warning",
+      184
+    ],
+    [
+      "0_welcome",
+      515
+    ],
+    [
+      "0_wisdom",
+      157
+    ],
+    [
+      "0_koan_1",
+      780
+    ],
+    [
+      "0_loss_of_divinity",
+      755
+    ],
+    [
+      "jpg107-167",
+      319
+    ]
+  ],
+  "positive": [
+    {
+      "llr": 27.253414587920414,
+      "llrPerColumn": 0.1989300334884702,
+      "collisions": 181,
+      "tracks": [
+        [
+          "0_koan_1",
+          530
+        ],
+        [
+          "0_warning",
+          42
+        ],
+        [
+          "0_warning",
+          12
+        ],
+        [
+          "0_wisdom",
+          8
+        ],
+        [
+          "jpg107-167",
+          43
+        ],
+        [
+          "0_welcome",
+          150
+        ],
+        [
+          "0_koan_1",
+          50
+        ]
+      ]
+    },
+    {
+      "llr": 27.016226464655674,
+      "llrPerColumn": 0.19719873331865456,
+      "collisions": 175,
+      "tracks": [
+        [
+          "0_koan_1",
+          257
+        ],
+        [
+          "jpg107-167",
+          13
+        ],
+        [
+          "0_koan_1",
+          511
+        ],
+        [
+          "0_wisdom",
+          11
+        ],
+        [
+          "0_wisdom",
+          16
+        ],
+        [
+          "0_loss_of_divinity",
+          615
+        ],
+        [
+          "jpg107-167",
+          7
+        ]
+      ]
+    },
+    {
+      "llr": 32.26780113098961,
+      "llrPerColumn": 0.23553139511671248,
+      "collisions": 196,
+      "tracks": [
+        [
+          "0_welcome",
+          97
+        ],
+        [
+          "0_loss_of_divinity",
+          287
+        ],
+        [
+          "0_wisdom",
+          11
+        ],
+        [
+          "0_loss_of_divinity",
+          26
+        ],
+        [
+          "0_loss_of_divinity",
+          343
+        ],
+        [
+          "jpg107-167",
+          94
+        ],
+        [
+          "jpg107-167",
+          32
+        ]
+      ]
+    },
+    {
+      "llr": 33.42014152794674,
+      "llrPerColumn": 0.2439426388901222,
+      "collisions": 189,
+      "tracks": [
+        [
+          "0_wisdom",
+          9
+        ],
+        [
+          "0_loss_of_divinity",
+          571
+        ],
+        [
+          "0_welcome",
+          152
+        ],
+        [
+          "0_welcome",
+          281
+        ],
+        [
+          "0_welcome",
+          270
+        ],
+        [
+          "0_wisdom",
+          20
+        ],
+        [
+          "0_warning",
+          18
+        ]
+      ]
+    },
+    {
+      "llr": 77.9369222911947,
+      "llrPerColumn": 0.5688826444612752,
+      "collisions": 279,
+      "tracks": [
+        [
+          "0_warning",
+          24
+        ],
+        [
+          "jpg107-167",
+          56
+        ],
+        [
+          "0_wisdom",
+          18
+        ],
+        [
+          "0_koan_1",
+          464
+        ],
+        [
+          "0_koan_1",
+          261
+        ],
+        [
+          "0_wisdom",
+          18
+        ],
+        [
+          "0_wisdom",
+          12
+        ]
+      ]
+    },
+    {
+      "llr": 25.864045337678736,
+      "llrPerColumn": 0.18878865209984477,
+      "collisions": 179,
+      "tracks": [
+        [
+          "0_warning",
+          31
+        ],
+        [
+          "0_loss_of_divinity",
+          565
+        ],
+        [
+          "0_wisdom",
+          4
+        ],
+        [
+          "0_loss_of_divinity",
+          282
+        ],
+        [
+          "0_welcome",
+          246
+        ],
+        [
+          "jpg107-167",
+          59
+        ],
+        [
+          "0_loss_of_divinity",
+          519
+        ]
+      ]
+    },
+    {
+      "llr": 25.698414576763806,
+      "llrPerColumn": 0.18757966844353144,
+      "collisions": 175,
+      "tracks": [
+        [
+          "0_warning",
+          2
+        ],
+        [
+          "jpg107-167",
+          125
+        ],
+        [
+          "0_warning",
+          37
+        ],
+        [
+          "0_loss_of_divinity",
+          366
+        ],
+        [
+          "0_welcome",
+          376
+        ],
+        [
+          "0_warning",
+          3
+        ],
+        [
+          "0_welcome",
+          35
+        ]
+      ]
+    },
+    {
+      "llr": 22.824476922249453,
+      "llrPerColumn": 0.16660202133028798,
+      "collisions": 164,
+      "tracks": [
+        [
+          "0_warning",
+          10
+        ],
+        [
+          "0_welcome",
+          349
+        ],
+        [
+          "jpg107-167",
+          33
+        ],
+        [
+          "0_wisdom",
+          17
+        ],
+        [
+          "0_welcome",
+          26
+        ],
+        [
+          "0_loss_of_divinity",
+          586
+        ],
+        [
+          "jpg107-167",
+          102
+        ]
+      ]
+    },
+    {
+      "llr": 19.413581363699322,
+      "llrPerColumn": 0.14170497345765928,
+      "collisions": 163,
+      "tracks": [
+        [
+          "0_welcome",
+          199
+        ],
+        [
+          "0_welcome",
+          377
+        ],
+        [
+          "0_loss_of_divinity",
+          482
+        ],
+        [
+          "jpg107-167",
+          10
+        ],
+        [
+          "jpg107-167",
+          5
+        ],
+        [
+          "0_welcome",
+          258
+        ],
+        [
+          "0_wisdom",
+          19
+        ]
+      ]
+    },
+    {
+      "llr": 18.625047474304967,
+      "llrPerColumn": 0.13594925163726254,
+      "collisions": 161,
+      "tracks": [
+        [
+          "jpg107-167",
+          75
+        ],
+        [
+          "0_loss_of_divinity",
+          74
+        ],
+        [
+          "0_koan_1",
+          327
+        ],
+        [
+          "jpg107-167",
+          46
+        ],
+        [
+          "0_welcome",
+          178
+        ],
+        [
+          "0_koan_1",
+          578
+        ],
+        [
+          "0_loss_of_divinity",
+          220
+        ]
+      ]
+    },
+    {
+      "llr": 33.75028459081571,
+      "llrPerColumn": 0.24635244226872782,
+      "collisions": 195,
+      "tracks": [
+        [
+          "0_warning",
+          6
+        ],
+        [
+          "0_warning",
+          20
+        ],
+        [
+          "0_warning",
+          2
+        ],
+        [
+          "jpg107-167",
+          150
+        ],
+        [
+          "0_loss_of_divinity",
+          247
+        ],
+        [
+          "0_wisdom",
+          12
+        ],
+        [
+          "0_wisdom",
+          6
+        ]
+      ]
+    },
+    {
+      "llr": 21.90593691029314,
+      "llrPerColumn": 0.1598973497101689,
+      "collisions": 168,
+      "tracks": [
+        [
+          "jpg107-167",
+          16
+        ],
+        [
+          "0_loss_of_divinity",
+          475
+        ],
+        [
+          "0_wisdom",
+          14
+        ],
+        [
+          "0_welcome",
+          227
+        ],
+        [
+          "0_wisdom",
+          17
+        ],
+        [
+          "0_welcome",
+          257
+        ],
+        [
+          "0_welcome",
+          18
+        ]
+      ]
+    },
+    {
+      "llr": 31.965048334356972,
+      "llrPerColumn": 0.23332152068873702,
+      "collisions": 190,
+      "tracks": [
+        [
+          "0_loss_of_divinity",
+          152
+        ],
+        [
+          "0_loss_of_divinity",
+          406
+        ],
+        [
+          "jpg107-167",
+          179
+        ],
+        [
+          "0_warning",
+          12
+        ],
+        [
+          "jpg107-167",
+          75
+        ],
+        [
+          "0_welcome",
+          356
+        ],
+        [
+          "jpg107-167",
+          93
+        ]
+      ]
+    },
+    {
+      "llr": 30.641238517580238,
+      "llrPerColumn": 0.22365867531080466,
+      "collisions": 180,
+      "tracks": [
+        [
+          "0_warning",
+          39
+        ],
+        [
+          "jpg107-167",
+          53
+        ],
+        [
+          "0_warning",
+          30
+        ],
+        [
+          "0_welcome",
+          156
+        ],
+        [
+          "0_warning",
+          34
+        ],
+        [
+          "0_loss_of_divinity",
+          149
+        ],
+        [
+          "0_welcome",
+          159
+        ]
+      ]
+    },
+    {
+      "llr": 39.31993489155925,
+      "llrPerColumn": 0.28700682402597993,
+      "collisions": 204,
+      "tracks": [
+        [
+          "0_warning",
+          28
+        ],
+        [
+          "0_loss_of_divinity",
+          51
+        ],
+        [
+          "0_loss_of_divinity",
+          67
+        ],
+        [
+          "0_welcome",
+          10
+        ],
+        [
+          "0_koan_1",
+          534
+        ],
+        [
+          "jpg107-167",
+          13
+        ],
+        [
+          "0_loss_of_divinity",
+          347
+        ]
+      ]
+    },
+    {
+      "llr": 31.423792441604068,
+      "llrPerColumn": 0.2293707477489348,
+      "collisions": 185,
+      "tracks": [
+        [
+          "0_welcome",
+          278
+        ],
+        [
+          "0_loss_of_divinity",
+          506
+        ],
+        [
+          "0_koan_1",
+          449
+        ],
+        [
+          "0_wisdom",
+          7
+        ],
+        [
+          "0_warning",
+          7
+        ],
+        [
+          "0_wisdom",
+          0
+        ],
+        [
+          "0_wisdom",
+          4
+        ]
+      ]
+    },
+    {
+      "llr": 41.31644787402471,
+      "llrPerColumn": 0.30157991148923147,
+      "collisions": 203,
+      "tracks": [
+        [
+          "0_welcome",
+          75
+        ],
+        [
+          "0_loss_of_divinity",
+          393
+        ],
+        [
+          "jpg107-167",
+          181
+        ],
+        [
+          "jpg107-167",
+          172
+        ],
+        [
+          "0_koan_1",
+          10
+        ],
+        [
+          "0_welcome",
+          363
+        ],
+        [
+          "0_koan_1",
+          242
+        ]
+      ]
+    },
+    {
+      "llr": 23.905590389709374,
+      "llrPerColumn": 0.17449336050882755,
+      "collisions": 170,
+      "tracks": [
+        [
+          "0_welcome",
+          206
+        ],
+        [
+          "0_warning",
+          13
+        ],
+        [
+          "0_welcome",
+          93
+        ],
+        [
+          "0_loss_of_divinity",
+          457
+        ],
+        [
+          "0_welcome",
+          233
+        ],
+        [
+          "0_koan_1",
+          178
+        ],
+        [
+          "0_koan_1",
+          109
+        ]
+      ]
+    },
+    {
+      "llr": 30.78594204594301,
+      "llrPerColumn": 0.2247149054448395,
+      "collisions": 184,
+      "tracks": [
+        [
+          "0_koan_1",
+          178
+        ],
+        [
+          "0_welcome",
+          27
+        ],
+        [
+          "jpg107-167",
+          179
+        ],
+        [
+          "0_koan_1",
+          300
+        ],
+        [
+          "0_warning",
+          29
+        ],
+        [
+          "0_welcome",
+          65
+        ],
+        [
+          "0_wisdom",
+          20
+        ]
+      ]
+    },
+    {
+      "llr": 23.24519990037536,
+      "llrPerColumn": 0.1696729919735428,
+      "collisions": 166,
+      "tracks": [
+        [
+          "0_warning",
+          42
+        ],
+        [
+          "0_warning",
+          9
+        ],
+        [
+          "0_koan_1",
+          587
+        ],
+        [
+          "0_welcome",
+          360
+        ],
+        [
+          "0_loss_of_divinity",
+          23
+        ],
+        [
+          "0_welcome",
+          167
+        ],
+        [
+          "0_loss_of_divinity",
+          111
+        ]
+      ]
+    },
+    {
+      "llr": 32.098262781454316,
+      "llrPerColumn": 0.23429388891572495,
+      "collisions": 187,
+      "tracks": [
+        [
+          "0_koan_1",
+          109
+        ],
+        [
+          "0_wisdom",
+          11
+        ],
+        [
+          "0_welcome",
+          298
+        ],
+        [
+          "0_koan_1",
+          140
+        ],
+        [
+          "0_warning",
+          42
+        ],
+        [
+          "0_koan_1",
+          421
+        ],
+        [
+          "0_koan_1",
+          527
+        ]
+      ]
+    },
+    {
+      "llr": 23.6326120561068,
+      "llrPerColumn": 0.17250081792778688,
+      "collisions": 163,
+      "tracks": [
+        [
+          "jpg107-167",
+          178
+        ],
+        [
+          "0_wisdom",
+          15
+        ],
+        [
+          "0_koan_1",
+          133
+        ],
+        [
+          "jpg107-167",
+          113
+        ],
+        [
+          "0_welcome",
+          364
+        ],
+        [
+          "0_wisdom",
+          3
+        ],
+        [
+          "jpg107-167",
+          127
+        ]
+      ]
+    },
+    {
+      "llr": 29.081809968037568,
+      "llrPerColumn": 0.21227598516815743,
+      "collisions": 180,
+      "tracks": [
+        [
+          "0_wisdom",
+          5
+        ],
+        [
+          "0_loss_of_divinity",
+          549
+        ],
+        [
+          "0_wisdom",
+          16
+        ],
+        [
+          "0_warning",
+          1
+        ],
+        [
+          "0_welcome",
+          363
+        ],
+        [
+          "jpg107-167",
+          172
+        ],
+        [
+          "jpg107-167",
+          167
+        ]
+      ]
+    },
+    {
+      "llr": 30.731890411441263,
+      "llrPerColumn": 0.22432036796672455,
+      "collisions": 175,
+      "tracks": [
+        [
+          "0_welcome",
+          54
+        ],
+        [
+          "0_welcome",
+          205
+        ],
+        [
+          "0_wisdom",
+          0
+        ],
+        [
+          "0_loss_of_divinity",
+          139
+        ],
+        [
+          "0_welcome",
+          294
+        ],
+        [
+          "0_warning",
+          6
+        ],
+        [
+          "0_koan_1",
+          62
+        ]
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "llr": -35.876523658219604,
+      "llrPerColumn": -0.26187243546145694,
+      "collisions": 75
+    },
+    {
+      "llr": -18.901444103100435,
+      "llrPerColumn": -0.13796674527810537,
+      "collisions": 101
+    },
+    {
+      "llr": -18.656486774825805,
+      "llrPerColumn": -0.1361787355826701,
+      "collisions": 97
+    },
+    {
+      "llr": -26.6076150615045,
+      "llrPerColumn": -0.19421616833214964,
+      "collisions": 87
+    },
+    {
+      "llr": -30.21519129705269,
+      "llrPerColumn": -0.22054884158432622,
+      "collisions": 84
+    },
+    {
+      "llr": -22.20268188627652,
+      "llrPerColumn": -0.16206337143267532,
+      "collisions": 94
+    },
+    {
+      "llr": -30.5721351298723,
+      "llrPerColumn": -0.2231542710209657,
+      "collisions": 81
+    },
+    {
+      "llr": -17.56759765824431,
+      "llrPerColumn": -0.12823063984119934,
+      "collisions": 106
+    },
+    {
+      "llr": -15.733581465543065,
+      "llrPerColumn": -0.11484366033243112,
+      "collisions": 108
+    },
+    {
+      "llr": -26.475034521220326,
+      "llrPerColumn": -0.19324842716219218,
+      "collisions": 86
+    },
+    {
+      "llr": -24.481965334874705,
+      "llrPerColumn": -0.17870047689689567,
+      "collisions": 92
+    },
+    {
+      "llr": -6.142184268527115,
+      "llrPerColumn": -0.04483346181406653,
+      "collisions": 125
+    },
+    {
+      "llr": -11.944740120276396,
+      "llrPerColumn": -0.08718788408960873,
+      "collisions": 111
+    },
+    {
+      "llr": -17.650975686758947,
+      "llrPerColumn": -0.12883923858948138,
+      "collisions": 103
+    },
+    {
+      "llr": -24.25286220501165,
+      "llrPerColumn": -0.17702819127745728,
+      "collisions": 93
+    },
+    {
+      "llr": -13.131150451235175,
+      "llrPerColumn": -0.09584781351266551,
+      "collisions": 112
+    },
+    {
+      "llr": -21.190325160490634,
+      "llrPerColumn": -0.15467390628095354,
+      "collisions": 101
+    },
+    {
+      "llr": -25.231147365177005,
+      "llrPerColumn": -0.18416895886990514,
+      "collisions": 94
+    },
+    {
+      "llr": -16.303341356665886,
+      "llrPerColumn": -0.11900249165449552,
+      "collisions": 106
+    },
+    {
+      "llr": -19.403682501535304,
+      "llrPerColumn": -0.1416327189893088,
+      "collisions": 104
+    },
+    {
+      "llr": -23.166487791960826,
+      "llrPerColumn": -0.1690984510362104,
+      "collisions": 94
+    },
+    {
+      "llr": -28.02497709704117,
+      "llrPerColumn": -0.20456187662073846,
+      "collisions": 84
+    },
+    {
+      "llr": -18.416410283242428,
+      "llrPerColumn": -0.13442635243242648,
+      "collisions": 103
+    },
+    {
+      "llr": -18.626878108337877,
+      "llrPerColumn": -0.13596261392947356,
+      "collisions": 104
+    }
+  ],
+  "original": {
+    "llr": -21.088958013111117,
+    "llrPerColumn": -0.15393400009570157,
+    "collisions": 100
+  }
+}
