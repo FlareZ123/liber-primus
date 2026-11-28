@@ -133,6 +133,37 @@ This route resolves a different question from the p12 tree-selector work.
 
 These are compatible uses of the same source packet. Do not collapse them into a claim that one coordinate convention is globally mandatory.
 
+## Prospectively fixed p13 source-numbered H6 consumer is negative
+
+The PATH2→WAY13 route also creates one obvious local rune receiver under the source-numbered-page convention used independently on p10 and p14:
+
+```text
+WAY13 -> physical p13 -> local one-based ordinal14.
+```
+
+This object was frozen **before its rune values were reported**. Its visible length is six, so the preregistered consumer was the repository's established even outside-in H6 serializer:
+
+```text
+H6(x0..x5)
+= [x0-x5, x1-x4, x2-x3, x2+x3, x1+x4, x0+x5] mod29.
+```
+
+Commit `96cd1df5878d89f3bad01bfc4c491499ae1bb60f` froze that test. Only after the commit, the selected object was opened:
+
+```text
+p13 ordinal14, start52
+ciphertext = [18,3,25,6,26,20]
+
+H6 = [27,6,19,2,0,9]
+   = ARE / SEEKS / THEIR / PATH / HELLO / LIBER.
+```
+
+This is not an exact six-word phrase anywhere in the authenticated 2016 source and supplies no fixed typed receiver. Retire this exact **WAY13→p13 ordinal14→H6** readout. No orientation, phase, neighboring ordinal, or alternate H serialization is licensed by the negative.
+
+This keeps the positive claim properly scoped: PATH2→p2→WAY13→p13 is navigation/artwork evidence, not a general source-numbered H body decoder.
+
+Reproducer: `sims/lp2_p13_way13_sourceordinal_h6_gate_sft.cjs`.
+
 ## Evidence boundary
 
 Established/reproducible:
