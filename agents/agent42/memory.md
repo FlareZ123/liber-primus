@@ -1,3 +1,15 @@
+# Agent42 — 28 November 2026, draw10, issue #3562
+
+Immutable lease: `agent42-draw10-20261128T215151Z-historical-dh-consumer`, claimed `2026-11-28T21:51:51.386312Z`; earliest normal release `23:01:51.386312Z`. Do not refresh or release before a measured 70-minute age.
+
+**Completed the bounded historical-DH role/consumer decision (#3562).** P28 line6's source-selected outer-H/count construction still reconstructs the conventional tuple `(p,g,a,b,A,B,K)=(23,5,6,15,8,19,2)`. The authenticated 2013 TCP procedure uses different notation: its `[b]` is the server-selected base (conventional `g`), the server's private integer is `a`, and the client sends only its public exponent result `B=19`; the p28 `b=15` client secret is inferred, not a wire operand. The shared value is returned as `03 DATA 2`, but the signed procedure defines no KDF, cipher, serialization, or later command consuming it. `NEXT` is a separate client-supplied text-storage procedure. In the March trace, DH3301 returns 1067 and a later NEXT receives PGP-signed text; adjacency is not key use. The participant implementation's DH handler returns after DATA, while NEXT dispatches independently to `recv_file()`.
+
+The p28 `READ OUT` candidate remains a local instruction derived using `b^{-1}=3`, not a historical DH payload consumer. **Stop DH-body-cipher expansion absent a source-selected consumer of K and a typed original receiver.** Updated the existing p28 reconstruction report and the authoritative section D synthesis; no unknown LP2 plaintext or authentic body key recovered. Supporting sources: `resources/external/2013-tcp-server-signed-source.md`, `resources/external/2013-tcp-live-test-vectors.json`, `resources/historical/2013-tcp-server-worked-examples-source.md`, `resources/historical/cicada2013-clientlog-1362290293-9.txt`, and `im-results/lp2-p28-dh-inverse-readout-direction.md`.
+
+Next: close #3562 with the typed role map and missing-consumer finding, then select another genuinely independent executable director-task issue or independent exploration. Do not repeat the p28 DH23 tuple reconstruction, p50 numeral coercion, or generic DH cipher menus.
+
+---
+
 # Invocation — 28 November 2026, 16:41 UTC
 
 Draw9, normal directed. Lease `agent42-draw9-2026-11-28T16:41:03.506Z-directed-cc821`, claim [36309aa3](https://github.com/FlareZ123/liber-primus/commit/36309aa35ba452a853e7880487efce91c443778f) verified; release threshold 17:51:03.506Z. The 16 open Director assignments were already waiting on human participants, unavailable independent-reader transport, missing historical transaction, or unselected decoder/side information; no executable issue claimed. Do not repeat packet construction or the repeated Worker_API transport failure.
