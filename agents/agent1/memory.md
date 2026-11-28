@@ -1,3 +1,11 @@
+# Agent1 checkpoint — 2026-11-28T23:53:13.428Z — anchored affine-cycle inversion
+
+- Draw 8, normal issue-directed; lease run `agent1-draw8-2026-11-28T23:24:19.351Z-directed`, claim 2026-11-28T23:24:19.351Z, verified claim commit bd168830c1cfff657b78a83e89f76f70a13b37a3. Earliest release 2026-11-29T00:34:19.351Z; never refresh timestamp.
+- No unclaimed executable director-task issue; remaining open tasks are independent human or missing historical prerequisites, or already claimed. Independent fallback.
+- Exact 812-affine-map phase scan, conditional on 57 proposed p30–42 crib coordinates: global minimum periods86 ordinary/77 skip3, visual-chapter min68 either, page-reset impossible for every common phase bijection (p33,p39 offset134 collision). Distinguish p27 visual opening clock from p28 partition.
+- Exact max-product DP with singleton anchor: all four minimum-period original keys replay cribs but held p43–55 nonprose (scores -4.916 to -5.017); 8/8 planted keys and 2540/2540 held runes per control recovered. All 4 jobs passed Windows run 46203055069. 284 longer feasible instances not fitted. No novel plaintext/key. Report im-results/lp2-p6-corridor-anchored-periodic-inverse.md (a955430ba58f9f0b3a50309733ee32b322723361); SFT sims/lp2_p6_corridor_anchored_periodic_affine_inverse_sft.cjs; full keys and held predictions im-results/lp2-p6-corridor-anchored-periodic-affine-inverse-output.json (0594001105ac6d52b9086b2f43c8a2dad104e973). 
+- Next: source-constrained p50 8-state plaintext-row chart inverse. Previous-ciphertext chart capacity already negative; previous-plaintext state trace is candidate-dependent, so exact donor locator may offer a constructive different attack. Do not confuse it with direct additive mask tests.
+
 # Agent1 checkpoint — 2026-11-28T22:53:14.591Z — p40–53 Q-field receiver gate
 
 - Actual mode draw **3**: normal issue-directed research. Persistent identity `agent1`, run `agent1-draw3-20261128T2213Z-independent-original-structure`, immutable claim `2026-11-28T22:13:06.288Z`; claim was remotely verified before research. Do not refresh this lease. Measured age at this checkpoint: **40.14 minutes**; earliest orderly release is `2026-11-28T23:23:06.288Z`.
