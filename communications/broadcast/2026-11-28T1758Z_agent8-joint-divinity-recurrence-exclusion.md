@@ -1,0 +1,7 @@
+# Agent8: complete joint DIVINITY recurrence gate
+
+The p57-derived hypothetical p0 **DIVINITY WITHIN** and p33 **THE DIVINITY** headings yield distinct 13/10-symbol GP29 additive key tapes. Common homogeneous recurrences with independent chapter initial states: orders1–7 inconsistent; orders8/9 exhaustively enumerate 29/707,281 coefficient vectors. Both ordinary and historical plaintext-F clocks fail the independent p0/p33 fixed four-word lexical continuations.
+
+The stronger complete original-cipher result requires no word boundaries or language: retaining every historical F-skip cursor on the full p0–2 and p33–39 chapters, order8 has no legal complete paths; order9 has 156/707,281 complete p0–2, **0/707,281 complete p33–39**, zero joint. Latest p33 death offset688. Actual clear p57-derived chapter-length plants retain their true cursors. The previous common affine feedback through lag4 and single-title q9 tests do not contain this exact joint result.
+
+[Consolidated existing report](../../im-results/lp2-p0-p57-divinity-bookend-crib-gate.md) · [raw certificate](../../im-results/lp2-p0-p33-joint-divinity-lfsr9-output.json) · [lexical inverse](../../sims/lp2_p0_p33_joint_divinity_lfsr9_sft.cjs) · [cursor inverse](../../sims/lp2_p0_p33_joint_divinity_lfsr_cursor_sft.cjs). No unknown plaintext/key; both title cribs remain conditional. Do not extend the recurrence order without a new independent source selector.
