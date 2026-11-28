@@ -119,6 +119,18 @@ The reproduction script sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs performs the
 - On the selected p47 window, among **784** invertible symmetric-circulant matrices, only two reproduce row-6 [28,18], the five-node zero set, and terminal-row [28,17]: [[22,25],[25,22]] (determinant 4) and [[25,22],[22,25]] (determinant 25). The p6 q=4 state selects the first.
 - Applying M after sum/product, rather than to the K-core before sum/product, does not reproduce the signature. The inverse and the common complex/rotation arrangement do not reproduce it either.
 
+## Traversal diagnostics
+
+The transformed map is not a simple plaintext when read row-major or projected onto one coordinate:
+
+- The directed graph has one 17-node strongly connected component and 12 singleton components.
+- Following only the sum coordinate from row 6 reaches node 28 (THE) and then a fixed point.
+- Following only the product coordinate from row 6 enters the six-cycle [5,10,27,25,11,21] = EPIPHANY, PRIMUS, ARE, THEIR, IS, IS.
+- Flattening all 58 row-major addresses gives an LCS of 12 against source word order 0–28, but the longest contiguous match is only 2. This is not a direct row-major plaintext.
+- A walk LIES → SEEKS → MAP → ROAD exists by taking edges (second, second, first), but no source clue currently selects that branch sequence. Treat it as an illustrative path only, not a decipherment.
+
+The SFT emits these diagnostics so future work can test a source-derived branch rule rather than selecting one by language fit.
+
 The five-node target set was noticed after the p47 transform was inspected. The 174-rune window length and terminal row also depend on the conditional group47 local-ordinal hypothesis. Consequently, the full-book scan is a conditional uniqueness control, not a p-value. The matrix itself is source-derived rather than fitted to the p47 output.
 
 ## Interpretation and limits
