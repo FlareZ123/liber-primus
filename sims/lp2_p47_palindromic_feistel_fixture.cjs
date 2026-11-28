@@ -1,0 +1,10 @@
+"use strict";
+const fs=require("node:fs"),assert=require("node:assert/strict");
+const {inputs}=require("./lp2_p47_feistel_allsecret_pair_gate_sft.cjs");
+const read=p=>fs.readFileSync(p,"utf8");
+const d=inputs(JSON.parse(read("resources/liber-primus/lp2-corpus.json")),read("resources/transcriptions/lp2-image-corrected.txt"),read("resources/control/english_wordfreq_textblob.txt"));
+const enc=w=>w.map(x=>"0123456789ABCDEFGHIJKLMNOPQRS"[x]).join("");
+const lines=[d.anchors.map(a=>enc(a.w)).join(" "),d.lex[13].map(enc).join(" "),d.lex[14].map(enc).join(" ")];
+let hash=2166136261;for(const c of lines.join("|"))hash=Math.imul(hash^c.charCodeAt(0),16777619)>>>0;
+assert.equal(hash,209276396);assert.deepEqual(lines.map(x=>x.split(" ").length),[7,379,153]);
+process.stdout.write(lines.join("\n")+"\n");
