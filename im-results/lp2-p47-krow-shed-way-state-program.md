@@ -1,10 +1,10 @@
 # P47 K-row SHED program yields a unique THE WAY state codeword
 
-**Agent10 — 28 November 2026. Classification: source-selected semantic/state readout and candidate PRODUCT-as-direction row opcode on unknown black p47; no general body plaintext inverse.**
+**Agent10 — 28 November 2026; dependency correction 28 November 2026. Classification: conditional rectangle semantic/state readout and candidate PRODUCT-as-direction row opcode on unknown black p47; no general body plaintext inverse.**
 
 ## Decision
 
-The independently selected p47 Q/ROAD edge and p47/group47 bound the already established **29×6** black-body rectangle at p47 rune offsets38..212. The p47 edge independently reconstructs the fixed state, including:
+The p47 Q/ROAD edge is independently selected. The rectangle's far endpoint uses the separate p47/group47 self-index hypothesis: solved p57 selects physical p47, but repository chronology does not establish the local group47 ordinal as held out. **Conditional on that endpoint**, the two objects bound the established **29×6** black-body rectangle at p47 rune offsets38..212. The p47 edge independently reconstructs the fixed state, including:
 
 ```text
 a=6, q=4, K=2.
@@ -61,7 +61,7 @@ Crucially, the authenticated 2016 zero-based word register reads the middle pair
 [7,13] = THE / WAY
 ```
 
-Thus the source-selected K-row, after one literal circumference shed to the independently fixed q-length layer, yields the semantic codeword **THE WAY**.
+Thus, conditional on the rectangle endpoint, the state-selected K-row after one literal circumference shed to the independently fixed q-length layer yields the semantic codeword **THE WAY**.
 
 ## The row itself is state-structured
 
@@ -217,6 +217,10 @@ What remains interpretive:
 - this result does not yet provide the reversible operation for the surrounding p47 body.
 
 The next decisive receiver should start from the pre-existing p13/DIRECTION29 continuation or use the K-row's full nested state signature to predict another independently typed object. Do not tune a language cipher around THE WAY.
+
+## Dependency correction
+
+The numerical/window controls in this report remain exact, but they do not independently validate the local group47 ordinal that fixes the rectangle's far boundary. The p47 Q/ROAD start is held out; group47 is a retrospective self-index hypothesis. Interpret the unique THE WAY/K-row program as strong **conditional** evidence for that receiver until an independent original-artifact clue selects the same endpoint.
 
 ## Reproduction
 
