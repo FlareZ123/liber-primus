@@ -154,6 +154,27 @@ That destination was not invented here. Before this Agent3 lease, two independen
 
 The competing relative reading `p39+5=p44` has no comparable pre-existing WAY receiver; p44's repeated-image motif was explicitly bounded negative as a unique page-node selector. This does not mathematically prove address type, but it materially favors **absolute zero-based page addressing** for this `THE X WAY` codeword.
 
+There is also a manuscript-wide, language-free twin control for the exact suffix **EPIPHANY WAY**. Apply the already-frozen H3 map to every one of the **720 source-aware complete three-rune words** and select only the numeric state suffix
+
+```
+H3(word)[1..2] = [5,13] = [g,b-K].
+```
+
+Exactly two words survive:
+
+```
+p7  offset191 [18,5,24]
+ -> H3 [23,5,13]
+ -> ROAD EPIPHANY WAY
+
+p39 offset119 [27,5,15]
+ -> H3 [12,5,13]
+ -> THE EPIPHANY WAY
+```
+
+Both are independently source-marked by a visible 13-dot punctuation boundary. No English predicate, red-word choice, page number or p5 destination is used to select this pair. Thus `EPIPHANY WAY` is a **dual-domain invariant**: the same two numeric coordinates are simultaneously the reconstructed DH-state suffix `[g,b-K]` and the authenticated source-word suffix `[EPIPHANY,WAY]`. This materially strengthens the codebook interpretation and makes the p5 destination far less dependent on the grammatical attractiveness of one phrase.
+
+
 This matters for the independent p26 output too: `THE DEVOTED ARE THE WAY` then naturally selects **absolute p8** from `DEVOTED=8=A`, matching p8's already-established complete DH-state receiver, rather than requiring the otherwise possible relative `p26+8=p34` reading. The relative p34 branch is itself nonrandom—it contains a strong pre-existing BE candidate—so preserve it as a rival secondary interpretation rather than silently discarding it.
 
 Treat **THE EPIPHANY WAY** and **THE DEVOTED ARE THE WAY** as mutually reinforcing source-selected navigation candidates, not established full-page plaintext.
