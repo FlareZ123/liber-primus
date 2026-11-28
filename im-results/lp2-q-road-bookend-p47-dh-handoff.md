@@ -321,23 +321,6 @@ p49 core sum76
 WITHIN115 -> literal47 -> p47/group47
 ```
 
-For comparison, the bookend-only suffix of that chain begins at
-  -- own-length ROAD -->
-second bookend word
-  -- own-length ROAD -->
-state690
-  -- unique outgoing ROAD realization -->
-p47 black pair
-  -- source descriptors -->
-DH23 state
-  -- e=3 ROAD steps -->
-p55 MAP start133
-  -- g=5 MAP edges -->
-p49 core sum76
-  -- cell76 -> start114; K=2 MAP edges -->
-WITHIN115 -> literal47 -> p47
-```
-
 This gives a human-executable state/navigation route, independent key-state recovery, and a closed cross-mechanism state program. It still does **not** say how the DH state acts on unknown ciphertext.
 
 ## Evidence boundary
