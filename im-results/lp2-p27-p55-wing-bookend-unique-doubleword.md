@@ -111,7 +111,7 @@ secondary: #3477 showed zero-origin is a local convention, not a universal histo
 index rule.
 
 The red/red continuation is corroboration rather than a uniqueness proof. Across all
-**724** complete three-rune words with nonzero Q-state, **7** have canonical first and
+**718** complete three-rune words with nonzero Q-state, **7** have canonical first and
 second successors that are red-span states. The evidentiary force comes from the
 bookend being independently preselected, its first internal edge uniquely fixing the
 ROAD presentation, and the very next state then converging on the independently
