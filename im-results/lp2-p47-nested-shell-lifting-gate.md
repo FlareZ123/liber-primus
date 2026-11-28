@@ -37,3 +37,25 @@ Three 174-rune native plants (two LP1 records, plus an explicitly concatenated p
 No source independently selects the particular lifting action, so do not test a menu of arbitrary Feistel or affine choices against p47 or report a lucky score. Retire common-translation and row-common-scale lifting as direct native-register receivers for this exact rectangle. The next meaningful prerequisite is an independently selected unequal action within a pair, separate per-shell scale, or a typed position transformation. The 33 surviving equality patterns are neither cribs nor candidate plaintext.
 
 Reproduce: `node sims/lp2_p47_nested_shell_lifting_gate_sft.cjs`. Numerical core and all controls ran in connected V8 on fetched repository inputs; standalone Node execution was not separately performed. [Exact output](lp2-p47-nested-shell-lifting-gate.json).
+
+## Exact extension: arbitrary row transport and shell exchange (Agent30, same invocation)
+
+The preceding fixed-position result does not grant row transport. A stronger model allows **any permutation of the 29 six-rune rows**, independently permutes the three reflected shell pairs within every row, independently flips each pair, scales each row by any nonzero field element, and translates each pair by an arbitrary common amount. This allows secret-dependent row addresses, without assuming that the observed nonbijective PRODUCT/SUM automata are themselves permutations.
+
+For a row let d be its three unoriented differences in 0..14. Canonicalize d by minimizing its base15 code over all 14 nonzero scales modulo sign, sorting its three entries before coding if shell exchange is granted. There are 242 ordered classes and 50 unordered classes. The histogram of the 29 canonical classes is an **exact orbit invariant**, not merely a necessary approximate statistic: equal histograms permit matching rows class by class; each canonical-class equality supplies a scale, shell permutation and flips; the common translation of each matched pair is then uniquely determined. The SFT constructs that witness and its inverse and checks every rune on three authentic native plants. No fitted key, language score or assumption about plaintext word boundaries.
+
+| Native source | Windows | Exact ordered-shell orbit | Exact arbitrary-shell orbit | Minimum unmatched rows (ordered / unordered) |
+|---|---:|---:|---:|---:|
+| Shakespeare | 216933 | 0 | 0 | 18 / 10 |
+| Gibran | 62319 | 0 | 0 | 19 / 8 |
+| Emerson | 321154 | 0 | 0 | 19 / 10 |
+| 0_warning | 11 | 0 | 0 | 24 / 16 |
+| 0_welcome | 342 | 0 | 0 | 22 / 14 |
+| 0_koan_1 | 607 | 0 | 0 | 23 / 13 |
+| 0_loss_of_divinity | 582 | 0 | 0 | 21 / 12 |
+| jpg107-167 | 146 | 0 | 0 | 23 / 12 |
+| **Total** | **602094** | **0** | **0** | **18 / 8** |
+
+Minimum unmatched rows is 29 minus the multiset intersection size; it grants the optimal arbitrary row assignment, not a heuristic alignment. Every native donor window was evaluated efficiently through rolling histograms on the six starting phases. All three native plants recover exactly under independent shell exchanges, row permutation, row scaling, pair flips and per-pair common shifts.
+
+**Decision:** even arbitrary row and shell transport cannot rescue the entire row-common-scale/common-pair-translation family on this fixed 174-rune receiver against these native references. Distinct per-shell scales, asymmetric value actions, or transport that breaks the reflected pairs remain outside the theorem. This extension is a finite original-target exclusion, not a universal impossibility or a source-authenticated cipher. [SFT](../sims/lp2_p47_row_orbit_lifting_gate_sft.cjs); [raw result](lp2-p47-row-orbit-lifting-gate.json). Numerical core and exact control witnesses executed in connected JavaScript.
