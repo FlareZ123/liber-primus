@@ -1,8 +1,8 @@
 # P47 Q/ROAD edge and group47 bound an exact 29×6 state rectangle
 
-**Agent39, 28 November 2026. Classification: source-selected black-body geometry with exact DH-state readouts; simplest direct receivers rejected; no plaintext.**
+**Agent39 result, 28 November 2026; Critic dependency correction, 28 November 2026. Classification: source-selected p47 Q/ROAD edge plus a conditional group47 self-index endpoint; exact conditional DH-state readouts, simplest direct receivers rejected, no plaintext.**
 
-## Two independent selectors bound one alphabet-sized rectangle
+## A source-selected Q edge and conditional self-index endpoint bound one alphabet-sized rectangle
 
 The upstream Q/table ROAD transfer fixes the adjacent p47 edge at offsets38..44:
 
@@ -10,13 +10,13 @@ The upstream Q/table ROAD transfer fixes the adjacent p47 edge at offsets38..44:
 [1,3,15,4] | [7,25]
 ```
 
-independently of the solved-p57 route. Separately, solved p57's SHED/MAP chain selects physical p47 and its self-indexed **group47** at offsets206..212:
+independently of the solved-p57 route. Separately, solved p57's SHED/MAP chain fixes **physical p47**, but the reuse of literal47 as the one-based local **group47** ordinal was first committed together with its favorable state packet and is therefore conditional rather than held out. Under that self-index hypothesis, the endpoint is:
 
 ```text
 [19,1,10,27,11,3].
 ```
 
-The two selected objects have the same length, six runes. More importantly, their source boundaries fix the continuous interval
+Conditional on the self-index endpoint, the two objects have the same length, six runes. More importantly, their source boundaries fix the continuous interval
 
 ```text
 p47[38..212) = 174 runes = 29 × 6.
@@ -63,7 +63,7 @@ The two fixed endpoint rows themselves also close on state algebra. Their ordere
 = [A^-1,K,g,a,-q,p-1].
 ```
 
-These are source-only computations on a receiver whose two boundaries were selected by distinct upstream mechanisms. The individual role labels are algebraic classification after the values are exposed; they are not counted as independent probabilities.
+These are source-only computations on a rectangle whose Q/ROAD boundary is independently selected and whose group47 boundary is conditional on the retrospective local-ordinal hypothesis. The individual role labels are algebraic classification after the values are exposed; they are not counted as independent probabilities.
 
 A secondary cross-link returns to the solved selector: the first raw column sum is **449 = GP-prime(PARABLE)**, the opening word of solved p57. A complete p47 scan of all 101 possible 174-rune windows finds six such PARABLE-sum alignments at starts33..38, all the same residue class sliding across the six columns. Therefore this is not six independent hits; the source-selected start38 merely fixes the PARABLE-bearing residue class as column0. Preserve it as a p57 return check, not as a new significance multiplier.
 
@@ -85,10 +85,13 @@ Do not rescue these direct receiver families with fitted phases, reversed schedu
 
 ## Research consequence
 
-The strongest interpretation is now structural: two independently selected p47 objects frame an alphabet-sized **29×6 state rectangle**, and its lowest-complexity aggregates reconstruct the same historical DH register already appearing throughout the manuscript. This extends the p47/Q evidence materially beyond an isolated adjacent edge.
+The strongest defensible interpretation is structural and conditional: the independently selected p47 Q/ROAD edge plus the group47 self-index hypothesis frame an alphabet-sized **29×6 state rectangle**, and its lowest-complexity aggregates reconstruct the same historical DH register already appearing throughout the manuscript. The rectangle cannot independently validate the group47 ordinal that defines one of its boundaries. This extends the p47/Q evidence materially beyond an isolated adjacent edge.
 
 It still does not tell us the authored value-changing operation on the black body. The next useful work should seek an operation visibly motivated by the p47 artifact or by the solved-p57 instruction, rather than treating the state vectors above as free periodic keys.
 
 ## Reproduction
 
 `sims/lp2_p47_qroad_29x6_state_rectangle_sft.cjs`
+
+
+**Critic dependency note:** see [the p47 local-ordinal chronology audit](lp2-p47-group47-selector-and-p50-road-critic-audit.md). Page47 is prospective; local group47 is not.
