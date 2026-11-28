@@ -128,9 +128,15 @@ Not established:
 - plaintext on p12 or p2;
 - that THE PATH is itself plaintext rather than a signed-register navigation label;
 - a universal tail-concatenation rule outside this source-selected receiver;
-- how p12/p2 should be consumed next.
+- one globally mandatory convention for consuming every multiword direction packet.
 
-P2 carries a visible terminal red 13-dot mark and p12 is a tree-illustrated page. A separate charged continuation now shows that the only count-indistinguishable scalar rival is Q^13->[4,2]=EMPTY/PATH, while fixed Q gives [12,2]=THE/PATH; using H=[2,27] as direction returns to p2/p27 and closes onto the independent upstream p27 state. See [PATH branch discriminator / p27 cycle](lp2-q-tail-path-branch-cycle.md). No operation on the p2 artwork itself is asserted.
+P2 carries exactly one large punctuation object, terminal red13. A later independently selected punctuation register reads 13 as WAY, while the already-established content-direction grammar keeps grammatical THE as syntax and follows PATH2 as a physical direction. This now supplies a source-visible human-route continuation:
+
+    THE PATH -> PATH2 -> p2 -> terminal WAY13 -> p13.
+
+The transition is cross-locked by the separately source-selected p3 codeword ROAD/PATH/WAY=[23,2,13]. P13's roots13 self-lock WAY13 and its full tree29 emits DIRECTION29, rejoining the p29->ROAD23 route. This is a retrospective cross-lock assembled from independently established components, not unknown p2 plaintext and not a claim that every red13 mark is an instruction. See [PATH2/p2/WAY13 route](lp2-path2-p2-way13-tree-direction-route.md).
+
+Separately, the only count-indistinguishable scalar rival is Q^13->[4,2]=EMPTY/PATH, while fixed Q gives [12,2]=THE/PATH; using H=[2,27] as direction returns to p2/p27 and closes onto the independent upstream p27 state. See [PATH branch discriminator / p27 cycle](lp2-q-tail-path-branch-cycle.md).
 
 Reproducer: ../sims/lp2_q_tail_path_p12_p2_h_sft.cjs
 
