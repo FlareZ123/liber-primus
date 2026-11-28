@@ -271,6 +271,73 @@ assert.deepEqual(
 // The same walk also crosses all three physical p15 red-boundary offsets.
 // These states are reported as exact structure; only the final 20..23 phrase
 // is interpreted here.
+// Broader finite charge: every ordered pair of the 17 nonzero printed red
+// spans, under all eight radix/origin/sign variants. A "consecutive lock"
+// requires the target's physical terminal offset E, path length, and
+// penultimate Q coordinate to be [E,E+1,E+2,E+3], all inside the 43-word
+// authenticated signed register.
+const allRedReachable = [];
+const consecutiveLocks = [];
+for (const [radix, alphabet] of [[60, alphabet60], [59, alphabet59]]) {
+  for (const addressOrigin of /** @type {const} */ ([0, 1])) {
+    for (const sign of /** @type {const} */ ([1, -1])) {
+      for (let from = 0; from < red.length; from += 1) {
+        for (let to = 0; to < red.length; to += 1) {
+          if (from === to) continue;
+          const path0 = reach(
+            radix,
+            alphabet,
+            addressOrigin,
+            sign,
+            red[from].exponent,
+            red[to].exponent,
+          );
+          if (!path0) continue;
+          const steps = path0.length - 1;
+          const penultimate0 = path0[path0.length - 2];
+          const coordinate = [
+            Math.floor(penultimate0 / MOD),
+            penultimate0 % MOD,
+          ];
+          const terminal = red[to].start + red[to].length;
+          const record = {
+            radix,
+            addressOrigin,
+            direction: sign === 1 ? "forward" : "backward",
+            from: [red[from].page, red[from].start, red[from].exponent],
+            to: [red[to].page, red[to].start, red[to].exponent],
+            target_terminal: terminal,
+            steps,
+            penultimate_exponent: penultimate0,
+            penultimate_coordinate: coordinate,
+          };
+          allRedReachable.push(record);
+          if (
+            terminal + 3 < words.length &&
+            steps === terminal + 1 &&
+            coordinate[0] === terminal + 2 &&
+            coordinate[1] === terminal + 3
+          ) {
+            consecutiveLocks.push(record);
+          }
+        }
+      }
+    }
+  }
+}
+assert.equal(allRedReachable.length, 165);
+assert.deepEqual(consecutiveLocks, [{
+  radix: 60,
+  addressOrigin: 0,
+  direction: "forward",
+  from: [15, 0, 236],
+  to: [15, 9, 748],
+  target_terminal: 20,
+  steps: 21,
+  penultimate_exponent: 661,
+  penultimate_coordinate: [22, 23],
+}]);
+
 const boundaryStates = p15Annotation.large_punctuation.map(([offset]) => {
   assert.ok(offset < canonicalPath.length);
   const exponent = canonicalPath[offset];
@@ -306,6 +373,10 @@ const output = {
     phrase_indices: phraseIndices,
     phrase: phraseIndices.map((index) => words[index]).join(" "),
     boundary_states: boundaryStates,
+  },
+  complete_red_pair_charge: {
+    reachable_ordered_variant_hits: allRedReachable.length,
+    consecutive_locks: consecutiveLocks,
   },
   evidence_boundary:
     "The source/table/Q operations predate this observation, and the eight natural radix/origin/sign variants are fully charged. The semantic reading of the consecutive 20,21,22,23 tuple was recognized post-discovery, so it strengthens the navigation hypothesis but is not a discovery-wide probability or plaintext recovery.",
