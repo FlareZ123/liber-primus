@@ -1,31 +1,30 @@
-# p6/p23 → p8 → p47: a source-derived GF(29) map operator
+# p6/p23/p8 → p47: a source-derived a/q/K map operator
 
 **Status:** strong, reproducible cross-page mechanism candidate. This is not yet a full LP2 plaintext recovery or a validated route to the final Cicada destination. Keep it in im-results, not results, until an independent agent reproduces the derivation and a source-constrained continuation is found.
 
 ## Result
 
-A 2×2 linear operator over GF(29), independently constrained by the p6/p23 successor streams and the p6 state, transforms the central two-rune (K=2) core of a conditionally bounded p47 29×6 window. The Q/ROAD edge fixes its start at offset 38; the endpoint at 212 and the 29×6 shape depend on the conditional local group47 self-index hypothesis. On p47 row 6 (zero-origin), it produces the signed-source word addresses [28,18], which read **THE MAP** under the zero-origin word register already used in the p47 MAP work.
+A 2×2 linear operator over GF(29) is constrained by the p6/p23 successor streams and the p6/p8 state. Apply it to the three outside-in rune pairs of each six-rune row in the conditionally bounded p47 window, then use the p6 state layers a=6, q=4, K=2. Sum and product modulo 29 at each nested layer give signed-source word addresses.
 
-The same transformed 29-row graph has exactly five zero-indegree nodes: [2,3,4,15,19] = **PATH, LIES, EMPTY, WORDS, THEIR**. The selected row is the only row in the p47 rectangle that returns [28,18]. A full-book window control and a symmetric-matrix search isolate that p47 window under the conditional group47 endpoint.
+On p47 row 6, the three layer addresses are:
 
-The important point is not merely that a matrix can be made to fit p47. Its entries are fixed before p47 is opened:
+- a=6: [1,7] = **THE / THE**
+- q=4: [25,23] = **THEIR / ROAD**
+- K=2: [28,18] = **THE / MAP**
 
-- p6 and p23 black successors share the ordered adjacent H-pair [22,25];
-- p6's red title widths give q=4;
-- the p47 page's mirror symmetry makes a symmetric 2×2 lift a natural hypothesis; however, the paired five-dot/vine artwork is an exact repeated frame on p40–p55 and cannot uniquely select p47 (see im-results/lp2-p47-fivedot-frame-census.md);
-- symmetry plus det(M)=q fixes the final matrix entry uniquely.
+Read inside-out (K → q → a), this gives **THE MAP / THEIR ROAD / THE THE**. Row 6 is the source-register word SEEKS, so this is a strong cross-page semantic match to the signed message's map/road wording.
 
-The p8 layout-twin packet supplies additional arithmetic consistency checks.
+The terminal row 28 independently gives:
 
-## Derivation
+- a=6: [2,0] = **PATH / HELLO**
+- q=4: [12,18] = **THE / MAP**
+- K=2: [28,17] = **THE / THE**
 
-### 1. Source-selected state
+The p47 Q/ROAD edge fixes the window start at offset 38. The endpoint at 212 and the 29×6 reshape depend on the conditional local group47 self-index hypothesis. This is an inferred contiguous window, not a printed table.
 
-The original transcription and ink annotations give:
+## 1. Source-derived state and operator
 
-- p6 red span: offsets [71,82), word lengths [4,1,4,2];
-- applying the existing outside-in H transform to those lengths gives [2,26,5,6], interpreted in the existing p6 state as [K,-e,g,a];
-- hence K=2, e=3, g=5, and the repeated first/third red-word width gives q=4.
+The original transcription and ink annotations give p6 red span offsets [71,82), with word lengths [4,1,4,2]. Applying the existing outside-in H transform to those lengths gives [2,26,5,6], interpreted in the existing p6 state as [K,-e,g,a]. Thus K=2, e=3, g=5, a=6, and the repeated first/third red-word width gives q=4.
 
 The first complete black successor after each red span is:
 
@@ -34,126 +33,134 @@ The first complete black successor after each red span is:
 | p6 | [6,9,28,25,6,21,23] | [12,17,22,25,5,1,0] |
 | p23 | [28,6,15,25,13,7,19,28] | [0,16,8,12,9,22,25,27] |
 
-Their only shared ordered adjacent H-pair is [22,25]. This pair is not globally rare by itself: the prior p6/p23 report found it in 18 complete words. Its selection here is specifically the common successor pair of these two red-title-linked pages.
+Their only shared ordered adjacent H-pair is [22,25]. This pair is not globally rare by itself: the prior p6/p23 report found it in 18 complete words. Its value is that it is the common successor pair of these two red-title-linked pages.
 
-### 2. Fixing the matrix without fitting p47
-
-Take the shared ordered pair as the first row of a 2×2 operator. The p47 illustration/layout is mirror-symmetric, so use a symmetric lift:
+Use the two-symbol outside-in transform H₂(x,y)=(x-y,x+y). Its matrix is
 
 \[
-M=\begin{pmatrix}22&25\\25&c\end{pmatrix}.
-\]
-
-The p6 state supplies det(M)=q=4. Therefore
-
-\[
-22c-25^2\equiv4\pmod{29},
+H_2=\begin{pmatrix}1&-1\\1&1\end{pmatrix},
 \qquad
-22c\equiv20\pmod{29},
-\qquad
-c\equiv22\pmod{29}.
+H_2^{-1}=15\begin{pmatrix}1&1\\-1&1\end{pmatrix}
+\pmod{29}.
 \]
 
-Thus the unique matrix under these constraints is
+The p6 state gives -e=26. The existing p8 layout-twin packet [18,2,15,20,3,1] supplies p-g=18 under the p8/DH23 state interpretation. The diagonal operator in this H₂ basis is therefore
 
 \[
-\boxed{M=\begin{pmatrix}22&25\\25&22\end{pmatrix}\pmod{29}}.
+D=\operatorname{diag}(26,18).
 \]
 
-Its determinant is 4 and its inverse is
+Conjugating back to the rune basis fixes the operator:
 
 \[
-M^{-1}=\begin{pmatrix}20&1\\1&20\end{pmatrix}.
+M=H_2^{-1}DH_2
+=\boxed{\begin{pmatrix}22&25\\25&22\end{pmatrix}}\pmod{29}.
 \]
 
-The inverse entries [20,1] match the existing p8 packet's [qg,u] values under the p8/DH23 state interpretation (qg=20, u=1).
+Checks:
 
-Equivalently, the 2-point outside-in H transform H₂(x,y)=(x-y,x+y) diagonalizes M. Its eigenvalues are [26,18]=[-e,p-g] under the existing p6/p8 state interpretation. This is an independent arithmetic check, not an extra fitted parameter.
+- H₂([22,25]) = [26,18], matching [-e,p-g].
+- det(M)=26·18=4=q.
+- M⁻¹ = [[20,1],[1,20]]; its first row [20,1] matches the p8 packet's [qg,u] fields under the existing state interpretation.
+- The p8 packet's central K=2 core [15,20] maps under M to [18,3], exactly its own values at positions 0 and 4.
 
-### 3. p8 layout-twin check
+The p8 DH23 field labels are inherited from an existing post-discovery interpretation, so treat these as arithmetic consistency checks, not independent authentication. The p47 mirror artwork is consistent with a symmetric operator, but is not needed to manufacture a free matrix parameter: the H₂ spectral values fix M.
 
-At offsets 206–211, the p8 group-43 packet is [18,2,15,20,3,1]; the conditional p47 group-47 terminal row occupies the same 1|5 layout position. The p8 packet's central K=2 core is [15,20], and
+## 2. Applying M to the p47 a/q/K layers
 
-\[
-M\begin{pmatrix}15\\20\end{pmatrix}
-=
-\begin{pmatrix}18\\3\end{pmatrix},
-\]
+The p47 Q/ROAD edge fixes offset 38. Under the separate, conditional local group47 self-index hypothesis, the endpoint is offset 212, giving p47[38,212): 174 runes, reshaped row-major into 29 rows × 6 columns.
 
-which reproduces the p8 packet's own values at positions 0 and 4. This is a useful internal state consistency check. The mapping of the p8 packet to DH23 fields is inherited from the existing p8 report and is therefore post-discovery, not independent authentication.
+For each six-rune row:
 
-### 4. Applying M to the p47 MAP rectangle
+1. Pair outside-in: (0,5), (1,4), (2,3), matching the H₂ pairing.
+2. Apply M to each pair and concatenate the six transformed values.
+3. Use the p6 state to select nested layers: a=6 (all six), q=4 (middle four), K=2 (middle two).
+4. At each layer, take sum and product modulo 29 as the two signed-source word addresses.
 
-The p47 Q/ROAD edge fixes offset 38. Under the separate, conditional local group47 self-index hypothesis, the endpoint is offset 212, giving p47[38,212): 174 runes, reshaped row-major into 29 rows × 6 columns. This is an inferred contiguous window, not a printed table. The existing SHED/K-layer hypothesis selects the central two symbols of each row. For each row core (x,y):
+This extends the existing p47 sum/product MAP operation by applying the source-derived M to each outside-in pair before the nested layer reductions.
 
-1. transform (x,y) by M;
-2. take the sum and product of the transformed pair modulo 29;
-3. interpret the resulting two numbers as zero-origin word addresses in the signed 2016 source register, with HELLO at index 0.
+### Row 6
 
-For p47 row 6:
+Raw row: [15,6,13,24,18,3]. The outside-in transformed six-vector is [28,6,2,24,16,12].
 
-- raw row: [15,6,13,24,18,3];
-- K-core: [13,24];
-- M · [13,24] = [16,12];
-- sum/product: [28,18];
-- source words at [28,18]: **THE MAP**.
+| Layer | Values | Sum/product addresses | Signed-source words |
+|---|---|---|---|
+| a=6 | [28,6,2,24,16,12] | [1,7] | THE / THE |
+| q=4 | [2,24,16,12] | [25,23] | THEIR / ROAD |
+| K=2 | [16,12] | [28,18] | THE / MAP |
 
-This is a cross-page prediction conditional on the group47 endpoint: the p6 state selects row 6, and row 6 returns THE MAP. It is the only row in the conditional 29-row p47 window that returns [28,18].
+The K-layer [28,18] is unique among the 29 p47 rows. The full a/q/K triple is a stronger fingerprint.
 
-For the terminal row 28:
+### Terminal row 28
 
-- raw row: [19,1,10,27,11,3];
-- K-core: [10,27];
-- M · [10,27] = [25,3];
-- sum/product: [28,17];
-- source words: **THE THE**, with two distinct THE occurrence identities.
+Raw row: [19,1,10,27,11,3]. The outside-in transformed six-vector is [0,19,7,6,25,3].
 
-The transformed graph's zero-indegree set is [2,3,4,15,19], mapping to **PATH, LIES, EMPTY, WORDS, THEIR**. This is structurally suggestive against the signed message's “path lies empty / its words / their meaning” wording, but it is not itself plaintext proof.
+| Layer | Values | Sum/product addresses | Signed-source words |
+|---|---|---|---|
+| a=6 | [0,19,7,6,25,3] | [2,0] | PATH / HELLO |
+| q=4 | [7,6,25,3] | [12,18] | THE / MAP |
+| K=2 | [25,3] | [28,17] | THE / THE |
 
-## Discriminating controls
+The K-layer retains two distinct THE occurrence identities, and the a-layer points to PATH and HELLO near the beginning of the signed source register.
 
-The reproduction script sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs performs these controls:
+### Layer graph roots
 
-- It scans all **3,870** page-local 174-rune windows in LP2 (excluding numeric p50) with M. Row 6 returns [28,18] in 11 windows; the exact zero-indegree set [2,3,4,15,19] occurs in 4; their conjunction occurs exactly once: **p47, offset 38**.
-- It exhausts all **28** symmetric-circulant matrices with determinant q=4 across those same windows. Only [[22,25],[25,22]] produces the row-6/zero-set conjunction, and only at p47 offset 38.
-- On the selected p47 window, among **784** invertible symmetric-circulant matrices, only two reproduce row-6 [28,18], the five-node zero set, and terminal-row [28,17]: [[22,25],[25,22]] (determinant 4) and [[25,22],[22,25]] (determinant 25). The p6 q=4 state selects the first.
-- Applying M after sum/product, rather than to the K-core before sum/product, does not reproduce the signature. The inverse and the common complex/rotation arrangement do not reproduce it either.
+The zero-indegree nodes in each layer graph are:
 
-## Traversal diagnostics
+| Layer | Indices | Source words |
+|---|---|---|
+| a=6 | [15,16,28] | WORDS, ARE, THE |
+| q=4 | [2,3,9,11] | PATH, LIES, LIBER, IS |
+| K=2 | [2,3,4,15,19] | PATH, LIES, EMPTY, WORDS, THEIR |
 
-The transformed map is not a simple plaintext when read row-major or projected onto one coordinate:
+These are structural consequences, not independently pre-registered plaintext targets.
 
-- The directed graph has one 17-node strongly connected component and 12 singleton components.
+## 3. Discriminating controls
+
+The reproduction script sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs performs the following controls:
+
+- Across all **3,870** page-local 174-rune windows in LP2 (excluding numeric p50), the row-6 a-layer address [1,7] occurs 7 times, q-layer [25,23] occurs 5 times, and K-layer [28,18] occurs 11 times. Their three-layer conjunction occurs exactly once: **p47, offset 38**. The terminal-row a/q/K triple also matches only at that same window.
+- It exhausts all **28** symmetric-circulant matrices with determinant q=4 across those same windows. Only M produces both the row-6 and terminal-row triples, and only at p47 offset 38.
+- On the selected p47 window, among **784** invertible symmetric-circulant matrices, only two reproduce both triples: M (determinant 4) and [[25,22],[22,25]] (determinant 25). The p6 q=4 state selects M.
+- For the innermost K-layer alone, row-6 [28,18] occurs in 11 windows, the five-node zero-indegree set [2,3,4,15,19] occurs in 4, and their conjunction occurs only at p47 offset 38.
+- Applying M after sum/product, rather than to the outside-in pairs before layer reduction, does not reproduce the signature. The inverse and the common complex/rotation arrangement do not reproduce it either.
+
+The row-6 and terminal-row layer triples were noticed after the p47 transform was inspected. The 174-rune window length and terminal row also depend on the conditional group47 local-ordinal hypothesis. Consequently, the full-book scan is a conditional uniqueness control, not a p-value. The matrix itself is source-derived rather than fitted to the p47 output.
+
+## 4. Traversal diagnostics
+
+The innermost K-layer graph is not a simple plaintext when read row-major or projected onto one coordinate:
+
+- It has one 17-node strongly connected component and 12 singleton components.
 - Following only the sum coordinate from row 6 reaches node 28 (THE) and then a fixed point.
 - Following only the product coordinate from row 6 enters the six-cycle [5,10,27,25,11,21] = EPIPHANY, PRIMUS, ARE, THEIR, IS, IS.
-- Flattening all 58 row-major addresses gives an LCS of 12 against source word order 0–28, but the longest contiguous match is only 2. This is not a direct row-major plaintext.
+- Flattening all 58 K-layer addresses gives an LCS of 12 against source word order 0–28, but the longest contiguous match is only 2. This is not a direct row-major plaintext.
 - A walk LIES → SEEKS → MAP → ROAD exists by taking edges (second, second, first), but no source clue currently selects that branch sequence. Treat it as an illustrative path only, not a decipherment.
 
 The SFT emits these diagnostics so future work can test a source-derived branch rule rather than selecting one by language fit.
 
-The five-node target set was noticed after the p47 transform was inspected. The 174-rune window length and terminal row also depend on the conditional group47 local-ordinal hypothesis. Consequently, the full-book scan is a conditional uniqueness control, not a p-value. The matrix itself is source-derived rather than fitted to the p47 output.
-
 ## Interpretation and limits
 
-The simplest interpretation is that the p47 29×6 rectangle is a directed word-address map. The p6/p23/p8 state supplies a 2-symbol linear operator; the K=2 core of each row is transformed, then sum/product gives two directions into the signed-source word register. Row 6 (SEEKS in the source register) returns THE MAP. The graph's five zero-indegree nodes are PATH, LIES, EMPTY, WORDS, THEIR.
+The simplest interpretation is that the conditional p47 29×6 window is a directed word-address map with three nested a/q/K layers. The p6/p23/p8 state supplies M; each row's outside-in pairs are transformed, then sum/product gives word addresses in the signed-source register. Row 6 (SEEKS) yields THE MAP and THEIR ROAD in its inner layers. The terminal row returns to PATH/HELLO and preserves distinct THE aliases.
 
-This could resolve part of the p47 alias problem: the selected row returns [28,18], choosing the later THE occurrence at index 28 rather than the alternative THE occurrence at index 1 seen in the untransformed p47 map. The terminal row returns [28,17], preserving two distinct THE aliases. This is a candidate state mechanism, not yet a proof that all word-occurrence aliases are intended state.
+This could resolve part of the p47 alias problem: the selected row returns [28,18], choosing the later THE occurrence at index 28 rather than the alternative THE occurrence at index 1 seen in the untransformed p47 map. The terminal K-layer returns [28,17], preserving two distinct THE aliases. This is a candidate occurrence-state mechanism, not yet a proof that all word-occurrence aliases are intended state.
 
 Caveats:
 
 - The signed source does not explicitly prescribe a universal word-index origin; zero-origin including HELLO is the working convention used by the existing p47 MAP branch.
-- The p47 mirror artwork motivates a symmetric lift only as a hypothesis. The paired five-dot/vine crop is byte-identical across p40–p55, so it does not uniquely select p47 or the 1|5 split; see im-results/lp2-p47-fivedot-frame-census.md.
-- The Q/ROAD edge independently fixes the p47 window start at offset 38, but the endpoint at 212 and the 29×6 reshape depend on the conditional group47 local-ordinal hypothesis in im-results/lp2-p47-qroad-29x6-state-rectangle.md.
+- The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29×6 reshape depend on the conditional local group47 self-index hypothesis in im-results/lp2-p47-qroad-29x6-state-rectangle.md.
+- The paired five-dot/vine crop is an exact repeated frame on p40–p55; it does not uniquely select p47 or the 1|5 split. See im-results/lp2-p47-fivedot-frame-census.md.
 - The p8 DH23 field labels are inherited from an existing post-discovery interpretation.
 - The pair [22,25] is not globally rare; its value is the shared adjacent pair in the selected p6/p23 successor streams.
+- The semantic layer triples and zero-indegree word sets are post-discovery observations, not authenticated plaintext.
 - No complete plaintext, external address, or final Cicada destination has been recovered by this result.
 
 ## Next decisive work
 
-1. Have the current p47 alias investigator independently reproduce the matrix derivation and test whether [28,18] is a stable alias state rather than a lexical coincidence; keep the group47 endpoint's conditional status explicit.
+1. Have the current p47 alias investigator independently reproduce the H₂ operator and all three layer outputs; test whether [28,18] and the terminal aliases are stable state rather than lexical coincidence.
 2. Determine whether the transformed graph has a uniquely source-constrained traversal. Do not choose branches, word origins, or traversal rules by language fit.
-3. Use the p8/p47 layout twin and p50 MAP/41/base59 route as a possible independent continuation, but gate any further search on a locked prediction.
-4. Keep this as an intermediate finding until an independent reproduction and a non-circular route through the map are established.
+3. Use the p8/p47 layout twin and p50 MAP/41/base59 route as a possible independent continuation, but gate further search on a locked prediction.
+4. Keep this as an intermediate finding until independent reproduction and a non-circular continuation exist.
 
 ## Reproduction
 
@@ -161,4 +168,4 @@ From the repository root:
 
     node sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs
 
-The script asserts the red-span parsing, p6/p23 successor H streams, shared pair, matrix construction, p8 check, p47 outputs, all-book window counts, and matrix-family controls.
+The script asserts the red-span parsing, p6/p23 successor H streams, shared pair, matrix construction, p8 check, p47 a/q/K outputs, all-book window counts, and matrix-family controls.
