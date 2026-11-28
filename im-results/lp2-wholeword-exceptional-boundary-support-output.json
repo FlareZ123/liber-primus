@@ -1,0 +1,50 @@
+{
+  "runes": 12956,
+  "originalCuts": 2895,
+  "singleDotOnlyGaps": 2586,
+  "allNonSimpleGaps": 729,
+  "layoutGaps": 593,
+  "quoteEdgeCandidates": 13,
+  "apostropheGaps": 4,
+  "redEdgeGaps": 28,
+  "redScopeGaps": 225,
+  "quoteScopeGaps": 411,
+  "derivativePunctuationGaps": 172,
+  "exceptionalEdges": {
+    "sites": 740,
+    "originalCuts": 316,
+    "originalUncut": 424,
+    "arbitraryToggleMax": 740,
+    "nonincreaseToggleMax": 632,
+    "fixedCountToggleMax": 632,
+    "variableDeficit": 410,
+    "fixedDeficit": 888
+  },
+  "exceptionalAndRedInterior": {
+    "sites": 933,
+    "originalCuts": 348,
+    "originalUncut": 585,
+    "arbitraryToggleMax": 933,
+    "nonincreaseToggleMax": 696,
+    "fixedCountToggleMax": 696,
+    "variableDeficit": 217,
+    "fixedDeficit": 824
+  },
+  "exceptionalAndRedAndQuoteInterior": {
+    "sites": 1312,
+    "originalCuts": 422,
+    "originalUncut": 890,
+    "arbitraryToggleMax": 1312,
+    "nonincreaseToggleMax": 844,
+    "fixedCountToggleMax": 844,
+    "variableDeficit": -162,
+    "fixedDeficit": 676
+  },
+  "upstream": {
+    "variable": 1150,
+    "fixed": 1520,
+    "nonincrease": 1519
+  },
+  "maxFixedCountEditsFromOneMovePerExceptionalEdge": 1480,
+  "fixedCountMoveDeficit": 40
+}
