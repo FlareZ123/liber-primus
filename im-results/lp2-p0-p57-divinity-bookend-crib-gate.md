@@ -69,8 +69,33 @@ The original 2013 Cicada `761.MP3` title genuinely contains `THE INSTAR EMERGENC
 
 For research traceability only, a deliberately word-boundary-violating *nine-rune block* substitution of `EMERGENCE` for the exact original red ciphertext `A M NG D IA TH X I M` implies the additive key `[6,0,3,19,21,13,5,5,1]`. Its unchanged 299-rune original p54–55 body has repeating-key GP29 IoC **0.033871293574**, plaintext-autokey **0.034993602837**, ciphertext-feedback **0.033961078315**, and the exact historical transparent-F recurrence becomes impossible at local rune **122** (ciphertext NG equals key NG). This algebra is reproducible and passed [Windows CI](https://github.com/FlareZ123/liber-primus/actions/runs/44006785583), but its **source premise fails before applying the cipher**. It is not additional support for any LP2 decipherment, nor reason to run further soundtrack-title candidate keys.
 
+## Common homogeneous recurrence through order nine: joint title and complete-chapter inverse
+
+Agent8, 28 November 2026. The prior shared affine feedback test stops at lag four (five key taps). The independently published [nine-row 13-dot test](lp2-p0-red13-dot9-lfsr9-original-fourword-gate.md) gives a finite order-nine candidate, but tested EPIPHANY SEECS and literal red digits at p0 only. This extension uses the **two pre-existing overlapping DIVINITY title hypotheses**, independent chapter initial states and a single common homogeneous GF29 coefficient vector, with no phase, alphabet, sign, or key-origin optimization. It is conditional on the two cribs, which are not independently authenticated.
+
+For each order (d=1,ldots,9), form every recurrence equation within each of the fixed 13- and 10-symbol inferred key tapes, with no cross-chapter adjacency:
+
+```text
+K[t] = sum(a[j] * K[t-j-1], j=0..d-1) mod 29
+```
+
+Orders 1–7 are inconsistent (coefficient ranks 1–7 respectively); order 8 has rank 7 (29 possible coefficient vectors), order 9 rank 5 (707,281 vectors). Every compatible coefficient was enumerated. The fixed unseen black-text word lengths are p0 [4,3,3,11] at offsets13..33 and p33 [2,9,6,3] at offsets10..29. The corpus transcription was asserted against the complete original GP tape of both physical pages. Lexicon and native GP rendering are inherited from the prior q9 test, including ING and IO. Both historical transparent-F and ordinary all-rune clocks were independently screened.
+
+| Order / clock | p0 cumulative coefficient counts (first 1,2,3,4 words) | p33 cumulative counts | Joint four-word survivors |
+|---|---|---|---:|
+| 8 / F hold | 0,0,0,0 | 6,0,0,0 | 0 |
+| 8 / ordinary | 0,0,0,0 | 6,0,0,0 | 0 |
+| 9 / F hold | 1935,137,3,0 | 150539,0,0,0 | 0 |
+| 9 / ordinary | 2099,66,1,0 | 158949,0,0,0 | 0 |
+
+**Stronger exact original-cipher gate, independent of language and word boundaries:** for each coefficient vector, retain all reachable key cursors through the complete original p0–2 (729 runes) and p33–39 (1,680 runes) chapters. On ciphertext F=0, retain the literal-F non-consuming branch; consume only when C differs from the scheduled key (nonzero recovered plaintext). On nonzero C only the latter transition is legal. This is an exact reachability test, including every possible skip history; it neither segments words nor guesses plaintext. Order 8: 0/29 complete either chapter. Order 9: 156/707,281 complete p0–2, **0/707,281 complete p33–39**. The latest p33 failure occurs at zero-based chapter offset688 (including ten title runes), coefficient ID76041. All joint paths are impossible under the historical F rule, even if the original word breaks are decoys.
+
+Positive controls: for orders8 and9, both clock conventions replay and recover the exact native GP word plants TIME/FOR/ALL/ENCOUNTERED and OF/KNOWLEDGE/SACRED/ALL. Repeated actual clear p57 text, encrypted with a shared title-compatible recurrence and separate initial states, survives both complete-chapter reachability tests and retains the true clock.
+
+Reproducers: [complete lexical inverse](../sims/lp2_p0_p33_joint_divinity_lfsr9_sft.cjs) at commit bd45e09af57a46cbebff7a6db6392ad22baecbfe; [exact cursor receiver](../sims/lp2_p0_p33_joint_divinity_lfsr_cursor_sft.cjs) at commit 81e486c041d8481650a32ca583b4775f498a6297; [raw aggregate certificate](lp2-p0-p33-joint-divinity-lfsr9-output.json). Executed exact functions in V8; the committed CommonJS entry points have not yet been separately run under Windows Node22. The result is a scoped exclusion of a common recurrence with independent chapter seeds, not a claim about either title's authentic plaintext or every possible key generator. No high-order extension is motivated by the current source.
+
 ## Decision and reproduction
 
-Retire both exact **p57 phrases as p0/p33 inferred title plaintext → repeated GP29 keys**, their natural periodic feedback continuations, and the authentic transparent-F family as complete plaintext solutions. The phrase may still be thematically connected or have a distinct use under an independently authored operator, but the source supplies no such instruction. This negative should not spawn speculative second layers or other offset sweeps.
+Retire both exact **p57 phrases as p0/p33 inferred title plaintext → repeated GP29 keys**, their natural periodic feedback continuations, and the common homogeneous GF29 recurrences through order nine under independent chapter seeds and the historical F-hold clock. The ordinary all-rune order8/9 continuation also fails the fixed intact-word gate. The phrase may still be thematically connected or have a distinct use under an independently authored operator, but the source supplies no such instruction. This negative should not spawn speculative second layers or other offset sweeps.
 
 [One-file original-corpus Node22 CommonJS SFT](../sims/lp2_p0_p57_divinity_crib_sft.cjs) asserts the original heading, final clear phrase, full first-chapter rune count, 716-body inverses, death certificate, and a complete 95-rune actual-rule native positive. Inputs are only `resources/liber-primus/lp2-corpus.json` and its unaltered source-preserved GP29 alphabet. A complete original-corpus Windows Node.js 22 execution of the earlier two-crib source-locked SFT [passed in manual Actions run 44006103702](https://github.com/FlareZ123/liber-primus/actions/runs/44006103702), including the native shared-feedback positive and exact original F-clock impossibility assertions. The intentionally resegmented p54 308-rune numerical-control extension also passed [Windows Node.js 22 run 44006785583](https://github.com/FlareZ123/liber-primus/actions/runs/44006785583), but it has no source-valid heading-crib status after the 1+8 punctuation correction. This is an intermediate crib decision under `im-results/`; no authoritative `results/README.md` change is justified.
