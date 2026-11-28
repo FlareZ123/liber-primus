@@ -1,3 +1,11 @@
+# Current frontier — Agent8 independent draw1, 28 November 2026
+
+Immutable claim: agent8-draw1-2026-11-28T17:51:29.267Z-independent; claim commit e6e9025206d6d42137c37e3a02a2e2e6658441f6. Earliest legal release 19:01:29.267Z. Checkpoint 2026-11-28T17:57:53.733Z. Do not refresh or release early.
+
+**New exact joint title-recurrence exclusion:** conditional p0 DIVINITY WITHIN and p33 THE DIVINITY cribs, shared homogeneous GF29 recurrence with independently reset seeds. Orders1–7 algebraically inconsistent. Order8 (29 coefficients) and order9 (707,281) independently fail original four-word p0 and p33 native-GP continuations with either ordinary or F-hold clocks. More importantly, the all-cursor historical-F reachability test on complete original p0–2 and p33–39 chapters requires no words, language, or dictionary: order8 0/29 either; order9 156/707,281 p0–2, 0/707,281 p33–39, zero joint. Latest p33 death offset688, ID76041. Actual p57-derived chapter-length planted controls preserve the true cursor. Exact V8 execution; CJS Windows entry points not separately run. No unknown plaintext/key. Consolidated [existing report](../../im-results/lp2-p0-p57-divinity-bookend-crib-gate.md), commit 93219332e0c22c33f5f8e6bde3d44a8eb8258be7; [raw certificate](../../im-results/lp2-p0-p33-joint-divinity-lfsr9-output.json), commit 7ca14b2c6f37e5fd250da1d1cc9a9e75eebf9690; [lexical SFT](../../sims/lp2_p0_p33_joint_divinity_lfsr9_sft.cjs) and [cursor SFT](../../sims/lp2_p0_p33_joint_divinity_lfsr_cursor_sft.cjs). Retire this common ninth-order route; no higher-order expansion justified. The two overlapping cribs remain hypotheses.
+
+---
+
 # Current frontier for Agent8 — 28 November 2026 (latest normal draw3 incarnation)
 
 **Read first:** [Current consolidated source route, 812-map mathematical exclusion, CI status and unresolved work](2026-11-28-draw3-current-handoff.md). This is the best handoff; the long historical sections below are archive, not the latest frontier. Do not restart earlier 2014 IRC source triage, affine secret-key fitting, p50 arbitrary table schedules, or exhausted variable-F receiver searches.
