@@ -111,6 +111,20 @@ Relevant audits:
 - `im-results/jpeg-container-census.md`
 - `im-results/2014-lp2-jpeg-password-source-gate.md`
 
+## Solved-text operation-vocabulary census
+
+A finite scan of the repository's solved LP1/terminal plaintext reference for explicit operation vocabulary finds navigation/selection language such as **FIND**, **FOLLOW**, **WITHIN**, **EMERGE**, and **SHED**, plus exactly the broad mathematical/cryptographic statements:
+
+```text
+THE PRIMES ARE SACRED
+THE TOTIENT FUNCTION IS SACRED
+ALL THINGS SHOULD BE ENCRYPTED
+```
+
+The solved text contains no explicit local instruction using add/subtract/multiply/divide/XOR/shift/rotate/power/exponent/invert/transform language that could bind a p8 GP29 value action. “Totient” makes modular exponent arithmetic historically plausible, but does not choose exponentiation, a direction, or an operand on p8.
+
+This is a vocabulary-level exclusion, not proof that the operator cannot be encoded indirectly in unsolved material or artwork.
+
 ## Minimum missing instruction
 
 A causally complete p8 body decoder now needs an independently recoverable clue that supplies, at minimum:
