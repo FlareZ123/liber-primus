@@ -148,9 +148,21 @@ assert.deepEqual(p47WayHits, [{
   qLayer: [26,18,3,18],
 }]);
 
+// Q-layer PRODUCT-as-direction graph on the selected 29 rows.
+const qLayerDescriptors = rows.map((row) => descriptor(row.slice(1, -1)));
+assert.equal(qLayerDescriptors[state.K].product, 13);
+assert.equal(qLayerDescriptors[13].product, 7);
+assert.equal(qLayerDescriptors[7].product, state.K);
+assert.deepEqual(
+  [qLayerDescriptors[state.K].sum, qLayerDescriptors[13].sum, qLayerDescriptors[7].sum],
+  [7, 2, 24],
+);
+
 let windowCount = 0;
 const wayHits = [];
 const fullSignatureHits = [];
+const productCycleHits = [];
+const fullCycleHits = [];
 const targetSignature = JSON.stringify([[3,23],[7,13],[21,25]]);
 
 for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
@@ -166,6 +178,25 @@ for (const page of corpus.pages.filter((p) => p.page <= 55 && p.page !== 50)) {
     if (JSON.stringify(signature) === targetSignature) {
       fullSignatureHits.push({ page: page.page, start, rowK });
     }
+
+    const q = [];
+    for (let row = 0; row < 29; row += 1) {
+      const values = page.indices.slice(start + row * 6, start + row * 6 + 6);
+      q[row] = descriptor(values.slice(1, -1));
+    }
+    const productCycle =
+      q[state.K].product === 13
+      && q[13].product === 7
+      && q[7].product === state.K;
+    if (productCycle) productCycleHits.push({ page: page.page, start });
+    if (
+      productCycle
+      && q[state.K].sum === 7
+      && q[13].sum === 2
+      && q[7].sum === 24
+    ) {
+      fullCycleHits.push({ page: page.page, start });
+    }
   }
 }
 
@@ -176,6 +207,8 @@ assert.deepEqual(fullSignatureHits, [{
   start: 38,
   rowK: [27,26,18,3,18,27],
 }]);
+assert.deepEqual(productCycleHits, [{ page: 47, start: 38 }]);
+assert.deepEqual(fullCycleHits, [{ page: 47, start: 38 }]);
 
 console.log(JSON.stringify({
   schema: "lp2-p47-krow-shed-way-state-program-v1",
@@ -200,8 +233,14 @@ console.log(JSON.stringify({
     book_window_count: windowCount,
     book_q_layer_hit_count: wayHits.length,
     full_nested_signature_hits: fullSignatureHits,
+    q_product_direction_cycle: {
+      nodes: [2,13,7,2],
+      signed_words: ["PATH","WAY","THE","PATH"],
+      product_cycle_hits: productCycleHits,
+      product_plus_sum_hits: fullCycleHits,
+    },
   },
   decision:
-    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY; the full nested signature is unique across all 3,870 same-sized page-local windows.",
+    "Recovered K selects row2 of the source-fixed p47 29x6 rectangle. Recursive SHED gives lengths a->q->K->F and descriptor pairs [e,p], [7,13], [p-K,p+K]. The q-layer reads THE WAY, and PRODUCT-as-direction closes the unique book-wide state cycle K2->(b-K)13->(g+K)7->K2.",
 }, null, 2));
-console.log("SFT PASS: p47 row K -> SHED a/q/K/F -> THE WAY");
+console.log("SFT PASS: p47 row K -> SHED -> THE WAY -> unique PRODUCT direction cycle");
