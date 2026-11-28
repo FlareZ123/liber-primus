@@ -1,0 +1,24 @@
+{
+  "matrix": 1,
+  "d": 7,
+  "rowSum": 21,
+  "receiver": "original p33–39",
+  "N": 1680,
+  "F": 840,
+  "neq": 4,
+  "eq": 0,
+  "counts": [
+    {
+      "source": "Gibran",
+      "length": 62492,
+      "lo": 0,
+      "hi": 60813,
+      "pair": 11815,
+      "rank": 48998,
+      "unresolved": 0,
+      "hit": 0
+    }
+  ],
+  "hits": [],
+  "truth": null
+}
