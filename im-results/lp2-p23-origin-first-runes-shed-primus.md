@@ -4,21 +4,15 @@
 
 ## Independently selected receiver
 
-A pre-existing p47 state result fixes:
+The original p7 and p23 scans reuse the same five-circle stencil under an exact vertical reflection. Both pages have ten text lines, so the reflected counterpart of p7's terminal rubric selects **p23 line1** without using the line's rune values. This image/layout selector predates the present readout.
+
+The established positive-cardinal serializer on that selected line uses its five visible word lengths:
 
 ```text
-(p,g,a,b,A,B,K,e,q) = (23,5,6,15,8,19,2,3,4).
+[2,6,3,5,4]
 ```
 
-Its p=23 component selects physical p23. Before the present readout, p23's first printed line was already known to be the unique five-word line in the complete LP2 transcription whose word lengths are:
-
-```text
-[K,a,e,g,q] = [2,6,3,5,4].
-```
-
-The complete five-word-line census contains **188** lines; this length vector occurs once, on p23 line1.
-
-Independently, the established p23 five-word/five-dot branch decodes the instruction:
+and, together with the copied five-dot count and the selected line's terminal GP0 value, yields the already-established instruction:
 
 ```text
 THE ORIGIN.
@@ -98,9 +92,9 @@ No sign, phase, key, permutation or language score is searched.
 This gives a compact source-visible chain:
 
 ```text
-p47 state -> p=23
-p23 unique [K,a,e,g,q] line
-p23 THE ORIGIN -> first rune of each word
+p7 five-dot stencil --vertical reflection--> p23 initial line
+p23 line serializer -> THE ORIGIN
+THE ORIGIN -> first rune of each word
 [1,7,10,12,28] -> THE THE PRIMUS THE THE
 p57 SHED -> 10 = PRIMUS.
 ```
@@ -133,7 +127,7 @@ Therefore **do not promote PRIMUS10 to a p10 destination** and do not retune the
 
 ## Evidence boundary
 
-The strong result is the exact, independently selected **ORIGIN -> THE THE PRIMUS THE THE -> SHED -> PRIMUS** codeword.
+The strong result is the exact, image/layout-selected **ORIGIN -> THE THE PRIMUS THE THE -> SHED -> PRIMUS** codeword. It does not depend on the later conditional p47 mixed-descriptor DH-state interpretation.
 
 Its interpretation remains narrower than unknown plaintext recovery:
 
