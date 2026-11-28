@@ -265,6 +265,7 @@ int main(int argc, char **argv) {
     int complete_count = 0;
     int expected_index = 0;
     uint16_t common_seed = 0, common_len = 0;
+    uint8_t *completed_bodies[16] = {0};
 
     for (int archive = 17; archive <= 74; archive++) {
         char path[1024];
@@ -284,6 +285,8 @@ int main(int argc, char **argv) {
             if (expected_index >= (int)(sizeof(expected_complete) / sizeof(expected_complete[0])) ||
                 archive != expected_complete[expected_index])
                 fail("unexpected complete default-key body", path);
+            completed_bodies[complete_count] = x.body;
+            x.body = NULL;
             expected_index++;
             complete_count++;
 
@@ -310,10 +313,37 @@ int main(int argc, char **argv) {
     if (complete_count != 16 || expected_index != 16)
         fail("unexpected complete-body count", dir);
 
+    size_t common_prefix = 0;
+    while (common_prefix < common_len) {
+        uint8_t byte = completed_bodies[0][common_prefix];
+        int same = 1;
+        for (int i = 1; i < complete_count; i++) {
+            if (completed_bodies[i][common_prefix] != byte) {
+                same = 0;
+                break;
+            }
+        }
+        if (!same) break;
+        common_prefix++;
+    }
+    if (common_prefix != 1417)
+        fail("unexpected all-body common-prefix length", dir);
+
+    int distinct_pairs = 0;
+    for (int i = 0; i < complete_count; i++) {
+        for (int j = i + 1; j < complete_count; j++) {
+            if (memcmp(completed_bodies[i], completed_bodies[j], common_len) == 0)
+                fail("two completed bogus bodies are identical", dir);
+            distinct_pairs++;
+        }
+    }
+    if (distinct_pairs != 120) fail("pair count", dir);
+
     printf(
         "SUMMARY pages=58 common_seed=%u common_len=%u complete_bodies=%d"
-        " all_complete_entropy_gt_7.99=1\n",
-        common_seed, common_len, complete_count
+        " all_complete_entropy_gt_7.99=1 common_prefix=%zu distinct_body_pairs=%d\n",
+        common_seed, common_len, complete_count, common_prefix, distinct_pairs
     );
+    for (int i = 0; i < complete_count; i++) free(completed_bodies[i]);
     return 0;
 }
