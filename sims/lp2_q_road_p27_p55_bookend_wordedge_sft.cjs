@@ -27,6 +27,7 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r/g, "
 
 const corpus = JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
 const grid = JSON.parse(read("resources/liber-primus/lp2-grid-256.json"));
+const ink = JSON.parse(read("resources/liber-primus/lp2-ink-annotations.json"));
 const transcription = read("resources/liber-primus/lp2-transcription.txt");
 
 const MOD = 29;
@@ -267,6 +268,60 @@ assert.equal(matching[0].corpus_adjacent_hits, 6);
 assert.equal(matching[0].corpus_three_rune_hits, 2);
 assert.equal(matching[0].corpus_three_rune_trials, 716);
 
+// Post-selection continuation: after the unique bookend edge has fixed the
+// canonical presentation, take one and two additional ROAD steps from the
+// second word. They land on two independently existing original red spans.
+function redExponent(page, start, length) {
+  const pageInk = ink.pages.find((x) => x.page === page);
+  const span = pageInk.red_spans.find((x) => x.start === start && x.length === length);
+  assert.ok(span, "missing original red span");
+  const values = [...span.runes].map((r) => runeIndex.get(r));
+  return dlog.get(evaluate(values).join(","));
+}
+const p39RedExponent = redExponent(39, 119, 3);
+const p7RedExponent = redExponent(7, 194, 14);
+assert.equal(p39RedExponent, 516);
+assert.equal(p7RedExponent, 603);
+
+const continuation = [
+  secondExponent,
+  nextState(secondExponent, 60, alphabet60, 0, 1),
+];
+continuation.push(nextState(continuation[1], 60, alphabet60, 0, 1));
+continuation.push(nextState(continuation[2], 60, alphabet60, 0, 1));
+assert.deepEqual(continuation, [429, 516, 603, 690]);
+assert.equal(continuation[1], p39RedExponent);
+assert.equal(continuation[2], p7RedExponent);
+
+// Matched scope control: among all complete 3-rune words, seven canonical
+// three-step paths have red states at both first and second successors.
+// Therefore the red/red continuation is corroboration on the independently
+// preselected bookend, not a corpus-wide uniqueness claim.
+const redStates = new Set();
+for (const pageInk of ink.pages) {
+  for (const span of pageInk.red_spans || []) {
+    const values = [...span.runes].map((r) => runeIndex.get(r));
+    const value = evaluate(values);
+    if (value[0] === 0 && value[1] === 0) continue;
+    redStates.add(dlog.get(value.join(",")));
+  }
+}
+let completeThreeRuneWords = 0;
+let firstTwoSuccessorsRed = 0;
+for (const tape of tapes) {
+  for (const word of tape) {
+    if (word.values.length !== 3) continue;
+    const exponent = dlog.get(evaluate(word.values).join(","));
+    if (exponent === undefined) continue;
+    completeThreeRuneWords += 1;
+    const first = nextState(exponent, 60, alphabet60, 0, 1);
+    const second = nextState(first, 60, alphabet60, 0, 1);
+    if (redStates.has(first) && redStates.has(second)) firstTwoSuccessorsRed += 1;
+  }
+}
+assert.equal(completeThreeRuneWords, 724);
+assert.equal(firstTwoSuccessorsRed, 7);
+
 console.log(JSON.stringify({
   schema: "lp2-q-road-p27-p55-bookend-wordedge-v1",
   source: {
@@ -280,9 +335,16 @@ console.log(JSON.stringify({
     complete_word_counts: tapes.map((x) => x.length),
     evaluable_adjacent_pairs: validAdjacent,
     repeated_adjacent_pair_types: repeated.length,
+    complete_three_rune_words: completeThreeRuneWords,
+    three_rune_words_with_first_two_successors_red: firstTwoSuccessorsRed,
   },
   charged_variants: variants,
   unique_match: matching[0],
+  continuation: {
+    path: continuation,
+    first_successor: { exponent: p39RedExponent, original_red_span: "p39@119+3" },
+    second_successor: { exponent: p7RedExponent, original_red_span: "p7@194+14" },
+  },
   decision:
-    "POSITIVE CROSS-LOCK: the independently preselected p27/p55 two-word bookend is the only repeated adjacent complete-word pair in the unknown corpus, and only the independently selected base60/zero-address/forward Q-table ROAD presentation advances its first word to its second in exactly the visible first-word length (3) steps. The same grammar is not globally enriched across ordinary adjacent words, so retain this as a local bookend navigation edge rather than a universal word decoder.",
+    "POSITIVE CROSS-LOCK: the independently preselected p27/p55 two-word bookend is the only repeated adjacent complete-word pair in the unknown corpus, and only the independently selected base60/zero-address/forward Q-table ROAD presentation advances its first word to its second in exactly the visible first-word length (3) steps. Once that presentation is fixed, the next two ROAD states are exactly the original p39 red3 and p7 red14 states. The same grammar is not globally enriched across ordinary adjacent words, and 7/724 complete three-rune words have red/red first successors, so retain this as a local bookend/navigation convergence rather than a universal word decoder.",
 }, null, 2));
