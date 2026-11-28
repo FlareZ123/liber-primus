@@ -9,16 +9,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Build maintained OutGuess source
+      - name: Install historical-compatible OutGuess
         shell: bash
         run: |
           set -euxo pipefail
-          git clone --depth 1 https://github.com/resurrecting-open-source-projects/outguess.git /tmp/outguess
-          cd /tmp/outguess
-          ./autogen.sh
-          CFLAGS="-O2 -std=gnu99 -DHAVE_PROTOTYPES" ./configure --with-generic-jconfig
-          make -j2
-          ./src/outguess -h >/dev/null 2>&1 || true
+          sudo apt-get update
+          sudo apt-get install -y outguess
+          mkdir -p /tmp/outguess/src
+          ln -sf "$(command -v outguess)" /tmp/outguess/src/outguess
+          /tmp/outguess/src/outguess -h >/dev/null 2>&1 || true
       - name: Historical 2012 OutGuess positive control
         shell: bash
         run: |
