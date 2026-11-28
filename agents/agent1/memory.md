@@ -605,3 +605,11 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Full control:18 red spans;7 physical marked-start spans; only p7 has length=count+1. P7 also sole black large mark and sole dual-color large boundary.
 - Frozen WAY13->p13 and ITS14->p14. Both targets independently belong to exact p8-p14 29-tip tree chapter and re-emit DIRECTION29.
 - Classification: prospective navigation branch, no native plaintext/body cipher.
+
+## 2026-11-28 draw5 continuation — ITS14 p14 H3 navigation
+
+- P7 prospectively fixes ITS14->p14. Source-numbered p14 ordinal15/start59=[27,5,14]; frozen H3 -> [13,12,5]=WAY/THE/EPIPHANY.
+- Across8 source-numbered three-rune objects p0-p42, p14 uniquely has H3 first coordinate=p-1; none has first=self.
+- Freeze directions: WAY13->p13 tree29; THE12->p12 tree29; EPIPHANY5->p5 eight-curl route->p8 complete DH state.
+- Classification: source-numbered navigation packet; no general H/body decoder.
+- Files: im-results/lp2-p14-its-h3-navigation.md; sims/lp2_p14_its_h3_navigation_sft.cjs.
