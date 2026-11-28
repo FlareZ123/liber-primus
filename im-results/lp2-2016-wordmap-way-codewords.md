@@ -305,6 +305,38 @@ What is established by direct source/computation:
 
 The English strings are best classified as **source-selected candidate decoded instructions/codewords**. P3's `WAY ROAD PATH` route-word set is especially hard to dismiss because its three values are independently source-defined and its multiset is manuscript-unique. P39 and p26 add a transferable WAY-header/terminal-anchor presentation, but the manuscript never explicitly states “read these rune values as zero-based 2016 word indices” inside LP2 itself; that opcode is inferred from the authenticated 2016 instruction and the cross-page closures.
 
+
+
+## P53 transfers the WAY-terminal orientation rule
+
+The p26 cycle orientation no longer rests only on interpreting its own terminal page mark. Charge the exact orientation rule across the unsolved terminal-mark family.
+
+There are **nine** p0–p55 pages whose final source object is a red 13-dot mark. Inspect only each page's final canonical word. Exactly one final word begins with GP0 value13:
+
+```
+p53 final word at177 = [13,9]
+raw word-map          = WAY LIBER.
+```
+
+Preserve printed rune direction and align the unique leading `13=WAY` with the physically terminal red13 anchor. The forced cycle is
+
+```
+[9,13] = LIBER WAY.
+```
+
+Thus the same leading-WAY-to-terminal-WAY orientation used for p26 transfers to a **separately source-selected receiver family** without choosing a rotation by English quality. The short p53 output is only a fragment—it does not complete `LIBER PRIMUS IS THE WAY`—but it validates the orientation opcode itself.
+
+Together the source-selected terminal-anchor examples are now:
+
+```
+p3  [13,23,2]       -> ROAD PATH WAY
+p39 [13,23,15,27]   -> ROAD WORDS ARE WAY
+p26 [13,28,8,27,1]  -> THE DEVOTED ARE THE WAY
+p53 [13,9]           -> LIBER WAY
+```
+
+Their receiver selectors differ, which is important: p3/p39 come from exact red punctuation geometry, p26 from the independent count/H address, and p53 from the complete terminal13-page final-word census.
+
 Do not generalize this into a direct word-map decoder for every LP2 word. A broad scan of all 13-leading words produces many accidental short source-word fragments. The evidence comes from **independently source-selected receivers** and the exact punctuation/state cross-locks, not from language fishing.
 
 ## Reproduction
