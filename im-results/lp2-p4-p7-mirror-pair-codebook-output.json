@@ -1,0 +1,1101 @@
+{
+  "sourceBlobs": [
+    "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "0fb8fcaaf793628e0e76c6b17e9643170bbb9508",
+    "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+  ],
+  "schema": 1,
+  "donorLengths": [
+    2916,
+    47703,
+    308478,
+    217644
+  ],
+  "results": [
+    {
+      "omit": false,
+      "pairs": 448,
+      "collision": {
+        "exact": 127,
+        "low": 62,
+        "high": 237
+      },
+      "lp1": {
+        "minExact": 324,
+        "minLow": 263
+      },
+      "modal": {
+        "fixed": 59,
+        "free": 94,
+        "centerMax": 5,
+        "witness": {
+          "i": 14,
+          "j": 18,
+          "x": 20,
+          "y": 14
+        }
+      },
+      "modalDonors": [
+        {
+          "windows": 1989,
+          "min": 104,
+          "pass": [
+            0,
+            0
+          ]
+        },
+        {
+          "windows": 46776,
+          "min": 84,
+          "pass": [
+            0,
+            4327
+          ]
+        },
+        {
+          "windows": 307551,
+          "min": 81,
+          "pass": [
+            0,
+            7221
+          ]
+        },
+        {
+          "windows": 216717,
+          "min": 77,
+          "pass": [
+            0,
+            20020
+          ]
+        }
+      ],
+      "partitions": [
+        {
+          "part": "global",
+          "sourceConstraints": 42,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            }
+          ]
+        },
+        {
+          "part": "quarter",
+          "sourceConstraints": 3,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 2,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 1,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 1,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            }
+          ]
+        },
+        {
+          "part": "distance",
+          "sourceConstraints": 1,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 18,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 305,
+              "pass": 1,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 7714,
+                  "matches": 1,
+                  "conflicts": 20,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 214,
+                    "outputSwaps": 214,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                }
+              ]
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 2329,
+              "pass": 2,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 26496,
+                  "matches": 2,
+                  "conflicts": 20,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 219,
+                    "outputSwaps": 204,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      31,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93174.656
+                  }
+                },
+                {
+                  "st": 217759,
+                  "matches": 0,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 210,
+                    "outputSwaps": 223,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                }
+              ]
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 1499,
+              "pass": 4,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 11657,
+                  "matches": 0,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 218,
+                    "outputSwaps": 226,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                },
+                {
+                  "st": 61770,
+                  "matches": 1,
+                  "conflicts": 21,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 212,
+                    "outputSwaps": 214,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                },
+                {
+                  "st": 107869,
+                  "matches": 1,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 218,
+                    "outputSwaps": 209,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                },
+                {
+                  "st": 142180,
+                  "matches": 1,
+                  "conflicts": 19,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 448,
+                    "inputSwaps": 214,
+                    "outputSwaps": 228,
+                    "used": [
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      32,
+                      31,
+                      32,
+                      32,
+                      32
+                    ],
+                    "completionBits": 93164.994
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "omit": true,
+      "pairs": 423,
+      "collision": {
+        "exact": 109,
+        "low": 53,
+        "high": 205
+      },
+      "lp1": {
+        "minExact": 278,
+        "minLow": 227
+      },
+      "modal": {
+        "fixed": 57,
+        "free": 91,
+        "centerMax": 5,
+        "witness": {
+          "i": 18,
+          "j": 19,
+          "x": 14,
+          "y": 11
+        }
+      },
+      "modalDonors": [
+        {
+          "windows": 1989,
+          "min": 96,
+          "pass": [
+            0,
+            0
+          ]
+        },
+        {
+          "windows": 46776,
+          "min": 77,
+          "pass": [
+            0,
+            6464
+          ]
+        },
+        {
+          "windows": 307551,
+          "min": 76,
+          "pass": [
+            0,
+            12513
+          ]
+        },
+        {
+          "windows": 216717,
+          "min": 73,
+          "pass": [
+            0,
+            29686
+          ]
+        }
+      ],
+      "partitions": [
+        {
+          "part": "global",
+          "sourceConstraints": 37,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            }
+          ]
+        },
+        {
+          "part": "quarter",
+          "sourceConstraints": 2,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 0,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 9,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 58,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 30,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            }
+          ]
+        },
+        {
+          "part": "distance",
+          "sourceConstraints": 1,
+          "rows": [
+            {
+              "windows": 1989,
+              "forwardPass": 18,
+              "pass": 0,
+              "centers": 0,
+              "examples": []
+            },
+            {
+              "windows": 46776,
+              "forwardPass": 305,
+              "pass": 4,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 7714,
+                  "matches": 1,
+                  "conflicts": 20,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 205,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 20080,
+                  "matches": 1,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 206,
+                    "outputSwaps": 216,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 23275,
+                  "matches": 0,
+                  "conflicts": 17,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 205,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 43320,
+                  "matches": 0,
+                  "conflicts": 20,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 204,
+                    "outputSwaps": 189,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                }
+              ]
+            },
+            {
+              "windows": 307551,
+              "forwardPass": 2329,
+              "pass": 8,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 26496,
+                  "matches": 2,
+                  "conflicts": 20,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 205,
+                    "outputSwaps": 192,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      29,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93416.227
+                  }
+                },
+                {
+                  "st": 105941,
+                  "matches": 0,
+                  "conflicts": 17,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 202,
+                    "outputSwaps": 192,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 112320,
+                  "matches": 1,
+                  "conflicts": 17,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 204,
+                    "outputSwaps": 193,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 116416,
+                  "matches": 1,
+                  "conflicts": 16,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 204,
+                    "outputSwaps": 205,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 128874,
+                  "matches": 1,
+                  "conflicts": 16,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 201,
+                    "outputSwaps": 223,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93416.227
+                  }
+                },
+                {
+                  "st": 163616,
+                  "matches": 1,
+                  "conflicts": 23,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 206,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 200721,
+                  "matches": 2,
+                  "conflicts": 17,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 187,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 217759,
+                  "matches": 0,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 198,
+                    "outputSwaps": 212,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                }
+              ]
+            },
+            {
+              "windows": 216717,
+              "forwardPass": 1499,
+              "pass": 7,
+              "centers": 0,
+              "examples": [
+                {
+                  "st": 11657,
+                  "matches": 0,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 204,
+                    "outputSwaps": 210,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 26324,
+                  "matches": 1,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 197,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 61770,
+                  "matches": 1,
+                  "conflicts": 21,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 206,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 62944,
+                  "matches": 1,
+                  "conflicts": 19,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 203,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 107869,
+                  "matches": 1,
+                  "conflicts": 18,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 204,
+                    "outputSwaps": 197,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 128000,
+                  "matches": 1,
+                  "conflicts": 19,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 200,
+                    "outputSwaps": 183,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                },
+                {
+                  "st": 142180,
+                  "matches": 1,
+                  "conflicts": 19,
+                  "permutation": false,
+                  "witness": {
+                    "replayed": 423,
+                    "inputSwaps": 202,
+                    "outputSwaps": 214,
+                    "used": [
+                      31,
+                      31,
+                      31,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      30,
+                      29,
+                      30,
+                      30,
+                      30
+                    ],
+                    "completionBits": 93406.561
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "plant": {
+    "planted": {
+      "windows": 1,
+      "forwardPass": 1,
+      "pass": 1,
+      "centers": 1,
+      "examples": [
+        {
+          "st": 0,
+          "matches": 0,
+          "conflicts": 0,
+          "permutation": true
+        }
+      ]
+    },
+    "plantWitness": {
+      "replayed": 448,
+      "inputSwaps": 205,
+      "outputSwaps": 199,
+      "used": [
+        237
+      ],
+      "completionBits": 4714.554
+    }
+  }
+}
