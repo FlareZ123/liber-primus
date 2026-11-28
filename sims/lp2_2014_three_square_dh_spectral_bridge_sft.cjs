@@ -218,6 +218,7 @@ assert.equal(alignedState.K,powMod(alignedState.B,aFromSums,borrowedDhPrime));
 // 2014 original matrices are centrosymmetric under 180-degree reversal.
 // Test both possible output directions and the forward/inverse H convention
 // without fitting a reading order, hidden rune, key shift, phase or language.
+const transcription=fs.readFileSync(path.join(root,'resources/liber-primus/lp2-transcription.txt'),'utf8').replace(/\r/g,'');
 const word55=()=>{
   const raw=transcription.split(/\n%\n/)[54];
   const index=new Map(corpus.runes.map((symbol,i)=>[symbol,i]));
@@ -353,7 +354,7 @@ assert.equal(coreDeterminants[2],mod(-gFromSum));
 // p55 17 printed words have 43 strict interiors; pair the native 9/25/9
 // interior segments to original core dimensions 3x3,5x5,3x3; fixed GP29
 // additive sign only, no shift/phase/word resegmentation or scoring fit.
-const transcription=fs.readFileSync(path.join(root,'resources/liber-primus/lp2-transcription.txt'),'utf8').replace(/\r/g,'');
+
 const text55=transcription.split(/\n%\n/)[54],runeMap=new Map(corpus.runes.map((r,i)=>[r,i]));
 let words=[],word=[];
 const flush=()=>{if(word.length){words.push(word);word=[];}};
@@ -382,6 +383,22 @@ assert.ok(Math.abs(p55DirectGate.innerDetPlus.ioc-0.03765227021040975)<1e-14);
 assert.ok(Math.abs(p55DirectGate.innerRootMinus.ioc-0.024363233665559248)<1e-14);
 assert.ok(Math.abs(p55DirectGate.innerRootPlus.ioc-0.02768549280177187)<1e-14);
 
+// A distinct literal source-tape gate: preserve all 43 original 2014
+// interior cells in their printed 3x3/5x5/3x3 order, and align them once
+// with the 43 p55 strict word interiors. This tests the actual entries,
+// not just the three determinant/eigenvalue scalar summaries. No data-fitted
+// shift, alphabet, page clock, transposition or lexical crib is allowed.
+const p55CoreCellGate={originalIoc:ioc(inside55),sourceKey:cores.flatMap(A=>A.flat().map(mod))};
+assert.equal(p55CoreCellGate.sourceKey.length,43);
+for(const sign of [-1,1]){
+  const output=inside55.map((v,i)=>mod(v+sign*p55CoreCellGate.sourceKey[i]));
+  assert.deepEqual(output.map((v,i)=>mod(v-sign*p55CoreCellGate.sourceKey[i])),inside55);
+  p55CoreCellGate[sign<0?'minus':'plus']={ioc:ioc(output),runes:output};
+}
+assert.ok(Math.abs(p55CoreCellGate.minus.ioc-0.04318936877076412)<1e-14);
+assert.ok(Math.abs(p55CoreCellGate.plus.ioc-0.03875968992248062)<1e-14);
+
+
 function* perms(a,pos=0){if(pos===a.length){yield a.slice();return;}
   for(let i=pos;i<a.length;i++){
     [a[pos],a[i]]=[a[i],a[pos]];yield* perms(a,pos+1);[a[pos],a[i]]=[a[i],a[pos]];
@@ -401,4 +418,4 @@ assert.deepEqual(columnDiagnostics,[
   {n:5040,root8:197,root18:5040,root24:229,both8and24:9},
   {n:120,root8:7,root18:120,root24:19,both8and24:3}
 ]);
-console.log(JSON.stringify({status:'PASS',sources:['resources/cicada2014-openpuff-magic-squares.txt','resources/liber-primus/lp2-corpus.json'],modulus:q,expectedSums,determinants,eigenRoots,characteristicPolynomials,coreDeterminants,coreRoots,reflectedCornerPairs,gFromMirroredCorners,kFromMirroredCorners,sixPairs,equalizedFiveH,alignedState,innerHSequence,outerHSequence,title12AdditiveGate,p55GeometryH,matrixSimilarGate,sourceHChecks:{BFromFirstInnerSum,KFromMiddleInnerSum,gFromLastInnerDifference,firstDifferencePrediction,outerAFromFirstSum},p55DirectGate,commonGcdAscending:common,commonOf1033SquaresAscending:pair1033,sourceOnly:gFromSum===gFromDet?{gFromSum,gFromDet,aFromSums,firstDetAsGTimesSecond:mod(gFromSum*determinants[1]),thirdDet:determinants[2],sharedEigenvalue:24}:null,borrowedExternalChecks:{p15Prime:borrowedDhPrime,p8RomanB:borrowedRomanB,AFromGAndA,KFromB},outerDhTranscript,sourceTotients,sourcePrimeFromTotient,sourceOtherTotientResidue,allSourceDh,stage7ToP7Chapter,inverseCandidate:{sourceE,dhGroupOrder,inverseInGroup,geMod29:mod(gFromThreeDeterminants*sourceE),ge2ModOrder:(gFromThreeDeterminants*sourceE*sourceE)%dhGroupOrder},columnDiagnostics,classification:'exact arithmetic, unselected eigen/determinant opcode, no unknown LP2 plaintext'},null,2));
+console.log(JSON.stringify({status:'PASS',sources:['resources/cicada2014-openpuff-magic-squares.txt','resources/liber-primus/lp2-corpus.json'],modulus:q,expectedSums,determinants,eigenRoots,characteristicPolynomials,coreDeterminants,coreRoots,reflectedCornerPairs,gFromMirroredCorners,kFromMirroredCorners,sixPairs,equalizedFiveH,alignedState,innerHSequence,outerHSequence,title12AdditiveGate,p55GeometryH,matrixSimilarGate,sourceHChecks:{BFromFirstInnerSum,KFromMiddleInnerSum,gFromLastInnerDifference,firstDifferencePrediction,outerAFromFirstSum},p55DirectGate,p55CoreCellGate,commonGcdAscending:common,commonOf1033SquaresAscending:pair1033,sourceOnly:gFromSum===gFromDet?{gFromSum,gFromDet,aFromSums,firstDetAsGTimesSecond:mod(gFromSum*determinants[1]),thirdDet:determinants[2],sharedEigenvalue:24}:null,borrowedExternalChecks:{p15Prime:borrowedDhPrime,p8RomanB:borrowedRomanB,AFromGAndA,KFromB},outerDhTranscript,sourceTotients,sourcePrimeFromTotient,sourceOtherTotientResidue,allSourceDh,stage7ToP7Chapter,inverseCandidate:{sourceE,dhGroupOrder,inverseInGroup,geMod29:mod(gFromThreeDeterminants*sourceE),ge2ModOrder:(gFromThreeDeterminants*sourceE*sourceE)%dhGroupOrder},columnDiagnostics,classification:'exact arithmetic, unselected eigen/determinant opcode, no unknown LP2 plaintext'},null,2));
