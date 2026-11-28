@@ -99,6 +99,29 @@ THE ORIGIN -> first rune of each word
 p57 SHED -> 10 = PRIMUS.
 ```
 
+## Supplementary p47 terminal adjacency
+
+A separate, already selected p47 terminal/K cell has exact descriptor:
+
+```text
+[8,9] = DEVOTED / LIBER.
+```
+
+The p23 SHED result is the immediate next authenticated source index:
+
+```text
+10 = PRIMUS.
+```
+
+Therefore two independently selected objects concatenate numerically, without lexical aliasing, to the exact source run:
+
+```text
+[8,9] + [10]
+= DEVOTED LIBER PRIMUS.
+```
+
+Across all 87 p47 row/layer descriptor cells, the terminal/K cell is the only cell whose second coordinate is9, so this exact continuation is not shared by another p47 cell. This is a supplementary cross-object check; it does not select p23, authenticate the p47 rectangle retrospectively, or supply a body inverse.
+
 ## Frozen downstream checks
 
 A natural next consequence was frozen before inspecting physical p10:
