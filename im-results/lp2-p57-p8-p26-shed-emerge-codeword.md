@@ -75,6 +75,14 @@ DEVOTED=8 -> p8
 
 The raw p26 receiver itself has center8, independently closing the p8 return before language interpretation.
 
+## Minimal p56 page-body gate — Director #3507
+
+The codeword is a natural bounded candidate for p56's missing page body, so its exact bytes were charged without adding a password/URL theory. Four serializations were frozen: uppercase, lowercase and title-case ASCII/UTF-8 with single spaces, plus the five raw GP29 bytes `[28,8,27,1,13]`. Each was hashed under exactly seven 512-bit families already represented in repository p56 work: SHA-512, SHA3-512, BLAKE2b-512, pre-FIPS Keccak-512, Skein-512-512, Streebog-512 and Whirlpool.
+
+All seven empty-message known-answer vectors passed before the candidate comparison. The **28/28 exact full-digest comparisons miss** the original p56 target. This rejects only these exact minimal-body representations; it does not weaken the codeword's local p57→p8→p26 derivation and does not identify the p56 algorithm or missing page.
+
+Reproducer: [`sims/lp2_p26_p56_hash_candidate_sft.py`](../sims/lp2_p26_p56_hash_candidate_sft.py). Read-only GitHub Actions run [46161906678](https://github.com/FlareZ123/liber-primus/actions/runs/46161906678) passed.
+
 ## Limits
 
 The p26 receiver, its leading13/terminal13 equality, the p57 instruction, and the p8 center26 were all fixed before this composition. This supersedes only the claim that the p26 relocation lacks *any* first-party operation. The historical signed-vocabulary audit remains valid: p26 alone contains no explicit `rotate` instruction.
