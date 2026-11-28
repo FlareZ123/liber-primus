@@ -1,0 +1,24 @@
+{
+  "matrix": 1,
+  "d": 7,
+  "rowSum": 21,
+  "receiver": "original p33–39",
+  "N": 1680,
+  "F": 840,
+  "neq": 4,
+  "eq": 0,
+  "counts": [
+    {
+      "source": "Emerson",
+      "length": 321327,
+      "lo": 110000,
+      "hi": 220000,
+      "pair": 22825,
+      "rank": 87175,
+      "unresolved": 0,
+      "hit": 0
+    }
+  ],
+  "hits": [],
+  "truth": null
+}
