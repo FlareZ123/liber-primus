@@ -68,32 +68,40 @@ A maximally literal p55 reader is nevertheless testable. The original **17 p55 w
 
 All four originals re-encrypt **43/43** under their own fixed key streams, validating implementation but not plaintext. This rejects the simplest **scalar-additive p55 inner-page consumer** of the newly derived packets; it does not reject a genuinely source-selected nonadditive instruction, the p57 circumference clue itself, or the exact GP29 key-like source identities.
 
-### Literal 43-cell source tape (Agent32, 28 November): direct inner-page inverse fails
+### Original 43-cell source-tape regression (Agent32, 28 November): pre-existing negative made executable here
 
-The scalar/key-summary tests above leave one materially different, cheaper authored
-operation to charge: **use every printed number**, not the determinant or one
-eigenroot. The original 2014 5×5/7×7/5×5 squares become 3×3/5×5/3×3 after one
-p57-style circumference removal. Flatten those exact 43 interior cells in original
-row-major and square order, reduce each mod29, then align them **one-to-one**
-against the already fixed 43 strict word-interior runes on p55, without fitting
-a phrase, shift, phase, skip or word reshaping.
+**Prior-art correction:** the source-row-major 43-cell mod29 addition/subtraction
+gate is *not new*. It was already tested against the original p55 strict
+word interiors, with further prime-count and spiral variants, in
+[`sims/lp2_2014_square_inner43_p55_gate.cjs`](../sims/lp2_2014_square_inner43_p55_gate.cjs).
+The stronger independent
+[`sims/lp2_2014_square_core_allsecret_additive_sft.cjs`](../sims/lp2_2014_square_core_allsecret_additive_sft.cjs)
+also excluded the entire **stationary** additive key class
+`K_i=f(original core entry)` under its declared source-native language
+controls, not just literal numbers mod29. These pre-existing results must
+take precedence over any novelty implied by the following re-execution.
 
-| Full original core-cell gate | 43-rune native IoC | GP transliteration of all 43 trial interiors |
+The present combined three-square SFT previously referenced its p55
+transcription **before initialization**, causing a Node temporal-dead-zone
+failure and blocking its original-source p55 claims. Agent32 moved the
+declaration ahead of its first call and added a specific duplicate-but-useful
+regression checking the **unchanged 43 original core numbers** in source
+3×3/5×5/3×3 order. Each original p55 strict word-interior rune is paired
+with exactly one printed source cell; no fitted shift, phase, skip or word
+reshape enters.
+
+| Previously studied direct cell mask | 43-rune native IoC | Trial GP transliteration |
 | --- | ---: | --- |
-| Subtract each unchanged source core cell (mod29) | **0.0431893688** | `MROEAYLHEBXXJJEAMAEWEAXXJOXLMDXPIAJBUNGGBBSGGRYOE` |
-| Add each unchanged source core cell (mod29) | **0.0387596899** | `MTTHBLPBUBAEPEBNGMGOIATHEAFIAOCWOEIDIBBAFOIATMEOXOGAEX` |
+| Subtract raw source core cell mod29 | **0.0431893688** | `MROEAYLHEBXXJJEAMAEWEAXXJOXLMDXPIAJBUNGGBBSGGRYOE` |
+| Add raw source core cell mod29 | **0.0387596899** | `MTTHBLPBUBAEPEBNGMGOIATHEAFIAOCWOEIDIBBAFOIATMEOXOGAEX` |
 
-Both literal pointwise maps are reversible and re-encrypt all **43/43**
-original interior runes exactly; neither returns coherent native-GP plaintext.
-The attractive higher subtraction IoC remains only a **43-character statistic**,
-not a decryption, and the original 2014 clues do not authorize additive
-entrywise transfer to p55. This excludes the *literal 43-cell additive* consumer
-without rejecting nonadditive matrix operations or the exact source-key
-identities above. The same source-first SFT now repairs a declaration-order bug
-that previously made its p55 checks unexecutable; its original-squares,
-determinants, inner-H, H-mirror, similarity, pointwise, and all other assertions
-passed on original GitHub CI: [read-only Node22 run 46157917024](https://github.com/FlareZ123/liber-primus/actions/runs/46157917024).
-The runner artifact includes the exact source key and 43 recovered trial values.
+Both reversible trial values re-encrypt all **43/43** runes but are
+non-prose; IoC 0.0432 on just43 characters is not a new decipherment.
+The substantive change here is **correct execution of the consolidated
+original 2014 square source calculation**, not discovery of a previously
+untested additive cipher. All this script's assertions now pass in
+[original-source Windows Node22 CI run 46157917024](https://github.com/FlareZ123/liber-primus/actions/runs/46157917024),
+with machine-readable outputs in the workflow artifact.
 [Reproducer](../sims/lp2_2014_three_square_dh_spectral_bridge_sft.cjs).
 
 ### A simpler mirror-difference route: recovering g and K without spectral algebra
