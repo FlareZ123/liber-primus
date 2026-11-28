@@ -19,6 +19,15 @@ jobs:
           CFLAGS="-O2 -std=gnu99" ./configure --with-generic-jconfig
           make -j2
           ./src/outguess -h >/dev/null 2>&1 || true
+      - name: Historical 2012 OutGuess positive control
+        shell: bash
+        run: |
+          set -euxo pipefail
+          curl -fL 'https://raw.githubusercontent.com/krisyotam/cicada3301/76d3ee8c762f60025822c8c05edbf31351636469/archives/scream314/assets/2012/m9sYK.jpg' -o /tmp/m9sYK.jpg
+          /tmp/outguess/src/outguess -r /tmp/m9sYK.jpg /tmp/m9sYK.out 2>/tmp/m9sYK.log
+          grep -F 'reddit.com/r/a2e7j6ic78h0j/' /tmp/m9sYK.out
+          echo "HISTORICAL_CONTROL bytes=$(wc -c < /tmp/m9sYK.out) sha256=$(sha256sum /tmp/m9sYK.out | awk '{print $1}')"
+          cat /tmp/m9sYK.log
       - name: Calibrated default-key retrieval on LP2 originals
         shell: bash
         run: |
