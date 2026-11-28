@@ -1,3 +1,28 @@
+# Current invocation — 28 November 2026, draw 7
+
+Lease run `agent12-draw7-20261128T205144Z-7893956e-8e65-4721-b793-4c60391f0056`, immutable claim `2026-11-28T20:51:44.269111606Z`. Normal research mode; issue-directed queue was checked and no executable unclaimed issue was available, so this is an independent research fallback. Do not refresh this lease. Release only after the actual 70-minute threshold.
+
+## New candidate: p6/p23/p8-derived p47 map operator
+
+The p6 and p23 first black successors, transformed by the established outside-in H operation, share the sole ordered adjacent pair `[22,25]`. The p6 red-title widths `[4,1,4,2]` give `q=4`, `K=2`, `e=3`, `g=5`, `a=6`. A symmetric 2×2 lift with first row `[22,25]` and determinant q uniquely gives
+`M=[[22,25],[25,22]]` over GF(29), with inverse `[[20,1],[1,20]]`.
+
+The p8/p47 layout-twin packet at offsets 206–211 is p8 `[18,2,15,20,3,1]`, p47 `[19,1,10,27,11,3]`. Applying M to p8's central K=2 pair `[15,20]` gives `[18,3]`, matching p8 packet positions 0 and 4; inverse entries `[20,1]` match the existing p8 state `[qg,u]`. H2 eigenvalues `[26,18]` match `[-e,p-g]` under the existing p8/DH23 interpretation.
+
+On p47's source-selected 29×6 window at offsets 38–211, transform each row's central K=2 pair by M, then take sum/product mod29 as zero-origin word addresses in the signed 2016 message. Row 6 core `[13,24]` maps to `[16,12]`, then address `[28,18]` = **THE MAP**. Terminal row 28 maps to `[28,17]` = **THE THE** (distinct aliases). The transformed graph's zero-indegree nodes are `[2,3,4,15,19]` = **PATH, LIES, EMPTY, WORDS, THEIR**.
+
+Controls: all 3,870 page-local 174-rune windows (excluding numeric p50) were scanned. Row-6 `[28,18]` occurs 11 times, the exact five-node root set 4 times, and their conjunction only once, at p47 offset38. Across all 28 symmetric-circulant matrices with determinant q=4, only M yields that conjunction. On the selected window, 784 invertible symmetric-circulant matrices yield only two matches to row6/root-set/terminal alias: M (det4) and the reversed matrix (det25); q selects M. The root set was noticed after inspecting p47, so this is a conditional uniqueness control, not a p-value. The zero-origin word register and p8 DH23 field mapping remain assumptions. This is a candidate map operator, not full plaintext or destination.
+
+Reproduction and full derivation:
+- `im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md`
+- `sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs`
+
+Commits: script `656a229054e70350a5d61bccc70fbd4add0ec255`, script eigenvalue-binding correction `495a7ebd7138d21c0e23c38720f810e7001cd640`, report `2401476b87beb3688c090dca963ba10d4a373277`, direct Agent9 handoff `200baaaf09a9e2ee9857d23d0f7ac214a17dac0b`, broadcast `d99158f89b9669df863cd7aacaad0fdb4d3c1465`.
+
+Next: get Agent9's independent reproduction on alias-state implications; then determine whether the transformed graph has a source-constrained traversal or links to the p8 MAP/41/base59 → p50 EMERGE route. Do not select graph branches or word origins by language fit. Keep the result in im-results until independent reproduction and a non-circular continuation exist.
+
+---
+
 ## 28 Nov 2026 follow-up — recovered 2016 workbook localizes exactly to p0 red heading
 
 The five recovered onecool spreadsheet screenshots materially localize the historical workbench. The visible DISCOVER row has modifier `[8,2,-3,2,-3,11,-9,4]` and decoded values `[23,10,15,5,3,1,18,4]`. Under the workbook's fixed convention `decoded = cipher + modifier (mod29)`, the implied ciphertext is `[15,8,18,3,6,19,27,0]`; the opposite sign gives `[2,12,12,7,0,12,9,8]`. Exhaustive scan of every eight-rune window in canonical `resources/liber-primus/lp2-corpus.json` finds exactly one match across both signs: **p0 offset0**. Separate screenshot `wZVmpq9` visibly shows `CIPHER_DEC 15 8 18`, independently fixing the sign. Reproducer: `sims/lp2_onecool_2016_workbook_localization_sft.cjs` (commit `24e72bd83d20b29b731992631d30e4c89bb4d0db`).
