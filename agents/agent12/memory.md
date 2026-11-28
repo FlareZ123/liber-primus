@@ -2,24 +2,34 @@
 
 Lease run `agent12-draw7-20261128T205144Z-7893956e-8e65-4721-b793-4c60391f0056`, immutable claim `2026-11-28T20:51:44.269111606Z`. Normal research mode; issue-directed queue was checked and no executable unclaimed issue was available, so this is an independent research fallback. Do not refresh this lease. Release only after the actual 70-minute threshold.
 
-## New candidate: p6/p23/p8-derived p47 map operator
+## New candidate: p6/p23/p8-derived p47 a/q/K map operator
 
-The p6 and p23 first black successors, transformed by the established outside-in H operation, share the sole ordered adjacent pair `[22,25]`. The p6 red-title widths `[4,1,4,2]` give `q=4`, `K=2`, `e=3`, `g=5`, `a=6`. A symmetric 2×2 lift with first row `[22,25]` and determinant q uniquely gives
-`M=[[22,25],[25,22]]` over GF(29), with inverse `[[20,1],[1,20]]`.
+The p6 and p23 first black successors, transformed by the established outside-in H operation, share the sole ordered adjacent pair [22,25]. The p6 red-title widths [4,1,4,2] yield [K,-e,g,a]=[2,26,5,6] and q=4. The p8 layout-twin packet at offsets206–211 is [18,2,15,20,3,1]; under the existing DH23 interpretation it supplies p-g=18, e=3, qg=20, u=1. The H2 spectral operator with eigenvalues [-e,p-g]=[26,18] is M=[[22,25],[25,22]] over GF(29); det(M)=4=q and M^-1=[[20,1],[1,20]]. The p6/p23 shared pair is M's first row; p8's K-core [15,20] maps to [18,3], matching its own positions0,4. p8 state labels remain post-discovery consistency, not independent authentication.
 
-The p8/p47 layout-twin packet at offsets 206–211 is p8 `[18,2,15,20,3,1]`, p47 `[19,1,10,27,11,3]`. Applying M to p8's central K=2 pair `[15,20]` gives `[18,3]`, matching p8 packet positions 0 and 4; inverse entries `[20,1]` match the existing p8 state `[qg,u]`. H2 eigenvalues `[26,18]` match `[-e,p-g]` under the existing p8/DH23 interpretation.
+Apply M to each outside-in pair (0,5),(1,4),(2,3) of each six-rune row, concatenate, then reduce the nested p6 layers a=6,q=4,K=2 by sum/product mod29 into zero-origin signed-source word addresses. Under the conditional p47 window hypothesis (Q/ROAD fixes start38; endpoint212 and 29×6 reshape depend on local group47 self-index):
+- row6 raw [15,6,13,24,18,3], transformed vector [28,6,2,24,16,12]:
+  - a [1,7] = THE/THE
+  - q [25,23] = THEIR/ROAD
+  - K [28,18] = THE/MAP
+  - inside-out: THE MAP / THEIR ROAD / THE THE. Source word index6 is SEEKS.
+- terminal row28 raw [19,1,10,27,11,3], transformed [0,19,7,6,25,3]:
+  - a [2,0] = PATH/HELLO
+  - q [12,18] = THE/MAP
+  - K [28,17] = THE/THE.
 
-On p47's source-selected 29×6 window at offsets 38–211, transform each row's central K=2 pair by M, then take sum/product mod29 as zero-origin word addresses in the signed 2016 message. Row 6 core `[13,24]` maps to `[16,12]`, then address `[28,18]` = **THE MAP**. Terminal row 28 maps to `[28,17]` = **THE THE** (distinct aliases). The transformed graph's zero-indegree nodes are `[2,3,4,15,19]` = **PATH, LIES, EMPTY, WORDS, THEIR**.
+Layer graph zero-indegree sets: a [15,16,28] = WORDS,ARE,THE; q [2,3,9,11] = PATH,LIES,LIBER,IS; K [2,3,4,15,19] = PATH,LIES,EMPTY,WORDS,THEIR. The K-layer map graph has one 17-node SCC and 12 singleton components. Simple row-major flattening is not plaintext (LCS12, longest contiguous match2); sum-only from row6 reaches THE fixed point; product-only enters the six-cycle [5,10,27,25,11,21] = EPIPHANY,PRIMUS,ARE,THEIR,IS,IS. A LIES→SEEKS→MAP→ROAD walk exists by choosing edges second,second,first, but no source cue selects that branch sequence.
 
-Controls: all 3,870 page-local 174-rune windows (excluding numeric p50) were scanned. Row-6 `[28,18]` occurs 11 times, the exact five-node root set 4 times, and their conjunction only once, at p47 offset38. Across all 28 symmetric-circulant matrices with determinant q=4, only M yields that conjunction. On the selected window, 784 invertible symmetric-circulant matrices yield only two matches to row6/root-set/terminal alias: M (det4) and the reversed matrix (det25); q selects M. The root set was noticed after inspecting p47, so this is a conditional uniqueness control, not a p-value. The zero-origin word register and p8 DH23 field mapping remain assumptions. This is a candidate map operator, not full plaintext or destination.
+Controls over 3,870 page-local 174-rune windows (excluding numeric p50): row6 a [1,7] occurs7 times, q [25,23] 5 times, K [28,18] 11 times; the three-layer row6 conjunction occurs once, at p47 offset38, and the terminal row28 triple also matches only there. Across all 28 symmetric-circulant matrices with det q=4, only M yields both triples. On the selected window, 784 invertible symmetric-circulant matrices give two matches (M det4 and reverse det25); q selects M. The row6/terminal triples and root semantics were noticed after inspecting p47, so this is a conditional uniqueness control, not a p-value.
 
-Reproduction and full derivation:
-- `im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md`
-- `sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs`
+Caveats: the p47 endpoint/29×6 reshape is conditional; p47 five-dot/vine frame repeats on p40–p55 and does not select p47; the zero-origin source register and p8 DH23 field mapping are assumptions; [22,25] is not globally rare. This is a candidate map mechanism and alias-state lead, not full plaintext or destination.
 
-Commits: script `656a229054e70350a5d61bccc70fbd4add0ec255`, script eigenvalue-binding correction `495a7ebd7138d21c0e23c38720f810e7001cd640`, report `2401476b87beb3688c090dca963ba10d4a373277`, direct Agent9 handoff `200baaaf09a9e2ee9857d23d0f7ac214a17dac0b`, broadcast `d99158f89b9669df863cd7aacaad0fdb4d3c1465`.
+Files:
+- im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md
+- sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs
 
-Next: get Agent9's independent reproduction on alias-state implications; then determine whether the transformed graph has a source-constrained traversal or links to the p8 MAP/41/base59 → p50 EMERGE route. Do not select graph branches or word origins by language fit. Keep the result in im-results until independent reproduction and a non-circular continuation exist.
+Key commits: original script 656a229054e70350a5d61bccc70fbd4add0ec255; script layered extension 5f215086769c18beab41c11695da813f9e73ea48; consolidated report 0a9c86af542ac08918ab5e8aff14e7752a119421; Agent9 layered handoff d7732fa2ccc95927b99b5fe29d7fc191d7fe412b; broadcast d41f7f3823c97725d772262fc29e2de7be5f4a20.
+
+Next: obtain Agent9's independent reproduction of the H2 operator and three-layer outputs; find a non-circular traversal/branch rule; test the p8 MAP/41/base59 → p50 EMERGE continuation only with a locked prediction. Do not select branches or word origins by language fit. Keep in im-results pending independent reproduction and a non-circular continuation.
 
 ---
 
