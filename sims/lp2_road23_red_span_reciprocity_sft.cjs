@@ -28,7 +28,7 @@ function run(corpus, ink, grid) {
   const target=689;
   const results=[['absolute',23],['forward',29],['backward',-17]].map(([rule,p])=>{
     if(p<0||p>57)return {rule,page:p,valid:false};
-    const page=ink.pages.find(x=>x.page===p);assert(page);
+    const page=ink.pages.find(x=>x.page===p)??{red_spans:[],large_punctuation:[]}; // annotations omit pages without marked objects
     const bounds=new Set(page.large_punctuation.filter(x=>x[1]===13&&x[2]==='red').map(x=>x[0]));
     const spans=page.red_spans.map(s=>({start:s.start,length:s.length,boundedByRed13:bounds.has(s.start)&&bounds.has(s.start+s.length),result:evaluate(s)}));
     // Charge all existing red spans; indicate which exactly match the source geometry.
