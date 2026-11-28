@@ -7,6 +7,9 @@ const root = path.resolve(__dirname, '..');
 const ink = JSON.parse(fs.readFileSync(
   path.join(root, 'resources', 'liber-primus', 'lp2-ink-annotations.json'), 'utf8'
 ));
+const corpus = JSON.parse(fs.readFileSync(
+  path.join(root, 'resources', 'liber-primus', 'lp2-corpus.json'), 'utf8'
+));
 
 const MOD = 29;
 const mod = (x) => (x % MOD + MOD) % MOD;
@@ -89,6 +92,36 @@ assert.deepEqual([
   mod(spanOnlyResidues[1]+spanOnlyResidues[0]),
 ],[state.e,state.B]);
 
+
+// The morphology-selected span-only pair has a fixed length transition.
+const p8=corpus.pages.find((page)=>page.page===8);
+const p40=corpus.pages.find((page)=>page.page===40);
+assert(p8&&p40);
+const p8Red=ink.pages.find((page)=>page.page===8).red_spans[0].length;
+const p40Red=ink.pages.find((page)=>page.page===40).red_spans[0].length;
+const p8Body=p8.indices.length-p8Red;
+const p40Body=p40.indices.length-p40Red;
+const p8p40Transition={
+  full:[p8.indices.length,p40.indices.length],
+  fullResidues:[p8.indices.length%MOD,p40.indices.length%MOD],
+  red:[p8Red,p40Red],
+  body:[p8Body,p40Body],
+  bodyResidues:[p8Body%MOD,p40Body%MOD],
+  fullDrop:p8.indices.length-p40.indices.length,
+  redDrop:p8Red-p40Red,
+  bodyDrop:p8Body-p40Body,
+};
+assert.deepEqual(p8p40Transition.full,[255,231]);
+assert.deepEqual(p8p40Transition.fullResidues,[state.p,MOD-1]);
+assert.deepEqual(p8p40Transition.red,[state.q+state.A,state.A]);
+assert.deepEqual(p8p40Transition.body,[243,223]);
+assert.deepEqual(p8p40Transition.bodyResidues,[11,state.q*state.g]);
+assert.equal(mod(state.A*11),1);                           // 11=A^-1
+assert.equal(p8p40Transition.fullDrop,MOD-state.g);        // 24=-g mod29
+assert.equal(p8p40Transition.redDrop,state.q);             // 4
+assert.equal(p8p40Transition.bodyDrop,state.q*state.g);    // 20
+assert.equal(p8Body,state.e**state.g);                     // 243=3^5
+
 console.log(JSON.stringify({
   visibleRedPages,
   redPageCount:visibleRedPages.length,
@@ -105,5 +138,6 @@ console.log(JSON.stringify({
   completeRedRuneCount:redRuneCount,
   completeRedRuneCountBase29:[Math.floor(redRuneCount/MOD),redRuneCount%MOD],
   redFeatureContingency:{bothPages,spanOnlyPages,punctuationOnlyPages,neitherPages,spanOnlyResidues},
+  p8p40Transition,
   state,
 },null,2));
