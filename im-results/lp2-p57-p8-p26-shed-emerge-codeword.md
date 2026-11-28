@@ -75,6 +75,21 @@ DEVOTED=8 -> p8
 
 The raw p26 receiver itself has center8, independently closing the p8 return before language interpretation.
 
+## P50/DH23 state cross-lock
+
+The same source-selected emerged readout now has a non-linguistic downstream consumer. Under the established base60 p50 pointer map, SHED's outside-in pairs have first-convergence depths
+
+```text
+28 / 13 -> meet150 at depths [1,3] = [u,e], difference K=2
+ 8 /  1 -> meet175 at depths [6,2] = [a,K], difference q=4
+```
+
+while the untouched center27, followed for the pre-existing depth `-b=14`, lands on **76**, independently established as p49's recursive-core sum. The next pointer is p49 start114 and K=2 more edges reach115=GP-prime(WITHIN), whose printed p50 token is literal `47`.
+
+A matched census applies the identical one-position EMERGE rotation to all **318** page-local five-rune groups and both live p50 radices. Only p26/base60 and one p9/base59 group match the exact pair-depth signature; requiring the independent center `-b -> p49 core76` handoff leaves **p26/base60 alone among 636 group×radix cases**. Because this signature was recognized after the p26 and p47/p49 structures were known, classify it as a strong post-discovery navigation/state cross-lock, not held-out plaintext evidence.
+
+Full evidence and reproducer: [p26 EMERGE → p50 state cross-lock](lp2-p26-emerge-p50-state-crosslock.md) · [SFT](../sims/lp2_p26_emerge_p50_state_crosslock_sft.cjs).
+
 ## Minimal p56 page-body gate — Director #3507
 
 The codeword is a natural bounded candidate for p56's missing page body, so its exact bytes were charged without adding a password/URL theory. Four serializations were frozen: uppercase, lowercase and title-case ASCII/UTF-8 with single spaces, plus the five raw GP29 bytes `[28,8,27,1,13]`. Each was hashed under exactly seven 512-bit families already represented in repository p56 work: SHA-512, SHA3-512, BLAKE2b-512, pre-FIPS Keccak-512, Skein-512-512, Streebog-512 and Whirlpool.
