@@ -1,0 +1,304 @@
+{
+  "input": "resources/liber-primus/lp2-corpus.json",
+  "inputBlob": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+  "packedLength": 12956,
+  "fnv1a32": 4267951341,
+  "localSourceSha256": "23ae03bca4b69605e760cb458bab9605633bdfa0345d5165364b21be1d8918e7",
+  "codeCommit": "67b06e74f47d329d5aee76c57322f97137858488",
+  "execution": "local g++14.2, AVX512BW, four OpenMP threads; scalar comparison and planted count tests passed",
+  "oppositeMaskRegression": {
+    "D": [
+      19,
+      4,
+      1,
+      0,
+      28,
+      2,
+      4,
+      0
+    ],
+    "sumTopTwoIndependentMaxima": 1266,
+    "exactTopTwo": 1184
+  },
+  "nativeFloor": 2533,
+  "rows": [
+    {
+      "Z": 7,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 0,
+      "legal": 0,
+      "upper": -1,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 11,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 4147,
+      "legal": 0,
+      "upper": -1,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 13,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 5184,
+      "legal": 0,
+      "upper": -1,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 15,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 76,
+      "legal": 0,
+      "upper": -1,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 19,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 63870,
+      "legal": 23,
+      "upper": 1271,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 21,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 3707,
+      "legal": 54,
+      "upper": 1317,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 23,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 62,
+      "upper": 1242,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 25,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 75046,
+      "legal": 12,
+      "upper": 1291,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 27,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 10,
+      "upper": 1258,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 29,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 93,
+      "upper": 1242,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 31,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 1,
+      "upper": 1126,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 37,
+      "nonzero": 5,
+      "rings": 593460,
+      "independent": 6825,
+      "legal": 73,
+      "upper": 1285,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 39,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 1294,
+      "upper": 1268,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 43,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 2173,
+      "upper": 1289,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 45,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 1950,
+      "legal": 142,
+      "upper": 1272,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 47,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 360,
+      "upper": 1199,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 51,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 4616,
+      "legal": 24,
+      "upper": 1232,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 53,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 21196,
+      "legal": 240,
+      "upper": 1287,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 55,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 91,
+      "upper": 1205,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 59,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 185,
+      "upper": 1211,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 61,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 304,
+      "upper": 1194,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 63,
+      "nonzero": 2,
+      "rings": 28,
+      "independent": 28,
+      "legal": 10,
+      "upper": 1102,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 85,
+      "nonzero": 4,
+      "rings": 21196,
+      "independent": 504,
+      "legal": 24,
+      "upper": 1276,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 87,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 135,
+      "upper": 1237,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 91,
+      "nonzero": 3,
+      "rings": 756,
+      "independent": 756,
+      "legal": 268,
+      "upper": 1233,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 95,
+      "nonzero": 2,
+      "rings": 28,
+      "independent": 28,
+      "legal": 20,
+      "upper": 1124,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 111,
+      "nonzero": 2,
+      "rings": 28,
+      "independent": 28,
+      "legal": 23,
+      "upper": 1153,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 119,
+      "nonzero": 2,
+      "rings": 28,
+      "independent": 28,
+      "legal": 10,
+      "upper": 1134,
+      "upperAboveNativeFloor": 0
+    },
+    {
+      "Z": 255,
+      "nonzero": 0,
+      "rings": 1,
+      "independent": 1,
+      "legal": 1,
+      "upper": 974,
+      "upperAboveNativeFloor": 0
+    }
+  ],
+  "total": {
+    "masks": 29,
+    "tested": 4371585,
+    "independent": 298506,
+    "legal": 5632,
+    "upper": 1317
+  },
+  "bestD": [
+    0,
+    20,
+    0,
+    27,
+    0,
+    7,
+    23,
+    10
+  ]
+}
