@@ -1,3 +1,11 @@
+## 2026-11-28 draw6 — Director #3514 terminal-frame five-position selector gate
+
+**Closed #3514 under its live retitled criteria.** The Director issue changed during the run from a chapter-clock audit to: identify one unique five-position textual operand on each p40–p55 page from original layout, else stop. Re-read live body and reconciled result.
+
+Source geometry: exact p40–p55 frame; right five-dot cluster x≈1975..2033 is wholly outside frozen central text x=720..1640, spans only y≈1476..1540 (63.69px), and intersects at most one central text band on every framed page. Thus it does not register five lines/columns. Detected central bands vary 5..13 and only p55 has exactly five; punctuation-event, red-span, and large-mark counts likewise do not provide five items per page. Therefore the artwork is a genuine full5→inner3 SHED icon but **does not uniquely select a five-position text receiver**. Stop before rune values; arbitrary five-rune windows/per-page offsets are not licensed.
+
+Supporting old-boundary audit remains negative for cipher reset: p39/p40 share RGB quantization; p40–p55 crosses two JPEG regimes; p55/p56 share the same RGB regime though frame exits; source-visible rune/line/red/punctuation series have no constant-step page clock. Reconciled report+SFT atomic commit `1ab9b83b90a1c1f9dea2c9a076a74312d97ad2a6`: `im-results/lp2-p40-p55-frame-chapter-reset-gate.md`, `sims/lp2_p40_p55_frame_chapter_reset_sft.py`. Earlier commits `c20d62d...`/`743556c...` were the pre-retitle chapter-clock version and are superseded by 1ab9b83.
+
 ## 2026-11-28 draw6 — terminal frame is a source-visible SHED icon
 
 Independent continuation after #3504 materially sharpened the terminal artwork. Fixed reflected dot coordinates on p47 show **right 11111 / left 01110**. For thresholds 96–200 the two outer left positions have zero dark pixels; three inner positions match their right partners. The exact paired crops repeat byte-for-byte on every p40–p55 page and nowhere p0–p39. This is literally a one-step circumference removal on a five-position row and independently echoes solved p57 `SHED OUR OWN CIRCUMFERENCES / FIND THE DIVINITY WITHIN`.
