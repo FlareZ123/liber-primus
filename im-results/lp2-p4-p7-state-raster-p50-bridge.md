@@ -86,7 +86,7 @@ The distances are again exact state expressions: `16=2^q` and `9=e^2`.
 
 Under **base60**, neither selected cell terminates at a fixed 189 sink: cell163 enters the known base60 cycle, while cell254 passes through 189 and continues into that cycle.
 
-Therefore the two independently selected red coordinates jointly choose **base59 as the only global codec that sends both to the same fixed sink189**.
+Across the full table, this convergence is **not selector-specific**: all 256 physical starts reach fixed sink189 under base59, while none terminate at a fixed 189 under base60. Therefore convergence itself is only a global codec property. The selector-specific observations are the untouched token values (`81/82=e^q/(e^q+1)` and `186/189`) and, under the already-live base59 pointer graph, the exact selected distances `16=2^q` and `9=e^2`.
 
 ## Consequence
 
@@ -104,7 +104,7 @@ p40 berries/red
  -> base59 sink189
 ```
 
-This is a materially stronger causal path than a standalone numerical coincidence: every handoff is selected by a prior artifact, the p4–p7 raster equations recover established state fields, and the resulting p50 cells select the same root/sink system already found through independent table work.
+This remains a materially stronger causal path than a standalone numerical coincidence because every handoff is selected by a prior artifact and the p4–p7 raster equations recover established state fields. However, the p50 sink convergence must not be counted as an independent selector: it is universal under base59. The new p50 evidence is the two physical cell selections, their state-valued dual-radix tokens, and their state-exact base59 distances.
 
 It still does **not** decrypt unknown body text. The next useful question is what the two sink distances `[16,9]=[2^q,e^2]`, or the first-hop packets `[81,82]` and `[186,189]`, instruct the solver to do at sink189. No phase/key search is licensed yet.
 
