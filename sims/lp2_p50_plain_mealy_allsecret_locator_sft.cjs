@@ -25,9 +25,9 @@ function experiment(raw,opt={}){
   // Historic short chapters can be evaluated independently and as a concatenation.
   D.push(Uint8Array.from([...D[4],...D[5],...D[6]]));names.push('Crowley I–III joined');
   const radix=opt.radix??60,pack=opt.pack??0,clock=opt.clock??'global';
-  const alphabet=grid.alphabet;
+  const alphabet=radix===59?grid.alphabet.replace('f',''):grid.alphabet;
   const bytes=radix===60?grid.bytes:grid.pages.flatMap(p=>p.tokens.map(t=>radix*alphabet.indexOf(t[0])+alphabet.indexOf(t[1])));
-  if(bytes.some(x=>x<0||x>255))throw Error('table value');
+  if(bytes.length!==256||bytes.some(x=>x<0||x>255)||radix===59&&grid.pages.some(p=>p.tokens.some(t=>t.includes('f'))))throw Error('table value');
   const next=Uint8Array.from(bytes,b=>pack===0?b>>>5:b&7);
   const pageStarts=new Uint8Array(C.length);let off=0;
   for(const p of pages){pageStarts[off]=1;off+=p.indices.length;}
