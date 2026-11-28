@@ -287,6 +287,46 @@ assert.equal(Kserver, KfromLength);
 const recovered = { p, g, a, b, A, B, K: Kserver, e };
 assert.deepEqual(recovered, { p: 23, g: 5, a: 6, b: 15, A: 8, B: 19, K: 2, e: 3 });
 
+// Cross-mechanism closure. The recovered e selects the p55 MAP start inside
+// the p47 Q/ROAD edge; recovered g and K then drive the pre-existing p55/p49
+// MAP nesting back to literal token47.
+assert.equal(advance(p47Edge.first_state, e), 133);
+assert.deepEqual(
+  edges.filter((edge) => {
+    let state = edge.first_state;
+    for (let step = 0; step <= edge.first.values.length; step += 1) {
+      if (state === 133) return true;
+      state = nextRoad(state);
+    }
+    return false;
+  }).map((edge) => edge.first.first),
+  [{ page: 47, local: 38 }],
+);
+
+/** @param {number} start @param {number} depth */
+function advanceMap60(start, depth) {
+  const states = [start];
+  for (let step = 0; step < depth; step += 1) {
+    assert.ok(start >= 0 && start < 256);
+    start = grid.bytes[start];
+    states.push(start);
+  }
+  return states;
+}
+
+assert.equal(grid.pages.flatMap((page) => page.tokens)[38], "2D");
+assert.equal(grid.bytes[38], 133);
+const p55ByG = advanceMap60(133, g);
+assert.deepEqual(p55ByG, [133, 141, 46, 199, 47, 76]);
+
+const p49CoreSum = p55ByG.at(-1);
+assert.equal(p49CoreSum, 76);
+const p49Start = grid.bytes[p49CoreSum];
+assert.equal(p49Start, 114);
+const p49ByK = advanceMap60(p49Start, Kserver);
+assert.deepEqual(p49ByK, [114, 197, 115]);
+assert.equal(tokens[p49ByK.at(-1)], "47");
+
 console.log(JSON.stringify({
   schema: "lp2-q-road-bookend-p47-dh-handoff-v1",
   classification: "source-only navigation/state recovery; no plaintext or body cipher",
@@ -327,8 +367,16 @@ console.log(JSON.stringify({
     self_bracketed_four_rune_words: selfBracketed.length,
     four_rune_inverse_interior_mod22: inverseInterior22.length,
     recovered_DH23_state: recovered,
+    state_depth_closure: {
+      e_road_landing: advance(p47Edge.first_state, e),
+      p55_map_by_g: p55ByG,
+      p49_core_sum: p49CoreSum,
+      p49_start: p49Start,
+      p49_map_by_K: p49ByK,
+      final_token: tokens[p49ByK.at(-1)],
+    },
   },
   decision:
-    "The duplicated p27/p55 Q/ROAD edge uniquely continues into the p47:38 Q/ROAD edge at state690. The selected p47 pair is the corpus-unique four-rune [1,...,own-length] envelope and its ordinary descriptors reconstruct the fixed DH23 register under the pre-existing q->g relation. This is state/navigation recovery, not plaintext.",
+    "The duplicated p27/p55 Q/ROAD edge uniquely continues into the p47:38 Q/ROAD edge at state690. The selected p47 pair reconstructs the fixed DH23 register; e=3 lands on the independently fixed p55 MAP start133, g=5 reaches p49 core sum76, and K=2 from p49 start114 reaches WITHIN115 whose token is literal47. This closes a source-typed p47 state loop without plaintext.",
 }, null, 2));
-console.log("SFT PASS: bookend -> state690 -> p47 ROAD -> DH23 packet");
+console.log("SFT PASS: bookend -> p47 ROAD -> DH23 packet -> p55/p49 MAP -> literal47");
