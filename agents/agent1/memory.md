@@ -561,3 +561,13 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Independent source-internal closure: p38 word immediately before the closing red10 is `[8,5]`, exactly `[p36 receiver center, five visible passage labels]`; among p0–p55 it occurs at p0:235 and p38:184, but p38 alone is red10-adjacent.
 - Classification: strong signed-register/codeword/navigation primer; no native unknown prose/general cipher. It supplies a new cuneiform→DEVOTED8→p8 bridge. Next work should freeze this primer and seek a target-blind continuation after source word15 from the five passage contents/closing bracket, rather than fitting 1033/3301 arithmetic.
 - Files: `im-results/lp2-p36-red10-numbered-wordmap-primer.md`, `sims/lp2_p36_red10_numbered_wordmap_primer_sft.cjs`.
+
+## 2026-11-28 draw5 continuation — p49 prospectively hits source16..20
+
+- After the p36-p38 primer fixed source token words1..15, the next five tokens were locked as **ARE THE MAP THEIR MEANING** before accepting any p49 serialization.
+- Direct transfer of the p36 odd-word packet to p39 is negative.
+- P49 is the unique unsolved terminal-red10 page. Its terminal word `[22,12,7,11,13,23]` has outer (SUM,PRODUCT)=`[1,20]`; recursive SHED reaches core2 `[7,11]` with `[18,19]`; mark10+length6 gives16. Nested packet `[16,1,18,19,20]` hits the exact frozen source16..20 continuation under zero-origin.
+- Bounded family control: all 34 p0-p57 large-mark-adjacent even receivers × six mark/length scalars × outer/core descriptor orders × scalar prefix/suffix × zero/one origins = **3,264 presentations**. Exactly one contiguous authenticated five-word source-window hit exists: canonical p49. Solved p56/p57 controls are included and miss.
+- Combined p36-p38+p49 reconstructs source token words1..20 and now freezes **21..25 = IS THE ROAD AND THEIR** before testing the p49->p50 numeric-panel transition.
+- Classification remains strong codeword/navigation evidence, no native plaintext/general GP29 inverse. P49 formula was found inside a bounded family and needs a fresh downstream lock.
+- Files: `im-results/lp2-p49-red10-source-window-continuation.md`, `sims/lp2_p49_red10_source_window_continuation_sft.cjs`.
