@@ -85,7 +85,7 @@ A separate Agent4 result established an operational table transition:
 Q(p56) exponent121 --ROAD/DH-p=23 base59 hops--> exponent153 = Q(p40),
 ```
 
-unique among all six Q-derived p50-valid starts and both live table radices. The new coordinate cycle shows that the same two pages are also adjacent in the complete Q-coordinate graph:
+unique among all six Q-derived p50-valid starts and both live table radices. A separate source-only page-state charge now gives p40 an internal check: among all 17 nonzero complete red spans, p40 is uniquely the page where `[canonical punctuation-event count, red-span length] = [5,8]` equals its Q coordinate; swapping the two measurements gives zero matches. No black rune values enter this test. [P40 self-serialization gate](lp2-p40-qcoord-punctuation-redlength-gate.md).\n\nThe new coordinate cycle shows that the same two pages are also adjacent in the complete Q-coordinate graph:
 
 ```text
 p56 [4,5] -> p40 [5,8].
