@@ -1,0 +1,392 @@
+{
+  "sourceSFT": {
+    "N": 2896,
+    "D": 2731,
+    "results": [
+      {
+        "name": "Emerson",
+        "windows": 71817,
+        "caps": [
+          {
+            "q": 29,
+            "max": 2512,
+            "survive": 0
+          },
+          {
+            "q": 30,
+            "max": 2526,
+            "survive": 0
+          },
+          {
+            "q": 31,
+            "max": 2539,
+            "survive": 0
+          },
+          {
+            "q": 32,
+            "max": 2551,
+            "survive": 0
+          }
+        ],
+        "hits": []
+      },
+      {
+        "name": "Gibran",
+        "windows": 9647,
+        "caps": [
+          {
+            "q": 29,
+            "max": 2373,
+            "survive": 0
+          },
+          {
+            "q": 30,
+            "max": 2390,
+            "survive": 0
+          },
+          {
+            "q": 31,
+            "max": 2407,
+            "survive": 0
+          },
+          {
+            "q": 32,
+            "max": 2422,
+            "survive": 0
+          }
+        ],
+        "hits": []
+      },
+      {
+        "name": "Shakespeare",
+        "windows": 51294,
+        "caps": [
+          {
+            "q": 29,
+            "max": 2707,
+            "survive": 0
+          },
+          {
+            "q": 30,
+            "max": 2719,
+            "survive": 0
+          },
+          {
+            "q": 31,
+            "max": 2731,
+            "survive": 8
+          },
+          {
+            "q": 32,
+            "max": 2743,
+            "survive": 313
+          }
+        ],
+        "hits": [
+          {
+            "offset": 1509,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1510,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1511,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1512,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1513,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1514,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1515,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          },
+          {
+            "offset": 1516,
+            "upper": 2731,
+            "exact": 2731,
+            "witness": {
+              "replayed": 2896,
+              "distinctPairs": 2731,
+              "states": 31
+            }
+          }
+        ]
+      },
+      {
+        "name": "Blake",
+        "windows": 1685,
+        "caps": [
+          {
+            "q": 29,
+            "max": 2478,
+            "survive": 0
+          },
+          {
+            "q": 30,
+            "max": 2490,
+            "survive": 0
+          },
+          {
+            "q": 31,
+            "max": 2501,
+            "survive": 0
+          },
+          {
+            "q": 32,
+            "max": 2512,
+            "survive": 0
+          }
+        ],
+        "hits": []
+      }
+    ]
+  },
+  "lengthGate": {
+    "target": {
+      "1": 83,
+      "2": 448,
+      "3": 720,
+      "4": 513,
+      "5": 317,
+      "6": 256,
+      "7": 216,
+      "8": 156,
+      "9": 78,
+      "10": 52,
+      "11": 32,
+      "12": 18,
+      "13": 4,
+      "14": 3
+    },
+    "rows": [
+      {
+        "offset": 1509,
+        "matched": 2758,
+        "unmatched": 138,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2219,
+          "capacity": 2081,
+          "deficit": 138
+        },
+        "orderedLengthConflicts": 2376
+      },
+      {
+        "offset": 1510,
+        "matched": 2759,
+        "unmatched": 137,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2218,
+          "capacity": 2081,
+          "deficit": 137
+        },
+        "orderedLengthConflicts": 2324
+      },
+      {
+        "offset": 1511,
+        "matched": 2759,
+        "unmatched": 137,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2218,
+          "capacity": 2081,
+          "deficit": 137
+        },
+        "orderedLengthConflicts": 2340
+      },
+      {
+        "offset": 1512,
+        "matched": 2760,
+        "unmatched": 136,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2217,
+          "capacity": 2081,
+          "deficit": 136
+        },
+        "orderedLengthConflicts": 2359
+      },
+      {
+        "offset": 1513,
+        "matched": 2761,
+        "unmatched": 135,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2216,
+          "capacity": 2081,
+          "deficit": 135
+        },
+        "orderedLengthConflicts": 2377
+      },
+      {
+        "offset": 1514,
+        "matched": 2762,
+        "unmatched": 134,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2215,
+          "capacity": 2081,
+          "deficit": 134
+        },
+        "orderedLengthConflicts": 2396
+      },
+      {
+        "offset": 1515,
+        "matched": 2762,
+        "unmatched": 134,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2215,
+          "capacity": 2081,
+          "deficit": 134
+        },
+        "orderedLengthConflicts": 2400
+      },
+      {
+        "offset": 1516,
+        "matched": 2762,
+        "unmatched": 134,
+        "certificate": {
+          "lengthSide": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required": 2215,
+          "capacity": 2081,
+          "deficit": 134
+        },
+        "orderedLengthConflicts": 2333
+      }
+    ],
+    "controls": 39760
+  },
+  "pins": [
+    {
+      "path": "resources/transcriptions/lp2-image-corrected.txt",
+      "sha": "f7b534a33edeb212d427329798438325307463d7"
+    },
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/external/blake-marriage-1906-gutenberg45315.txt",
+      "sha": "fc503b01bbedbec4e0c8b3d1ded311bed8e28874"
+    }
+  ],
+  "upstream": {
+    "path": "sims/lp2_wholeword_state_spelling_capacity_sft.cjs",
+    "sha": "4dbeeccfdbaa6d6b0f5e646f30c2e8b2ae4315a0"
+  }
+}
