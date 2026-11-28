@@ -1344,5 +1344,67 @@
         }
       ]
     }
+  ],
+  "ambiguity": [
+    {
+      "g": "adj-left",
+      "n": 5753,
+      "train": 4602,
+      "held": 1151,
+      "known": 10,
+      "distinct": 1139,
+      "log2ExactSuffixCount": 11054.128140050914,
+      "maxUnconstrainedBits": 11183.07225078367,
+      "ratio": 0.9884697060126997,
+      "maxTrainRow": 15
+    },
+    {
+      "g": "adj-right",
+      "n": 5753,
+      "train": 4602,
+      "held": 1151,
+      "known": 7,
+      "distinct": 1144,
+      "log2ExactSuffixCount": 11102.69139223348,
+      "maxUnconstrainedBits": 11183.07225078367,
+      "ratio": 0.9928122740560352,
+      "maxTrainRow": 18
+    },
+    {
+      "g": "outer",
+      "n": 5753,
+      "train": 4602,
+      "held": 1151,
+      "known": 10,
+      "distinct": 1139,
+      "log2ExactSuffixCount": 11054.362352099033,
+      "maxUnconstrainedBits": 11183.07225078367,
+      "ratio": 0.988490649456761,
+      "maxTrainRow": 15
+    },
+    {
+      "g": "stream0",
+      "n": 6478,
+      "train": 5182,
+      "held": 1296,
+      "known": 8,
+      "distinct": 1288,
+      "log2ExactSuffixCount": 12498.35645056124,
+      "maxUnconstrainedBits": 12591.886739370666,
+      "ratio": 0.992572178360135,
+      "maxTrainRow": 18
+    },
+    {
+      "g": "stream1",
+      "n": 6477,
+      "train": 5181,
+      "held": 1296,
+      "known": 8,
+      "distinct": 1288,
+      "log2ExactSuffixCount": 12498.728974300468,
+      "maxUnconstrainedBits": 12591.886739370666,
+      "ratio": 0.9926017627859592,
+      "maxTrainRow": 15
+    }
   ]
 }
