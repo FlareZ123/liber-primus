@@ -77,3 +77,30 @@ function experiment(gp,punct,native){
 const result=experiment(JSON.parse(read('resources/liber-primus/lp2-corpus.json')),JSON.parse(read('resources/liber-primus/lp2-punctuation-identity.json')),read('resources/control/gibran_prophet_58585.txt'));
 console.log(JSON.stringify(result,null,2));
 console.log('SFT PASS: fixed column-order transposition conditional negative; arbitrary column-order aggregate relaxation inconclusive');
+
+/* Exact partition-type witness for the arbitrary-column-order extension:
+ * every length-six column with multiplicities [3,3] requires a contiguous
+ * six-rune native plaintext interval with precisely that multiplicity shape.
+ * This condition does not depend on the ordering of any rows or columns.
+ */
+const gp=JSON.parse(read('resources/liber-primus/lp2-corpus.json'));
+const spell=gp.translit.map((w,i)=>({w:w.toUpperCase(),i})).sort((a,b)=>b.w.length-a.w.length);
+function rareControl(path) {
+  const d=[];
+  for(const word of read(path).match(/[A-Za-z]+/g)||[]){
+    const s=word.toUpperCase().replace(/V/g,'U').replace(/[KQ]/g,'C').replace(/Z/g,'S').replace(/ING/g,'NG');
+    for(let i=0;i<s.length;){const t=spell.find(t=>s.startsWith(t.w,i));if(!t)throw Error("bad native token");d.push(t.i);i+=t.w.length}
+  }
+  const hits=[];
+  for(let i=0;i+6<=d.length;i++){
+    const f=new Map();
+    for(let j=i;j<i+6;j++)f.set(d[j],(f.get(d[j])||0)+1);
+    if(f.size===2&&[...f.values()].every(x=>x===3))hits.push(i);
+  }
+  const L=12956;
+  const disjointWindows=Array.from({length:Math.floor(d.length/L)},(_,j)=>hits.filter(i=>i>=j*L&&i+6<=(j+1)*L).length);
+  return {path,length:d.length,hits,disjointWindows,covered:disjointWindows.filter(n=>n>0).length};
+}
+const rare=['gibran_prophet_58585.txt','shakespeare_first300k.txt','emerson_essays_2944.txt'].map(x=>rareControl('resources/control/'+x));
+if(result.original.histogram['3+3']!==1||rare.map(x=>x.hits.length).join()!=='0,17,6')throw Error("rare shape regression");
+console.log(JSON.stringify({arbitraryColumnOrderRareShape:{required:'one 6-rune block with multiplicities 3+3',controls:rare,scope:'exact exclusion for windows without this shape; other windows and non-native plaintext remain open'}},null,2));
