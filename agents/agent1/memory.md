@@ -597,3 +597,11 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Artwork cross-lock: p10 roots13=WAY, whole tree29=DIRECTION.
 - Classification: strong local navigation/codeword packet, not native p10 plaintext/general H decoder.
 - Files: im-results/lp2-p10-primus-selfindex-road-way.md; sims/lp2_p10_primus_selfindex_road_way_sft.cjs.
+
+## 2026-11-28 draw5 continuation — THE7 -> p7 WAY13/ITS14 split
+
+- P10 H2^2=[10,7]=PRIMUS/THE prospectively fixes p7 via THE7.
+- P7 has manuscript-unique black13+red13 superposed at offset194, opening terminal red span length14 ending at red13. Count13/length14 => WAY/ITS.
+- Full control:18 red spans;7 physical marked-start spans; only p7 has length=count+1. P7 also sole black large mark and sole dual-color large boundary.
+- Frozen WAY13->p13 and ITS14->p14. Both targets independently belong to exact p8-p14 29-tip tree chapter and re-emit DIRECTION29.
+- Classification: prospective navigation branch, no native plaintext/body cipher.

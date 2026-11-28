@@ -34,6 +34,9 @@ The same selected p10 page carries the repeated tree. Its audited bottom roots n
 
 ROAD23, WAY13 and DIRECTION29 already have independently established receivers in the navigation graph.
 
+## THE7 prospective branch
+
+The second H2 iterate [10,7]=PRIMUS/THE supplies an unused direction THE7. Following it prospectively lands on p7, whose unique dual-color13 boundary opens a terminal14-rune red span. The count/length pair therefore reads WAY13/ITS14 and directs to p13/p14; both pages were independently established as copies of the29-tip tree. See lp2-p10-the7-p7-way-its-tree-branch.md.
 ## Evidence boundary
 
 This is a source-selected local codeword/navigation packet. It is not native p10 plaintext, a general H body decoder, or a terminal solution.
