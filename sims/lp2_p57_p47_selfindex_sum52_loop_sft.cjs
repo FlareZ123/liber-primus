@@ -176,6 +176,25 @@ assert.deepEqual(receive47, [1, 10, 27, 11, 3]);
 assert.equal(receive47.length, 5);
 assert.equal(rawSum(receive47), p57CoreSum);
 
+// The isolated one-rune prefix is M=19. Its GP-prime weight closes the full
+// group exactly: prime(19)=71=19+52. Within the 29-symbol alphabet, 19 is the
+// unique raw value whose prime-weight excess equals the solved-p57 target52.
+const prefix47 = group47.sites
+  .filter((site) => site.line < group47.sites[group47.sites.length - 1].line)
+  .map((site) => site.value);
+assert.deepEqual(prefix47, [19]);
+assert.equal(corpus.translit[19], "M");
+assert.equal(corpus.prime[19], 71);
+assert.equal(rawSum(fullValues), 71);
+assert.equal(corpus.prime[19] - 19, p57CoreSum);
+assert.deepEqual(
+  corpus.prime
+    .map((prime, value) => ({ value, prime, difference: prime - value }))
+    .filter((row) => row.difference === p57CoreSum)
+    .map((row) => row.value),
+  [19],
+);
+
 // Exhaust all line-spanning groups and the narrower self-indexed family.
 const spanning = [];
 const selfIndexed = [];
@@ -190,12 +209,19 @@ for (let page = 0; page <= 55; page += 1) {
     if (lastLine <= firstLine) continue;
 
     const receiving = receivingFragment(group);
+    const finalLine = group.sites[group.sites.length - 1].line;
+    const prefix = group.sites
+      .filter((site) => site.line < finalLine)
+      .map((site) => site.value);
+    const full = group.sites.map((site) => site.value);
     const row = {
       page,
       group: index + 1,
-      split: [group.sites.length - receiving.length, receiving.length],
+      split: [prefix.length, receiving.length],
+      prefix,
       receiving,
       sum: rawSum(receiving),
+      fullSum: rawSum(full),
     };
     spanning.push(row);
     if (index + 1 === page) selfIndexed.push(row);
@@ -239,6 +265,43 @@ assert.deepEqual(
   [[47, 47]],
 );
 
+// Prime-closure control over every line-spanning group whose prefix is a
+// single rune. Only two of 104 close full raw sum to GP-prime(prefix), and
+// p47/group47 is the sole self-indexed member.
+const oneRunePrefix = spanning.filter((row) => row.prefix.length === 1);
+assert.equal(oneRunePrefix.length, 104);
+const primeClosures = oneRunePrefix
+  .filter((row) => row.fullSum === corpus.prime[row.prefix[0]])
+  .map((row) => ({
+    page: row.page,
+    group: row.group,
+    selfIndexed: row.page === row.group,
+    prefix: row.prefix[0],
+    prime: corpus.prime[row.prefix[0]],
+    receivingLength: row.receiving.length,
+    receivingSum: row.sum,
+  }));
+assert.deepEqual(primeClosures, [
+  {
+    page: 42,
+    group: 54,
+    selfIndexed: false,
+    prefix: 12,
+    prime: 41,
+    receivingLength: 2,
+    receivingSum: 29,
+  },
+  {
+    page: 47,
+    group: 47,
+    selfIndexed: true,
+    prefix: 19,
+    prime: 71,
+    receivingLength: 5,
+    receivingSum: 52,
+  },
+]);
+
 console.log(JSON.stringify({
   classification: "source-fixed p57->p47 self-indexed navigation checksum loop; no plaintext",
   solvedP57: {
@@ -256,6 +319,10 @@ console.log(JSON.stringify({
     split: [1, 5],
     receiving: receive47,
     receivingSum: rawSum(receive47),
+    isolatedPrefix: prefix47,
+    fullRawSum: rawSum(fullValues),
+    prefixPrime: corpus.prime[prefix47[0]],
+    uniquePrimeDifferencePreimage: 19,
   },
   census: {
     spanningGroups: spanning.length,
@@ -263,5 +330,7 @@ console.log(JSON.stringify({
     receivingLen5Sum52: [[47, 47]],
     selfIndexedSpanningGroups: selfIndexed.length,
     selfIndexedReceivingSum52: [[47, 47]],
+    oneRunePrefixGroups: oneRunePrefix.length,
+    primeClosures,
   },
 }, null, 2));

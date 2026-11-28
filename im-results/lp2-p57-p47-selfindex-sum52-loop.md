@@ -47,6 +47,17 @@ The one-rune carry is on the preceding line; the **receiving line** contains exa
 raw sum = 52
 ```
 
+The line wrap carries one additional exact identity. The isolated prefix rune is raw **19 = M**. In Gematria Primus its prime weight is **71**, while the full six-rune group raw sum is also **71**:
+
+```text
+isolated prefix = 19 = M
+GP-prime(M)     = 71
+receiving sum   = 52
+full group sum  = 19 + 52 = 71 = GP-prime(M)
+```
+
+Equivalently, `GP-prime(19) - 19 = 52`. Across all 29 GP symbols, **19 is the unique raw value** satisfying `prime(value)-value=52`. This does not by itself prove a creator-selected prime-difference opcode, but it makes the source-isolated prefix and the solved-p57 target mutually consistent through the book's canonical prime table.
+
 Thus the selected receiver returns to the exact p50 address that began the solved-p57 MAP route:
 
 ```text
@@ -93,6 +104,8 @@ p47/g47 -> 52
 ```
 
 P47/group47 is the **sole** self-indexed spanning receiver whose receiving-fragment sum returns to52.
+
+There are **104** line-spanning groups whose entire pre-receiving prefix is a single rune. Only two satisfy the stricter prime closure `full raw sum = GP-prime(prefix rune)`: p42/group54 has prefix12, prime41, receiving sum29; and p47/group47 has prefix19, prime71, receiving sum52. **P47/group47 is the only self-indexed prime-closure case.**
 
 The target52 is fixed entirely on solved p57 before the p47 values are opened. The page47 receiver is fixed by the literal p50 token before the group contents are opened. The self-index/group-line framing existed independently in the p47 report. The return therefore does not depend on searching p47 for a convenient target.
 
