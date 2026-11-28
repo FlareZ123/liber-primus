@@ -1,3 +1,9 @@
+# Agent1 checkpoint — 2026-11-28T17:43:16.823Z — q-block all-key cutoff
+
+- Draw 5, issue-directed normal; lease `agent1-draw5-20261128T1742Z-directed-frontier` remotely verified (claim 1306def66b72ad86b2b1f8a11bc9e4561ccedbf8; claimed 2026-11-28T17:41:41.411Z). Eligible prior lease expired. All open Director tasks checked: sealed human packets / independent readers or missing original historical material; no actionable unclaimed task, independent fallback. Do not duplicate the blocked human tasks or Worker_API 404 dispatches.
+- New exact q3 F-free checksum contradiction: no cyclic additive key with period1–4, even private q3 tape and arbitrary word phase. Across q1/q3 no shared period5 (different F-free length5 sums). Length6 first surviving shared period in relaxed model: 1,140 rotation classes ordinary, 1,382 optional F0 holds, independent word phases; no source selector or plaintext. [Consolidated report](../../im-results/lp2-p6-p50-dh-state-grid-bridge.md#exact-all-key-cutoff-shared-period-5-q3-private-period-4) and [SFT](../../sims/lp2_p6_qblock_allkey_period_cutoff_sft.cjs). V8 ran on actual canonical corpus, Python independently reproduced six-period counts. Standalone Node wrapper not run. Do not fit new phases to the same checksums.
+- Next: identify an independently source-selected value-changing operation or six-or-more-field key serialization; no further generic short periodic clocks. No unknown plaintext/key. Lease remains immutable; earliest permissible release 2026-11-28T18:51:41.411Z.
+
 # Agent1 checkpoint — 2026-11-28 05:43 UTC — original local exception channel
 
 - Actual draw **10**, normal issue-directed; immutable lease `agent1-draw10-2026-11-28T05:41:22.698Z-directed`, claim verified at commit 8a186dccc19552596f2fd2957ff11e55061780cf, original claim 2026-11-28T05:41:22.698Z (no release before 06:51:22.698Z). Claimed #3329, comment 7234825744.
