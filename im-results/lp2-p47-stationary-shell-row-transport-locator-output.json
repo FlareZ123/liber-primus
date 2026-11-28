@@ -1,0 +1,148 @@
+{
+  "schema": "p47-stationary-shell-row-transport-v1",
+  "original": {
+    "totals": {
+      "windows": 602094,
+      "degree": 3,
+      "coarse": 0,
+      "full": 0
+    },
+    "results": [
+      {
+        "name": "Shakespeare",
+        "windows": 216933,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "Gibran",
+        "windows": 62319,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "Emerson",
+        "windows": 321154,
+        "degree": 3,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "0_warning",
+        "windows": 11,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "0_welcome",
+        "windows": 342,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "0_wisdom",
+        "windows": 0,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "0_koan_1",
+        "windows": 607,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "windows": 582,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "jpg107-167",
+        "windows": 146,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "jpg229",
+        "windows": 0,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "p56_an_end",
+        "windows": 0,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      },
+      {
+        "name": "p57_parable",
+        "windows": 0,
+        "degree": 0,
+        "coarse": 0,
+        "full": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "Shakespeare",
+      "off": 12345,
+      "totals": {
+        "windows": 602094,
+        "degree": 775,
+        "coarse": 1,
+        "full": 1
+      }
+    },
+    {
+      "name": "Gibran",
+      "off": 2345,
+      "totals": {
+        "windows": 602094,
+        "degree": 448,
+        "coarse": 1,
+        "full": 1
+      }
+    },
+    {
+      "name": "Emerson",
+      "off": 45678,
+      "totals": {
+        "windows": 602094,
+        "degree": 460,
+        "coarse": 1,
+        "full": 1
+      }
+    }
+  ],
+  "inputBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+  }
+}
