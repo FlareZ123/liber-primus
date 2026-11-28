@@ -46,9 +46,9 @@ function scan(a,n,callback){
  }
  return a.length-n+1
 }
-function experiment(data,gp,donorTexts){
+function experiment(data,gp,donorTexts,selected=geoms){
  const donors=donorTexts.flatMap(d=>{const w=encodeWords(d.text,gp);return geoms.map(g=>({name:d.name+"/"+g,a:stream(w,g)}))});
- const variantsAll=geoms.map(g=>variants(data,gp,g)),out=[];
+ const variantsAll=selected.map(g=>variants(data,gp,g)),out=[];
  for(const n of [...new Set(variantsAll.map(v=>v.n))]){
   const vv=variantsAll.filter(v=>v.n===n),c=vv.flatMap(v=>v.candidates),mins=Array(K.length).fill(Infinity);let windows=0;
   // First pass obtains pointwise necessary bounds, allowing exact eliminations without expensive joint checks.
@@ -63,9 +63,10 @@ function experiment(data,gp,donorTexts){
   }
   for(const d of donors)scan(d.a,n,(i,ks,vs,len,grid)=>{
    outer:for(const x of active){
+    if(x.witness)continue;
     for(const z of x.checkOrder)if(grid[z.j]>x.cap[z.k])continue outer;
     for(let j=0;j<len;j++)if(vs[j]>x.cap[ks[j]])continue outer;
-    x.passes++;if(!x.witness)x.witness={donor:d.name,offset:i}
+    x.passes=1;x.witness={donor:d.name,offset:i}
    }
   });
   for(const v of vv)out.push({geometry:v.geometry,n,windows,K,minima:mins,results:v.candidates.map(({name,passes,witness,eliminated})=>({name,passes,witness,eliminated:eliminated||null}))});
@@ -81,4 +82,4 @@ function control(){
  return 100
 }
 module.exports={experiment,control,scan,envelope,adversary};
-if(require.main===module){const fs=require("node:fs"),{inputs}=require("./lp2_p47_feistel_allsecret_pair_gate_sft.cjs"),read=p=>fs.readFileSync(p,"utf8"),gp=JSON.parse(read("resources/liber-primus/lp2-corpus.json")),data=inputs(gp,read("resources/transcriptions/lp2-image-corrected.txt"),read("resources/control/english_wordfreq_textblob.txt")),names=["shakespeare_first300k.txt","gibran_prophet_58585.txt","emerson_essays_2944.txt"];console.log(JSON.stringify({control:control(),result:experiment(data,gp,names.map(name=>({name,text:read("resources/control/"+name)})))},null,2))}
+if(require.main===module){const fs=require("node:fs"),{inputs}=require("./lp2_p47_feistel_allsecret_pair_gate_sft.cjs"),read=p=>fs.readFileSync(p,"utf8"),gp=JSON.parse(read("resources/liber-primus/lp2-corpus.json")),data=inputs(gp,read("resources/transcriptions/lp2-image-corrected.txt"),read("resources/control/english_wordfreq_textblob.txt")),names=["shakespeare_first300k.txt","gibran_prophet_58585.txt","emerson_essays_2944.txt"];console.log(JSON.stringify({control:control(),result:experiment(data,gp,names.map(name=>({name,text:read("resources/control/"+name)})),process.argv.length>2?process.argv.slice(2):geoms)},null,2))}
