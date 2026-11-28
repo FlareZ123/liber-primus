@@ -35,6 +35,36 @@ The same contract explicitly concludes that no earlier-round source examined the
 
 This matters because historical precedent alone cannot choose a p8 body operation.
 
+## Local p8 H3 is source-licensed and directly negative on the black body
+
+P8 itself demonstrates canonical outside-in **H** locally:
+- the red heading is read with H4/H8 to reconstruct DH state;
+- the immediately adjacent first black three-rune word is read with H3.
+
+The black body length is exactly `243=81x3`, so one body transfer is fixed without a key or phase search:
+
+```text
+split the 243 black runes into 81 consecutive triples from body offset0;
+for every [x0,x1,x2], output
+H3 = [x0-x2, x1, x0+x2] mod29.
+```
+
+This H3 map is exactly reversible over GF29, and a planted 243-rune solved-native window encoded with the exact inverse is recovered byte-for-byte by the test.
+
+On the original p8 body, however:
+
+| stream | mean GP trigram log score | percentile among 3,714 solved-native 243-rune windows |
+| --- | ---: | ---: |
+| raw p8 black body | -10.469568 | 0 / 3,714 |
+| frozen blockwise H3 | **-10.551035** | **0 / 3,714** |
+| solved-native window range | -8.070953 .. -7.267580 | — |
+
+The transform moves p8 **away** from solved-native statistics. The exact decoded transliteration is preserved by the SFT; it is not independently intelligible.
+
+Decision: retire **phase-zero forward H3 on the 81 consecutive black triples** as a p8 body decoder. Do not add inverse direction, one/two-rune phase shifts, word resets, or second transforms unless a new source clue selects them.
+
+Reproducer: `sims/lp2_p8_blockwise_h3_body_gate_sft.cjs`.
+
 ## Adjacent p7 quartic is source-selected but fails the body domain gate
 
 The immediately preceding p7 page supplies one genuinely executable GF29 value function:
