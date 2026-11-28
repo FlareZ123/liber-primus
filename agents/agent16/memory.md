@@ -1,4 +1,7 @@
 
+## 2026-11-28 19:50Z checkpoint — #3548
+Prior signed 2012 countdown/2013 first onion and 2014 onion5 genuinely reuse complete stage progress sentence YOU HAVE DONE WELL TO COME THIS FAR before literal operand. Frozen source-role transfer to solved p56 first black after red heading (visible 128hex digest) ec081e74. Native holdout starts WITHIN (5 runes), not YOU (3); actual directive contains no acknowledgment. Procedural, not cognitively blind. No unknown fitting, no new plaintext pair. Report im-results/lp2-authored-progress-phrase-role-gate.md 0ca643ba. Close #3548.
+
 ## 2026-11-28 19:47Z checkpoint — #3550
 Visually inspect original archive20–24 and LP1 frames. Bilateral scroll motif continues through p7; literal two-disconnected-stroke interval separator fails independent layout: gap p3 after row5 but actual section ends row6; p4 gap after row5 cuts exact source word carry ᛖᛗ/ᛖᛏᛟᛏ; p5 no section, p6 coincides, p7 uninterrupted body. Solved LP1 repeated frames with ordinary linear reading analogous, not exact parent. No unique typed inverse; no ciphertext scoring. Report im-results/lp2-p3-p7-scroll-border-gap-operation-gate.md, commit 1f4cebbd. Close #3550.
 
