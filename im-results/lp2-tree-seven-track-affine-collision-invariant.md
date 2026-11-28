@@ -1,6 +1,6 @@
 # Seven-track common-affine receiver: exact collision-invariant rejection
 
-**Decision:** reject the fixed seven-track, per-column common-affine body receiver tested in Director Issue #3545. The original seven-page alignment is much closer to independent uniform symbols than to any of the pinned native-English controls. This is a finite, source-aligned negative; it does not reject the tree chapter's separate navigation role or other cipher families.
+**Decision:** reject the fixed seven-track common deterministic body receiver and the independently visible alternating-side two-state relaxation, in the tested native-control register. The original common-affine test is Director Issue #3545. The original seven-page alignment is much closer to independent uniform symbols than to any of the pinned native-English controls. This is a finite, source-aligned negative; it does not reject the tree chapter's separate navigation role or other cipher families.
 
 ## Human-visible premise and rival
 
@@ -59,9 +59,27 @@ The Shakespeare controls use the same deterministic GP29 transliteration rules a
 
 The original's 100 collisions are below every contiguous native-English seven-page Shakespeare window (minimum 115) and below all 10,000 mixed native-English controls (minimum 122). Its value is ordinary under the uniform baseline (median 99). Since the common affine key cannot change this invariant, tuning slopes, translations, or a per-column key schedule cannot rescue the fixed receiver.
 
-This rejects the tested hypothesis that the frozen seven-page original is seven ordinary native-English GP29 tracks encrypted by a shared per-column affine bijection. It does not reject page-private affine keys, non-affine/stateful ciphers, other alignments, non-English plaintext, or the source-visible 29-tip tree navigation. The tree chapter remains an original-artifact fact; the shared-affine body operation remains unsupported and now has a calibrated negative.
+This rejects the tested hypothesis that the frozen seven-page original is seven ordinary native-English GP29 tracks encrypted by a shared per-column affine bijection. It does not reject page-private keys, stateful maps whose state differs by track, other alignments, non-English plaintext, or the source-visible 29-tip tree navigation. The equality invariant in fact excludes all common per-column deterministic maps on the same native-control scope: equal inputs must remain equal even for a noninjective map, so collisions cannot decrease. A shared bijection of any kind preserves them exactly. The tree chapter remains an original-artifact fact; the shared-affine body operation remains unsupported and now has a calibrated negative.
 
 **Issue #3545 disposition:** close this bounded receiver. Do not run the proposed large joint decoder, search new offsets/directions, or promote the tree's cardinality into an affine opcode. Reopen only if a genuinely independent first-party clue selects a different operation or a different alignment before its ciphertext is scored.
+
+
+## Director extension: two separate maps selected by alternating margin
+
+The artwork alternates sides on p8–14, fixing the parity groups [p8,p10,p12,p14] and [p9,p11,p13] without choosing a new offset or reading the values. Grant each group an arbitrary deterministic map at every column, independently of the other group and of earlier columns. For any fixed plaintext, same-group equality cannot be erased by a common deterministic function. The nine same-group pair comparisons per column therefore provide a necessary lower bound on ciphertext collisions. This is broader than affine cancellation and allows entirely different maps by margin side.
+
+The same pinned inputs, offsets, width137, native sample seed3545 and exhaustive contiguous Shakespeare controls give:
+
+| Family | Even page group (6 pairs) | Odd page group (3 pairs) | Combined (9 pairs) |
+|---|---:|---:|---:|
+| Original | 18 | 13 | 31 |
+| 10,000 mixed native controls, min / median | 24 / 49 | 10 / 25 | 44 / 74 |
+| 216,148 contiguous native windows, min / median | 23 / 49 | 8 / 24 | 45 / 73 |
+| 10,000 uniform controls, min / median | 13 / 28 | 3 / 14 | 21 / 42 |
+
+No mixed or contiguous native control lies at or below the original even-group count or combined count. 370 uniform controls have combined count ≤31, and 100 satisfy both original group limits simultaneously. This is an exact census on the pinned finite inputs, with descriptive overlapping controls rather than independent-trials significance. A different native source register or track-dependent function could survive; the artwork supplies no such mapping. **Do not pursue a shared arbitrary alphabet or alternating-side common-state decoder on this alignment absent a new source constraint.** The two-map partition is a source-visible extension of a previously tested alignment, not blind manuscript-level validation.
+
+Reproduce using `node sims/lp2_tree_alternating_side_collision_gate.cjs`; [raw output and pinned input hashes](lp2-tree-alternating-side-collision-gate.json). Numerical core executed in connected V8; standalone Node wrapper was not separately executed. No unknown plaintext or key recovered.
 
 ## Reproduction
 
