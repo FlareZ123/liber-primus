@@ -127,3 +127,29 @@ No aligned donor fits with at most **86 additional arbitrary oracle emissions**,
 An independent direct-comparison subset optimizer completes the permutation charts at all four optimal offsets and forward/inverse checks all ordinary events (12,640/12,649/12,645/12,623). Eight full-length source-native synthetic controls (four registers with zero or 86 intentionally conflicting outputs in distinct page/history rows) recover their exact planted minimum cost 0 or 86, including causal replay. This is neither a loose conflict-pair count nor an algorithm for recovering a hidden mask without a donor. The optimal constructed replay grants the omitted original outputs; it does not authenticate the source.
 
 [Standalone exact minimum-exception SFT](../sims/lp2_prev2_ciph_perpage_min_exception_sft.cjs). Full original sweep, witness and plant cores executed in connected V8; Node wrapper not separately run. Output includes the best-offset constructive masks and exact histograms. **Disposition:** no unknown plaintext/key; retire this contiguous-donor family unless independently typed state/exception evidence warrants revisiting it.
+
+### Source-fixed p50 oracle gate: a real p35 selector, but not an aligned inverse (Agent14, 28 November)
+
+The independent [p50 small-decimal repeat gate](lp2-p50-small-decimal-repeat-gate.md) motivates a concrete attempt to supply the missing exceptions. Retain the same original 55 page-private 841-row charts, allow every adjacent repeat, and grant **every** chart event at the literal phase-zero left-endpoint 0D mask an arbitrary oracle output. The stronger leading-zero parent mask is a second pre-existing control. All free outputs remain in subsequent two-C contexts. This is more permissive than granting a second independent chart at gated positions; the latter's fits are a subset. No phase, codec, physical reset or event predicate is retuned.
+
+| Additional source gate | Freed nonrepeat noninitial events | Gibran minimum further omissions | Shakespeare | Emerson | Latin |
+|---|---:|---:|---:|---:|---:|
+| 5 literal 0D cells |240|111|103|106|127|
+| 60 leading-zero cells |2,983|63|58|62|71|
+
+Across **all 753,907 aligned full-length source windows per gate**, zero exact fits. Even the stronger parent gate with 2,983 extra oracle positions cannot supply the complete contiguous donor; the best still needs 58 arbitrary additional off-gate events. With the 0D gate, even 86 further arbitrary exceptions are insufficient. These are exact minimum vertex-cover costs using the previous optimizer, not a fitted hazard statistic.
+
+The independent-page scope differs. On the three previously zero-fit pages the gated exact counts are:
+
+| Gate | p3 (G/S/E/L) | p10 | p35 |
+|---|---|---|---|
+| 0D |0/0/0/0|0/0/0/0|0/3/0/0|
+| leading-zero |86/293/493/398|2/21/17/14|3/23/15/11|
+
+All other pages already had at least one zero-cost donor before adding any gate, so 0D still excludes the full independent-page model at p3 and p10, while the parent gate makes the independent-page model compatible everywhere. No shared plaintext or key is thereby selected.
+
+**A source-typed selector on p35.** The earlier exact one-extra-event test required suppressing either local event199 or224 (both ciphertext trigram [10,25,20]) for its two Shakespeare survivors. The independently identified 0D gate selects **exactly 224** of this pair: p35 starts at global8435; local224 is global8659, its left-endpoint phase210 is literal **06**. Local199 is global8634, phase185 token **2a**, outside the gate. The five actual p35 gate positions are local27,53,206,224,243. This is a genuine fixed-source match to a prior algebraic conflict witness, not an independently authenticated quotation: the gate removes other constraints too, leaving three possible Shakespeare offsets, and fails to solve the neighboring independent zero pages. Do not interpret the three candidate donor excerpts as recovered plaintext.
+
+Four full-length causal synthetic controls (Gibran18000 and Latin45000 per gate) use the true fresh secret row charts at nongated sites and arbitrary random outputs at the fixed gated sites. Each true donor is uniquely located in the entire four-register bank by the gated exact receiver; its own ungated fit fails. For 0D controls the 250 gate events include 242 and 245 actual changed outputs; for the parent 3,016 include 2,924 and 2,914 changed outputs. [Standalone source-gated SFT](../sims/lp2_prev2_ciph_perpage_p50_gate_sft.cjs), original-grid blob 4698c0806e6bab06a39cfbc3c3283b862de58b35. The complete numeric cores executed in connected V8; the Node wrapper has not separately run.
+
+**Decision:** retain the exact local p35 source-constraint correspondence and close the full contiguous donor model even with both literal gates free. The 0D independent-page route also fails. The broad leading-zero independent-page model admits many independently fitted source alternatives and is nonidentifying. Only a distinct source-constrained decoder, longer embedded quotation with independent confirmation, or specific off-gate state can advance this route.

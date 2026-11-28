@@ -20,12 +20,12 @@ function best(n,conf){
 }
 const cache=Array.from({length:5},(_,n)=>Uint8Array.from({length:1<<(n*(n-1)/2)},(_,z)=>best(n,z).cost));
 /** @param {{page:number,a:number,c:number[]}[]} spans */
-function groups(spans){
+function groups(spans,gate=()=>false){
  const out=[];
  for(const {a,c,page} of spans){
   const m=new Map();
   for(let i=2;i<c.length;i++){
-   if(c[i]===c[i-1])continue;
+   if(c[i]===c[i-1]||gate(a+i))continue;
    const k=c[i-2]*A+c[i-1];if(!m.has(k))m.set(k,[]);m.get(k).push(i);
   }
   for(const [row,ix] of m.entries())out.push({page,row,ix:ix.map(i=>a+i),cv:ix.map(i=>c[i])});
@@ -138,7 +138,7 @@ function run(data){
  });
  return {N:data.N,hist,plants,original};
 }
-module.exports={run};
+module.exports={run,groups,compile,cost,scan,mask,best,fitSubset};
 if(require.main===module){
  const data=input(JSON.parse(read("resources/liber-primus/lp2-corpus.json")),read("resources/liber-primus/lp2-transcription.txt"),FILES.map(x=>read(x[1])));
  console.log(JSON.stringify(run(data),null,2));
