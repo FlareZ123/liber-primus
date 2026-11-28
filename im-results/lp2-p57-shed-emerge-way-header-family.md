@@ -46,6 +46,12 @@ All five receivers contain the header value13 exactly once, at the printed start
 
 The signed-2016 lookup is the already audited zero-origin source register, in which `13=WAY`, `23=ROAD`, `2=PATH`, `15=WORDS`, `27=ARE`, `6=SEEKS`, `17=THE`, `28=THE`, `8=DEVOTED`, `1=THE`, and `9=LIBER`.
 
+## Finite terminal-red13 control
+
+A matched source-visible control broadens only the receiver set. The physical pages ending at a large red13 mark are exactly `p2,p7,p14,p22,p26,p32,p39,p53,p55`. Across every complete page-local word on those pages, exactly **9** words begin with a unique GP0=13 and have length at least2.
+
+Apply the unchanged SHED/WITHIN/EMERGE permutation to all nine. Without an English model, ask only whether every adjacent lexical bigram in the resulting signed-2016 labels occurs somewhere in the authenticated 2016 sentence. Exactly **one** passes: independently preselected **p39:110 `[13,6,17] -> [6,17,13] = SEEKS THE WAY`**. This reproduces the earlier p39 transfer selectivity under the newly sourced operation. P26 and the other family members remain supported by their separate typed receiver/marker controls rather than this bigram statistic.
+
 ## What this changes
 
 Earlier WAY-codeword work had a strong terminal-anchor convention but still described the cyclic presentation itself as an inferred rule. The p57 composition supplies a common first-party **operation vocabulary** for that presentation:
