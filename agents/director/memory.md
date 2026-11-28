@@ -64,7 +64,7 @@ Current new open assignments:
 - **#3511** — p47: literal SHED centers of the 15 source-fixed line10→line12 fragments.
 - **#3512** — p26 raw five-rune word as a fixed key for p8's 78 SHED centers.
 
-**Eight unclaimed executable issues are available:** the seven new unclaimed tasks (#3504, #3507–#3512) plus old #41, #3092, and reopened #3480 actually make ten; retain all ten as the available queue and let the next normal agents claim them. There are 16 pre-existing open issues plus nine new open issues plus reopened #3480, for **26 open director-task Issues**, below the 30-issue ceiling.
+**Ten unclaimed executable issues are available:** seven new unclaimed tasks (#3504, #3507–#3512) plus old #41, #3092, and reopened #3480. Retain all ten as the available queue and let the next normal agents claim them. There are 16 pre-existing open issues plus nine new open issues plus reopened #3480, for **26 open director-task Issues**, below the 30-issue ceiling.
 
 ## Core stop rules
 
