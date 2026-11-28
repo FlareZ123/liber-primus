@@ -1,0 +1,501 @@
+{
+  "sourceOrbit": {
+    "trace": [
+      2,
+      52,
+      84,
+      7,
+      35,
+      85,
+      0
+    ],
+    "transient": 4,
+    "period": 3
+  },
+  "machineRoute": [
+    2,
+    23,
+    26,
+    7,
+    6,
+    27,
+    0
+  ],
+  "orbitHistogram": {
+    "0:3": 3,
+    "4:3": 3,
+    "1:9": 13,
+    "0:9": 9,
+    "1:3": 6,
+    "5:9": 5,
+    "4:9": 6,
+    "2:9": 11,
+    "8:9": 1,
+    "7:3": 1,
+    "3:3": 4,
+    "6:3": 7,
+    "7:9": 2,
+    "2:3": 4,
+    "3:9": 5,
+    "5:3": 5,
+    "6:9": 2
+  },
+  "maxTransient": {
+    "3": 7,
+    "9": 8
+  },
+  "controls": [
+    {
+      "length": 85,
+      "sign": -1,
+      "truthMean": -2.8335312830003834,
+      "paths": "8",
+      "accuracy": 85,
+      "ordinaryBound": {
+        "mode": 21,
+        "pairs": 778
+      },
+      "actual": {
+        "mode": 16,
+        "pairs": 500
+      },
+      "fBound": {
+        "nonF": 19,
+        "zeros": 3,
+        "best": [
+          5,
+          20,
+          7
+        ]
+      }
+    },
+    {
+      "length": 85,
+      "sign": 1,
+      "truthMean": -2.8335312830003834,
+      "paths": "15",
+      "accuracy": 85,
+      "ordinaryBound": {
+        "mode": 21,
+        "pairs": 778
+      },
+      "actual": {
+        "mode": 16,
+        "pairs": 500
+      },
+      "fBound": {
+        "nonF": 19,
+        "zeros": 5,
+        "best": [
+          13,
+          28,
+          16
+        ]
+      }
+    },
+    {
+      "length": 95,
+      "sign": -1,
+      "truthMean": -2.798468145530366,
+      "paths": "3",
+      "accuracy": 95,
+      "ordinaryBound": {
+        "mode": 20,
+        "pairs": 792
+      },
+      "actual": {
+        "mode": 15,
+        "pairs": 560
+      },
+      "fBound": {
+        "nonF": 16,
+        "zeros": 4,
+        "best": [
+          12,
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "length": 95,
+      "sign": 1,
+      "truthMean": -2.798468145530366,
+      "paths": "96",
+      "accuracy": 95,
+      "ordinaryBound": {
+        "mode": 20,
+        "pairs": 792
+      },
+      "actual": {
+        "mode": 15,
+        "pairs": 560
+      },
+      "fBound": {
+        "nonF": 16,
+        "zeros": 8,
+        "best": [
+          0,
+          12,
+          7
+        ]
+      }
+    }
+  ],
+  "period9Control": {
+    "seed": 3,
+    "paths": "16",
+    "accuracy": 95,
+    "plantBound": {
+      "period3": 19,
+      "period9": 35,
+      "modeBound": 35,
+      "contiguous": {
+        "best": 9,
+        "keyBest": [
+          12,
+          15,
+          2
+        ],
+        "zeros": 6
+      },
+      "interleaved": {
+        "best": 9,
+        "keyBest": [
+          23,
+          8,
+          4
+        ],
+        "zeros": 6
+      }
+    }
+  },
+  "results": [
+    {
+      "name": "old-q-route",
+      "length": 681,
+      "raw": {
+        "mode": 32,
+        "pairs": 15962
+      },
+      "fixed": [
+        {
+          "sign": -1,
+          "mean": -3.4120309903594213,
+          "mode": 32,
+          "pairs": 15860,
+          "prefix": "MTHTBPSSBINGJXBTHUSEOCSINGOIYBCSAJGCTTHRHWWGREAGFGEOLONTIOMTHYWPSINGUETHYXNUMBPYXXLHCUEESIGOSML",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 39
+          }
+        },
+        {
+          "sign": 1,
+          "mean": -3.4071512444333525,
+          "mode": 31,
+          "pairs": 15836,
+          "prefix": "AEWSEAMMNDAECLINGAEWMGJMSNXLDNNUSFJLAEIEOUPIIOCIDEOTXNPIRDAEOJWINGAEAAGLLPAAEINGWOEHYEOEAWOEEOINGXFNMPY",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 27
+          }
+        }
+      ],
+      "sourceOrdinary": {
+        "s": 2,
+        "mode": 45,
+        "pairs": 17356
+      },
+      "allMode": {
+        "s": 17,
+        "mode": 64,
+        "pairs": 20732
+      },
+      "allPairs": {
+        "s": 17,
+        "mode": 64,
+        "pairs": 20732
+      },
+      "sourceF": {
+        "nonF": 53,
+        "zeros": 20,
+        "best": [
+          5,
+          20,
+          23
+        ],
+        "transientAllowance": 4,
+        "modeBound": 57
+      },
+      "nativeWindows": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "length": 217106,
+          "windows": 216426,
+          "minMode": 55,
+          "minPairs": 24454
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "length": 62492,
+          "windows": 61812,
+          "minMode": 58,
+          "minPairs": 25632
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "length": 321327,
+          "windows": 320647,
+          "minMode": 58,
+          "minPairs": 25034
+        },
+        {
+          "name": "0_koan_1",
+          "length": 780,
+          "windows": 100,
+          "minMode": 84,
+          "minPairs": 29942
+        },
+        {
+          "name": "0_loss_of_divinity",
+          "length": 755,
+          "windows": 75,
+          "minMode": 92,
+          "minPairs": 28560
+        }
+      ],
+      "allF": {
+        "period3": 60,
+        "period9": 92,
+        "modeBound": 92,
+        "contiguous": {
+          "best": 28,
+          "keyBest": [
+            18,
+            23,
+            3
+          ],
+          "zeros": 20
+        },
+        "interleaved": {
+          "best": 28,
+          "keyBest": [
+            28,
+            16,
+            3
+          ],
+          "zeros": 20
+        }
+      }
+    },
+    {
+      "name": "new-layered-route",
+      "length": 1579,
+      "raw": {
+        "mode": 64,
+        "pairs": 85216
+      },
+      "fixed": [
+        {
+          "sign": -1,
+          "mean": -3.396343095390845,
+          "mode": 69,
+          "pairs": 85838,
+          "prefix": "MTHTBPSSBINGJXBTHUSEOCSINGOIYBCSAJGCTTHRHWWGREAGFGEOLONTIOMTHYWPSINGUETHYXNUMBPYXXLHCUEESIGOSML",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 39
+          }
+        },
+        {
+          "sign": 1,
+          "mean": -3.4039249910963734,
+          "mode": 69,
+          "pairs": 85562,
+          "prefix": "AEWSEAMMNDAECLINGAEWMGJMSNXLDNNUSFJLAEIEOUPIIOCIDEOTXNPIRDAEOJWINGAEAAGLLPAAEINGWOEHYEOEAWOEEOINGXFNMPY",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 27
+          }
+        }
+      ],
+      "sourceOrdinary": {
+        "s": 2,
+        "mode": 82,
+        "pairs": 88072
+      },
+      "allMode": {
+        "s": 17,
+        "mode": 111,
+        "pairs": 97040
+      },
+      "allPairs": {
+        "s": 17,
+        "mode": 111,
+        "pairs": 97040
+      },
+      "sourceF": {
+        "nonF": 108,
+        "zeros": 52,
+        "best": [
+          8,
+          23,
+          13
+        ],
+        "transientAllowance": 4,
+        "modeBound": 112
+      },
+      "nativeWindows": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "length": 217106,
+          "windows": 215528,
+          "minMode": 133,
+          "minPairs": 136700
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "length": 62492,
+          "windows": 60914,
+          "minMode": 151,
+          "minPairs": 142164
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "length": 321327,
+          "windows": 319749,
+          "minMode": 146,
+          "minPairs": 142454
+        }
+      ],
+      "allF": {
+        "period3": 115,
+        "period9": 179,
+        "modeBound": 179,
+        "contiguous": {
+          "best": 57,
+          "keyBest": [
+            28,
+            2,
+            17
+          ],
+          "zeros": 52
+        },
+        "interleaved": {
+          "best": 58,
+          "keyBest": [
+            23,
+            28,
+            20
+          ],
+          "zeros": 52
+        }
+      }
+    },
+    {
+      "name": "all-unknown",
+      "length": 12956,
+      "raw": {
+        "mode": 492,
+        "pairs": 5787026
+      },
+      "fixed": [
+        {
+          "sign": -1,
+          "mean": -3.405550171405655,
+          "mode": 495,
+          "pairs": 5790042,
+          "prefix": "EOLREOOBUYPFSMHEANNOEIOXMUEOEAWINGRSIOEOLSWMRGDNWFJXWUISEONNCINGMFJSYITUYEONYPTPIOTIOMFEEOUDGLIORGI",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 22
+          }
+        },
+        {
+          "sign": 1,
+          "mean": -3.4036891464668915,
+          "mode": 487,
+          "pairs": 5787022,
+          "prefix": "EAEODNINGAOBDINGDTHCPOEATHHAECGCJSIMINGEANPDIOEOIOOPRCLJATMGSPEAIODDBMLTLAOTOOBIMTHIRDDATAFIXRHFT",
+          "held": {
+            "paths": "0",
+            "firstImpossible": 73
+          }
+        }
+      ],
+      "sourceOrdinary": {
+        "s": 2,
+        "mode": 524,
+        "pairs": 5812896
+      },
+      "allMode": {
+        "s": 17,
+        "mode": 582,
+        "pairs": 5871284
+      },
+      "allPairs": {
+        "s": 17,
+        "mode": 582,
+        "pairs": 5871284
+      },
+      "sourceF": {
+        "nonF": 794,
+        "zeros": 458,
+        "best": [
+          3,
+          27,
+          22
+        ],
+        "transientAllowance": 4,
+        "modeBound": 798
+      },
+      "nativeWindows": [
+        {
+          "name": "shakespeare_first300k.txt",
+          "length": 217106,
+          "windows": 204151,
+          "minMode": 1408,
+          "minPairs": 9603548
+        },
+        {
+          "name": "gibran_prophet_58585.txt",
+          "length": 62492,
+          "windows": 49537,
+          "minMode": 1416,
+          "minPairs": 9922254
+        },
+        {
+          "name": "emerson_essays_2944.txt",
+          "length": 321327,
+          "windows": 308372,
+          "minMode": 1491,
+          "minPairs": 10090982
+        }
+      ],
+      "allF": {
+        "period3": 801,
+        "period9": 1205,
+        "modeBound": 1205,
+        "contiguous": {
+          "best": 402,
+          "keyBest": [
+            1,
+            22,
+            3
+          ],
+          "zeros": 458
+        },
+        "interleaved": {
+          "best": 399,
+          "keyBest": [
+            24,
+            22,
+            10
+          ],
+          "zeros": 458
+        }
+      }
+    }
+  ]
+}
