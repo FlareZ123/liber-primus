@@ -597,6 +597,216 @@ const sourceOrdinalDirectionAudit = (() => {
   };
 })();
 
+// Exact occurrence labels and the p50 transition map. These tests preserve
+// numeric addresses; they do not silently merge repeated lexical words.
+const p50MapTable = grid.pages.flatMap((page) => page.bytes);
+assert.deepEqual(p50MapTable, grid.bytes);
+assert.equal(p50MapTable.length, 256);
+function p50MapStep(start, depth) {
+  let value = start;
+  for (let i = 0; i < depth; i++) value = p50MapTable[value];
+  return value;
+}
+const aliasClasses = {
+  THE: [1, 7, 12, 17, 22, 28],
+  IS: [11, 21],
+  THEIR: [19, 25],
+  ARE: [16, 27],
+};
+const p50StateDepths = [K, e, q, g, a];
+const aliasOccurrenceAudit = Object.fromEntries(
+  Object.entries(aliasClasses).map(([word, indices]) => [
+    word,
+    indices.map((index) => ({
+      index,
+      word: sourceWords[index],
+      p50Next: p50MapTable[index],
+      outgoing: combinedAdj[index],
+      outgoingWords: combinedAdj[index].map((target) => sourceWords[target]),
+      toPath: combinedAdj[index].includes(2),
+      toMap: combinedAdj[index].includes(18),
+      stateDepthTargets: p50StateDepths
+        .map((depth) => ({ depth, target: p50MapStep(index, depth) }))
+        .filter(({ target }) => target < sourceWords.length)
+        .map(({ depth, target }) => ({ depth, target, word: sourceWords[target] })),
+    })),
+  ]),
+);
+const theAliasesWithPath = aliasOccurrenceAudit.THE
+  .filter((entry) => entry.toPath)
+  .map((entry) => entry.index);
+const theAliasesWithMap = aliasOccurrenceAudit.THE
+  .filter((entry) => entry.toMap)
+  .map((entry) => entry.index);
+assert.deepEqual(theAliasesWithPath, [28]);
+assert.deepEqual(theAliasesWithMap, [22, 28]);
+assert.deepEqual(viaPathFromRow6, [28]);
+
+// p50's exact local closures in the zero-origin 43-lexical-word register.
+assert.equal(p50MapTable[18], 15);       // MAP(18) -> WORDS(15)
+assert.equal(p50MapTable[27], 25);       // ARE(27) -> THEIR(25)
+assert.equal(p50MapStep(29, K), 25);     // DIRECTION(29) -> THEIR(25)
+assert.equal(p50MapTable[42], 28);       // OPENPGP(42) -> THE(28)
+const centerRow14 = selectedLayers.rows[14];
+assert.deepEqual(centerRow14, [28, 18, 15, 23, 20, 5]);
+const centerRow14Words = centerRow14.map((index) => sourceWords[index]);
+assert.deepEqual(centerRow14Words, ["THE", "MAP", "WORDS", "ROAD", "MEANING", "EPIPHANY"]);
+assert.equal(p50MapTable[centerRow14[1]], centerRow14[2]);
+
+const p50OriginReadings = {
+  zeroOrigin43Words: {
+    q4: sourceWords.slice(15, 19),
+    e3: sourceWords.slice(25, 28),
+    g5: sourceWords.slice(25, 30),
+    b15: sourceWords.slice(28, 43),
+  },
+  oneOrigin43Words: {
+    q4: sourceWords.slice(14, 18),
+    e3: sourceWords.slice(24, 27),
+    g5: sourceWords.slice(24, 29),
+    b15: sourceWords.slice(27, 42),
+  },
+  zeroOrigin29WordCore: {
+    q4: sourceWords.slice(16, 20),
+    e3: sourceWords.slice(26, 29),
+    g5: sourceWords.slice(26, 31),
+  },
+};
+
+// The signed cleartext has 43 alphabetic words including HELLO. Counting
+// the standalone 3301 gives 44 tokens; counting the OpenPGP key ID too gives
+// 45. Do not split the key ID into stray A/F "words".
+const signedBodyFromHello = clear.slice(helloAt);
+const signedTokens = signedBodyFromHello.match(/[0-9A-F]{8}|[A-Za-z]+|[0-9]+/gu) || [];
+const signedNumericTokens = signedTokens.filter((token) => /^[0-9]+$/u.test(token));
+const signedKeyIdTokens = signedTokens.filter((token) => /^[0-9A-F]{8}$/u.test(token));
+const signedTokensWithoutKeyId = signedTokens.filter((token) => token !== "7A35090F");
+assert.equal(sourceWords.length, 43);
+assert.deepEqual(signedNumericTokens, ["3301"]);
+assert.deepEqual(signedKeyIdTokens, ["7A35090F"]);
+assert.equal(signedTokensWithoutKeyId.length, 44);
+assert.equal(signedTokens.length, 45);
+const p50Tail43Words = sourceWords.slice(28, 43);
+const p50Tail44Tokens = signedTokensWithoutKeyId.slice(28, 43);
+assert.equal(p50Tail43Words.length, 15);
+assert.equal(p50Tail44Tokens.length, 15);
+assert.equal(p50Tail43Words.at(-1), "OPENPGP");
+assert.equal(p50Tail44Tokens.at(-1), "VERIFY");
+
+// A direct p50^a/q/K receiver is the most literal way to use the layer
+// sizes as transition depths. Charge it once over every ordered p47 address.
+const p50LayerDepths = { a, q, K };
+const p50LayerMappedRows = Array.from({ length: 29 }, (_, row) => ({
+  row,
+  a: selectedLayers.desc.a[row].map((index) => p50MapStep(index, a)),
+  q: selectedLayers.desc.q[row].map((index) => p50MapStep(index, q)),
+  K: selectedLayers.desc.K[row].map((index) => p50MapStep(index, K)),
+}));
+const p50LayerMappedAddresses = p50LayerMappedRows.flatMap((row) => [
+  ...row.a, ...row.q, ...row.K,
+]);
+const sourceBigrams = new Set(sourceWords.slice(0, -1).map(
+  (word, i) => word + " " + sourceWords[i + 1],
+));
+const p50LayerMappedBigrams = [];
+for (let i = 0; i + 1 < p50LayerMappedAddresses.length; i++) {
+  const left = p50LayerMappedAddresses[i];
+  const right = p50LayerMappedAddresses[i + 1];
+  if (left < sourceWords.length && right < sourceWords.length) {
+    const pair = sourceWords[left] + " " + sourceWords[right];
+    if (sourceBigrams.has(pair)) p50LayerMappedBigrams.push({ at: i, pair });
+  }
+}
+assert.equal(p50LayerMappedAddresses.length, 174);
+assert.equal(p50LayerMappedAddresses.filter((index) => index < sourceWords.length).length, 24);
+assert.deepEqual(p50LayerMappedBigrams, []);
+
+const p47OriginInterpretations = {
+  zeroOrigin43Words: {
+    row6: {
+      a: selectedLayers.desc.a[6].map((index) => sourceWords[index]),
+      q: selectedLayers.desc.q[6].map((index) => sourceWords[index]),
+      K: selectedLayers.desc.K[6].map((index) => sourceWords[index]),
+    },
+    row28: {
+      a: selectedLayers.desc.a[28].map((index) => sourceWords[index]),
+      q: selectedLayers.desc.q[28].map((index) => sourceWords[index]),
+      K: selectedLayers.desc.K[28].map((index) => sourceWords[index]),
+    },
+  },
+  oneOrigin43Words: {
+    row6: {
+      a: selectedLayers.desc.a[6].map((index) => index > 0 ? sourceWords[index - 1] : null),
+      q: selectedLayers.desc.q[6].map((index) => index > 0 ? sourceWords[index - 1] : null),
+      K: selectedLayers.desc.K[6].map((index) => index > 0 ? sourceWords[index - 1] : null),
+    },
+    row28: {
+      a: selectedLayers.desc.a[28].map((index) => index > 0 ? sourceWords[index - 1] : null),
+      q: selectedLayers.desc.q[28].map((index) => index > 0 ? sourceWords[index - 1] : null),
+      K: selectedLayers.desc.K[28].map((index) => index > 0 ? sourceWords[index - 1] : null),
+    },
+  },
+  zeroOrigin29WordCore: {
+    row6: {
+      a: selectedLayers.desc.a[6].map((index) => sourceWords[index + 1]),
+      q: selectedLayers.desc.q[6].map((index) => sourceWords[index + 1]),
+      K: selectedLayers.desc.K[6].map((index) => sourceWords[index + 1]),
+    },
+    row28: {
+      a: selectedLayers.desc.a[28].map((index) => sourceWords[index + 1]),
+      q: selectedLayers.desc.q[28].map((index) => sourceWords[index + 1]),
+      K: selectedLayers.desc.K[28].map((index) => sourceWords[index + 1]),
+    },
+  },
+};
+
+const occurrenceStateAudit = {
+  aliasOccurrenceAudit,
+  row6UniqueTwoStepPathToPath: { start: 6, via: theAliasesWithPath[0], target: 2 },
+  row14CenterCrossLock: {
+    rawRuneValues: centerRow14,
+    zeroOriginWords: centerRow14Words,
+    p50Transition: [centerRow14[1], p50MapTable[centerRow14[1]]],
+    interpretation: "THE(28) -> MAP(18) -> WORDS(15)",
+    status: "retrospective cross-lock; the center row was independently selected by vertical SHED, but its values were already reported",
+  },
+  p50LocalClosures: {
+    mapToWords: [18, p50MapTable[18]],
+    areToTheir: [27, p50MapTable[27]],
+    directionToTheirAtKDepth: [29, p50MapStep(29, K)],
+    openpgpToThe: [42, p50MapTable[42]],
+  },
+  p50OriginReadings: Object.fromEntries(
+    Object.entries(p50OriginReadings).map(([origin, readings]) => [
+      origin,
+      Object.fromEntries(Object.entries(readings).map(([length, words]) => [
+        length, words.join(" "),
+      ])),
+    ]),
+  ),
+  tokenization: {
+    alphabeticWordsIncludingHello: sourceWords.length,
+    tokensIncluding3301ButExcludingKeyId: signedTokensWithoutKeyId.length,
+    tokensIncludingKeyId: signedTokens.length,
+    numericTokens: signedNumericTokens,
+    keyIdTokens: signedKeyIdTokens,
+    p50Tail43Words: p50Tail43Words,
+    p50Tail44Tokens: p50Tail44Tokens,
+  },
+  p47OriginInterpretations,
+  p50LayerDepthTransfer: {
+    layerDepths: p50LayerDepths,
+    mappedAddresses: p50LayerMappedAddresses.length,
+    addressesRemainingIn43WordRegister: p50LayerMappedAddresses.filter((index) => index < sourceWords.length).length,
+    adjacentSignedSourceBigrams: p50LayerMappedBigrams,
+    row6: p50LayerMappedRows[6],
+    centerRow14: p50LayerMappedRows[14],
+    terminalRow28: p50LayerMappedRows[28],
+  },
+  interpretation: "p50 fixes several local occurrence links and gives distinct orbit fingerprints, but no source rule assigns the different state-depth signatures to every row/layer. The direct p50^a/q/K transfer is not a body receiver.",
+};
+
+
 const output = {
   field: "GF(29)",
   p6: {
@@ -714,13 +924,14 @@ const output = {
       theAliasChecks,
       caveat: "This is conditional on the p47 group47 endpoint and zero-origin word register; it is a graph consequence, not proof of intended traversal.",
     },
+    occurrenceStateAudit,
     warning: "The illustrative LIES→SEEKS→MAP→ROAD walk is not source-selected. Fixed source-order and ordinal-column audits do not recover a direct signed-message walk; do not treat the alias path as a decipherment.",
   },
   caveats: [
     "The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29x6 reshape depend on the conditional local group47 self-index hypothesis.",
     "The paired five-dot/vine artwork is an exact repeated frame on p40-p55; it does not uniquely select p47 or the 1|5 split.",
     "The p8 DH23 field labels are post-discovery and are not needed for the raw packet arithmetic checks; the semantic interpretation of the five zero-indegree words is also post-discovery.",
-    "The zero-origin source-word register includes HELLO at index 0; the signed source does not explicitly authenticate a universal ordinal origin.",
+    "The zero-origin source-word register includes HELLO at index 0; the signed source has 43 alphabetic words, 44 tokens if 3301 is counted, and 45 if the OpenPGP key ID is also counted. It does not explicitly authenticate a universal ordinal origin or tokenization.",
     "The target root set was noticed after the selected p47 map was opened; the full-book scan is a conditional uniqueness control, not a p-value.",
     "This establishes a source-constrained candidate map operator and a conditional p47 cross-lock, not a full LP2 body decryption or final Cicada destination.",
   ],

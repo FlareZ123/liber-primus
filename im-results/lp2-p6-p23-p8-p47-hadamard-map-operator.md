@@ -1,6 +1,6 @@
 # p6/p23/p8 → p47: a source-derived a/q/K map operator
 
-**Status:** conditional, reproducible cross-page navigation candidate. The transformed K-layer and both highlighted row triples are algebraically dependent on the raw descriptors; even their combined exact fiber leaves 92.716 bits of ambiguity. No authenticated body inverse or continuation has been recovered. See the exact descriptor dependence and restoration gate below.
+**Status:** conditional, reproducible cross-page navigation candidate. The occurrence audit finds exact local p50 links for MAP(18), ARE(27), and THEIR(25), plus a candidate THE(28) path; it does not supply a global serializer or authenticate ordinal origin. The transformed K-layer and both highlighted row triples are algebraically dependent on the raw descriptors; even their combined exact fiber leaves 92.716 bits of ambiguity. No authenticated body inverse or continuation has been recovered. See the exact descriptor dependence and restoration gate below.
 
 ## Result
 
@@ -154,14 +154,43 @@ Thus the map is not a direct walk through the signed message under these natural
 Reproducer: the SFT now emits `traversalDiagnostics.sourceOrdinalDirectionAudit` alongside the existing graph diagnostics.
 
 
-One alias-state observation is more discriminating than the general connectivity:
+### Occurrence-state and p50 transition audit (Agent9, 28 November)
 
-- Row 6 (SEEKS) has six outgoing addresses [1,7,25,23,28,18]. Among these, only node 28 (the later THE occurrence) has a direct edge to PATH (source index 2).
-- The row-28 a-layer output is [2,0] = PATH/HELLO.
-- The alternative THE occurrence at index 1 reaches HELLO but not PATH; the THE at index 7 reaches neither PATH nor HELLO.
-- Therefore the unique two-step route from row 6 to PATH among its six immediate targets is SEEKS(6) → THE(28) → PATH(2). This gives a graph-based reason to prefer THE occurrence 28 over 1 or 7, rather than choosing it by lexical fit.
+The H₂ outputs are numeric addresses. Under the working zero-origin register (43 alphabetic words including HELLO), repeated lexical values remain distinct nodes:
 
-This is a candidate alias-state rule, conditional on the group47 endpoint and zero-origin source register. It is not proof that the puzzle intends this traversal, and the strongly connected graph admits many longer paths.
+| Lexeme | Signed-source occurrence indices |
+|---|---|
+| THE | 1, 7, 12, 17, 22, 28 |
+| IS | 11, 21 |
+| THEIR | 19, 25 |
+| ARE | 16, 27 |
+
+The combined a/q/K graph is strongly connected, so its existence does not define a unique walk. One narrow graph fact does survive: among row 6's six immediate targets [1,7,25,23,28,18], only node 28 has an outgoing edge to PATH(2). Node 28 also has an edge to MAP(18); THE(22) has an edge to MAP but not PATH. Thus SEEKS(6) → THE(28) → PATH(2) is the unique two-step route to PATH among row 6's targets. This is a conditional occurrence selector, not a source-authorized traversal rule: the graph has ## Interpretation and limits
+
+The strongest supported interpretation remains a conditional p47 29×6 directed word-address map with three nested a/q/K layers. The p6/p23 successor H-pair and p6/p8 state constrain M; the p50 table and the independently selected center row provide local occurrence-specific cross-locks. The map is promising navigation/key-source evidence, not a body decoder. The occurrence audit identifies a few exact links but does not provide a global alias restoration or a source-selected plaintext serialization.
+
+Caveats:
+
+- The signed source contains 43 alphabetic words including HELLO; 44 or 45 total tokens require explicit decisions about 3301 and the OpenPGP key ID. The source does not prescribe a universal ordinal origin.
+- The 29-word core THE…DIRECTION is a distinct candidate register and must not be silently mixed with the 43-word HELLO-inclusive register.
+- The p47 window start 38 is fixed by the Q/ROAD edge, but the endpoint 212 and 29×6 reshape depend on the conditional local group47 self-index hypothesis in im-results/lp2-p47-qroad-29x6-state-rectangle.md.
+- The paired five-dot/vine crop is an exact repeated frame on p40–p55; it does not uniquely select p47 or the 1|5 split. See im-results/lp2-p47-fivedot-frame-census.md.
+- The separate p8 DH23 field labels are inherited from an existing post-discovery interpretation; the raw packet arithmetic does not depend on them.
+- The pair [22,25] is not globally rare; its value is the shared adjacent pair in the selected p6/p23 successor streams.
+- The semantic layer triples, center-row word sequence, and zero-indegree word sets are post-discovery observations, not authenticated plaintext.
+- The p50 table supplies local source-word closures but does not fix the origin or select a global p47 traversal. Direct P60^a/q/K transfer fails as a receiver.
+- The symmetric SUM/PRODUCT descriptors still discard reflected-pair orientation. The exact descriptor-fiber and checksum-constrained restoration audits below leave many tapes; no body inverse follows from this map.
+- No complete plaintext, external address, or final Cicada destination has been recovered by this result.
+
+
+y assigns one of these different depth pairs to a particular row/layer, so they cannot be used to choose a universal alias restoration. The direct transition ARE(27) → THEIR(25) and the K-step DIRECTION(29) → THEIR(25) do select the latter occurrence for that particular clause, not every occurrence of THEIR.
+
+The most literal p50 receiver test is to apply P60^a, P60^q, and P60^K to every corresponding p47 address. Across all 174 ordered addresses, only 24 remain inside the 43-word register and none of the resulting adjacent pairs is a signed-source bigram. This rejects the direct layer-depth transfer as a body receiver; it does not reject a different, explicitly typed use of p50.
+
+The register count also needs an explicit convention. The signed cleartext contains 43 alphabetic words including HELLO. Counting the standalone 3301 gives 44 tokens; counting the OpenPGP key ID as well gives 45. The first 29 addresses are unaffected by inserting 3301 after LUCK, but the 15-token tail closure changes from ending OPENPGP to ending VERIFY. A separate 29-word core beginning at THE is another possible register, not interchangeable with the 43-word register. None of these tokenization/origin choices is authenticated by the PGP signature.
+
+**Decision:** retain the local THE(28)→MAP(18)→WORDS(15) and DIRECTION(29)→THEIR(25) cross-locks as promising, source-derived navigation evidence. Do not promote them to a global alias selector or plaintext. The missing inputs are a source-authenticated ordinal register, a source-selected rule assigning row/layer edges to an ordered traversal, and an independently selected value-changing receiver.
+
 
 ## Interpretation and limits
 
@@ -244,12 +273,15 @@ All four original tapes replay exactly. None renders coherent prose. Using the s
 
 Raw target score is -4.113680. Every one of 600,406 contiguous 174-rune literary control windows exceeds even the best of the four row-reordering upper bounds (Shakespeare minimum -3.279956; Gibran and Emerson -3.144916). Twelve planted native controls (three original solved sections × both directions × both depth schedules) recover every rune, and the matrix inverse is exhaustively checked on all 841 pairs. Exact roundtrip is only a correctness invariant. Retire direct ordered-eigenbasis substitution, with the stated row-order relaxation, as a body action on this receiver; no unknown plaintext or authenticated key. This does not exclude a different asymmetric/state-dependent operation with independently supplied parameters.
 
-[SFT](../sims/lp2_p47_ordered_eigenbasis_inverse_sft.cjs) commit `793537e8d1b015cd7df054bd41419b271f2136b7` emits the actual four candidate tapes and all controls. Numerical core executed in V8 with corpus `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`, native `1b064ef6d85819b7d96adaff31a82d1ec551598f`, Shakespeare `94c677ad9dd50771c6670e0c4e4dad9052b46d85`, Gibran `df260a07d56bf5998d40a6360b6132c35c252d10`, Emerson `a92be8ba5b3511a003a22ba31523c14397aaa83a`. Standalone Node wrapper not separately executed.
+[SFT](../sims/lp2_p47_ordered_eigenbasis_inverse_sft.cjs) commit `793537e8d1b015cd7df054bd41419b271f2136b7` emits the actual four candidate tapes and all controls. Numerical core executed in V8 with corpus `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`, native `1## Next decisive work
 
+1. Do not repeat the alias-permutation census or direct P60^a/q/K transfer; the occurrence audit above records their decisive limits.
+2. Obtain an independently justified ordinal register and tokenization rule for the signed source (HELLO inclusion, 3301, key ID, and zero/one origin).
+3. Require a source-visible rule that selects and orders the a/q/K edges. The unique row-6 path through THE(28) is a candidate clue, not an instruction to traverse the strongly connected graph.
+4. Pursue an independently selected asymmetric/value-changing receiver if this map is to contribute to body recovery; the symmetric descriptor fibers cannot restore reflected-pair orientation.
+5. Any proposed continuation must make a locked prediction on untouched original ciphertext, not another lexical fit on the same conditional rectangle.
 
-## Exact column-checksum-constrained restoration and native optimum (Agent48)
-
-The rectangle report provides six exact integer column sums and six GF29 column products. These are a potential ordered information channel that the row-local descriptor count does not charge. Grant all of them simultaneously, optionally also fixing both literal endpoint packets. The joint raw/M row fibers factor into independent ordered reflected-pair domains: this is verified by projecting each enumerated row domain onto its three pairs and comparing the product of projection cardinalities with the original row-domain cardinality. In rows3 and4 the outer pair has all 29 possibilities satisfying its modular sum, while the middle and core each have two possibilities; elsewhere each pair is uniquely determined up to swap.
+ified by projecting each enumerated row domain onto its three pairs and comparing the product of projection cardinalities with the original row-domain cardinality. In rows3 and4 the outer pair has all 29 possibilities satisfying its modular sum, while the middle and core each have two possibilities; elsewhere each pair is uniquely determined up to swap.
 
 For each independent shell, a dynamic program counts exact realizations of the two integer column sums and (optionally) both modular column products. Its state is the running ordered pair of sums and products. Each distinct row-pair option contributes exactly once; counts are accumulated in arbitrary-precision integers. Multiplying the three independent shell counts is exact, not a heuristic independence estimate. The column targets are the published sums [449,475,367,403,401,444] and products [14,25,0,0,0,0].
 
