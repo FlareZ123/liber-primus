@@ -24,11 +24,46 @@ Historical spellings are not uniquely fixed by this normalization (e.g., Eolh/Eo
 
 This fixes the sole directly historically attested **rune↔stanza** bijection: index `i` selects stanza `i`. Applying its inverse simply reproduces the input GP rune: every symbol is mapped to itself through that index. The same operation leaves the original unsolved manuscript unchanged and cannot recover its missing plaintext. Stanza-name glosses instead produce 29 distinctive **variable-length words**; they are useful semantics, but a reversible mapping from one rune to its name is merely a spelling-out of that rune. It defines neither how to turn a sequence of rune names into a coherent message nor how to recover a second cipher layer.
 
-## Independent p14 clue and missing operation
+## Independent p14 clue: semantic candidates, local selector and missing operation (#3561)
 
-The original p14 scan (`resources/liber-primus/31.jpg`) visibly juxtaposes a sedge-like plant and a mayfly-like insect. This is consistent with the Old English Rune Poem's **Eolh-secg** (sedge) and **Dæg** (day) entries, at GP zero-based indices **14** and **23**. Those same indices are LP2 page labels p14 and p23. The authenticated 2016 message says the book's words are a map, their meanings a road, and their numbers the direction. A clue-constrained **navigation hypothesis** is therefore: p14's paired image selects Eolh-secg/Dæg; their indices direct from p14 to p23, where the p23–p26 mayfly-image sequence begins. This gives a plausible human route to the next source, not a cipher operation or plaintext recovery.
+The original p14 scan (`resources/liber-primus/31.jpg`, 2400×3600) shows an unlabelled narrow rooted stalk on the left and a separate right-facing winged insect below the text. The stalk has sparse bare branchlets and fan-like rootlets; it does not visibly establish water, blade-like leaves, seedheads, bark, cones or acorns. The same raster is reused on p10 and p12, and the same drawing on p8–14. See [original source gate](lp2-p14-mayfly-root-stalk-source-gate.md) for the established exact copy/translation result. The insect is mayfly-like from its raised reticulate wing, recurved banded abdomen and three apparent tail filaments; species and exact parent remain unknown. It is different from the later vertical mayfly family. The chapter begins on p23; the first actual later mayfly rendering is p24.
 
-A secondary, nonessential alignment: tokenizing the signed 2016 message as whitespace-separated words from zero gives word 14 = **“Its”** and word 23 = **“road”** (39 tokens total). This is consonant with the p14→p23 reading, but zero-based word indexing is not explicitly specified and this match is not treated as independent cryptographic evidence. The exact insect/plant species, direction between the two poem entries, and any cryptographic operation supplied by the p23–p26 source remain unproved. The Dutch 1977 mayfly plate/facing legend is still unavailable as a public scan; see [the acquisition report](lp2-1977-mayfly-plate-legend-access.md), which now records two physical-copy leads at IVN Heerde.
+**Period-source semantic inventory (Agent10, 28 November).** The [Dickins 1915 poem, pp.12–23](https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem) supplies the following alternatives, assessed from the art before reading the numeric p14 stream. They are descriptive hypotheses, not a comprehensive set of possible metaphors.
+
+| Visible object | Stanza (GP0 / prime) | Source match and missing discriminant |
+|---|---|---|
+| Stalk | Thorn (2 / 5) | pointed branchlets could be thorns; no demonstrable sharp thorn |
+| Stalk | Ger (11 / 37) | plant growth/fruitful season; no fruit or season |
+| Stalk | Eoh (12 / 41) | rooted tree is directly described; no diagnostic yew feature |
+| Stalk | Eolh-secg (14 / 47) | marsh plant; no visible marsh, blade or cutting injury |
+| Stalk | Beorc (17 / 61) | Dickins translates poplar, suckers and branching crown; no identifying leaf |
+| Stalk | Ac (24 / 97) | oak; no acorns or distinctive leaf |
+| Stalk | Aesc (25 / 101) | tall rooted/trunked plant; no species discriminator |
+| Insect | Dæg (23 / 89) | direct historical day-fly lexical bridge, but stanza is daylight, not an insect |
+| Insect | Ger (11 / 37) | seasonal emergence; weak, season not depicted |
+| Insect | Ior (27 / 107) | aquatic/terrestrial life cycle; stanza describes a fish-like animal, not an insect |
+| Insect | Ear (28 / 109) | short life / mortality; no visible corpse, grave or death |
+
+The lexical Dæg bridge is historically real: [Webster 1828, DAY-FLY](https://1828.mshaffer.com/d/word/dayfly) defines the Ephemera insect by its very short life, and [1911 Britannica, May-fly](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/May-fly) explains its scientific name and variable adult duration, as well as the aquatic preparatory stage. These witnesses strengthen the period availability of the pun, not the inference that the creator selected it. Dæg describes daylight and divine beneficence, whereas a mayfly's short-lived stage can also evoke mortality. Neither poem stanza names a fly. There is no equally diagnostic sedge label on the uncaptioned stalk.
+
+**New frozen local-selector transfer.** The independently proposed [p22 EAR navigation](lp2-rune-poem-artwork-ordinal-navigation-gate.md) relies on its art-bearing page having exactly one adjacent equal-rune pair and that pair being EA. In [the prospective #3561 comment](https://github.com/FlareZ123/liber-primus/issues/3561#issuecomment-7246486839), before querying p14's numerical indices, we froze the identical literal criterion for p14: the sole adjacent equal-rune pair within the physical page must be D (GP23) to independently select Dæg. No word/line resets; no cross-page pairs. Charge all seven repeated-stalk pages as matched art controls, and test p22 as the positive precedent. Original values from `resources/liber-primus/lp2-corpus.json`, using zero-based physical rune offsets:
+
+| Physical page | Runes | Adjacent equal-rune pairs (offset:GP0) |
+|---:|---:|---|
+| 8 | 255 | 106:9, 141:22, 151:11 |
+| 9 | 268 | 62:0, 111:26, 215:6 |
+| 10 | 263 | 182:14 |
+| 11 | 273 | 79:1 |
+| 12 | 261 | 206:25 |
+| 13 | 272 | none |
+| 14 | 137 | **none** |
+| 22 (precedent) | 131 | 100:28 |
+
+The p14 prediction fails: there is no doublet of any label. More decisively for a generic stalk-label convention, the pixel-identical p10 and p12 stalks yield different sole doublets (Eolh-secg/X versus Aesc/AE); both were plausible plant interpretations in the frozen semantic inventory. They cannot consistently identify one fixed stanza for that stock art. The p22 local marker remains a valid distinct observation; this transfer does not refute its individual EAR interpretation. Reproduce by collecting `p.indices.flatMap((x,i,a)=>i>0&&a[i-1]===x?[[i-1,x]]:[])` for physical pages 8–14,22. No p23 receiver values or language scores were used.
+
+**Typed receiver decision.** The ordinary stanza/page ordinal convention yields the same physical target whether written as GP0 label23→p23 or stanza24→24th page. This is a coordinate equivalence, not two independent confirmations. The GP chart also gives explicit prime labels; those are distinct from ordinals (Dæg prime89 is outside LP2). A rooted tree's Eoh, sedge's Eolh-secg, and Aesc would respectively point to p12, p14 and p25 under the ordinal convention. The self-location p14 is circular if used to choose the plant name. The later p23 chapter cannot be used to disambiguate the original image retrospectively. No source-visible local operator selects the ordinal as a page address rather than a rune label, prime, word, or image receiver, and the independent p22-style doublet discriminator fails its p14 transfer.
+
+**Decision:** preserve the p14 Eolh-secg/Dæg hypothesis as a plausible bibliographic/semantic association, park it as a typed navigation/decoding instruction. Do not use the p14→p23 association as an independently authenticated selector in a body cipher, or regenerate stanza keys. Reopen on an exact original artwork attribution, an independently specified receiver, or a truly prospective local marker. The inaccessible 1977 facing legend concerns the different vertical insect family; see [acquisition report](lp2-1977-mayfly-plate-legend-access.md). No new plaintext or key.
 
 No original source fixes whether a would-be key should contain Old English stanza letters, rune-name spellings, first words, syllables, stanza lengths, prime-index sums, one of several historical editions, or a placement/reset rule. These alternatives give different outputs and cannot be compared by looking for pleasant plaintext. In particular, a first-letter or first-rune acrostic of the 29 stanza labels trivially recovers the familiar Futhorc order, not a second 29-symbol permutation.
 
