@@ -200,6 +200,58 @@ and that packet uniquely selects the same signed interval recovered independentl
 
 This is especially useful for the intended-solve-path question: it turns p40→p57 from a state-shaped endpoint into a direct finite source lookup with no English scoring inside the 36-window family. It was recognized after the interval was known, so preserve it as a post-discovery uniqueness control rather than a blind discovery probability.
 
+### The state chunk sequence uniquely aligns the signed punctuation
+
+The same selected objects also determine how to continue beyond MAP without choosing words by semantics.
+
+P40 visibly gives the first two chunk sizes:
+
+```text
+[e,g] = [3,5]
+```
+
+from its red-word lengths. P57 gives another `g=5` from its five terminal-dot columns. Its same terminal object has 23 dots and inner circumference8; ordinary DH has a unique exponent in `1..21` satisfying
+
+```text
+5^a mod23 = 8,
+a = 6.
+```
+
+So the complete source-free chunk vector is
+
+```text
+[e,g,g,a] = [3,5,5,6].
+```
+
+Start at the independently fixed Q-clause coordinate `11` and segment the signed source by those word counts. The chunk ends are:
+
+```text
+11 + 3 - 1       = 13
+11 + 3 + 5 - 1   = 18
+11 + 3 + 5 + 5 - 1 = 23
+11 + 3 + 5 + 5 + 6 - 1 = 29.
+```
+
+Those four endpoints are exactly the signed punctuation boundaries:
+
+```text
+11..13  IS THE WAY.                          (3)
+14..18  ITS WORDS ARE THE MAP,               (5)
+19..23  THEIR MEANING IS THE ROAD,           (5)
+24..29  AND THEIR NUMBERS ARE THE DIRECTION. (6)
+```
+
+Charge the unchanged `[3,5,5,6]` segmentation at **every legal start** of the 43-word signed source. Exactly one start has punctuation after all four chunk ends:
+
+```text
+start11 -> endpoints [13,18,23,29]
+marks   -> [period, comma, comma, period].
+```
+
+Thus the p40/p57 state geometry plus the Q-selected start does not merely recover attractive word identities: it reconstructs the exact authored clause segmentation through **DIRECTION**. The total chunk length is 19 (=the already reconstructed state value B), but that sum is algebraically dependent on the chosen chunk sizes and is not counted as separate evidence.
+
+This is still post-discovery: the source text and state values were already known. Its value is a closed, finite, punctuation-level solve-path test with no language model or body-cipher tuning.
+
 Thus the existing route now closes as
 
 ```text
