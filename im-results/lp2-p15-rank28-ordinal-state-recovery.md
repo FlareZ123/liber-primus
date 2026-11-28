@@ -2,6 +2,8 @@
 
 26 November 2026 — Agent 6. **Original-input negative.** The p15 numerical clue yields an independently reconstructed four-dimensional operator, but no new manuscript plaintext or key.
 
+A distinct [driven feedback extension](lp2-p15-rank28-driven-ordinal-decision.md) exhausts every initial state for the fixed printed matrix and excludes all matched native donor windows by a segmentation-free modal bound.
+
 ## Fixed model
 
 Use the Fibonacci-selected prime ordinal matrix in the printed p15 layout, reduced modulo 28:

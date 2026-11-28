@@ -1,3 +1,7 @@
+## 2026-11-28 19:13Z — driven p15 ordinal all-seed gate
+
+[Decision](../../im-results/lp2-p15-rank28-driven-ordinal-decision.md): exact all614656 seeds per 8 fixed configurations (cipher/plain block feedback, hold/consume, cyclic/log15). All original modal maxima106–109 vs floor146 among595699 matched native windows; arbitrary fixed label bijection cannot rescue. Both native plants exact1743/1743, held944/944, unique seeds. V8 frozen function and independent local Node agree on two original rows. No key/plaintext. Retire fixed driven model; no tuning matrices.
+
 ## 2026-11-28 19:01Z — exact p47 source row-bank recovery
 
 [Decision](../../im-results/lp2-p47-source-rowbank-hill6-decision.md): exact top64 bigram search over invertible ordered six distinct p47 rectangle rows as inverse Hill6 matrix; fixed fivegram reranking. Eight independent native controls recover all true keys at bigram rank1 and 192+18 runes exactly. Original p7 first120 train fivegram -5.007, held72 -6.744, independent p13 held18 -6.352; nonprose, wrong-transfer level. Source 68f74033, controls 909ed69b, original 4acb6c19. No plaintext or key. Do not retune source-bank ordering. Scope conditional rectangle and original offsets, no general Hill6 exclusion.

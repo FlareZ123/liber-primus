@@ -1,0 +1,176 @@
+{
+  "source": "0dce632682962e32ef1be79f915faf33afeadbd0",
+  "originalFNV32": "98d9d220",
+  "emersonControlFNV32": "20321f48",
+  "statesPerConfiguration": 614656,
+  "originalRunes": 1744,
+  "decodedRunes": 1743,
+  "repeatEvents": 10,
+  "fitRunes": 799,
+  "heldRunes": 944,
+  "nativeFloors": [
+    {
+      "source": "Shakespeare",
+      "windows": 215364,
+      "min": 146
+    },
+    {
+      "source": "Gibran",
+      "windows": 60750,
+      "min": 170
+    },
+    {
+      "source": "Emerson",
+      "windows": 319585,
+      "min": 166
+    }
+  ],
+  "original": [
+    {
+      "drive": "cipher",
+      "clock": "hold",
+      "transport": "cyclic",
+      "maxMode": 108,
+      "bestTrainKey": [
+        22,
+        2,
+        13,
+        17
+      ],
+      "trainScore": -3.891973935218941,
+      "holdScore": -4.344757919687117,
+      "replay": 1744
+    },
+    {
+      "drive": "cipher",
+      "clock": "hold",
+      "transport": "log15",
+      "maxMode": 109,
+      "bestTrainKey": [
+        24,
+        23,
+        20,
+        17
+      ],
+      "trainScore": -3.9146313818244503,
+      "holdScore": -4.216277321118722,
+      "replay": 1744
+    },
+    {
+      "drive": "cipher",
+      "clock": "consume",
+      "transport": "cyclic",
+      "maxMode": 106,
+      "bestTrainKey": [
+        16,
+        18,
+        25,
+        13
+      ],
+      "trainScore": -3.920833958984971,
+      "holdScore": -4.283933899494358,
+      "replay": 1744
+    },
+    {
+      "drive": "cipher",
+      "clock": "consume",
+      "transport": "log15",
+      "maxMode": 107,
+      "bestTrainKey": [
+        12,
+        24,
+        14,
+        3
+      ],
+      "trainScore": -3.8896632101216957,
+      "holdScore": -4.165366089485111,
+      "replay": 1744
+    },
+    {
+      "drive": "plain",
+      "clock": "hold",
+      "transport": "cyclic",
+      "maxMode": 107,
+      "bestTrainKey": [
+        25,
+        9,
+        19,
+        6
+      ],
+      "trainScore": -3.8698428482961402,
+      "holdScore": -4.199153637831945,
+      "replay": 1744
+    },
+    {
+      "drive": "plain",
+      "clock": "hold",
+      "transport": "log15",
+      "maxMode": 106,
+      "bestTrainKey": [
+        1,
+        13,
+        25,
+        3
+      ],
+      "trainScore": -3.8835317419749584,
+      "holdScore": -4.0684069737661765,
+      "replay": 1744
+    },
+    {
+      "drive": "plain",
+      "clock": "consume",
+      "transport": "cyclic",
+      "maxMode": 107,
+      "bestTrainKey": [
+        17,
+        27,
+        24,
+        2
+      ],
+      "trainScore": -3.8569647634984756,
+      "holdScore": -4.1519552858419395,
+      "replay": 1744
+    },
+    {
+      "drive": "plain",
+      "clock": "consume",
+      "transport": "log15",
+      "maxMode": 108,
+      "bestTrainKey": [
+        21,
+        25,
+        21,
+        17
+      ],
+      "trainScore": -3.9031399540834664,
+      "holdScore": -4.241315930676253,
+      "replay": 1744
+    }
+  ],
+  "control2": {
+    "drive": "plain",
+    "clock": "hold",
+    "transport": "log15",
+    "escape": 8,
+    "truth": [
+      15,
+      5,
+      23,
+      11
+    ],
+    "bestTrainKey": [
+      15,
+      5,
+      23,
+      11
+    ],
+    "ties": 1,
+    "maxMode": 204,
+    "trainScore": -2.980380405589791,
+    "holdScore": -2.976639835042494,
+    "recovered": 1743,
+    "heldRecovered": 944,
+    "replay": 1744
+  },
+  "execution": "Independent local Node 22 equivalent loop on compact checked fixtures. Two original rows (cipher/hold/cyclic and plain/hold/cyclic) independently reproduced in connected V8 using frozen repository SFT; control1 also directly executed there."
+}
