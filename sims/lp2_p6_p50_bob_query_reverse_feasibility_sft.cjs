@@ -61,4 +61,39 @@ function experiment(grid,corpus){
     out.actualStateRunes.join(",")!=="19,15")throw Error("original expected gate");
   return out;
 }
-console.log(JSON.stringify(experiment(read("resources/liber-primus/lp2-grid-256.json"),read("resources/liber-primus/lp2-corpus.json")),null,2));
+function p40Transfer(grid,corpus,transcription){
+  const M=x=>((x%29)+29)%29, idx=new Map(corpus.runes.map((r,i)=>[r,i]));
+  let cur=[],sp=-1,ep=-1,start=-1;const words=[];
+  function flush(){if(cur.length)words.push({page:sp,endPage:ep,start,values:cur});cur=[];}
+  const parts=transcription.replace(/\r/g,"").split(/^\s*%\s*$/m).slice(0,55);
+  for(let j=0;j<parts.length;j++){
+    const page=j>=50?j+1:j;let offset=0;
+    for(const ch of parts[j]){const v=idx.get(ch);if(v!==undefined){if(!cur.length){sp=page;start=offset;}ep=page;cur.push(v);offset++;}else if(!/[\s/]/u.test(ch))flush();}
+  }
+  flush();const p40=words.filter(w=>w.page===40&&w.endPage===40);
+  const a=grid.alphabet.replace("f",""),ts=grid.pages.flatMap(p=>p.tokens);
+  const survivors=[];
+  for(const radix of [59,60])for(let col=0;col<8;col++){
+    const T=Array.from({length:29},(_,row)=>M(radix===60?grid.bytes[8*row+col]:59*a.indexOf(ts[8*row+col][0])+a.indexOf(ts[8*row+col][1])));
+    for(let s=0;s<29;s++){
+      if(!T.includes(s)||!T.includes(19))continue;
+      for(let y=0;y<29;y++)if(T[M(19-y)]===15&&T[M(19+y)]===s)survivors.push({radix,col,s,y});
+    }
+  }
+  // Already published visual/signed-tail key. Its source selection is not
+  // rediscovered here; no title-rune value is used to construct this key.
+  const q=4,g=5,aSecret=6,K=2,key=[q*g,q*g,aSecret*K,aSecret];
+  const records=survivors.map(z=>{
+    const word=p40[z.y-1];
+    const output=word?.values.length===4?word.values.map((v,i)=>M(v-key[i])):null;
+    if(output&&output.map((v,i)=>M(v+key[i])).join(",")!==word.values.join(","))throw Error("round trip");
+    return {...z,start:word?.start??null,arity:word?.values.length??null,output};
+  });
+  const exact=records.filter(x=>x.s===28),paths=records.filter(x=>x.output?.join(",")==="13,24,2,15");
+  if(exact.length!==1||exact[0].radix!==59||exact[0].col!==2||exact[0].y!==17||exact[0].start!==71||
+    exact[0].output.join(",")!=="13,24,2,15"||records.length!==22||paths.length!==3)throw Error("p40 transfer");
+  return {key,p40Words:p40.length,exact,relaxedLabels:records.length,paths,records};
+}
+const grid=read("resources/liber-primus/lp2-grid-256.json"),corpus=read("resources/liber-primus/lp2-corpus.json");
+const transcription=fs.readFileSync(path.join(root,"resources/transcriptions/lp2-image-corrected.txt"),"utf8");
+console.log(JSON.stringify({reverse:experiment(grid,corpus),transfer:p40Transfer(grid,corpus,transcription)},null,2));
