@@ -12,10 +12,10 @@ const grid = JSON.parse(
 
 const tokens = grid.pages.flatMap((page) => page.tokens);
 const signedWords =
-  "HELLO THE PATH LIES EMPTY EPIPHANY SEEKS THE DEVOTED LIBER PRIMUS IS THE WAY ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD AND THEIR NUMBERS ARE THE DIRECTION SEEK AND YOU WILL BE FOUND GOOD LUCK BEWARE FALSE PATHS"
+  "HELLO THE PATH LIES EMPTY EPIPHANY SEEKS THE DEVOTED LIBER PRIMUS IS THE WAY ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD AND THEIR NUMBERS ARE THE DIRECTION SEEK AND YOU WILL BE FOUND GOOD LUCK BEWARE FALSE PATHS VERIFY OPENPGP"
     .split(/\s+/);
 
-assert.equal(signedWords.length, 41);
+assert.equal(signedWords.length, 43);
 assert.deepEqual(signedWords.slice(15, 19), ["WORDS","ARE","THE","MAP"]);
 assert.deepEqual(signedWords.slice(25, 28), ["THEIR","NUMBERS","ARE"]);
 
@@ -23,6 +23,8 @@ assert.equal(tokens[18], "0F");
 assert.equal(grid.bytes[18], 15);
 assert.equal(tokens[27], "0P");
 assert.equal(grid.bytes[27], 25);
+assert.equal(tokens[42], "0S");
+assert.equal(grid.bytes[42], 28);
 
 assert.equal(signedWords[18], "MAP");
 assert.equal(signedWords[15], "WORDS");
@@ -74,7 +76,7 @@ assert.deepEqual(
     ["g",0],
     ["a",0],
     ["A",0],
-    ["b",0],
+    ["b",1],
     ["B",0],
     ["p",0],
   ],
@@ -92,8 +94,17 @@ assert.deepEqual(closures(4), [{
   words:["WORDS","ARE","THE","MAP"],
 }]);
 
+assert.deepEqual(closures(15), [{
+  start:28,
+  end:42,
+  words:[
+    "THE","DIRECTION","SEEK","AND","YOU","WILL","BE","FOUND",
+    "GOOD","LUCK","BEWARE","FALSE","PATHS","VERIFY","OPENPGP",
+  ],
+}]);
+
 const broadCharge = [];
-for (let length = 2; length <= 10; length += 1) {
+for (let length = 2; length <= signedWords.length; length += 1) {
   broadCharge.push({ length, hits: closures(length) });
 }
 
@@ -106,6 +117,8 @@ assert.deepEqual(
     [3,["THEIR NUMBERS ARE"]],
     [4,["WORDS ARE THE MAP"]],
     [10,["EMPTY EPIPHANY SEEKS THE DEVOTED LIBER PRIMUS IS THE WAY"]],
+    [15,["THE DIRECTION SEEK AND YOU WILL BE FOUND GOOD LUCK BEWARE FALSE PATHS VERIFY OPENPGP"]],
+    [35,["EPIPHANY SEEKS THE DEVOTED LIBER PRIMUS IS THE WAY ITS WORDS ARE THE MAP THEIR MEANING IS THE ROAD AND THEIR NUMBERS ARE THE DIRECTION SEEK AND YOU WILL BE FOUND GOOD LUCK BEWARE FALSE"]],
   ],
 );
 
@@ -130,8 +143,17 @@ console.log(JSON.stringify({
     P60:grid.bytes[27],
     destination_word:signedWords[grid.bytes[27]],
   },
+  b_closure: {
+    state_length:15,
+    phrase:signedWords.slice(28,43),
+    indices:[28,42],
+    terminal_address:42,
+    token:tokens[42],
+    P60:grid.bytes[42],
+    destination_word:signedWords[grid.bytes[42]],
+  },
   state_length_charge:stateCharge,
-  length_2_to_10_charge:broadCharge,
+  all_length_charge:broadCharge,
 }, null, 2));
 
-console.log("SFT PASS: p50 closes WORDS ARE THE MAP at q and THEIR NUMBERS ARE at e");
+console.log("SFT PASS: p50 closes signed blocks at e=3, q=4, and b=15");
