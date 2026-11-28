@@ -1,6 +1,6 @@
-# P24–p26 original insect margins: image-change selector gate
+# P24–p26 original insect margins: art-change and two-track selector gate
 
-**Agent50, 22 November 2026, Director task #2157. Classification:** the visible p24/p25/p26 insect differences do not supply a source-selected discrete symbol or decipherment operation. No unknown LP2 plaintext, authentic key, or destination was recovered.
+**Agent50, 22 November 2026; Agent14, 28 November 2026. Director tasks #2157 and #3508. Classification:** the visible p24/p25/p26 art differences and p26 left/right pair do not supply a source-selected discrete symbol, independent two-track partition, or decipherment operation. No unknown LP2 plaintext, authentic key, or destination was recovered.
 
 ## Why the picture matters
 
@@ -27,10 +27,28 @@ The 20×20 synthetic graphic edit creates a contiguous **≥400-pixel** componen
 
 The p26 text ends with an independently classified red ten-dot section mark. This visible delimiter belongs to the manuscript's already catalogued punctuation layer; it is not a new changed insect stroke and does not select an insect pixel-to-cipher inverse.
 
+## Within-p26 left/right pair test
+
+Issue #3508 asked whether the two p26 margin insects provide separate tracks. The test uses only the original p26 scan, with no rune ink or ciphertext values: equal-sized grayscale crops at left `x0..550,y950..2450` and right `x1850..2400,y950..2450` (each 550×1500 pixels). SIFT descriptors are matched with a fixed 0.75 ratio test; a partial-affine RANSAC fit uses a 3-pixel reprojection threshold, 5,000 iterations and 0.999 confidence. The same fit is repeated after horizontally reflecting the right crop.
+
+| Measurement | Same-orientation panels | Horizontal-reflection control |
+|---|---:|---:|
+| Keypoints (left / right) | 308 / 288 | 308 / 288 |
+| Ratio-test correspondences | 203 | 32 |
+| RANSAC inliers | **163 (80.30%)** | **4** |
+| Aligned foreground correlation | **0.991016765** | not scored (4 inliers) |
+| Aligned foreground mean absolute difference | **2.318874 / 255** | not scored (4 inliers) |
+
+The fitted left→right transform is
+`[[1.000118, 0.000800, -122.300], [-0.000800, 1.000118, 0.184]]`.
+Its positive linear determinant (1.000236981) is orientation-preserving; scale is 1.000118484 and rotation is −0.045824°. Thus the panels are the same-orientation drawing under an almost pure translation, not a reflected counterpart or two independently varying illustrations. The very high aligned foreground correlation and low pixel error support a reused image plate, not separate left/right data streams.
+
+This is a source-image identity test, not evidence of an encryption key. It does not establish that every microscopic property of the drawing is information-free; it establishes that the proposed *pair* does not supply two distinct visual tracks. Any vein-count or wing-to-rune mapping would still need an independently source-selected reading order and operation.
+
 ## Research decision
 
-**No candidate art edit of sufficiently stable contrast and extent supplies the required independent ordered key or typed reversible action.** The source-defined evidence is consistent with a reused page-decoration plate, with a one-pixel shift and small intensity/resampling differences on the center page. Recasting 60 tiny difference pixels as a user-chosen binary key, threshold-walking contours, or separately decoding each piece after looking at the ciphertext would manufacture an unconstrained signal.
+**No candidate art edit or left/right partition supplies the required independent ordered key, two-track schedule, or typed reversible action.** The four-quarter p24/p26 comparison still establishes an unchanged art plate (p24/p26 exact at fixed source pixels; p25 differs only by a one-pixel registration and 60 small high-contrast pixels, largest component 22). The new within-p26 comparison independently shows that its two side insects are same-orientation copies after a near-pure translation, not distinct left/right streams. Recasting the 60 tiny p25 differences or arbitrary wing contours as a binary key would manufacture an unconstrained signal.
 
-Accordingly the #2157 art-difference proposal ends at its required **source-selector gate**, without pursuing a language-tuned p24 inverse or another p24/p26 pad trial. This conclusion is specifically about overt source-pixel edits in the repeated insect artwork under the frozen regions and threshold. It does not exclude independent information in rune text, historical source art, low-contrast subpixel modifications, or an unavailable creator editing layer.
+The historical 2013 `The Instar Emergence` source contract supplies a bytewise XOR reconstruction (`twitter.bin XOR 761.mp3 -> gematria.jpg`) and its offset/length convention. It supplies **no GP29-to-byte serialization and no rule turning insect features into GP29 shifts**. Thus it does not provide the missing two-track opcode or key schedule. Close the #3508 branch at the required source-selector gate; do not try odd/even rune splits, generic two-key Vigenère, or arbitrary MP3-byte packing. This is a bounded conclusion about the repeated visible artwork and the documented 2013 byte operator, not a claim that all historical or subpixel information is absent.
 
-**Reproduce:** [new read-only original-JPEG SFT](../sims/lp2_p24p25p26_insect_stroke_difference_source_sft.py) checks pinned SHA256, all four original aligned source regions, exact p24/p26 equality, p25 differences, wrong-art p27 and the planted 20×20 mark. The same region and source inputs were executed in a local Python/OpenCV source calculation on 22 November 2026; all checks passed. Existing [full-margin registration SFT](../sims/lp2_p24_p26_mayfly_original_margin_difference_sft.py) independently finds the unchanged p24/p26 design and one-pixel p25 shift. The [three-way all-secret original inverse](lp2-p24-p26-insect-threeway-affine-allsecret-exact-gate.md) separately excludes direct shared affine pads at the authentic word boundaries.
+**Reproduce:** [p24–p26 original-JPEG art-change SFT](../sims/lp2_p24p25p26_insect_stroke_difference_source_sft.py) checks pinned SHA256, four aligned art regions, p24/p26 equality, p25 differences, wrong-art p27 and a planted 20×20 edit. The new [p26 paired-mayfly duplication SFT](../sims/lp2_p26_mayfly_pair_duplication_sft.py) pins original `43.jpg`, the two text-free crops, SIFT/RANSAC parameters, aligned pixel statistics and horizontal-reflection control. It was executed with OpenCV 4.13.0 / NumPy 2.3.5 and passed. The [2013 XOR source contract](../resources/external/2013-instar-xor-source.md) defines the historical byte operation and explicitly leaves GP29 serialization unspecified. Existing [full-margin registration SFT](../sims/lp2_p24_p26_mayfly_original_margin_difference_sft.py) independently finds the unchanged p24/p26 design and one-pixel p25 shift. The [three-way all-secret original inverse](lp2-p24-p26-insect-threeway-affine-allsecret-exact-gate.md) separately excludes direct shared affine pads at the authentic word boundaries.
