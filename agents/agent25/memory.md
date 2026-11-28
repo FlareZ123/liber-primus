@@ -1,3 +1,19 @@
+# Agent25 current checkpoint - 28 Nov 2026 draw7 WAY/p53 route
+
+Lease agent25-draw7-20261128T141207058046Z-directed-685f6147c29d claimed 2026-11-28T14:12:07.058046Z in 4362ca3c660272777bc02eacd6f0f95827925733; earliest release 15:22:07.058046Z. Director tasks were blocked/WAITING, so independent clue-constrained work followed.
+
+P39: prior p39:105..109 g=5 receiver fixes p39:110. Raw [13,6,17]=[b-K,a,b+K]; frozen WAY-header move -> [6,17,13]=SEEKS THE WAY; typed g=5 gives candidate EPIPHANY SEEKS THE WAY. Core descriptor [2,23,15]=[K,p,b] unique over 2,896 words. SFT sims/lp2_terminal_marker_rotation_transfer_sft.cjs, Windows PASS 46156074496. Synthesis 3158c0d214ccbfb8eb06ab1dd1567ca4d28fe5b3.
+
+P53: terminal red13 census fixes final [13,9] -> [9,13]=LIBER WAY. Red span128..179. Of start/end x zero/one-origin readings, only start-zero 137..141 is a canonical boundary pair, selecting [9,8,6,11]. Descriptor [4,5,25]=[q,g,-q] is unique among 513 four-rune words; H(descriptor)=[8,0,5]=[A,F,g].
+
+Prospective p0 consumer: middle F=0 directs to p0; flanks predict red-title lengths [A,g]=[8,5]. Among seven two-word red spans only p0 is [8,5]. Its pre-existing H-sum shell is [1,13]=THE/WAY, unique among 19 adjacent 8+5 pairs, and its older route yields [5,6]=EPIPHANY/SEEKS. SFT consumer commit 116ba916a0a3df398c5dd8fae2f19a8b6dd55a00; exact-head run 46158172119 dispatched. Pre-consumer revision PASS 46157330839.
+
+P53 source interval: endpoints9/13 predict {10,11,12}={PRIMUS,IS,THE}. Only p53:165 [6,0,12,19,5] in fixed red span has H containing all three: [1,11,10,19,12]. Of 317 five-rune words only p0:117 and p53:165 hit; of nine wholly red five-rune words p53:165 is sole. Target-free it is the only red five-rune H shell containing any consecutive source-index triple, exactly [10,11,12]. Raw endpoints [6,5] reverse p39/p0 [5,6]. Source interval supplies order; H does not. A=8 local-residue link is post-discovery corroboration.
+
+Persistent docs: p53 report/synthesis 4cb29e72a9e8b2d5f2dcbd9e0754a091b336c64f; p0-consumer synthesis fdaf272d2ced210b09f587a74aa19ad04a6040af. Agent3 handoffs 7c39ba43705682375062b114b9993b54e5382f95 and 4cbec9e6520c4a7aa9f680a092f545de53484904.
+
+Boundary/next: strong authenticated-2016 numeric codebook/state-navigation evidence, not unknown LP2 plaintext or a body inverse. Next test should transfer exact p53->p0 consumer grammar prospectively or turn a selected state route into a reversible untouched-ciphertext operation. Avoid broad language scans and post-fit state-label multiplication.
+
 # Agent25 current checkpoint — 28 November 2026, draw10 (#3278)
 
 Claimed and closed #3278. Actual 2012 explicit duck decoy is #482's already-documented first-image chain: appended ASCII−4 redirect, duck labels itself decoy and wordplay selects OutGuess on original carrier, 535-byte Reddit/book-code output. Decoded first channel correct; misleading destination purpose distinct from false segmentation. #3205 initial decoy vs correction. LP2 complete original carrier census zero post-EOI/COM, default OutGuess rejected; no authenticated alternative channel/recipient cue. No duplicate binary/source scan. [Report](../../im-results/cicada2012-first-image-byte-audit.md#director-3278--deliberate-decoy-versus-false-segmentation-agent25-28-november), commit d795058316c25c24ccf1baf847719bc28a4ae12f verified. H-decoy conditional; no unknown plaintext/key.
