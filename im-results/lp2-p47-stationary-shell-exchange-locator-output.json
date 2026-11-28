@@ -1,0 +1,164 @@
+{
+  "schema": "p47-stationary-shell-exchange-v1",
+  "original": {
+    "totals": {
+      "windows": 602094,
+      "diagPrefix": 687,
+      "diagFull": 177,
+      "prefix": 0,
+      "full": 0
+    },
+    "stats": [
+      {
+        "name": "Shakespeare",
+        "windows": 216933,
+        "diagPrefix": 234,
+        "diagFull": 63,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "Gibran",
+        "windows": 62319,
+        "diagPrefix": 80,
+        "diagFull": 24,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "Emerson",
+        "windows": 321154,
+        "diagPrefix": 372,
+        "diagFull": 89,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "0_warning",
+        "windows": 11,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "0_welcome",
+        "windows": 342,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "0_wisdom",
+        "windows": 0,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "0_koan_1",
+        "windows": 607,
+        "diagPrefix": 1,
+        "diagFull": 1,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "0_loss_of_divinity",
+        "windows": 582,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "jpg107-167",
+        "windows": 146,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "jpg229",
+        "windows": 0,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "p56_an_end",
+        "windows": 0,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      },
+      {
+        "name": "p57_parable",
+        "windows": 0,
+        "diagPrefix": 0,
+        "diagFull": 0,
+        "prefix": 0,
+        "full": 0,
+        "offsets": []
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "Shakespeare",
+      "off": 12345,
+      "totals": {
+        "windows": 602094,
+        "diagPrefix": 697,
+        "diagFull": 21,
+        "prefix": 1,
+        "full": 1
+      }
+    },
+    {
+      "name": "Gibran",
+      "off": 2345,
+      "totals": {
+        "windows": 602094,
+        "diagPrefix": 10,
+        "diagFull": 1,
+        "prefix": 1,
+        "full": 1
+      }
+    },
+    {
+      "name": "Emerson",
+      "off": 45678,
+      "totals": {
+        "windows": 602094,
+        "diagPrefix": 4414,
+        "diagFull": 3,
+        "prefix": 1,
+        "full": 1
+      }
+    }
+  ],
+  "inputBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+  }
+}
