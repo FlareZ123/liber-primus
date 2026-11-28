@@ -126,6 +126,12 @@ This retires the closest adjacent source-selected value function as a standalone
 
 Reproducer: `sims/lp2_p7_polynomial_p8_body_domain_gate_sft.cjs`.
 
+## LP1 p05 MOBIUS → p8 C3^5 product-poset transform: bounded negative
+
+LP1 p5 contains the word MOBIUS in its recovered square, and an original-art p23→p5→p8 route selects p8 as a page; solved p57 separately selects p8's black nested receiver. This motivated one finite exploratory bridge: apply the standard Möbius transform on C3^5 to the 243 consecutive black runes (3^5), in fixed base-3 row-major order, and test its exact zeta inverse. The p5 word is a matrix label, not an imperative, and the art route does not itself select the black body as a cipher operand; this remains a hypothesis, not a source-authenticated opcode.
+
+Both directions are negative. The C3^5 Möbius output has IoC 0.034996 and Latin-Vulgate GP trigram score −11.735297; its 10,000 matched unigram shuffles give upper-tail p=0.2341. The zeta inverse has IoC 0.033942, score −11.762078, and p=0.5465. Neither is coherent plaintext. Exact round-trip controls pass. Retire this fixed product-poset transform and inverse; do not tune phase, axes, or alphabet mapping. This does not close the broader missing value-action gate. [Report](lp2-p8-mobius-c3-5-body-gate.md) · [reproducer](../sims/lp2_p8_mobius_c3_5_body_gate_sft.cjs).
+
 ## Why GP29 cubing is not yet licensed
 
 P8 makes `3` conspicuous:
