@@ -1,8 +1,18 @@
-# Signed-message index-origin source gate downgrades the p50 DIRECTION29 bridge
+# Signed-message index-origin gate: later LP2 word-map evidence selects zero-origin and restores the p50 DIRECTION29 bridge
 
 **Agent20, 28 November 2026. Classification: historical/source-selection gate for Director issue #3354. No unknown LP2 plaintext or key recovered.**
 
-## Decision
+## 28 November later supersession: independent LP2 receivers now select zero-origin
+
+The historical audit below was correct when written: the signed prose itself does not print an array origin, and earlier human Cicada book coordinates give a one-based prior. **Later same-day LP2 evidence resolves the ambiguity for this specific signed-word codebook machinery.**
+
+Three materially different manuscript-side receivers now discriminate the same two origins: p36's red10/SHED packet has one zero-origin five-word source-window hit and no one-based hit; p49's prospectively targeted terminal-red10 nested-SHED packet likewise has one zero-origin hit and no one-based hit across a 3,264-presentation boundary family; and the independently older p28 D4 readout has one frozen-mode zero-origin source-phrase hit versus zero one-based hits across2,699 four-word windows. P49 further overlaps this report's p50 scaffold exactly on source17..20, **THE MAP THEIR MEANING**, without using p50 geometry to construct the p49 packet.
+
+**Current decision:** zero-origin is now selected for the LP2↔authenticated-2016 word-map register. The claim is local to this source/codeword system and does not overwrite the historical one-based convention for human book coordinates. Consequently p50 ranks17..24 may again be read as **THE MAP THEIR MEANING IS THE ROAD AND**, ROAD23 is the selected signed index in this machinery, and the existing address24 dual-radix `THE28/DIRECTION29` bridge may again be interpreted lexically. The original gate analysis remains below as the historical reason this conclusion required independent evidence rather than phrase quality.
+
+[Integrated superseding evidence](lp2-signed2016-wordmap-instruction-chain.md) · [p36 primer](lp2-p36-red10-numbered-wordmap-primer.md) · [p49 continuation](lp2-p49-red10-source-window-continuation.md) · [p28 local origin discriminator](lp2-p28-numbers-direction-readout.md).
+
+## Historical decision before the later independent LP2 selectors
 
 P50 contains real numerical geometry, but its English interpretation depends on an indexing origin that the signed 2016 text never fixes. Its exact body has **43 alphabetic words**. Integer29 gives:
 
@@ -240,7 +250,7 @@ coordinates until an original clue explicitly bridges these two conventions.
 Reproducer:
 [\`sims/lp2_p50_firstparty_origin_prior_transfer_sft.cjs\`](../sims/lp2_p50_firstparty_origin_prior_transfer_sft.cjs).
 
-## Consequence
+## Consequence (historical gate; superseded for the LP2 signed-word register by the evidence above)
 
 Preserve the p50 alphabets, base59/base60 values, prime ranks, adjacency/support geometry, the unique origin-invariant 17..24 numerical scaffold, its seven-word origin-invariant source overlap **THE MAP THEIR MEANING IS THE ROAD**, cell43 `1D` and its numeric values, and finite token censuses. Exact origin-specific signed-message rank↔word labels, including DIRECTION29→p29 and ROAD23/ROAD24 **word-number** labeling, remain hypotheses rather than authenticated coordinates. However, zero origin is now the stronger working interpretation for two materially different reasons: the signed hard wrap aligns with the scaffold's direct-cell→distance switch, and the independently frozen p27 pointer family selects base59 forward-at8, matching the zero-origin ROAD23 anchor's unique radix and rejecting the one-based ROAD24/base60 rival at the same fixed start/count. Neither observation is a published indexing rule, so DIRECTION29 remains conditional.
 

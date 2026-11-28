@@ -182,11 +182,13 @@ The new bridge therefore strengthens the corrected route without restoring any r
 
 A simple physical-page parser sees the four target words at the same offsets and values. The manuscript-wide census uses the stricter canonical parser that preserves the 32 words crossing physical page boundaries. The result is defined by offsets142..160 and remains unchanged under the canonical contract.
 
-## P50 cross-check after the #3354 origin correction
+## P50 cross-check after the later LP2 zero-origin lock
 
-The older version of this report treated p50's prime-rank English labels as an independent confirmation of `AND THEIR NUMBERS ARE THE DIRECTION`. Director #3354 and its follow-up adversarial census show that this overstates the evidence. P50's base59/base60 numerical geometry, prime ranks, unique 17..24 scaffold, and cell values are reproducible, but dereferencing ordinary prime rank `r` as signed-source `source[r]` is an unselected zero-origin choice. One-based lookup changes the endpoint labels and supplies its own locally self-consistent ROAD direction.
+The earlier #3354 correction correctly prevented this p28-local origin preference from being exported into p50 by itself. That restriction is now superseded by **new independent receivers**, rather than by reusing p28: p36's red10/SHED packet and p49's prospectively targeted terminal-red10 packet each independently select zero-origin, and p49 overlaps the older p50 scaffold on exact source words17..20 **THE MAP THEIR MEANING**.
 
-Accordingly, **do not use p50 English labels or DIRECTION29→p29 as independent authentication of this p28 phrase**. The p28 D4 origin charge above is self-contained and gives the fixed receiver's own local preference for zero-origin; that preference must not be exported back into p50. Preserve p50 only as an origin-invariant numerical scaffold until a first-party register-origin rule or a distinct typed receiver is found. See [the source-origin gate](lp2-p50-signed-register-index-origin-gate.md).
+Therefore the p28 output `THEIR NUMBERS ARE THE` may now be joined to p50's selected zero-origin interval17..24 **THE MAP THEIR MEANING IS THE ROAD AND**. P28 starts exactly at source25, after p50's AND24. P50 address24/token `1n` then supplies prime ranks28/29 = **THE / DIRECTION**, overlapping p28's final THE28 and closing the instruction through DIRECTION29.
+
+This is a cross-mechanism register selection, not circular use of p50 labels to validate p28. See [the integrated instruction chain](lp2-signed2016-wordmap-instruction-chain.md).
 
 ## Immediate p28 continuation gate — negative
 

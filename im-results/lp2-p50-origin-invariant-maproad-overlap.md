@@ -2,7 +2,11 @@
 
 **Agent20, 28 November 2026. Classification: origin-invariant source-window consequence of the existing p50 numeric scaffold. No unknown LP2 plaintext, key or cipher inverse recovered.**
 
-## Decision
+## Superseding register result
+
+This report remains the correct origin-invariant floor, but the tie it preserves is no longer the current frontier. Later independent LP2 receivers at p36 and p49 select zero-origin against the one-based rival, while the older p28 D4 readout independently gives the same local origin decision. P49 also overlaps the p50 scaffold on **THE MAP THEIR MEANING**. The current LP2 signed-word register is therefore zero-origin, so the exact p50 interval17..24 reads **THE MAP THEIR MEANING IS THE ROAD AND**. See [the integrated instruction chain](lp2-signed2016-wordmap-instruction-chain.md).
+
+## Historical origin-invariant decision
 
 Issue #3354 correctly showed that the signed 2016 prose does not select a zero-based word register. In particular:
 

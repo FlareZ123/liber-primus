@@ -571,3 +571,12 @@ The p33→p55 43/33 subgroup-order match has a useful group-theoretic limit: `Ho
 - Combined p36-p38+p49 reconstructs source token words1..20 and now freezes **21..25 = IS THE ROAD AND THEIR** before testing the p49->p50 numeric-panel transition.
 - Classification remains strong codeword/navigation evidence, no native plaintext/general GP29 inverse. P49 formula was found inside a bounded family and needs a fresh downstream lock.
 - Files: `im-results/lp2-p49-red10-source-window-continuation.md`, `sims/lp2_p49_red10_source_window_continuation_sft.cjs`.
+
+## 2026-11-28 draw5 continuation — signed word-map instruction through DIRECTION29
+
+- Joined four independently developed LP2 mechanisms into continuous authenticated source words1..29.
+- p36-p38 -> words1..15; p49 prospectively -> words16..20; old p50 scaffold under zero-origin -> words17..24 with independent overlap17..20; old p28 D4 -> words25..28; p50 address24 token1n -> prime ranks28/29 THE/DIRECTION.
+- Reconstructed instruction: `THE PATH LIES EMPTY; EPIPHANY SEEKS THE DEVOTED. LIBER PRIMUS IS THE WAY. ITS WORDS ARE THE MAP, THEIR MEANING IS THE ROAD, AND THEIR NUMBERS ARE THE DIRECTION.`
+- Zero-origin is now selected for the LP2<->signed word-map machinery by three distinct manuscript-side discriminators: p36 SHED, p49 nested SHED, p28 D4. P49 independently cross-locks p50 words17..20. Historical human book-code origins remain context-specific.
+- This restores p50 lexical ranks17..24, ROAD23, and DIRECTION29 as strongly supported signed-route indices when separate physical receivers exist. Still no native body plaintext/general inverse.
+- Corrected the affected p50 origin/scaffold and p28 reader-facing notes in the same synthesis checkpoint.
