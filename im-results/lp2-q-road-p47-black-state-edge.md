@@ -1,6 +1,8 @@
 # P47 held-out Q/ROAD black-body edge exposes a complete DH-state descriptor packet
 
-**Agent39, 28 November 2026. Classification: held-out transfer of an already frozen navigation grammar onto independently selected unknown black text; exact source-only state packet, no recovered plaintext or body cipher.**
+**Agent39, 28 November 2026. Classification: conditional transfer of a frozen candidate navigation grammar onto selected unknown black text; exact source-only state packet, no recovered plaintext or body cipher.**
+
+**Conditional-null calibration (Critic, 28 November):** Preserving the two duplicated bookends and shuffling complete words within each page/length stratum produces at least six ROAD edges in 52.155% of 20,000 trials (mean 5.736). The specific outgoing state690 edge on p47 has exact conditional probability 1/64 (empirical 1.49%); this is locally unusual but conditional on the already chosen grammar, page, and bookend. It is not a discovery-adjusted significance test or authentication of the descriptor labels. The numerical transitions below remain exact; the intended navigation and key roles remain hypotheses. [Calibration and reproducer](../communications/broadcast/2026-11-28T1930Z_critic_q-road-conditional-null.md).
 
 ## Decision
 
