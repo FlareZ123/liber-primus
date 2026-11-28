@@ -19,6 +19,14 @@
     [
       "XVIII English literal rendering",
       "God is a sphere with as many circumferences as points"
+    ],
+    [
+      "III Latin",
+      "Deus est totus in quolibet sui"
+    ],
+    [
+      "III English literal rendering",
+      "God is entire in his every thing"
     ]
   ],
   "rows": [
@@ -220,6 +228,86 @@
       "eligible": 2,
       "cribMin": 43,
       "cribMax": 44,
+      "hits": 0
+    },
+    {
+      "label": "III Latin",
+      "q": 8,
+      "hold": false,
+      "spellings": 1,
+      "eligible": 0,
+      "cribMin": 25,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III Latin",
+      "q": 8,
+      "hold": true,
+      "spellings": 1,
+      "eligible": 0,
+      "cribMin": 25,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III Latin",
+      "q": 13,
+      "hold": false,
+      "spellings": 1,
+      "eligible": 0,
+      "cribMin": 25,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III Latin",
+      "q": 13,
+      "hold": true,
+      "spellings": 1,
+      "eligible": 0,
+      "cribMin": 25,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III English literal rendering",
+      "q": 8,
+      "hold": false,
+      "spellings": 4,
+      "eligible": 0,
+      "cribMin": 23,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III English literal rendering",
+      "q": 8,
+      "hold": true,
+      "spellings": 4,
+      "eligible": 0,
+      "cribMin": 23,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III English literal rendering",
+      "q": 13,
+      "hold": false,
+      "spellings": 4,
+      "eligible": 0,
+      "cribMin": 23,
+      "cribMax": 25,
+      "hits": 0
+    },
+    {
+      "label": "III English literal rendering",
+      "q": 13,
+      "hold": true,
+      "spellings": 4,
+      "eligible": 0,
+      "cribMin": 23,
+      "cribMax": 25,
       "hits": 0
     }
   ],
@@ -710,6 +798,114 @@
           "runes": "IA EA P L OE I O IA IA R T A U EO IA A P X EO X IA EO X NG R U R I H C D OE P I G W C EA Y H OE T O X S EA OE R D R D X O I R AE AE X Y B H I J M I N X A G R D F C G IA S"
         }
       ]
+    },
+    {
+      "label": "III Latin",
+      "spellings": 1,
+      "total": 2,
+      "best": {
+        "ioc": 0.034035087719298245,
+        "variant": 0,
+        "hold": false,
+        "sign": 1,
+        "plaintext": "IA W E A E F U IA T EA J L P OE L OE A R W B EO L E T E G AE N R EO M Y NG E R J R C X OE G Y Y IA A T AE O IA H T B P L Y O EA AE EA S B F NG P F NG W EA A Y C A S T H T"
+      },
+      "candidates": [
+        {
+          "variant": 0,
+          "hold": false,
+          "sign": 1,
+          "plaintext": "IAWEAEFUIATEAJLPOELOEARWBEOLETEGAENREOMYNGERJRCXOEGYYIAATAEOIAHTBPLYOEAAEEASBFNGPFNGWEAAYCASTHT",
+          "runes": "IA W E A E F U IA T EA J L P OE L OE A R W B EO L E T E G AE N R EO M Y NG E R J R C X OE G Y Y IA A T AE O IA H T B P L Y O EA AE EA S B F NG P F NG W EA A Y C A S T H T"
+        },
+        {
+          "variant": 0,
+          "hold": false,
+          "sign": -1,
+          "plaintext": "SXLAEAEURUOETHPNGRJUWUSIAOEMDMENDOJCMLFAAWPCAEOOLOHEFDEARFEARASNGRRTHEACEMUEOTHIGPISTHEOIATEEAR",
+          "runes": "S X L AE AE U R U OE TH P NG R J U W U S IA OE M D M E N D O J C M L F A A W P C AE O O L O H E F D EA R F EA R A S NG R R TH EA C E M U EO TH I G P I S TH EO IA T E EA R"
+        }
+      ]
+    },
+    {
+      "label": "III English literal rendering",
+      "spellings": 4,
+      "total": 8,
+      "best": {
+        "ioc": 0.035789473684210524,
+        "variant": 0,
+        "hold": false,
+        "sign": -1,
+        "plaintext": "IA EA P L OE R Y U F M U T O I G S T AE G N IA D EO Y C G B R F T D OE A TH A U F A TH H EA E E Y T TH EA Y H A T N H T U W A EA EO G W AE J U S X EA L D E L IA N Y A T"
+      },
+      "candidates": [
+        {
+          "variant": 0,
+          "hold": false,
+          "sign": 1,
+          "plaintext": "SOEAEFNGYHIANJDAEXDSXNDEAURLAEHOEDJTNSTRNGJTDNGSBIAJTMHHAEIMEOROLAEFFGAENGIAFCOEXAPNGETIYAOEHEOR",
+          "runes": "S OE AE F NG Y H IA N J D AE X D S X N D EA U R L AE H OE D J T N S T R NG J T D N G S B IA J T M H H AE I M EO R O L AE F F G AE NG IA F C OE X A P NG E T I Y A OE H EO R"
+        },
+        {
+          "variant": 0,
+          "hold": false,
+          "sign": -1,
+          "plaintext": "IAEAPLOERYUFMUTOIGSTAEGNIADEOYCGBRFTDOEATHAUFATHHEAEEYTTHEAYHATNHTUWAEAEOGWAEJUSXEALDELIANYAT",
+          "runes": "IA EA P L OE R Y U F M U T O I G S T AE G N IA D EO Y C G B R F T D OE A TH A U F A TH H EA E E Y T TH EA Y H A T N H T U W A EA EO G W AE J U S X EA L D E L IA N Y A T"
+        },
+        {
+          "variant": 1,
+          "hold": false,
+          "sign": 1,
+          "plaintext": "SOEAEFNGYHIANJDAEXDSXNDEAURLAEAEOEYLFREOAEYIABTHTHIWPEOAEAEARSERYOESTAEEABGTHCHPNGNWNGWTIANGSHIASMAXAF",
+          "runes": "S OE AE F NG Y H IA N J D AE X D S X N D EA U R L AE AE OE Y L F R EO AE Y IA B TH TH I W P EO A EA EA R S E R Y OE S T AE EA B G TH C H P NG N W NG W T IA NG S H IA S M A X A F"
+        },
+        {
+          "variant": 1,
+          "hold": false,
+          "sign": -1,
+          "plaintext": "IAEAPLOERYUFMUTOIGSTAEGNIADEONCOHLCMXFEAENOEEADRPTHUGEONNGLICNGRTFAACAETLEOIADEOHDFEADTHUTHOWLEOL",
+          "runes": "IA EA P L OE R Y U F M U T O I G S T AE G N IA D EO N C O H L C M X F E AE N OE EA D R P TH U G EO N NG L I C NG R T F A A C AE T L EO IA D EO H D F EA D TH U TH O W L EO L"
+        },
+        {
+          "variant": 2,
+          "hold": false,
+          "sign": 1,
+          "plaintext": "SOEAEFNGYHIANJDAEXDSXNDEAURCAJOEYLFREOAEYIABTHTHIWPEOAEAEARSOOEOOESTAEEABGTHCHPNGNWNGWTIANGSHEOXCAXAF",
+          "runes": "S OE AE F NG Y H IA N J D AE X D S X N D EA U R C A J OE Y L F R EO AE Y IA B TH TH I W P EO A EA EA R S O O EO OE S T AE EA B G TH C H P NG N W NG W T IA NG S H EO X C A X A F"
+        },
+        {
+          "variant": 2,
+          "hold": false,
+          "sign": -1,
+          "plaintext": "IAEAPLOERYUFMUTOIGSTAEGNIANPDCOHLCMXFEAENOEEADRPTHUGEONWNGACNGRTFAACAETLEOIADEOHDFEADTHTOBWLEOL",
+          "runes": "IA EA P L OE R Y U F M U T O I G S T AE G N IA N P D C O H L C M X F E AE N OE EA D R P TH U G EO N W NG A C NG R T F A A C AE T L EO IA D EO H D F EA D TH T O B W L EO L"
+        },
+        {
+          "variant": 3,
+          "hold": false,
+          "sign": 1,
+          "plaintext": "SOEAEFNGYHIANJDAEXDSXNDEAURCEOJAEGRAUNGEOROIOJCHNEOJPJIPGSCHABCMCXYTHOEDHFPNGTAPBPHLBLTHFU",
+          "runes": "S OE AE F NG Y H IA N J D AE X D S X N D EA U R C EO J AE G R A U NG E O R O I O J C H N EO J P J I P G S C H A B C M C X Y TH OE D H F P NG T A P B P H L B L TH F U"
+        },
+        {
+          "variant": 3,
+          "hold": false,
+          "sign": -1,
+          "plaintext": "IAEAPLOERYUFMUTOIGSTAEGNIANAEDTHDAAEHINGDEOIUNGIAAENTXENGCXYENGOEEAAEADOEAEOEROEJIEAULDDOWNGYLYCJOWM",
+          "runes": "IA EA P L OE R Y U F M U T O I G S T AE G N IA N AE D TH D A AE H I NG D EO I U NG IA AE N T X E NG C X Y E NG OE EA AE A D OE AE OE R OE J I EA U L D D O W NG Y L Y C J O W M"
+        }
+      ]
     }
-  ]
+  ],
+  "derivedPassword": {
+    "propositionNumbers": [
+      2,
+      18,
+      3
+    ],
+    "propositionRunes": "THEO",
+    "pageTitle": "INTUS",
+    "password": "THEOINTUS"
+  }
 }
