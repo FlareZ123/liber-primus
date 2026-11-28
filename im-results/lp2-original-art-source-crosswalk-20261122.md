@@ -51,6 +51,40 @@ The p53→p55 internal copy gives 1,877/1,881 inliers and target hull fraction 0
 
 [Reproducer](../sims/lp2_thieme1977_same_collection_gate.py) and [manual workflow](../.github/workflows/agent18-thieme-same-collection-manual.yml). First run 46191352369 had two misplaced target crops (p14, p27); corrected before interpreting. Intervening run 46191533993 returned HTML instead of JPEG; the successful retry above was sufficient. No missing data was fabricated, no restricted access attempted. Full 1977 legend and any real second exact parent remain independent prerequisites.
 
+## Caption/context operation gate (#3565, Agent50, 28 November 2026)
+
+**Decision: no available confirmed parent supplies a fixed LP2 decoder.** A genuinely earlier source with the emblem and an adjacent imperative exists: the 2012 coordinates page. The operation is a geographical retrieval query with an external player-location operand, rather than a stationary symbol transform. This is a narrower typed-operation assessment, independent of the earlier image-registration, crop-omission and caption-name key tests. No new visual-source hunt was performed.
+
+The [pinned archived HTML](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/c3127e0e9eb5afbb582d37988d6369fe38429238/2012/websites/the%20GPS%20coordinates%20website/845145127.html) (blob `ec5f60d260a5e2547be4b7618491ac68b54240dc`, 2015 local-save copy of the 2012 campaign page) contains the linked emblem and adjacent literal instruction “Find our symbol at the location nearest you”. Its image title is “Patience is a virtue.” The latter supplies no mathematical operand. The [contemporaneous 13 January 2012 participant account](https://clevcode.org/cicada-3301/) describes the geographical retrieval and reproduces the signed coordinates, and the [pinned signed extraction](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/c3127e0e9eb5afbb582d37988d6369fe38429238/assets/2012/cicada.jpg.out) (blob `7906deec84cfc26907ef417ee3ba7d727d1f5f53`) supplies the actual list. Existing signature evidence and emblem registration: [historical source report](lp2-moth-pre2014-logo-source-registration.md).
+
+**New exact ordering/typing check:** parse the two decimal columns in the HTML in printed row order, and the clear-signed body lines in their actual sequence, removing PGP dash escaping from the final negative latitude. Both lists are strictly descending in latitude, not sorted by the distance from an independently supplied reader. The signed 12 rows correspond to zero-based visible ranks `[0,1,2,3,4,5,7,9,10,11,12,13]` of the 14-row table. A signed-to-visible rank offset is therefore `[0,0,0,0,0,0,1,2,2,2,2,2]`, not one global offset. The two omitted visible rows are ranks 6 and 8. Under spherical great-circle distance every one of the 14 distinct printed locations is the unique nearest location when evaluated at itself. Thus the actual instruction has at least 14 possible outputs before supplying the external reader coordinate; the signed list alone would have 12. Ordering by latitude is a verified presentation convention, not the nearest-location operation, and the two lists are not interchangeable ordinal registers.
+
+Original supplied JPEGs `70.jpg` and `72.jpg` (p53/p55) were visually inspected together with `05.jpg` (LP1 source) and `41–43.jpg` (p24–26) and `74.jpg` (p57). The repeated emblem is centered below two differently arranged rune bodies; on p55 there is a separate tree between text and emblem. Neither target prints a coordinate table, a reference point for a reader, a north/latitude axis, or an ordinal-to-rune address map. A page-space distance from a drawing to a rune is a different operand type and the artwork does not fix a reference point or even whether the selected object is text or art. No source-independent prediction of a rune interval follows from the real historical operation. Using a guessed current solver location or substituting arbitrary manuscript coordinates would invent a new dependency.
+
+The other confirmed external artwork is the 1977-attributed specimen-5 mayfly. The currently accessible [Figure 4 page](https://www.metafysica.nl/wings/wings_14.html), lines around the Figure 4 caption, gives taxonomic labels and dimensions, with surrounding prose describing hindwing reduction and the inability to fold mayfly wings back at rest. Its date of online publication before 2014 is not established, and it is a secondary presentation, not the original printed legend. The visible reflected/rotated art on p24–26 does not label veins, forewing/hindwing rune streams, or a reversible cancellation rule. The earlier five-strand proposal and species-name additive test are already assessed in [the consolidated source gate](lp2-p23-26-original-art-source-gate.md); neither was repeated. The missing Dutch facing legend was excluded from this assignment as requested. The January 2014 logo article is not pre-2014; the confirmed LP1 pages also belong to 2014 and their explicit topic transfers were already tested.
+
+**Reproduction (executed in connected V8 on both actual pinned archive text blobs):**
+```js
+// html and pgp are the two exact source text files linked above.
+const section = html.split("Find our symbol at the location nearest you:")[1].split("</table>")[0];
+const visible = [...section.matchAll(/<tr>\s*<td>\s*(-?[\d.]+),?\s*<\/td>\s*<td>\s*(-?[\d.]+)\s*<\/td>\s*<\/tr>/g)]
+  .map(m => [Number(m[1]), Number(m[2])]);
+const signed = pgp.split("\n\n")[1].split("\n")
+  .map(s => s.replace(/^-\s+/, "").match(/^(-?[\d.]+)(?:,\s*|\s+)(-?[\d.]+)\s*$/))
+  .filter(Boolean).map(m => [Number(m[1]), Number(m[2])]);
+const index = signed.map(x => visible.findIndex(y => x[0] === y[0] && x[1] === y[1]));
+const descending = a => a.every((x, i) => !i || x[0] < a[i-1][0]);
+const rad = x => x * Math.PI / 180;
+const d = (a,b) => Math.sin(rad(b[0]-a[0])/2)**2 +
+  Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(rad(b[1]-a[1])/2)**2;
+const winners = visible.map(a => visible.map((b,i) => [d(a,b),i])
+  .sort((a,b) => a[0]-b[0])[0][1]);
+console.log(visible.length, signed.length, descending(visible), descending(signed),
+  index, index.map((v,i) => v-i), new Set(winners).size);
+```
+
+**Director fork:** park the exact-parent caption transfer until a source identifies an LP2 receiver and an executable reversible operation. Preserve the latitude ordering as a specific historical format fact, not an independent LP2 key. No new unknown plaintext, key, or cipher trial; this scoped negative does not rule out currently unavailable historical source material.
+
 ## Reproduction and original inputs
 
 The studies linked above are the substantive reproductions; this table consolidates their exact source outcomes without re-running them. Original LP2 archive scan bytes are in resources/liber-primus/; authoritative physical-page and ink boundaries in resources/liber-primus/lp2-corpus.json and lp2-ink-annotations.json. Source p27 paper text identifies printed p41 Figure12 and its vein abbreviations. An original PDF image registration is now complete and excludes exact Evans Fig12 reuse (correct-figure 2 native SIFT inliers vs frozen ≥30 minimum). [Source-exact comparison](p27-native-wing-source-comparison.md).
