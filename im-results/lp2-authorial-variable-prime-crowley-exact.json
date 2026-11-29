@@ -1,0 +1,26 @@
+{
+  "name": "Crowley",
+  "checks": {
+    "variableChecks": 120,
+    "weightedChecks": 72
+  },
+  "source": {
+    "N": 12956,
+    "W": 2896,
+    "R": 86,
+    "WI": 63,
+    "L": 104,
+    "O": 2105,
+    "Seam": 23
+  },
+  "normalizedLagTarget": 58,
+  "variable": {
+    "edits": 59,
+    "lag": 196,
+    "upper": 75,
+    "down": 731,
+    "up": 80,
+    "bandWidth": 812
+  },
+  "elapsedSeconds": 83.748
+}
