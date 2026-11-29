@@ -1,0 +1,99 @@
+{
+  "families": {
+    "DH": [
+      "DH",
+      "DIFFIE",
+      "HELLMAN",
+      "KEY",
+      "EXCHANGE",
+      "PRIME",
+      "MODULUS",
+      "BASE",
+      "PROTOCOL",
+      "SECRET",
+      "INTEGER",
+      "COMPUTE",
+      "EXPONENT",
+      "RESULT",
+      "CLIENT",
+      "SERVER",
+      "DATA"
+    ],
+    "BASE29": [
+      "BASE29",
+      "BASE",
+      "NUMBER",
+      "CONVERTED",
+      "REPRESENTATION",
+      "CLIENT",
+      "SERVER",
+      "RESPONSE"
+    ],
+    "TCP": [
+      "TCP",
+      "SERVER",
+      "PROGRAMMING",
+      "LANGUAGE",
+      "MODULES",
+      "LIBRARIES",
+      "TOR",
+      "GPG",
+      "ENCRYPTED",
+      "EMAIL",
+      "PORT",
+      "CRLF",
+      "CARRIAGE",
+      "RETURN",
+      "LINE",
+      "FEED",
+      "CODE",
+      "RESPONSE",
+      "RAND",
+      "CRYPTOGRAPHICALLY",
+      "RANDOM",
+      "QUINE",
+      "KOAN",
+      "NEXT",
+      "GOODBYE",
+      "PGP",
+      "SIGNATURE",
+      "MESSAGE",
+      "CLIENT"
+    ],
+    "PRIME": [
+      "PRIMES",
+      "TOTIENT",
+      "FUNCTION",
+      "ENCRYPTED",
+      "SHADOWS",
+      "AETHEREAL",
+      "BUFFERS",
+      "VOID",
+      "CARNAL",
+      "OBSCURA",
+      "FORM",
+      "MOBIUS",
+      "ANALOG",
+      "MOURNFUL",
+      "CABAL"
+    ],
+    "SSSS": [
+      "SSSS",
+      "THRESHOLD"
+    ]
+  },
+  "encoding": "native and chart greedy; plus all legal alternative longest-token contractions (TH,EO,NG,OE,AE,IA,EA, ING,IO), no changes to source letters. BASE29 digit-bearing token kept typed outside pure GP29 words. Acronyms as literal letters only. No edit/stemming.",
+  "receiver": "p27/p54 red512 black-body aligned shared GP29 additive pad, original SFT's fixed rune-consuming clock, 10 originally unsupported word overlaps; additional vocabulary only, no new phase. Source connection conditional (DH on p28), not a proven cipher. No F-hold variant introduced; exact old receiver consumes F. Held-family tests count exact typed lexical and source-native word-form support; independent native F-hold replay calibrated separately only if appropriate.",
+  "sourceRefs": [
+    "krisyotam/cicada3301@76d3ee8c762f60025822c8c05edbf31351636469/tools/solvers/ibotpeaches/other/2013_TCP_Server.md",
+    "resources/external/relikd-solved-gp29-native-v1.json section 0_wisdom",
+    "resources/historical/2013-ssss-03.asc"
+  ],
+  "sourceBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/control/english_wordfreq_textblob.txt": "140e1d22b5f8c45deddd2e8b25549d9d6307d938",
+    "resources/control/dwyl-english-alpha-gp13-14-only.txt": "08dd5a675c680d21dd1b5f2e7d49a151d0eb28b0",
+    "resources/liber-primus/lp2-transcription.txt": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+  }
+}
