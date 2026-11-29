@@ -10,7 +10,7 @@ const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitF
  function encodeWord(s){s=s.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S");const a=[];for(let i=0;i<s.length;){if(s.startsWith("ING",i)){a.push(21);i+=3;}else if(s.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>s.startsWith(x.s,i));check(z,"token "+s);a.push(z.i);i+=z.s.length;}}return a;}
  function words(s){return (s.match(/[A-Za-z]+/g)||[]).map(encodeWord);}
  const sources=raw.slice(3,7).map(words),native=JSON.parse(raw[7]).sections.map(s=>(s.source_text.match(new RegExp("["+gp.runes.join("")+"]+","gu"))||[]).map(w=>[...w].map(x=>idx.get(x))));
- const original=(raw[1].split("%").slice(0,55).join("").replace(/\\/\\r?\\n/g,"").replace(/[\\r\\n%]/g,"").match(new RegExp("["+gp.runes.join("")+"]+","gu"))||[]).map(w=>[...w].map(x=>idx.get(x)));
+ const original=(raw[1].split("%").slice(0,55).join("").replace(/\/\r?\n/g,"").replace(/[\r\n%]/g,"").match(new RegExp("["+gp.runes.join("")+"]+","gu"))||[]).map(w=>[...w].map(x=>idx.get(x)));
  const c=gp.pages.filter(p=>p.page<=55).flatMap(p=>p.indices),flat=original.flat();check(c.length===12956&&original.length===2896&&flat.every((x,i)=>x===c[i]),"original tape");
  const cuts=[0,729,1874,3612,5506,6527,7960,9640,12648,12956],chapters=Array.from({length:9},()=>[]);let pos=0,ci=0;
  for(const w of original){while(pos>=cuts[ci+1])ci++;check(pos+w.length<=cuts[ci+1],"chapter boundary splits word");chapters[ci].push(w);pos+=w.length;}
@@ -18,7 +18,7 @@ const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitF
  // donors as lexical types only, never their ordered sequences or counts.
  const lex=new Map();
  function add(w,f=1){if(!w.length)return;const k=w.join(",");lex.set(k,Math.max(lex.get(k)||0,f));}
- for(const line of raw[2].split(/\\r?\\n/)){const m=line.match(/^([a-z]+)\\s+(\\d+)$/);if(m)add(encodeWord(m[1]),+m[2]);}
+ for(const line of raw[2].split(/\r?\n/)){const m=line.match(/^([a-z]+)\s+(\d+)$/);if(m)add(encodeWord(m[1]),+m[2]);}
  for(const seq of [...sources,...native])for(const w of seq)add(w);
  const roots=new Map();
  function node(){return {edge:new Int32Array(29).fill(-1),children:[],freq:0};}
@@ -62,7 +62,7 @@ const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitF
    if((i+1)%25===0||i+1===fit){const b=beam.reduce((x,y)=>x.rank>y.rank?x:y);trace.push({i:i+1,beam:beam.length,known:b.known,rank:b.rank,truthAlive:truth?lost===null:null});}
   }
   beam.sort((a,b)=>b.rank-a.rank);const best=beam[0],p=decrypt(cipher,best.key),k=Array.from(best.key,x=>x.charCodeAt(0));
-  check(p.every((x,i)=>encrypt(p,k)[i]===cipher[i]),"replay");
+  const replay=encrypt(p,k);check(replay.every((x,i)=>x===cipher[i]),"replay");
   const known=best.known,held=p.slice(fit),matches=truth?p.reduce((n,x,i)=>n+Number(x===truth[i]),0):null,heldMatches=truth?held.reduce((n,x,i)=>n+Number(x===truth[fit+i]),0):null;
   return {fit,total:cipher.length,beamWidth:width,mode,prior,branches,stop,truthLostAt:lost,known,key:k,decoded:p.length,matches,held:held.length,heldMatches,truthKeyMatches:key?k.reduce((n,x,i)=>n+Number(x===key[i]),0):null,fitMean:score(p.slice(0,fit))/Math.min(fit,p.length),heldMean:held.length?(score(p)-score(p.slice(0,fit)))/held.length:null,truthFitMean:truth?score(truth.slice(0,fit))/fit:null,truthHeldMean:truth?(score(truth)-score(truth.slice(0,fit)))/(truth.length-fit):null,preview:p.slice(0,120).map(x=>gp.translit[x]).join(" "),heldPreview:held.slice(0,120).map(x=>gp.translit[x]).join(" "),trace};
  }
