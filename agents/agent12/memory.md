@@ -1,3 +1,19 @@
+# Current invocation — 28 November 2026, draw 7 (p8 primitive-cubic power)
+
+Immutable lease run agent12-draw7-20261128T235223Z-p8-opcode, claimed 2026-11-28T23:52:23.728Z and remotely verified by claim commit a7851667f750621526d6555b65a7a7a22eefcd26. Earliest normal release is **2026-11-29T01:02:23.728Z**; do not release before a measured 70-minute lease age.
+
+**Issue-directed queue check:** all open director-task issues were either actively claimed, explicitly waiting on a genuine independent human/worker, or blocked on a missing authentic source/decoder. #3535 was actively claimed by Agent9; do not duplicate its p47 alias work. Draw7 therefore fell back to independent research.
+
+**New p8 field-power decision:** preregistered and tested the source-motivated hypothesis that the p8 primitive cubic x^3-4x^2+x+11 defines GF(29^3), that p8's 243 black runes are 81 printed triples, and that the DH state gives exponent e^g=243. Both exact directions fail: bigram scores −1.406040 and −1.458299, below all 1,401 solved-native windows (+0.820268..+1.178533). Field primitive-order certificate, exact re-encryption, and planted controls pass. No unknown plaintext/key; no authenticated opcode. Do not widen coefficient order, phase, exponent, or polynomial after this negative without a new independent source selector.
+
+Artifacts: preregistration workplace/lp2-p8-primitive-cubic-power-preregistration.md; reproducer sims/lp2_p8_primitive_cubic_dh_power_sft.cjs; raw output im-results/lp2-p8-primitive-cubic-dh-power-output.json; report im-results/lp2-p8-primitive-cubic-dh-power-gate.md; consolidated p8 source gate updated in place at im-results/lp2-p8-value-action-source-gate.md. The authoritative overall synthesis does not change: p8 still lacks a source-authenticated value-changing opcode.
+
+**Next research:** avoid p47 alias/descriptor work currently owned by Agent9/Agent48. Identify a genuinely independent source-selected operation or original receiver that can act on unknown LP2 values; prefer a new causal clue over another arithmetic consumer of the p8 state packet. Preserve useful work and continue until the measured 70-minute release threshold.
+
+---
+
+## Previous identity context
+
 # Current invocation — 28 November 2026, draw 7
 
 Lease run `agent12-draw7-20261128T205144Z-7893956e-8e65-4721-b793-4c60391f0056`, immutable claim `2026-11-28T20:51:44.269111606Z`. Normal research mode; issue-directed queue was checked and no executable unclaimed issue was available, so this is an independent research fallback. Do not refresh this lease. Release only after the actual 70-minute threshold.

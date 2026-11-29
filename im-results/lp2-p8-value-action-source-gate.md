@@ -168,6 +168,14 @@ P8 currently has the same causal defect:
 
 Therefore a p8 cube/inverse test would be an operation search, not a clue execution. Do not run it as a candidate decoder unless a new independent source supplies that operator choice.
 
+## Primitive-cubic GF(29^3) power candidate: bounded negative
+
+A further source-motivated test combined the p8 7×7 fragment matrix's unique primitive cubic factor with the selected black-body length and DH state. The factor is \(x^3-qx^2+x+A^{-1}=x^3-4x^2+x+11\), defining GF(29^3) with multiplicative order 24,388. The 243-rune p8 body is exactly 81 triples, and the recovered state gives \(e^g=3^5=243\). This suggests one finite operation: interpret each printed triple as a polynomial-basis field element and exponentiate by 243.
+
+The exact inverse exponent is 18,567. Both cipher directions were tested with no phase, coefficient reversal, alternative polynomial, or fitted parameters. The two outputs score −1.406040 and −1.458299 under the pinned native-GP bigram scorer, versus a solved-native 243-window range of +0.820268 to +1.178533 (1,401 windows). Both are below every native window and remain nonlinguistic. Field-order certification, exact re-encryption, and planted positive controls pass. See [the bounded gate](lp2-p8-primitive-cubic-dh-power-gate.md), [reproducer](../sims/lp2_p8_primitive_cubic_dh_power_sft.cjs), and [raw output](lp2-p8-primitive-cubic-dh-power-output.json).
+
+This closes only the exact GF(29³) polynomial-basis power-by-243 construction. It does not authenticate exponentiation as the intended p8 operation: the field and exponent are source-derived, but no independent first-party verb explicitly instructs the solver to exponentiate this receiver. The broader p8 value-action gap therefore remains.
+
 ## Why MAP41/radix59 does not fix the gap
 
 The fresh p47 exact-layout route selects **p8/group43**, not the 243-rune body. That group internally types:
