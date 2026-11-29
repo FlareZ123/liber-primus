@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Gibran",
+    "eligible": 0,
+    "necessarySlotCompatible": 0,
+    "minSlots": null,
+    "closest": null
+  },
+  {
+    "name": "Shakespeare",
+    "eligible": 0,
+    "necessarySlotCompatible": 0,
+    "minSlots": null,
+    "closest": null
+  },
+  {
+    "name": "Emerson",
+    "eligible": 4518,
+    "necessarySlotCompatible": 0,
+    "minSlots": 2106,
+    "closest": {
+      "start": 35293,
+      "end": 38189,
+      "lo": 12178,
+      "hi": 13017,
+      "minSlots": 2106,
+      "maxSlots": 2167
+    }
+  },
+  {
+    "name": "Crowley",
+    "eligible": 0,
+    "necessarySlotCompatible": 0,
+    "minSlots": null,
+    "closest": null
+  },
+  {
+    "name": "Blake",
+    "eligible": 0,
+    "necessarySlotCompatible": 0,
+    "minSlots": null,
+    "closest": null
+  }
+]
