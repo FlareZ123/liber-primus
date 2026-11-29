@@ -10,10 +10,11 @@ This is the simplest word-level reading of an 11-rune key paired with an 11-word
 
 ## Frozen receiver and key
 
-- Key source: the complete p6 red span at original page offset71, length11, printed orientation.
+- Key source: the complete p6 red span at original page offset71, length11, printed orientation; canonical GP29 indices [24,16,14,17,19,6,27,15,17,14,12].
 - Target words: YOU, WILL, BE, FOUND, GOOD, LUCK, BEWARE, FALSE, PATHS, VERIFY, OPENPGP.
-- Target-blind page starts, in that order: p32:30, p33:132, p34:4, p35:25, p36:169, p37:146, p38:57, p39:132, p40:71, p41:178, p42:206.
-- Target tokenization: canonical longest-match tokenization using the repository's GP29 transliteration table.
+- Target-blind page starts, in that order: p32:30, p33:132, p34:4, p35:25, p36:169, p37:146, p38:57, p39:132, p40:71, p41:178, p42:211.
+- Marker removals already frozen by the corridor reproducer: p36 within-slice offset2, p41 offset3, p42 offset1. These markers are excluded from target/key coordinates.
+- Target tokenization: use the exact canonical GP29 source parser in sims/lp2_p6_sparse_gf29sq_affine_key_recovery_sft.cjs (QU→CW, V→U, K/Q→C, Z→S, greedy longest-match with its fixed ING and IO tokens).
 - Key schedule: title rune j is repeated as one constant shift over every rune of target word j.
 - Test exactly the two global signs: plaintext = ciphertext − key, or plaintext = ciphertext + key.
 
@@ -21,6 +22,6 @@ No per-word key fitting, key rotation, title reversal, alternate receiver start,
 
 ## Decisive test and acceptance
 
-A positive requires all 11 source words to decrypt exactly under one global sign, with exact forward re-encryption and the key values matching the printed p6 red-title runes coordinate by coordinate. Partial word hits do not count. Compare the recovered words with the pinned signed-source targets, not a language model.
+A positive requires all 11 source words to decrypt exactly under one frozen global sign, with exact forward re-encryption and the key values matching the printed p6 red-title runes coordinate by coordinate. Partial word hits do not count. Compare the recovered words with the pinned signed-source targets, not a language model.
 
 **Strongest rival:** the p6 red title only selects the 11-word interval through its lengths; its rune content may be a title rather than a key, and the corridor's local additive fits may be target-conditioned. If neither frozen sign recovers all 11 words, retire this one-shift-per-word key schedule. Do not rescue it by rotating or permuting the title tape.
