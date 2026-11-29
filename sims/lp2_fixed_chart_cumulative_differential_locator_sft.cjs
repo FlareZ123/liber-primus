@@ -1,12 +1,12 @@
 'use strict';
 // Exact cumulative-state differential locator, Director #3608.
-function experiment(raw){
+function experiment(raw, mode="base"){
   const [corpus,...texts]=raw,mod=x=>(x%29+29)%29;
   const tokens=corpus.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
   function native(s){const out=[];for(const w of s.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<w.length;){if(w.startsWith("ING",i)){out.push(21);i+=3;}else if(w.startsWith("IO",i)){out.push(27);i+=2;}else{const t=tokens.find(t=>w.startsWith(t.s,i));if(!t)throw Error(w.slice(i));out.push(t.i);i+=t.s.length;}}}return Uint8Array.from(out);}
   const solved=native(texts[4].split(/\r?\n/).filter(l=>!l.startsWith("#")&&!l.startsWith("[")&&!l.startsWith("(")&&!(/^[\da-f]{30,}$/i.test(l))&&!/continued/i.test(l)).join("\n"));
-  const banks=[...texts.slice(0,3).map(native),Uint8Array.from(texts[3].split(/\r?\n/).filter(t=>t.trim()&&!t.trim().startsWith("#")).join("").replace(/\s/g,"").split("").map(c=>"0123456789ABCDEFGHIJKLMNOPQRS".indexOf(c))),solved];
-  const names=["Gibran","Shakespeare","Emerson","Latin","solved-editorial"];
+  const banks=[...texts.slice(0,3).map(native),Uint8Array.from(texts[3].split(/\r?\n/).filter(t=>t.trim()&&!t.trim().startsWith("#")).join("").replace(/\s/g,"").split("").map(c=>"0123456789ABCDEFGHIJKLMNOPQRS".indexOf(c))),solved,...texts.slice(5).map(native)];
+  const names=["Gibran","Shakespeare","Emerson","Latin","solved-editorial","Crowley I","Crowley II","Crowley III","Blake"];
   if(banks.slice(0,4).some((d,i)=>d.length!==[62492,217106,321327,204802][i]||d.some(x=>x>28)))throw Error("bank registration");
   const delta=C=>Uint8Array.from(C.slice(1),(x,i)=>mod(x-C[i]));
   const edges=d=>Uint16Array.from(d.slice(1),(x,i)=>d[i]*29+x);
@@ -40,9 +40,9 @@ function experiment(raw){
     return {f:Array.from(f),h,rootCount:new Set(roots).size};
   }
   function encrypt(P,f,h,s){return Uint8Array.from(P,p=>{const c=mod(f[p]+s);s=mod(s+h[p]);return c;});}
-  function scan(C,bidirs){
+  function scan(C,bidirs,only=null){
     const D=delta(C),gate=Math.min(96,D.length),out=[],stamp=new Uint32Array(841),seen=new Uint8Array(841);let tick=0;
-    for(let bi=0;bi<banks.length;bi++)for(const rev of bidirs?[false,true]:[false]){
+    for(let bi=0;bi<banks.length;bi++)if(only===null||only.includes(bi))for(const rev of bidirs?[false,true]:[false]){
       const d=rev?banks[bi].slice().reverse():banks[bi],E=edges(d),lim=Math.max(0,d.length-C.length+1);let pairPass=0,cyclePass=0,allDiffPass=0,maxGatePrefix=0,maxCyclePrefix=0;const hits=[];
       for(let start=0;start<lim;start++){
         ++tick;let k=0;
@@ -68,6 +68,14 @@ function experiment(raw){
     const n=Math.max(0,pred.length-cut),correct=pred.slice(cut).filter((x,i)=>x===P[cut+i]).length;
     return {knownEmission:f.filter(x=>x>=0).length,knownIncrement:h.filter(x=>x>=0).length,heldTotal:C.length-cut,heldPredicted:n,heldCorrect:correct};
   }
+  if(mode==="extension"){
+    if(banks.slice(5).map(b=>b.length).join()!=="6958,7059,7484,18355")throw Error("historical bank registration");
+    const tape=Uint8Array.from(corpus.pages.filter(p=>p.page<=55).flatMap(p=>p.indices)),cuts=[0,729,1874,3603,5506,6527,7960,9640,12648,12956];
+    if(tape.length!==12956)throw Error("cipher registration");
+    const ranges=cuts.slice(0,-1).map((lo,i)=>({name:"chapter"+i,lo,hi:cuts[i+1],only:i===0?[5,6,7,8]:null}));
+    ranges.push({name:"full",lo:0,hi:tape.length,only:null});
+    return {banks:banks.map((b,i)=>({name:names[i],length:b.length})),original:ranges.map(({name,lo,hi,only})=>({name,lo,hi,n:hi-lo,results:scan(tape.slice(lo,hi),true,only)}))};
+  }
   const controls=[];
   for(const [bi,off,n] of [[4,37,700],[4,1300,700],[0,1234,729],[1,4371,2407]]){
     const P=banks[bi].slice(off,off+n),f=perm(),h=Array.from({length:29},()=>rand(29)),s=rand(29),C=encrypt(P,f,h,s),cut=Math.floor(n*.75);
@@ -85,4 +93,4 @@ function experiment(raw){
   return {banks:banks.map((b,i)=>({name:names[i],length:b.length})),controls,original};
 }
 module.exports={experiment};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..');const paths=["resources/liber-primus/lp2-corpus.json","resources/control/gibran_prophet_58585.txt","resources/control/shakespeare_first300k.txt","resources/control/emerson_essays_2944.txt","resources/control/latin-vulgate-gp-wholewords.txt","resources/liber-primus/lp1-plaintext-reference.txt"];console.log(JSON.stringify(experiment(paths.map((p,i)=>{const s=fs.readFileSync(path.join(root,p),'utf8');return i===0?JSON.parse(s):s;})),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..');const paths=["resources/liber-primus/lp2-corpus.json","resources/control/gibran_prophet_58585.txt","resources/control/shakespeare_first300k.txt","resources/control/emerson_essays_2944.txt","resources/control/latin-vulgate-gp-wholewords.txt","resources/liber-primus/lp1-plaintext-reference.txt","resources/external/2013-book-of-law-I.txt","resources/external/2013-book-of-law-II.txt","resources/external/2013-book-of-law-III.txt","resources/external/blake-marriage-1906-gutenberg45315.txt"];console.log(JSON.stringify(experiment(paths.map((p,i)=>{const s=fs.readFileSync(path.join(root,p),'utf8');return i===0?JSON.parse(s):s;}),process.argv[2]||"base"),null,2));}
