@@ -48,6 +48,27 @@ function inverse(value, modulus) {
   return null;
 }
 
+/** @param {number} value */
+function isPrime(value) {
+  if (value < 2) return false;
+  for (let divisor = 2; divisor * divisor <= value; divisor += 1) {
+    if (value % divisor === 0) return false;
+  }
+  return true;
+}
+
+/** @param {number} a @param {number} b */
+function gcd(a, b) {
+  a = Math.abs(a);
+  b = Math.abs(b);
+  while (b !== 0) {
+    const remainder = a % b;
+    a = b;
+    b = remainder;
+  }
+  return a;
+}
+
 /**
  * Canonical unknown-word parser. Printed line wraps and physical page breaks
  * may continue a word. Retain only words wholly contained on one unknown page.
@@ -57,11 +78,19 @@ const canonicalPages = unknownSegments.map((text, segment) => ({
   page: segment >= 50 ? segment + 1 : segment,
   words: [],
   offset: 0,
+  runeCount: 0,
+  lineCount: text.split(/\r?\n/u).filter((line) =>
+    [...line].some((char) => runeIndex.has(char))
+  ).length,
+  carryIn: 0,
+  carryOut: 0,
 }));
 let currentWord = [];
 let startSegment = 0;
 let endSegment = 0;
 let startOffset = 0;
+let currentWordSegmentCounts = new Map();
+const crossPageWords = [];
 
 function flushCanonicalWord() {
   if (!currentWord.length) return;
@@ -74,8 +103,23 @@ function flushCanonicalWord() {
       end: startOffset + currentWord.length - 1,
       values: currentWord.slice(),
     });
+  } else {
+    const segments = [...currentWordSegmentCounts.entries()]
+      .sort((a, b) => a[0] - b[0])
+      .map(([segment, count]) => ({page: canonicalPages[segment].page, count}));
+    const from = canonicalPages[startSegment];
+    const to = canonicalPages[endSegment];
+    from.carryOut = segments[0].count;
+    to.carryIn = segments[segments.length - 1].count;
+    crossPageWords.push({
+      startPage: from.page,
+      endPage: to.page,
+      segments,
+      values: currentWord.slice(),
+    });
   }
   currentWord = [];
+  currentWordSegmentCounts = new Map();
 }
 
 for (let segment = 0; segment < unknownSegments.length; segment += 1) {
@@ -85,10 +129,16 @@ for (let segment = 0; segment < unknownSegments.length; segment += 1) {
       if (!currentWord.length) {
         startSegment = segment;
         startOffset = canonicalPages[segment].offset;
+        currentWordSegmentCounts = new Map();
       }
       endSegment = segment;
       currentWord.push(value);
+      currentWordSegmentCounts.set(
+        segment,
+        (currentWordSegmentCounts.get(segment) || 0) + 1
+      );
       canonicalPages[segment].offset += 1;
+      canonicalPages[segment].runeCount += 1;
     } else if (char === "/" || /\s/u.test(char)) {
       // Printed line/page wrap can continue a word.
     } else {
@@ -97,6 +147,28 @@ for (let segment = 0; segment < unknownSegments.length; segment += 1) {
   }
 }
 flushCanonicalWord();
+
+const p29Boundary = crossPageWords.find(
+  (word) => word.startPage === 29 && word.endPage === 30
+);
+assert.ok(p29Boundary);
+assert.deepEqual(p29Boundary.segments, [
+  {page: 29, count: 3},
+  {page: 30, count: 4},
+]);
+assert.equal(p29Boundary.values.length, 7);
+assert.equal(crossPageWords.length, 32);
+const split34Boundaries = crossPageWords.filter((word) =>
+  word.segments.length === 2 &&
+  word.segments[0].count === 3 &&
+  word.segments[1].count === 4
+);
+assert.deepEqual(
+  split34Boundaries.map((word) => [word.startPage, word.endPage]),
+  [[29, 30]]
+);
+assert.equal(canonicalPages.find((page) => page.page === 29).carryOut, 3);
+assert.equal(canonicalPages.find((page) => page.page === 30).carryIn, 4);
 
 const canonicalWords = canonicalPages.flatMap((page) =>
   page.words.map((word) => ({page: page.page, ...word}))
@@ -276,6 +348,28 @@ assert.equal(A, 8);
 assert.equal(e, 3);
 assert.equal(K, 2);
 
+// Independent p47 Q/ROAD state: q=4 and a=6. The p29 first word and
+// p29->p30 physical carry split are held out from the H4 word30 extraction.
+const qState = 4;
+const aState = 6;
+const gState = qState + 1;
+const BState = modPow(gState, b, p);
+const p29FirstWord = p29Words[0];
+assert.deepEqual(p29FirstWord.values, [K, p, aState]);
+assert.equal(p29FirstWord.values.length, e);
+assert.equal(modPow(gState, aState, p), A);
+assert.equal(BState, 19);
+assert.equal(modPow(BState, aState, p), K);
+
+const p29PageRecord = canonicalPages.find((page) => page.page === 29);
+const p30PageRecord = canonicalPages.find((page) => page.page === 30);
+assert.equal(p29PageRecord.lineCount, 12);
+assert.equal(p29PageRecord.runeCount, 277);
+assert.equal(p29PageRecord.lineCount, e * qState);
+assert.equal(p29PageRecord.runeCount, e * qState * p + 1);
+assert.equal(p29PageRecord.carryOut, e);
+assert.equal(p30PageRecord.carryIn, qState);
+
 const byWord = new Map(sourceWords.map((row) => [row.word, row.index]));
 assert.equal(byWord.get("ROAD"), p);
 assert.equal(byWord.get("WORDS"), b);
@@ -302,6 +396,38 @@ for (let page = 0; page <= 55; page += 1) {
 assert.equal(numberedObjects.length, 49);
 const numberedFourRune = numberedObjects.filter((row) => row.h4);
 assert.equal(numberedFourRune.length, 7);
+const dhCarryCandidates = numberedFourRune.map((row) => {
+  const [pMinus1, privateExponent, publicShare] = row.h4;
+  const candidateP = pMinus1 + 1;
+  const modulus = pMinus1;
+  const pageRecord = canonicalPages.find((page) => page.page === row.page);
+  const candidateE =
+    isPrime(candidateP) && gcd(privateExponent, modulus) === 1
+      ? inverse(privateExponent, modulus)
+      : null;
+  return {
+    page: row.page,
+    p: candidateP,
+    b: privateExponent,
+    A: publicShare,
+    e: candidateE,
+    carryOut: pageRecord.carryOut,
+    carryIn: pageRecord.carryIn,
+    matches: candidateE !== null && candidateE === pageRecord.carryOut,
+  };
+});
+const primeDhCarryCandidates = dhCarryCandidates.filter((row) => row.e !== null);
+assert.deepEqual(
+  primeDhCarryCandidates.map(({page, p, b, e, carryOut}) =>
+    ({page, p, b, e, carryOut})
+  ),
+  [
+    {page: 27, p: 29, b: 5, e: 17, carryOut: 3},
+    {page: 29, p: 23, b: 15, e: 3, carryOut: 3},
+  ]
+);
+const inverseCarryMatches = dhCarryCandidates.filter((row) => row.matches);
+assert.deepEqual(inverseCarryMatches.map((row) => row.page), [29]);
 const numberedZeroOuterSum = numberedFourRune.filter((row) => row.h4[3] === 0);
 assert.deepEqual(
   numberedZeroOuterSum.map((row) => [
@@ -402,7 +528,7 @@ const derivative = derivativeValue(p29Polynomial, 24, e);
 assert.equal(derivative, 7);
 assert.equal(corpus.translit[derivative], "W");
 
-console.log("PASS p29 DIRECTION self-index packet");
+console.log("PASS p29 DIRECTION self-index packet + 3|4 DH carry cross-lock");
 console.log(JSON.stringify({
   source: {
     prior: sourceWords[28],
@@ -443,7 +569,29 @@ console.log(JSON.stringify({
     values: directionObject.values,
     h4: packet,
   },
-  recovered: {groupOrder, p, b, A, e, K},
+  recovered: {
+    groupOrder, p, b, A, e, K,
+    a: aState, g: gState, B: BState, q: qState,
+  },
+  carryCrossLock: {
+    totalCrossPageWords: crossPageWords.length,
+    p29ToP30: p29Boundary,
+    uniqueThreeFourSplit: split34Boundaries.map((word) => ({
+      startPage: word.startPage,
+      endPage: word.endPage,
+      segments: word.segments,
+    })),
+    dhCarryCandidates,
+    inverseCarryMatches,
+  },
+  p29PageFrame: {
+    firstWord: p29FirstWord,
+    lineCount: p29PageRecord.lineCount,
+    runeCount: p29PageRecord.runeCount,
+    lineCountEqualsE_times_Q: p29PageRecord.lineCount === e * qState,
+    runeCountEqualsE_times_Q_times_P_plus_one:
+      p29PageRecord.runeCount === e * qState * p + 1,
+  },
   numberedObjectControl: {
     existing: numberedObjects.length,
     fourRune: numberedFourRune.length,

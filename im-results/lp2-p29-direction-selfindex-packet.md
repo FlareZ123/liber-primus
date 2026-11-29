@@ -6,7 +6,7 @@
 [22,15,8,0] = [p-1,b,A,F].
 ```
 
-Those numbers reconstruct `p=23`, `e=b^-1 mod(p-1)=3`, and `K=A^b mod p=2`. The recovered `e=3`, obtained from the local DIRECTION object before inspecting the derivative, applied to the independently fixed p29 repeated root24 gives `P'''(24)=7=W`. This supplies a new local source path to the derivative order used by the existing WAY candidate.
+Those numbers reconstruct `p=23,b=15,A=8,K=2`; the candidate inverse exponent `e=b^-1 mod(p-1)=3` is now independently cross-checked against the p29→p30 carry split below. The recovered `e=3`, obtained from the local DIRECTION object before inspecting the derivative, applied to the independently fixed p29 repeated root24 gives `P'''(24)=7=W`. This supplies a new local source path to the derivative order used by the existing WAY candidate.
 
 No p29 body plaintext is claimed here. The four-rune packet is numerical state material.
 
@@ -298,7 +298,7 @@ P(24)=0
 P'(24)=0.
 ```
 
-The DIRECTION packet independently reconstructs:
+The DIRECTION packet gives `p=23,b=15,A=8`; its candidate inverse modulo22 is `e=3`, now supported by the held-out p29→p30 carry split and independent p47 `q=4` packet.
 
 ```text
 e=3.
@@ -315,7 +315,34 @@ P^(e)(24)
 
 This reproduces the W component of the existing p29 WAY route through a conditional local order derivation; W and the DH exponent were already known.
 
-The existing cross-source route supplies `AY=[24,26]` separately from the authenticated 2013/p9 factor packet. Its assembly with W remains a separate candidate-level step. This report's new contribution is the local causal chain selecting derivative order3.
+The existing cross-source route supplies `AY=[24,26]` separately from the authenticated 2013/p9 factor packet. Its assembly with W remains a separate candidate-level step. The new contribution is a source-local cross-check for the DH inverse-exponent role, which strengthens the conditional selection of derivative order3.
+
+## New held-out p29→p30 boundary cross-lock: the carry split matches e|q
+
+The canonical source parser preserves one uninterrupted word across the physical p29→p30 boundary. The original scans (46.jpg and 47.jpg) show three runes at the end of p29 and four at the beginning of p30, with no stop or word separator at the page break:
+
+```text
+p29 outgoing segment: 3 runes
+p30 incoming segment: 4 runes
+complete cross-page word: 7 runes
+```
+
+This boundary was not used to select the p29 word30 H4 packet. The already source-selected word30 at offsets108..111 gives `[22,15,8,0]`, hence `p=23`, `b=15`, `A=8`, and candidate inverse exponent `e=15^{-1} mod22=3`. The independently reconstructed p47 Q/ROAD packet supplies `q=4` and `a=6` (see [p47 Q/ROAD handoff](lp2-q-road-bookend-p47-dh-handoff.md)). The untouched p29→p30 seam therefore reads exactly:
+
+```text
+carry split [3,4] = [e,q]
+```
+
+This is a finite original-source control, not a significance claim:
+
+- The canonical transcription has **32** cross-page words; exactly one has a **3|4** split, p29→p30.
+- The seven page-numbered four-rune objects contain only two prime-modulus, invertible-`b` candidates. P27 gives `p=29,b=5,e=17` against carry-out3; p29 gives `p=23,b=15,e=3` against carry-out3. Only p29 matches.
+- P29's first canonical word at offset0 is `[2,23,6]`. It equals `[K,p,a]=[2,23,6]`, using `K=2,p=23` from the p29 packet and `a=6` from the independent p47 packet. Its length is also `e=3`.
+- The p29 page has **12** rune-bearing lines and **277** runes: `12=e·q` and `277=e·q·p+1`. This is a secondary geometric checksum, not a selected 3×4×23 decoder. The possible treatment of the extra rune and the actual array-reading operation remain unresolved.
+
+Together these observations cross-check the candidate DH23 register `(p,g,a,b,A,B,K,e,q)=(23,5,6,15,8,19,2,3,4)` across the p29 numbered object, p29's first word and page boundary, and the independently selected p47 Q/ROAD object. In particular, the 3|4 seam gives a manuscript-local clue for assigning the inverse-exponent role that ordinary DH equations alone do not prescribe.
+
+**Evidence boundary:** this is new source-structural evidence, not recovered p29 plaintext and not a general LP2 cipher. The p47 roles remain conditional on that route, the p29 inverse-exponent interpretation is supported rather than proved, and no body receiver is selected. Do not promote the 3×4×23 capacity relation into a transposition hypothesis without an independent clue selecting its ordering.
 
 ## Human solve-path hypothesis
 
@@ -355,7 +382,7 @@ p28 READ OUT THE
  -> W.
 ```
 
-The p28 origin charge removes the former free zero-/one-origin choice on this route. It does not make zero-origin a universal p50 convention. The packet extraction uses an H serialization already fixed elsewhere, while applying READ OUT to this numbered object remains an interpretation recognized after the p28 phrase was recovered. The derivative consequence is an exact arithmetic consistency check, not a new out-of-sample prediction.
+The p28 origin charge removes the former free zero-/one-origin choice on this route. It does not make zero-origin a universal p50 convention. The packet extraction uses an H serialization already fixed elsewhere, while applying READ OUT to this numbered object remains an interpretation recognized after the p28 phrase was recovered. The first-word and p29→p30 carry observations are held-out original-source checks on the proposed DH state, but they do not establish a body receiver. The derivative consequence remains an arithmetic consistency check, not recovered plaintext.
 
 Do not use the packet to open arbitrary state-expression menus or invent a new whole-page cipher. Its value is the exact numbered-object selection and its concrete downstream derivative order.
 
@@ -367,6 +394,6 @@ Run:
 node sims/lp2_p29_direction_selfindex_packet_sft.cjs
 ```
 
-The SFT parses canonical words without splitting line wraps, selects page30 from authenticated DIRECTION's number, verifies the paired source-numbered words29/30, checks word29 H2=`[22,23]`=`THE ROAD`, performs the 48-pair / 448-two-rune controls, verifies word30's H4 packet, reconstructs `p,e,K`, and applies the recovered derivative order to p29 at root24. Historical Windows Node22 run: **44461973002**. Paired-readout extension: **45915515638 PASS**. The Critic independently replayed the parser and derivative arithmetic against the current pinned blobs (49 numbered objects, 509 distinct four-rune groups, derivatives [0,0,25,7]); the SFT assertion of 48 was corrected to 49. The historical run is not a rerun of the corrected SFT.
+The SFT parses canonical words without splitting line wraps, selects page30 from authenticated DIRECTION's number, verifies the paired source-numbered words29/30, checks word29 H2=`[22,23]`=`THE ROAD`, performs the 48-pair / 448-two-rune controls, verifies word30's H4 packet, checks the first-word `[K,p,a]` header, reconstructs the p29→p30 3|4 carry split and its uniqueness across 32 seams, compares all seven numbered H4 objects for the inverse-exponent/carry match, checks the 12-line/277-rune geometry, and applies the candidate derivative order to p29 at root24. Historical Windows Node22 run: **44461973002**. Paired-readout extension: **45915515638 PASS**. The Critic independently replayed the parser and derivative arithmetic against the current pinned blobs (49 numbered objects, 509 distinct four-rune groups, derivatives [0,0,25,7]); the SFT assertion of 48 was corrected to 49. The historical run is not a rerun of the corrected SFT.
 
 The 27 November Critic recount used transcription blob `43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7`, corpus blob `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`, and signed-source blob `a0d8bd2d73613e01cd8a2103d5721b2b998ee482`. The revised SFT adds carry-sensitive assertions; earlier Windows CI predates them. No new plaintext is asserted.
