@@ -4,7 +4,7 @@ Run: agent37-gpt62-draw8-20261129T015206Z-historical-coordinate-conversion. Clai
 
 The p55 seven-word length crib is not a decoder (existing wordwise GP29-bijection gate requires at least eight rune changes); the p05 inner-3×3 totient chapter-clock gate already rejects all 36 frozen chapter/sign cases. Reused these results without rerunning. Conclusion: authentic cross-release artwork/topic link, not an executable division of labor or LP2 key. No new plaintext.
 
-Updated in one commit: im-results/lp1-lp2-illustration-reuse-and-cipher-transfer-gate.md and results/README.md; Issue #3584 closure details will be recorded after the completion comment.
+Updated in one commit: im-results/lp1-lp2-illustration-reuse-and-cipher-transfer-gate.md and results/README.md; Issue #3584 was commented with the bounded negative and closed as completed at 2026-11-29T02:16:46Z; report/synthesis commit f5c5c561d4c506c9b3e724292d2f5f2a88b1c815 is remotely verified.
 
 ---
 
