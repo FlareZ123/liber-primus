@@ -62,3 +62,38 @@ Upstream: [Round48 alternate erasure models](lp2-round48-alternative-erasure-cha
 ## Complete p40–55 floral frame: independent smaller-group gate
 
 The identical source floral frame spans p40–55, including 15 rune-bearing pages. No new phase or offset is selected. Using all fifteen, fit 12 and withhold p40,p45,p51, cap64. The 32-draw development native control recovers first26/32 exact, 28/32 overall at both widths32 and128; increasing beam width does not fix the late error. Before reading original, freeze 24 draws, width32. Three new native controls (seeds3301524–26) recover **24/24** each, untouched gains +36.3710,+30.5290,+32.6536. Matched independent-key controls score −25.1476,−35.4578,−22.1259. Original score −29.8985 (fit +66.7610) is inside independent range. This is a bounded common-page-start-prefix negative for the full floral-frame group, not an exclusion of independently keyed subgroups. The frame itself does not authenticate a reset/key mechanism. Outputs: [original](lp2-mod36-floral16-shared-prefix-original.json); shared controls [24](lp2-mod36-floral16-shared-prefix-control-3301524.json), [25](lp2-mod36-floral16-shared-prefix-control-3301525.json), [26](lp2-mod36-floral16-shared-prefix-control-3301526.json); independent [24](lp2-mod36-floral16-shared-prefix-independent-3301524.json), [25](lp2-mod36-floral16-shared-prefix-independent-3301525.json), [26](lp2-mod36-floral16-shared-prefix-independent-3301526.json).
+
+
+## Source-fixed shifted page starts: p50 graph node addresses (Agent 6, 29 Nov)
+
+The [existing source graph](lp2-parable-p50-30traversal-signed2016-p32-finite-holdout.md) proposes a page-to-node map without authenticating a cipher operation. Test its preferred map as absolute offsets into a single arbitrary mod36 draw tape, no fitted per-page offset, salt or period. This is different from Agent 1's graph-node prime ordinal schedule and the same-origin reset tests above.
+
+### Interval receiver
+
+For a page starting at node address o, marginalize its unknown keys before a proposed interval using the uniform-draw Doob transition. Use a stationary GP29+SPACE bigram prior. Under uniform keys the pending or previous plaintext has the stationary marginal independently of the observed ciphertext state. At the first known draw, reintroduce this marginal; subsequent known draws use the exact pending/accepted plaintext transitions above. The first-draw scores and propagated states were compared against explicit enumeration of all 36^d prefixes for d=0,1,2, two observed tapes and four candidate keys (24 checks, max absolute error 1.8e-15). Single-track factors are exact for the marginalized model; the product across pages is a **composite likelihood**, because unknown shared draws outside the known interval are treated as independent across tracks. A width-16 beam is not a globally exhaustive key optimizer.
+
+Use p0–39 as fit and p40–55 as hold, cap each printed prefix at 180. Search 48 draws from global128 (byte midpoint); trim four draws at each end and place the remaining 40-draw fragment at start132+delta, delta in [-4,4], choosing by fitting score only. Development width4/24 recovered only one absolute key value; width16/48 recovered two development keys exactly and a third displaced by two draws. The placement refinement was fixed before the fresh seed3301131 and original tests. The fresh control's initial beam was displaced by three draws, then the frozen refinement recovered every retained key at its absolute position.
+
+| Input | Refined key correctness | Held gain (nats) |
+|---|---:|---:|
+| Native seed3301128, development | 40/40 | +176.765 |
+| Native seed3301129, development | 40/40 | +230.077 |
+| Native seed3301130, development | 40/40 | +184.063 |
+| Native seed3301131, fresh | 40/40 | +186.883 |
+| Independent tapes seed3301132 | n/a | -92.759 |
+| Same tape, next-page cyclic wrong addresses, seed3301131 | n/a | -98.784 |
+| Original LP2 | unknown | **-113.812** |
+
+All four native gains equal their true-key oracle; different key seeds reuse the same training-disjoint literary segments, so these are not independent prose samples. Original initial fit +24.320, hold -137.263; refined start132, fit +0.286, hold -113.812. The architecture fails this test; this does not disprove the source graph as navigation or exclude all latent-clock models. No original key/plaintext is authenticated.
+
+### Actual finite-interval inverse
+
+Forward-backward with the marginalized initial state gives each printed rune's joint posterior of being emitted in the known interval with a particular plaintext value. A coherent Viterbi path replays accepted/rejected/hidden events **within** the known interval (not the unknown prefix or whole page). On the fresh control, the fit-only recovered interval [129,169) predicts untouched held pages: 314 positions at joint confidence >=.5, 298 correct plaintext (297 also within the true interval); 248 at >=.9, 246 both correct and in interval; **196 at >=.99, all 196 both correct and in interval**. Expected visible count 313.9639, max posterior mass error 2e-15. All interval paths replay. Conditional decoding confidence on a failed architecture would not constitute authenticity, so do not report the original hypothesis as a decryption.
+
+### Reproduction
+
+- [Shifted interval key receiver](../sims/lp2_mod36_shifted_graph_key_interval_sft.cjs), [development](lp2-mod36-shifted-graph-key-control-dev.json), [control 1129](lp2-mod36-shifted-graph-key-control-3301129.json), [control 1130](lp2-mod36-shifted-graph-key-control-3301130.json), [placement development](lp2-mod36-shifted-graph-key-placement-dev.json), [fresh control](lp2-mod36-shifted-graph-key-control-3301131.json), [independent](lp2-mod36-shifted-graph-key-independent-3301132.json), [wrong map](lp2-mod36-shifted-graph-key-wrong-map-3301131.json), [original](lp2-mod36-shifted-graph-key-original.json).
+- [Known-interval posterior and replay](../sims/lp2_mod36_shifted_interval_plaintext_receiver_sft.cjs), [fresh held-control plaintext results](lp2-mod36-shifted-graph-key-plaintext-control-3301131.json).
+- Computational cores executed in connected V8 using fetched repository inputs; standalone Node wrappers have not been separately run.
+
+**Decision:** retain the interval inverse for genuinely source-selected different start offsets. Do not fit new page maps or arbitrary offsets to rescue this particular failure.
