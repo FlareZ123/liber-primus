@@ -1,0 +1,1052 @@
+{
+  "words": 2896,
+  "runes": 12956,
+  "eligible": 109,
+  "train": 54,
+  "hold": 55,
+  "eligibleLengths": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "lexicon": [
+    [
+      10,
+      2911
+    ],
+    [
+      11,
+      1886
+    ],
+    [
+      12,
+      1047
+    ],
+    [
+      13,
+      543
+    ],
+    [
+      14,
+      229
+    ]
+  ],
+  "original": [
+    {
+      "d": 1,
+      "key": [
+        1,
+        9,
+        16
+      ],
+      "train": 2,
+      "hold": 0,
+      "ties": 27,
+      "holdRange": [
+        0,
+        1
+      ],
+      "unsupportedTrain": 17,
+      "unsupportedHold": 16,
+      "universalMatches": 76,
+      "bad": [
+        {
+          "i": 13,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 626,
+          "L": 11
+        },
+        {
+          "i": 631,
+          "L": 13
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "key": [
+        6,
+        10,
+        9
+      ],
+      "train": 3,
+      "hold": 1,
+      "ties": 5,
+      "holdRange": [
+        0,
+        1
+      ],
+      "unsupportedTrain": 15,
+      "unsupportedHold": 13,
+      "universalMatches": 81,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 578,
+          "L": 11
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 754,
+          "L": 14
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "key": [
+        1,
+        3,
+        2
+      ],
+      "train": 2,
+      "hold": 0,
+      "ties": 79,
+      "holdRange": [
+        0,
+        1
+      ],
+      "unsupportedTrain": 18,
+      "unsupportedHold": 14,
+      "universalMatches": 77,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 473,
+          "L": 11
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 519,
+          "L": 11
+        },
+        {
+          "i": 605,
+          "L": 11
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "key": [
+        12,
+        21,
+        14
+      ],
+      "train": 3,
+      "hold": 1,
+      "ties": 2,
+      "holdRange": [
+        1,
+        1
+      ],
+      "unsupportedTrain": 16,
+      "unsupportedHold": 14,
+      "universalMatches": 79,
+      "bad": [
+        {
+          "i": 13,
+          "L": 11
+        },
+        {
+          "i": 159,
+          "L": 11
+        },
+        {
+          "i": 189,
+          "L": 11
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "key": [
+        8,
+        16,
+        10
+      ],
+      "train": 3,
+      "hold": 0,
+      "ties": 1,
+      "holdRange": [
+        0,
+        0
+      ],
+      "unsupportedTrain": 14,
+      "unsupportedHold": 12,
+      "universalMatches": 83,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 637,
+          "L": 12
+        },
+        {
+          "i": 754,
+          "L": 14
+        }
+      ]
+    },
+    {
+      "d": 6,
+      "key": [
+        21,
+        4,
+        3
+      ],
+      "train": 3,
+      "hold": 0,
+      "ties": 1,
+      "holdRange": [
+        0,
+        0
+      ],
+      "unsupportedTrain": 16,
+      "unsupportedHold": 15,
+      "universalMatches": 78,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 506,
+          "L": 11
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 637,
+          "L": 12
+        }
+      ]
+    }
+  ],
+  "plants": [
+    {
+      "fallback": 0,
+      "lexInTrain": 49,
+      "lexInHold": 48,
+      "d": 1,
+      "key": [
+        7,
+        19,
+        11
+      ]
+    },
+    {
+      "fallback": 0,
+      "lexInTrain": 37,
+      "lexInHold": 42,
+      "d": 6,
+      "key": [
+        23,
+        4,
+        17
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "pi": 0,
+      "correctLag": true,
+      "d": 1,
+      "key": [
+        7,
+        19,
+        11
+      ],
+      "train": 50,
+      "hold": 49,
+      "ties": 1,
+      "holdRange": [
+        49,
+        49
+      ],
+      "unsupportedTrain": 2,
+      "unsupportedHold": 1,
+      "universalMatches": 106,
+      "bad": [
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 874,
+          "L": 12
+        },
+        {
+          "i": 2534,
+          "L": 12
+        }
+      ],
+      "trueSupport": [
+        50,
+        49
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": false,
+      "d": 1,
+      "key": [
+        12,
+        21,
+        7
+      ],
+      "train": 9,
+      "hold": 8,
+      "ties": 3,
+      "holdRange": [
+        8,
+        8
+      ],
+      "unsupportedTrain": 18,
+      "unsupportedHold": 18,
+      "universalMatches": 73,
+      "bad": [
+        {
+          "i": 5,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 189,
+          "L": 11
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 519,
+          "L": 11
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 0,
+      "correctLag": false,
+      "d": 2,
+      "key": [
+        7,
+        8,
+        20
+      ],
+      "train": 7,
+      "hold": 9,
+      "ties": 1,
+      "holdRange": [
+        9,
+        9
+      ],
+      "unsupportedTrain": 18,
+      "unsupportedHold": 15,
+      "universalMatches": 76,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 473,
+          "L": 11
+        },
+        {
+          "i": 506,
+          "L": 11
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 626,
+          "L": 11
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": false,
+      "d": 2,
+      "key": [
+        7,
+        7,
+        3
+      ],
+      "train": 9,
+      "hold": 8,
+      "ties": 7,
+      "holdRange": [
+        8,
+        11
+      ],
+      "unsupportedTrain": 17,
+      "unsupportedHold": 12,
+      "universalMatches": 80,
+      "bad": [
+        {
+          "i": 13,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 637,
+          "L": 12
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 0,
+      "correctLag": false,
+      "d": 3,
+      "key": [
+        15,
+        19,
+        12
+      ],
+      "train": 7,
+      "hold": 8,
+      "ties": 1,
+      "holdRange": [
+        8,
+        8
+      ],
+      "unsupportedTrain": 14,
+      "unsupportedHold": 13,
+      "universalMatches": 82,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 637,
+          "L": 12
+        },
+        {
+          "i": 754,
+          "L": 14
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": false,
+      "d": 3,
+      "key": [
+        1,
+        11,
+        4
+      ],
+      "train": 9,
+      "hold": 8,
+      "ties": 5,
+      "holdRange": [
+        8,
+        8
+      ],
+      "unsupportedTrain": 13,
+      "unsupportedHold": 13,
+      "universalMatches": 83,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 519,
+          "L": 11
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 754,
+          "L": 14
+        },
+        {
+          "i": 833,
+          "L": 13
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 0,
+      "correctLag": false,
+      "d": 4,
+      "key": [
+        14,
+        4,
+        26
+      ],
+      "train": 8,
+      "hold": 9,
+      "ties": 1,
+      "holdRange": [
+        9,
+        9
+      ],
+      "unsupportedTrain": 19,
+      "unsupportedHold": 15,
+      "universalMatches": 75,
+      "bad": [
+        {
+          "i": 5,
+          "L": 11
+        },
+        {
+          "i": 159,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 473,
+          "L": 11
+        },
+        {
+          "i": 506,
+          "L": 11
+        },
+        {
+          "i": 512,
+          "L": 12
+        }
+      ],
+      "trueSupport": [
+        2,
+        1
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": false,
+      "d": 4,
+      "key": [
+        3,
+        12,
+        12
+      ],
+      "train": 9,
+      "hold": 8,
+      "ties": 10,
+      "holdRange": [
+        8,
+        9
+      ],
+      "unsupportedTrain": 16,
+      "unsupportedHold": 13,
+      "universalMatches": 80,
+      "bad": [
+        {
+          "i": 159,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 473,
+          "L": 11
+        },
+        {
+          "i": 506,
+          "L": 11
+        },
+        {
+          "i": 578,
+          "L": 11
+        }
+      ],
+      "trueSupport": [
+        0,
+        1
+      ]
+    },
+    {
+      "pi": 0,
+      "correctLag": false,
+      "d": 5,
+      "key": [
+        10,
+        13,
+        16
+      ],
+      "train": 7,
+      "hold": 9,
+      "ties": 1,
+      "holdRange": [
+        9,
+        9
+      ],
+      "unsupportedTrain": 21,
+      "unsupportedHold": 12,
+      "universalMatches": 76,
+      "bad": [
+        {
+          "i": 13,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 189,
+          "L": 11
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 578,
+          "L": 11
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": false,
+      "d": 5,
+      "key": [
+        21,
+        5,
+        23
+      ],
+      "train": 10,
+      "hold": 8,
+      "ties": 1,
+      "holdRange": [
+        8,
+        8
+      ],
+      "unsupportedTrain": 15,
+      "unsupportedHold": 15,
+      "universalMatches": 79,
+      "bad": [
+        {
+          "i": 13,
+          "L": 11
+        },
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 512,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 637,
+          "L": 12
+        }
+      ],
+      "trueSupport": [
+        0,
+        0
+      ]
+    },
+    {
+      "pi": 0,
+      "correctLag": false,
+      "d": 6,
+      "key": [
+        28,
+        24,
+        18
+      ],
+      "train": 11,
+      "hold": 9,
+      "ties": 1,
+      "holdRange": [
+        9,
+        9
+      ],
+      "unsupportedTrain": 22,
+      "unsupportedHold": 16,
+      "universalMatches": 71,
+      "bad": [
+        {
+          "i": 167,
+          "L": 12
+        },
+        {
+          "i": 189,
+          "L": 11
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 444,
+          "L": 12
+        },
+        {
+          "i": 473,
+          "L": 11
+        },
+        {
+          "i": 506,
+          "L": 11
+        },
+        {
+          "i": 512,
+          "L": 12
+        }
+      ],
+      "trueSupport": [
+        0,
+        2
+      ]
+    },
+    {
+      "pi": 1,
+      "correctLag": true,
+      "d": 6,
+      "key": [
+        23,
+        4,
+        17
+      ],
+      "train": 37,
+      "hold": 42,
+      "ties": 1,
+      "holdRange": [
+        42,
+        42
+      ],
+      "unsupportedTrain": 8,
+      "unsupportedHold": 4,
+      "universalMatches": 97,
+      "bad": [
+        {
+          "i": 159,
+          "L": 11
+        },
+        {
+          "i": 376,
+          "L": 12
+        },
+        {
+          "i": 406,
+          "L": 12
+        },
+        {
+          "i": 631,
+          "L": 13
+        },
+        {
+          "i": 754,
+          "L": 14
+        },
+        {
+          "i": 1167,
+          "L": 11
+        },
+        {
+          "i": 1220,
+          "L": 12
+        },
+        {
+          "i": 1353,
+          "L": 14
+        }
+      ],
+      "trueSupport": [
+        37,
+        42
+      ]
+    }
+  ]
+}
