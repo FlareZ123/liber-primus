@@ -1,0 +1,172 @@
+{
+  "options": {
+    "source": "emerson",
+    "offset": 15000,
+    "keySeed": 31415926,
+    "deleteSeed": 14142135
+  },
+  "inputBlobs": {
+    "sims/lp2_alt29_deletion_pairmix_blind_key_sft.cjs": "8bd2fc3bc189a3c721513a122345bf7989044bae",
+    "sims/lp2_alt_periodic_exact_map_sft.cjs": "028da8d0bcdc5a3bf175d0600391c7df2fb1acf7",
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "im-results/lp2-alt29-deletion-pairmix-holdout-config.json": "eac5c42a5172dd73295beab72738e5d6366d7779"
+  },
+  "truth": {
+    "K": [
+      19,
+      5,
+      23,
+      20,
+      16,
+      4,
+      7,
+      15,
+      16,
+      8,
+      17,
+      26,
+      27,
+      18,
+      17,
+      17
+    ],
+    "cyclicMatch": 16,
+    "exactPhaseMatch": 16,
+    "oracle": {
+      "fit": -3.0194989578296405,
+      "held": -3.0112682562822255,
+      "total": -3.017733050540657
+    },
+    "fullLCS": 0.7264397905759162,
+    "retainedLCS": 0.8359001593202336,
+    "oracleFullLCS": 0.7264397905759162,
+    "oracleRetainedLCS": 0.8359001593202336
+  },
+  "best": {
+    "seed": 17,
+    "K": [
+      19,
+      5,
+      23,
+      20,
+      16,
+      4,
+      7,
+      15,
+      16,
+      8,
+      17,
+      26,
+      27,
+      18,
+      17,
+      17
+    ],
+    "phase": 0,
+    "fit": -3.0194989578296405,
+    "held": -3.0112682562822255,
+    "total": -3.017733050540657,
+    "tail": 2.7342116582269054e-15,
+    "massError": 4.551914400963142e-15
+  },
+  "rows": [
+    {
+      "seed": 17,
+      "approxFit": -3.067275286950997,
+      "key": [
+        19,
+        5,
+        23,
+        20,
+        16,
+        4,
+        7,
+        15,
+        16,
+        8,
+        17,
+        26,
+        27,
+        18,
+        17,
+        17
+      ]
+    },
+    {
+      "seed": 3301,
+      "approxFit": -3.067275286950997,
+      "key": [
+        16,
+        8,
+        17,
+        26,
+        27,
+        18,
+        17,
+        17,
+        19,
+        5,
+        23,
+        20,
+        16,
+        4,
+        7,
+        15
+      ]
+    },
+    {
+      "seed": 1033,
+      "approxFit": -3.067275286950997,
+      "key": [
+        17,
+        17,
+        19,
+        5,
+        23,
+        20,
+        16,
+        4,
+        7,
+        15,
+        16,
+        8,
+        17,
+        26,
+        27,
+        18
+      ]
+    },
+    {
+      "seed": 761,
+      "approxFit": -3.067275286950997,
+      "key": [
+        19,
+        5,
+        23,
+        20,
+        16,
+        4,
+        7,
+        15,
+        16,
+        8,
+        17,
+        26,
+        27,
+        18,
+        17,
+        17
+      ]
+    }
+  ],
+  "decode": {
+    "score": -3.3297413092134422,
+    "clock": 2384,
+    "replay": true,
+    "maxHiddenGap": 3
+  },
+  "elapsedSeconds": 253.708
+}
