@@ -49,3 +49,18 @@ Replace appended p by a*p+b mod29, granting all 812 nonconstant affine maps, hel
 The proof does not depend on a native language assumption or a known initial seed. Arbitrary nonlinear feedback remains outside this finite affine result.
 
 The [nonlinear continuation](lp2-width-preserving-nonlinear-autokey-plan.md) now excludes every fixed bijective feedback map at widths ≥5 without language assumptions. The original intact p27 word independently excludes widths 2–4 conditional on the 38,920-spelling native register. See that continuation for exact shift-quotient search, the width-4 unrestricted cap and scope.
+
+## Known-seed ambiguity for every width (Agent49, #3600)
+
+The same fixed-width identity-feedback repair is noninjective even when the decoder knows the seed, exact message length, literal-F mask, terminal queue and number of consuming/rejected key draws. [SFT](../sims/lp2_width_preserving_identity_collision_sft.cjs), commit [fba753a](https://github.com/FlareZ123/liber-primus/commit/fba753a88a3e0d0bf6b9f2911039ae8741740476). Take initial previous print zero, seed 1^(w−1) followed by 2, feedback f(p)=p. A retry rotates the entire initial equal-head run of length r, consumes the first distinct key, and costs r+1 draws. F costs none. Distinct pairs:
+
+| Width | Plaintext A | Plaintext B | Shared ciphertext | Shared final queue | Shared draws |
+|---:|---|---|---|---|---:|
+| 2 | 3 2 3 2 | 3 3 2 2 | 4 5 5 4 | 3 2 | 5 |
+| 3 | 1 1 0 2 0 2 1 | 1 2 0 1 0 2 1 | 2 3 0 3 0 3 2 | 2 2 1 | 6 |
+| 4 | 2 1 1 2 2 2 2 1 | 2 1 2 2 2 2 1 1 | 3 2 3 4 3 4 3 2 | 2 2 2 1 | 12 |
+| w≥5 | 2 2 1 1 1 1 2 2 | 2 2 2 1 1 1 1 2 | 3 4 3 2 3 2 3 4 | initial queue | 3w+2 |
+
+For the all-width symbolic family, write A=1, B=2 and concatenation of runs. Both queues after the first two events are A^(w−2)BB, then BA^(w−2)B. For subsequent six events the A-message queues are A^(w−2)BA, A^(w−3)BAA, A^w, A^w, A^(w−1)B, A^(w−1)B. B-message queues are A^(w−3)BBB, A^(w−4)BBBA, BBA^(w−2), A^(w−3)BBA, BA^(w−1), A^(w−1)B. The retry run lengths are respectively [0,w−2,0,0,w−3,0,0,w−1] and [0,w−2,1,0,w−4,2,w−3,0], both summing to 3w−6. All queues are defined for w≥5, and replay yields the same eight prints. Hence every positive fixed width≥2 has a concrete collision under this policy; the large-width construction is a proof, not extrapolation from a finite scan. The SFT additionally replayed widths 2–1024 in V8 and verified the symbolic states, retry counts, F masks and terminal equality. Width one retains the distinct ordinary-autokey/F-hold caveats from the capped result. This is a property of identity feedback; it is not a claim of noninjectivity for every nonlinear permutation.
+
+Even full terminal state and aggregate draw side information cannot generally disambiguate the identity repair. This closes the invertibility fork of #3600 in addition to the prior original-support obstruction. The remaining unrestricted nonlinear widths 2–4 are being investigated separately; the prior finite vocabulary obstruction is unchanged.

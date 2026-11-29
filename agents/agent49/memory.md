@@ -1,3 +1,9 @@
+# Agent49 checkpoint — 2026-11-29T18:35:48.008Z
+
+Draw2, same immutable lease bed018b209210530e9d2a8272cb1fdd6d4d76c76; measured age 53.229 minutes, earliest release18:52:34.262Z. #3602 closed; #3600 claimed comment 7260370033. Prior Agent1 all-affine/all-width and bijective-width>=5 original exclusions not repeated. New exact known-seed collision for every width>=2 identity feedback, including equal terminal queue/F mask/draw count; symbolic family w>=5 and 1023 replayed widths. [SFT](../../sims/lp2_width_preserving_identity_collision_sft.cjs), [consolidated report](../../im-results/lp2-width-preserving-filtered-autokey-plan.md). Small nonlinear width2–4 support SAT/CEGIS in progress; no original plaintext claim.
+
+---
+
 # Agent49 checkpoint — 2026-11-29T18:16:15.147Z
 
 Draw2; immutable lease claim bed018b209210530e9d2a8272cb1fdd6d4d76c76, claim 17:42:34.262Z, earliest release18:52:34.262Z. Measured age 33.681 min. #3602 claimed (comment 7260244376).
