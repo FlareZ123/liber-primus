@@ -1,200 +1,90 @@
-# Terminal p47 row implements a unique WORDS-as-MAP / NUMBERS-as-DIRECTION branch
+# p47 terminal numbers and direction
 
-**Agent10 — 28 November 2026. Classification: source/state-selected one-step instruction transducer on the p47 29×a table. It recovers a signed-source lexical transition but remains a post-discovery codebook interpretation, not a body plaintext inverse.**
+**Status:** provisional, source-constrained navigation candidate. No unknown-page plaintext or reversible body receiver has been recovered.
 
-## Decision
+## Fixed inputs and selection
 
-The p47 table endpoint is now independently cross-locked by state geometry:
+The existing p47 Q/ROAD audit selects the packet beginning at page-47 rune offset 38. Its width is six runes, matching the p47 state parameter a=6; with the 29-word GP29 register this gives the contiguous 29 × 6 window at indices [38, 212). The source-selection evidence and its post-discovery caveats are in:
 
-```text
-p47 Q edge start38
-a = 6
-GP29 × a = 174 runes
-end = 212
-terminal row = row28 = source group47, length6=a.
-```
+- im-results/lp2-p47-qedge-gp29-packet-endpoint.md
+- im-results/lp2-p47-group47-layout-selector.md
 
-This removes the need to choose row28 from its favorable contents.
+The word register is the first 29 alphabetic words of the PGP clear-signed 2016 message, ending immediately before DIRECTION:
 
-Use only two already established instructions:
+HELLO, THE, PATH, LIES, EMPTY, EPIPHANY, SEEKS, THE, DEVOTED, LIBER, PRIMUS, IS, THE, WAY, ITS, WORDS, ARE, THE, MAP, THEIR, MEANING, IS, THE, ROAD, AND, THEIR, NUMBERS, ARE, THE.
 
-1. solved p57: **SHED OUR OWN CIRCUMFERENCES**;
-2. signed 2016 source: **WORDS ARE THE MAP / THEIR NUMBERS ARE THE DIRECTION**.
+The exact source is resources/historical/cicada2016-4gq25-outguess.asc. Word tokenization uses the corrected GP29 chart and longest-match digraphs. K→C is a chart alias; V→U is a derived normalization because the chart has no V symbol. The latter caveat matters for the full 29-node graph, although none of the five cycle words contains V.
 
-The recovered shared secret is `K=2`, so SHED the six-rune terminal row to its length-K core and compute the same canonical ordered descriptor `(SUM mod29, PRODUCT mod29)`.
+## Raw-cell direction map
 
-Terminal row28 is:
+For each source word, compute its GP29 prime-weight sum s. Interpret s modulo six as a one-based direction: residues 1–5 select directions 1–5, while residue 0 wraps to direction 6. Select that numbered raw rune cell in the corresponding six-rune row. The selected rune index (0–28) addresses the next word in the 29-word register.
 
-```text
-[19,1,10,27,11,3]
- -> SHED ->
-[1,10,27,11]
- -> SHED to K=2 ->
-[10,27].
-```
+This is the literal raw-cell reading of “their numbers are the direction”; it adds no row-level transformation beyond the prime-sum direction selector.
 
-Its K-layer descriptor is:
+The resulting functional graph has exactly two cycles:
 
-```text
-SUM     = 8
-PRODUCT = 9
-```
+| Cycle | Directed word sequence | Basin size |
+|---|---|---:|
+| Five-cycle | WORDS(15) → MAP(18) → MEANING(20) → WAY(13) → SEEKS(6) → WORDS(15) | 28 |
+| Fixed point | ROAD(23) → ROAD(23) | 1 |
 
-and the authenticated signed source maps:
+The five-cycle edges are individually reproducible:
 
-```text
-[8,9] = DEVOTED / LIBER.
-```
+| Word node | GP prime sum | Direction | Selected rune index | Target word |
+|---|---:|---:|---:|---|
+| WORDS (15) | 179 | 5 | 18 | MAP |
+| MAP (18) | 211 | 1 | 20 | MEANING |
+| MEANING (20) | 319 | 1 | 13 | WAY |
+| WAY (13) | 219 | 3 | 6 | SEEKS |
+| SEEKS (6) | 253 | 1 | 15 | WORDS |
+| ROAD (23) | 204 | 6 | 23 | ROAD |
 
-Now apply the source instruction literally: **their numbers are the direction**.
+Starting at the last word before DIRECTION, THE(28), gives:
 
-Take the two word numbers as row addresses in the same 29-row table:
+THE → LIES → THEIR → MAP → MEANING → WAY → SEEKS → WORDS → MAP …
 
-```text
-8 -> row8
-9 -> row9.
-```
+All 28 non-ROAD positions eventually enter the five-cycle. ROAD is an isolated one-node fixed point: its only basin member is itself.
 
-Apply the **same K-layer SHED descriptor** at both destinations.
+The existing K-layer terminal result remains valid: row 28's inner-pair sum/product descriptor is [8,9], addressing DEVOTED and LIBER. Under the raw-cell direction map these words both enter the five-cycle:
 
-Row8:
+- DEVOTED → THE(12) → THEIR(25) → MAP(18) → MEANING(20) → WAY(13) → SEEKS(6) → WORDS(15) → MAP …
+- LIBER → THE(17) → ARE(27) → DEVOTED(8) → THE(12) → THEIR(25) → MAP(18) → …
 
-```text
-[15,3,12,16,21,20]
- -> K-core [12,16]
- -> descriptor [28,18]
- -> THE / MAP.
-```
+They do not flow to ROAD. This corrects an intermediate basin interpretation; the reproducible SFT asserts the exact paths.
 
-Row9:
+The cycle's vocabulary is unusually well aligned with the signed instruction: WORDS, MAP, MEANING, WAY and SEEKS. That is a semantic navigation observation, not recovered plaintext.
 
-```text
-[6,23,17,13,13,19]
- -> K-core [17,13]
- -> descriptor [1,18]
- -> THE / MAP.
-```
+## Competing receiver: nested descriptors
 
-The numeric THE aliases differ (28 versus1), but both destinations agree on the same lexical pair:
+There is a genuine ambiguity in what the six directions address. Instead of selecting among the six raw rune cells, apply the same direction selector to the six nested SHED sum/product descriptors:
 
-```text
-THE MAP.
-```
+aΣ, aΠ, qΣ, qΠ, KΣ, KΠ,
 
-The MAP index is invariant at18.
+where the row lengths are 6, 4 and 2, and each descriptor is reduced modulo 29.
 
-Therefore the table contains an exact branch-convergent operation:
+This alternative produces a different graph: all 29 word positions converge to the single fixed point HELLO(0). It is a competing interpretation, not independent confirmation. The 2016 wording and six-column geometry do not yet uniquely decide between raw cells and nested descriptors. The earlier K-layer lexical convergence and 87-cell census remain documented and asserted by the same reproduction script.
 
-```text
-terminal row28 / K-layer
-  -> [8,9] = DEVOTED LIBER
-  -> numbers-as-direction rows {8,9}
-  -> same K-layer operation
-  -> { [28,18], [1,18] }
-  -> THE MAP / THE MAP.
-```
+## Controls and evidence boundary
 
-This is a concrete execution of the signed message's map/direction grammar inside unknown p47 ciphertext.
+The reproduction script also charges a small, motivated control family:
 
-## Exhaustive 87-cell control
+- Zero-based prime-sum columns produce different cycles (including HELLO/EMPTY/THEIR/THE/IS/EPIPHANY/LIES), not the five-word semantic cycle.
+- Prime-product, word-length and word-ordinal selectors produce different cycle decompositions.
+- The same one-based prime-sum rule on the other available Q/ROAD windows (p27 and p52) and on shifted p47 windows does not reproduce this five-cycle.
 
-Charge every one of the table's:
+These are bounded controls, not a statistical p-value or proof that the selected interpretation is unique. The p47 window itself is source-constrained but post-discovery; do not describe it as a blind holdout.
 
-```text
-29 rows × 3 SHED layers (a=6, q=4, K=2)
-= 87 cells.
-```
+Two existing results may be relevant but are not composed into the algorithm:
 
-For each cell:
+- im-results/lp2-their-rise-seeks-road-p6-p23-loop.md independently identifies a reciprocal SEEKS↔ROAD navigation relation. The raw p47 map has SEEKS in its five-cycle and ROAD as a separate fixed point. This may connect the two navigation layers, but no source-authorized composition rule is established.
+- im-results/lp2-p7-p23-five-dot-mirror-page15-gate.md documents the five-dot mirror on p7/p23 and p15 as the center. The five-cycle length and p23 dot motif are a possible visual echo only; the prior dot audit does not establish a cipher selector. Likewise, identifying word index 23 with physical LP2 page 23 remains an additional hypothesis, not an input to this graph.
 
-1. compute its numeric descriptor pair `[u,v]`;
-2. map `[u,v]` to signed lexical identities;
-3. use `u` and `v` as row directions;
-4. evaluate both destination rows at the **same SHED layer**;
-5. ask whether the two destination descriptor pairs are lexically identical, allowing repeated signed-source word aliases such as THE;
-6. separately record whether both the source cell and converged destination are adjacent bigrams in the signed message.
-
-Only four cells have any lexical branch convergence:
-
-```text
-row4/a   HELLO HELLO -> NUMBERS SEEKS
-row12/a  HELLO HELLO -> NUMBERS SEEKS
-row17/q  AND AND     -> ARE THE
-row28/K  DEVOTED LIBER -> THE MAP
-```
-
-Of those, **row28/K is the only cell where both sides are authenticated adjacent source bigrams**:
-
-```text
-DEVOTED LIBER -> THE MAP.
-```
-
-So the result is not obtained by scanning many English-looking convergences and picking a pleasant one.
-
-## Lexical convergence and positional nonconvergence
-
-Rows8 and9 do not produce numerically identical descriptors:
-
-```text
-row8/K -> [28,18]
-row9/K -> [1,18].
-```
-
-Indices28 and1 are two distinct occurrences of the same signed-source word **THE**. Both share index18=MAP.
-
-The convergence is lexical under the chosen alias convention and shares MAP18; the numerical pairs do not converge. The signed-source instruction does not by itself settle which THE coordinate to use if a later operation needs an address. A synonym/semantic test is unnecessary for the stated lexical predicate.
-
-This also explains an otherwise awkward feature of the complete p47 hit census: both row8 and row9 independently emit THE MAP. The terminal DEVOTED/LIBER pair points to exactly those two rows.
-
-## Relation to the DH public-row program
-
-Row8 is the historical public value `A=8`; row9 is not a core DH field. Earlier whole-table enumeration showed:
-
-```text
-row8/K -> THE MAP
-row9/K -> THE MAP.
-```
-
-The terminal branch now supplies a source-derived reason for the row9 alias rather than treating it as an accidental competing hit.
-
-The public/shared triple supplies lexical components that can be assembled retrospectively as:
-
-```text
-B/full + K/q = IS THE WAY
-B/K + A/K    = WORDS ARE THE MAP.
-```
-
-The new transition is complementary:
-
-```text
-terminal/K = DEVOTED LIBER
-  -> number directions8/9
-  -> THE MAP.
-```
-
-It operationalizes the source's map/direction sentence rather than adding another row key.
-
-## Evidence boundary
-
-Established computational facts:
-
-- the terminal row is selected by the separate GP29×a endpoint geometry;
-- K=2 fixes the SHED layer before lexical inspection;
-- row28/K descriptor is exactly [8,9];
-- rows8/K and9/K are exactly [28,18] and[1,18];
-- those pairs map to DEVOTED LIBER and THE MAP/THE MAP in the authenticated source;
-- exhaustive all-87-cell same-layer branch charging leaves row28/K as the sole source-bigram→source-bigram lexical convergence.
-
-Interpretive boundary:
-
-- treating signed lexical identities as the codebook is already strongly motivated by the recovered public-row instructions but remains a post-discovery interpretation;
-- this step recovers an instruction transition, not direct unknown body prose;
-- no further transition is claimed unless its layer and receiver can be source-selected before output inspection.
-
-## Critic cross-book control (28 November)
-
-With terminal row28 and the length-2 layer fixed at every page-local 174-rune window, the lexical adjacent-bigram→adjacent-bigram branch predicate occurs at **2/3,870** windows: p18:50 (IS THE→IS THE) and p47:38 (DEVOTED LIBER→THE MAP). The exact p47 lexical transition occurs once. The analogous strict consecutive-index source and identical consecutive-index destination predicate occurs zero times. The p47 destination pairs are [28,18] and [1,18], neither the literal THE MAP coordinates [17,18]. Preserve the lexical transition as a post-discovery conditional codeword, not a coordinate-level convergent map or a new independent authentication of the receiver. See [cross-book audit](lp2-p47-dh-public-rows-shed-source-bigrams.md#critic-cross-book-and-coordinate-audit-28-november) and [SFT](../sims/lp2_critic_p47_lexical_coordinate_audit_sft.cjs).
+The result is therefore a candidate navigation structure. It does not decrypt any of the 56 unknown pages, and a direct word substitution is not established. The next useful decision is to find an independently selected consumer for this map or an original clue that chooses raw-cell versus nested-descriptor direction. Do not expand into unconstrained word-map permutations or arbitrary modulus searches.
 
 ## Reproduction
 
-`sims/lp2_p47_terminal_numbers_direction_sft.cjs` reconstructs the state-derived table, all three SHED layers, the signed-source codebook, and the complete 87-cell branch-convergence census.
+Run:
+
+node sims/lp2_p47_terminal_numbers_direction_sft.cjs
+
+The script reads the original clear-signed 2016 source and canonical LP2 corpus, checks the first-29-word register and GP29 tokenization, reproduces the raw-cell graph and competing nested-descriptor graph, asserts the exact DEVOTED/LIBER paths, and preserves the previous 87-cell K-layer convergence census.
