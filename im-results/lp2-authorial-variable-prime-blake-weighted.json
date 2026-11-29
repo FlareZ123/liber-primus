@@ -1,0 +1,84 @@
+{
+  "name": "Blake",
+  "source": {
+    "N": 12956,
+    "W": 2896,
+    "R": 86,
+    "WI": 63,
+    "L": 104,
+    "O": 2105,
+    "Seam": 23
+  },
+  "fixed": {
+    "edits": 272,
+    "lag": 435
+  },
+  "weighted": [
+    {
+      "D": 4,
+      "a": 1,
+      "b": 0,
+      "score": 284,
+      "edits": 25,
+      "repeats": 184,
+      "lag": 122
+    },
+    {
+      "D": 2,
+      "a": 1,
+      "b": 0,
+      "score": 207,
+      "edits": 74,
+      "repeats": 59,
+      "lag": 255
+    },
+    {
+      "D": 1,
+      "a": 1,
+      "b": 0,
+      "score": 128,
+      "edits": 128,
+      "repeats": 0,
+      "lag": 342
+    },
+    {
+      "D": 1,
+      "a": 2,
+      "b": 0,
+      "score": 128,
+      "edits": 128,
+      "repeats": 0,
+      "lag": 342
+    },
+    {
+      "D": 1,
+      "a": 3,
+      "b": 0,
+      "score": 128,
+      "edits": 128,
+      "repeats": 0,
+      "lag": 342
+    },
+    {
+      "D": 1,
+      "a": 4,
+      "b": 0,
+      "score": 128,
+      "edits": 128,
+      "repeats": 0,
+      "lag": 342
+    },
+    {
+      "D": 4,
+      "a": 4,
+      "b": 1,
+      "score": -17,
+      "edits": 205,
+      "repeats": 0,
+      "lag": 837
+    }
+  ],
+  "upper": 74,
+  "lower": 61,
+  "elapsedSeconds": 117.808
+}
