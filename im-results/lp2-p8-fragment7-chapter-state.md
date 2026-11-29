@@ -13,7 +13,7 @@ The already-known p8 geometry—**49 page-local black fragments** after the red 
 
 they form a coupled algebraic state packet.
 
-The strongest new result is the characteristic polynomial of the literal **7×7 p8 black-fragment length matrix**. It is exactly predicted by the state and factors entirely into state-derived coefficients:
+The strongest new result is the characteristic polynomial of the literal **7×7 p8 black-fragment length matrix**. Its observed coefficients admit the following compact retrospective DH-state representation. The factorization was recognized after matrix inspection (see the finite charge below), so this is an exact compatibility relation, not a prospective state prediction:
 
 ```text
 χ_M(x)
@@ -44,7 +44,7 @@ in `GL(7,29)`: direct exponentiation gives `M^24388=I`, while division of the ex
 
 The two cubic factors have exact root orders **469=7×67** and **24,388=29³−1**, respectively; the second is a primitive cubic over GF(29).
 
-This is substantially stronger than assigning familiar names to isolated residues. The complete degree-seven polynomial, its compact factorization, trace, determinant, and order all belong to one exact source matrix.
+The complete degree-seven polynomial, its compact factorization, trace, determinant, and order all belong to one exact source matrix, and the arithmetic is reproducible. Trace/determinant and factor orders are derived from the same matrix and cannot be multiplied as independent locks. The [Critic partial coefficient-family charge](../communications/broadcast/20261129T0025Z_critic_p8_cubic_selection_and_gate.md) shows why the probability for one preselected primitive cubic is not a discovery probability. The later [fixed extension-field triple-power gate](lp2-p8-primitive-cubic-dh-power-gate.md) rejects both power-by-243 directions on original p8; the [root-eigenvector receiver](lp2-p8-49word-matrix-source-audit.md) is also negative. No authentic body opcode follows.
 
 ## P57 now source-selects the previously untested inner-square cascade
 
