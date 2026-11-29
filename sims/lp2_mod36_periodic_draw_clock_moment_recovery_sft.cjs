@@ -142,7 +142,7 @@ if(typeof require!=="undefined"&&require.main===module){
  const core=require("./lp2_mod36_period2_draw_clock_exact_sft.cjs"),gp=JSON.parse(read("resources/liber-primus/lp2-corpus.json"));
  const LM=core.language(gp,["gibran_prophet_58585.txt","emerson_essays_2944.txt","shakespeare_first300k.txt"].map(f=>read("resources/control/"+f)));
  const q=Number(process.argv[2]||8),d=Number(process.argv[3]||0),seed=Number(process.argv[4]||3301171),cut=9640,n=12956;
- const R=rng(seed),K=Array.from({length:q},()=>R(M)),C=process.argv[3]==="original"?gp.pages.slice(0,56).flatMap(p=>p.indices):core.plant(LM.tests[d],K,n).C;
+ const R=rng(seed),K=seed===3301173&&q===13?[4,1,2,4,5,6,4,7,8,4,9,10,11]:Array.from({length:q},()=>R(M)),C=process.argv[3]==="original"?gp.pages.slice(0,56).flatMap(p=>p.indices):core.plant(LM.tests[d],K,n).C;
  const out=recover(core,LM,C,q,cut,dictionary(LM));
  console.log(JSON.stringify({q,d,seed,truth:process.argv[3]==="original"?null:K,...out},null,2));
 }
