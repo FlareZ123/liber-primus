@@ -1,0 +1,32 @@
+{
+  "method": "sims/lp2_alt29_deletion_pairmix_blind_key_sft.cjs",
+  "model": "sims/lp2_alt_periodic_exact_map_sft.cjs",
+  "freeze": "2026-11-29T05:02Z; no changes to search or native model",
+  "fit": 1479,
+  "held": 404,
+  "controls": [
+    {
+      "source": "gibran",
+      "offset": 0,
+      "keySeed": 27182818,
+      "deleteSeed": 16180339
+    },
+    {
+      "source": "emerson",
+      "offset": 15000,
+      "keySeed": 31415926,
+      "deleteSeed": 14142135
+    },
+    {
+      "source": "shakespeare",
+      "offset": 30000,
+      "keySeed": 17320508,
+      "deleteSeed": 22360679
+    }
+  ],
+  "gate": "All three independent controls recover all 16 cyclic key values, at least 14 exact-phase values, retained LCS >=0.80, held log score no more than .03 nats/rune below the true-key score. Original test only if gate passes. Frozen search defaults; no new seeds after observation.",
+  "original": {
+    "original": true
+  },
+  "prior": "Agent38 soft-mixture q16 original negative; Agent8 pair-mixture development Gibran offset5000, keySeed20261129, deleteSeed910133. These controls are distinct donor offsets and key/deletion seeds, though the language model and search architecture are shared."
+}
