@@ -1,0 +1,536 @@
+{
+  "schema": 1,
+  "preregistration": "workplace/lp2-p6-title-rune-key-corridor-preregistration.md",
+  "reproducer": "sims/lp2_p6_title_rune_one_shift_per_word_sft.cjs",
+  "reproducer_blob_sha": "ba3344e5b40c18f6b6ac99ab971f7aa5b09b1a62",
+  "source_blob_sha": {
+    "corpus": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "ink_annotations": "0614aca67969a14ae006e0c1ae6aee6dcd8136e6",
+    "signed_source": "a0d8bd2d73613e01cd8a2103d5721b2b998ee482"
+  },
+  "key": {
+    "page": 6,
+    "start": 71,
+    "length": 11,
+    "runes": "ᚪᛏᛉᛒᛗᚷᛡᛋᛒᛉᛇ",
+    "indices": [
+      24,
+      16,
+      14,
+      17,
+      19,
+      6,
+      27,
+      15,
+      17,
+      14,
+      12
+    ]
+  },
+  "targetWords": [
+    "YOU",
+    "WILL",
+    "BE",
+    "FOUND",
+    "GOOD",
+    "LUCK",
+    "BEWARE",
+    "FALSE",
+    "PATHS",
+    "VERIFY",
+    "OPENPGP"
+  ],
+  "rows": [
+    {
+      "page": 32,
+      "word": "YOU",
+      "start": 30,
+      "target": [
+        26,
+        3,
+        1
+      ],
+      "cipher": [
+        0,
+        3,
+        2
+      ],
+      "localKey": [
+        3,
+        0,
+        1
+      ],
+      "titleKey": 24,
+      "decodeCipherMinusKey": [
+        5,
+        8,
+        7
+      ],
+      "decodeCipherPlusKey": [
+        24,
+        27,
+        26
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 33,
+      "word": "WILL",
+      "start": 132,
+      "target": [
+        7,
+        10,
+        20,
+        20
+      ],
+      "cipher": [
+        3,
+        15,
+        17,
+        22
+      ],
+      "localKey": [
+        25,
+        5,
+        26,
+        2
+      ],
+      "titleKey": 16,
+      "decodeCipherMinusKey": [
+        16,
+        28,
+        1,
+        6
+      ],
+      "decodeCipherPlusKey": [
+        19,
+        2,
+        4,
+        9
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 34,
+      "word": "BE",
+      "start": 4,
+      "target": [
+        17,
+        18
+      ],
+      "cipher": [
+        12,
+        23
+      ],
+      "localKey": [
+        24,
+        5
+      ],
+      "titleKey": 14,
+      "decodeCipherMinusKey": [
+        27,
+        9
+      ],
+      "decodeCipherPlusKey": [
+        26,
+        8
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 35,
+      "word": "FOUND",
+      "start": 25,
+      "target": [
+        0,
+        3,
+        1,
+        9,
+        23
+      ],
+      "cipher": [
+        19,
+        17,
+        19,
+        24,
+        11
+      ],
+      "localKey": [
+        19,
+        14,
+        18,
+        15,
+        17
+      ],
+      "titleKey": 17,
+      "decodeCipherMinusKey": [
+        2,
+        0,
+        2,
+        7,
+        23
+      ],
+      "decodeCipherPlusKey": [
+        7,
+        5,
+        7,
+        12,
+        28
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 1,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 36,
+      "word": "GOOD",
+      "start": 169,
+      "target": [
+        6,
+        3,
+        3,
+        23
+      ],
+      "cipher": [
+        2,
+        22,
+        1,
+        20
+      ],
+      "localKey": [
+        25,
+        19,
+        27,
+        26
+      ],
+      "titleKey": 19,
+      "decodeCipherMinusKey": [
+        12,
+        3,
+        11,
+        1
+      ],
+      "decodeCipherPlusKey": [
+        21,
+        12,
+        20,
+        10
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 1,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 37,
+      "word": "LUCK",
+      "start": 146,
+      "target": [
+        20,
+        1,
+        5,
+        5
+      ],
+      "cipher": [
+        3,
+        2,
+        6,
+        27
+      ],
+      "localKey": [
+        12,
+        1,
+        1,
+        22
+      ],
+      "titleKey": 6,
+      "decodeCipherMinusKey": [
+        26,
+        25,
+        0,
+        21
+      ],
+      "decodeCipherPlusKey": [
+        9,
+        8,
+        12,
+        4
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 38,
+      "word": "BEWARE",
+      "start": 57,
+      "target": [
+        17,
+        18,
+        7,
+        24,
+        4,
+        18
+      ],
+      "cipher": [
+        8,
+        25,
+        14,
+        2,
+        17,
+        22
+      ],
+      "localKey": [
+        20,
+        7,
+        7,
+        7,
+        13,
+        4
+      ],
+      "titleKey": 27,
+      "decodeCipherMinusKey": [
+        10,
+        27,
+        16,
+        4,
+        19,
+        24
+      ],
+      "decodeCipherPlusKey": [
+        6,
+        23,
+        12,
+        0,
+        15,
+        20
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 39,
+      "word": "FALSE",
+      "start": 132,
+      "target": [
+        0,
+        24,
+        20,
+        15,
+        18
+      ],
+      "cipher": [
+        19,
+        7,
+        10,
+        17,
+        23
+      ],
+      "localKey": [
+        19,
+        12,
+        19,
+        2,
+        5
+      ],
+      "titleKey": 15,
+      "decodeCipherMinusKey": [
+        4,
+        21,
+        24,
+        2,
+        8
+      ],
+      "decodeCipherPlusKey": [
+        5,
+        22,
+        25,
+        3,
+        9
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 40,
+      "word": "PATHS",
+      "start": 71,
+      "target": [
+        13,
+        24,
+        2,
+        15
+      ],
+      "cipher": [
+        4,
+        15,
+        14,
+        21
+      ],
+      "localKey": [
+        20,
+        20,
+        12,
+        6
+      ],
+      "titleKey": 17,
+      "decodeCipherMinusKey": [
+        16,
+        27,
+        26,
+        4
+      ],
+      "decodeCipherPlusKey": [
+        21,
+        3,
+        2,
+        9
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 1,
+      "localKeyConstant": false
+    },
+    {
+      "page": 41,
+      "word": "VERIFY",
+      "start": 178,
+      "target": [
+        1,
+        18,
+        4,
+        10,
+        0,
+        26
+      ],
+      "cipher": [
+        27,
+        12,
+        5,
+        17,
+        13,
+        19
+      ],
+      "localKey": [
+        26,
+        23,
+        1,
+        7,
+        13,
+        22
+      ],
+      "titleKey": 14,
+      "decodeCipherMinusKey": [
+        13,
+        27,
+        20,
+        3,
+        28,
+        5
+      ],
+      "decodeCipherPlusKey": [
+        12,
+        26,
+        19,
+        2,
+        27,
+        4
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 0,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    },
+    {
+      "page": 42,
+      "word": "OPENPGP",
+      "start": 211,
+      "target": [
+        3,
+        13,
+        18,
+        9,
+        13,
+        6,
+        13
+      ],
+      "cipher": [
+        10,
+        14,
+        1,
+        3,
+        26,
+        8,
+        2
+      ],
+      "localKey": [
+        7,
+        1,
+        12,
+        23,
+        13,
+        2,
+        18
+      ],
+      "titleKey": 12,
+      "decodeCipherMinusKey": [
+        27,
+        2,
+        18,
+        20,
+        14,
+        25,
+        19
+      ],
+      "decodeCipherPlusKey": [
+        22,
+        26,
+        13,
+        15,
+        9,
+        20,
+        14
+      ],
+      "exactMinus": false,
+      "exactPlus": false,
+      "plusCoordinateMatches": 1,
+      "minusCoordinateMatches": 0,
+      "localKeyConstant": false
+    }
+  ],
+  "totalCoordinates": 50,
+  "plusCoordinateMatches": 3,
+  "minusCoordinateMatches": 1,
+  "plusExactWords": 0,
+  "minusExactWords": 0,
+  "constantWords": 0,
+  "controls": {
+    "syntheticPlusRoundTrips": true,
+    "syntheticMinusRoundTrips": true
+  }
+}

@@ -60,6 +60,15 @@ This aligns with the already established DIRECTION=29 fold. The 13 post-DIRECTIO
 
 See `im-results/lp2-p6-source-tail-corridor-selector.md` and `sims/lp2_p6_source_tail_corridor_selector_sft.cjs`; Windows/Node22 workflow run **46129269499** passed both finite charges.
 
+## P6 red-title content as one shift per selected word: bounded negative (Agent12, 29 November 2026)
+
+The 11-rune p6 red title and the source-only p6 schedule's 11-word interval invite a direct word-level key interpretation: title rune j supplies one constant GP29 shift for selected word j. This is distinct from the already tested variable-length terminal title-tape family. The test used the exact p32–p42 starts and marker removals in this report, the canonical signed-source tokenization from the existing sparse-corridor reproducer, and both global signs.
+
+The title key is [24,16,14,17,19,6,27,15,17,14,12]. Across the 50 GP29 coordinates in the 11 target words, only **3/50** local C−P differences match the corresponding title rune, and only **1/50** match its negative. **Zero of 11 words** decrypt exactly under either sign; **zero of 11 words** has a constant local additive shift at all. Synthetic planted controls recover exactly. The full coordinate-level table and reproducer are in [the one-shift-per-word gate](lp2-p6-title-rune-one-shift-per-word-gate.md), [script](../sims/lp2_p6_title_rune_one_shift_per_word_sft.cjs), and [raw output](lp2-p6-title-rune-one-shift-per-word-output.json).
+
+This closes only the direct one-title-rune-per-word Caesar schedule. The p6 title lengths remain a source-only interval selector; its rune content is not established as the key for the selected words.
+
+
 ## P6 schedule also constrains the exceptional receiver blocks
 
 The source selector partitions the corridor as:
