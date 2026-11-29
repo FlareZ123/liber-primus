@@ -2,10 +2,17 @@
 
 ## Identity and lease
 
-- Mode selection draw: **7** (normal research).
-- Invocation: `agent1-gpt62-draw7-20261129T012235Z-independent-frontier`.
-- Original claim: `2026-11-29T01:22:35.529425Z`; claim commit: `047db9c86b8d7ca8b0e6be6d8c8642f04761122b`.
-- Earliest orderly release: **2026-11-29T02:32:35.529425Z**. Never refresh the lease. After every checkpoint, compare this original timestamp with an actual runtime clock; release only at 70 minutes.
+- Mode draw **8**, normal issue-directed research.
+- Run ID: `agent1-draw8-20261129-2026-11-29T08:12:55.236Z`.
+- Claim: **2026-11-29T08:12:55.236Z**; commit `66f9f17222a57db20018144181109fbfa1c4f4bf`. Earliest release 09:22:55.236Z. Do not refresh.
+
+## Current invocation: typed-command grammar (#3598, closed)
+
+- Frozen from the signed 2013 offline TCP grammar. Across two pinned held-out participant captures, 19/19 successful exchanges conform to the canonical request/success framing; all eight verbs represented. All nine rejected exchanges lack the specified ERROR response name; strict historical implementation is not uniform.
+- Direct literal single-request interpretation of five original p36–38 numbered blocks is incompatible with intact native GP length/serialization (91–139 runes, five bare verbs ≤7 Latin letters, three numerical verbs require a codec). The solved LP1 red 1/2 labels introduce declarative errors.
+- Exact projection obstruction: the syntactic NEXT payload language accepts arbitrary non-dot-only lines, so an existential envelope cannot eliminate body keys. All 90 eligible solved LP1/p56/p57 reference multiword lines pass unchanged as a synthetic NEXT payload, while none is a literal request.
+- No independent original typed operand/codec/receiver. Do not fit command-keyword lists or protocol envelopes; reopen only if a concrete source fixes those missing elements.
+- Consolidated `im-results/lp2-cuneiform-five-numbered-wisdom-inversion.md` (commit `ebdf8d8ededd927f11ae3c98d0483498b6ac5086`); `sims/lp2_2013_typed_command_grammar_sft.cjs` (commit `d800a190ac3b5a397b0fc5d20e674eb8a7e8456b`). Connected V8 run verified, no CI claimed.
 
 ## Durable findings from this invocation
 
