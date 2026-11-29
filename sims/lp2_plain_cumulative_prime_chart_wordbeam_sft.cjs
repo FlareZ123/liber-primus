@@ -1,7 +1,7 @@
 'use strict';
 /** Agent49: length-selected complete-word partial-key beam recovery of cumulative plaintext-prime additive charts. */
 const paths=["resources/liber-primus/lp2-corpus.json","resources/liber-primus/lp2-transcription.txt","resources/control/english_wordfreq_textblob.txt","resources/control/gibran_prophet_58585.txt","resources/control/emerson_essays_2944.txt","resources/control/shakespeare_first300k.txt","resources/external/2013-book-of-law-I.txt","resources/external/relikd-solved-gp29-native-v1.json"];
-const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitFraction=.7,seed=0x49b333,u=1,anchor="longest"){
+const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitFraction=.7,seed=0x49b333,u=1,anchor="longest",permutation=false){
  const check=(v,m)=>{if(!v)throw Error(m)},mod=x=>(x%29+29)%29;
  const gp=JSON.parse(raw[0]),idx=new Map(gp.runes.map((r,i)=>[r,i])),tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
  const g=gp.prime.map(x=>x%29),inv=Array.from({length:29},(_,i)=>i).find(x=>x*u%29===1);
@@ -67,8 +67,9 @@ const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitF
     }
     const v=nodes[node],d=a.key.charCodeAt(a.state),unknown=d===29,ps=unknown?v.children:[mod(inv*(cipher[processed+j]-d))];
     for(const p of ps){const next=v.edge[p];if(next<0)continue;branches++;
+     const shift=mod(cipher[processed+j]-u*p);if(unknown&&permutation&&a.key.includes(sym[shift]))continue;
      const knew=a.known+Number(unknown),lg=a.log+lp(a.ctx,p,processed+j);
-     extend({key:unknown?a.key.slice(0,a.state)+sym[mod(cipher[processed+j]-u*p)]+a.key.slice(a.state+1):a.key,state:mod(a.state+g[p]),ctx:(a.ctx*29+p)%pow4,log:lg,known:knew},next,j+1);
+     extend({key:unknown?a.key.slice(0,a.state)+sym[shift]+a.key.slice(a.state+1):a.key,state:mod(a.state+g[p]),ctx:(a.ctx*29+p)%pow4,log:lg,known:knew},next,j+1);
     }
    }
    for(const a of beam)extend(a,root,0);
@@ -83,11 +84,11 @@ const run=function run(raw,width=10000,mode="word",prior=1,targets="plants",fitF
   const known=best.known,held=processed===fit?p.slice(fit):[],matches=truth?p.reduce((n,x,i)=>n+Number(x===truth[i]),0):null,heldMatches=truth?held.reduce((n,x,i)=>n+Number(x===truth[fit+i]),0):null;
   return {anchor,start,initialWordLength:lens[0],fit,processed,total:cipher.length,beamWidth:width,mode,prior,branches,stop,truthLostAt:lost,known,key:k,decoded:p.length,matches,held:held.length,heldMatches,truthKeyMatches:key?k.reduce((n,x,i)=>n+Number(x===key[i]),0):null,fitMean:processed?score(p.slice(0,processed))/processed:null,heldMean:held.length?(score(p)-score(p.slice(0,fit)))/held.length:null,truthFitMean:truth?score(truth.slice(0,fit))/fit:null,truthHeldMean:truth?(score(truth)-score(truth.slice(0,fit)))/(truth.length-fit):null,preview:p.slice(0,120).map(x=>gp.translit[x]).join(" "),heldPreview:held.slice(0,120).map(x=>gp.translit[x]).join(" "),trace};
  }
- const plans=[];for(const [i,start] of [[2,1000],[3,200]]){const a=[];let n=0,j=start;while(n<308&&j<sources[i].length){a.push(sources[i][j]);n+=sources[i][j++].length;}const p=a.flat(),key=all.map(()=>rand()%29);plans.push({source:i===2?"Shakespeare":"Crowley I",p,key,cipher:encrypt(p,key),lens:a.map(w=>w.length)});}
- const result={width,mode,prior,u,anchor,fitFraction,seed,ntrain,lexicon:lex.size,trieNodes:nodes.length,plants:[],original:[]};
+ const plans=[];for(const [i,start] of [[2,1000],[3,200]]){const a=[];let n=0,j=start;while(n<308&&j<sources[i].length){a.push(sources[i][j]);n+=sources[i][j++].length;}const p=a.flat(),key=permutation?all.slice():all.map(()=>rand()%29);if(permutation)for(let j=28;j>0;j--){const i=rand()%(j+1);[key[i],key[j]]=[key[j],key[i]];}plans.push({source:i===2?"Shakespeare":"Crowley I",p,key,cipher:encrypt(p,key),lens:a.map(w=>w.length)});}
+ const result={width,mode,prior,u,anchor,permutation,fitFraction,seed,ntrain,lexicon:lex.size,trieNodes:nodes.length,plants:[],original:[]};
  if(targets==="plants"||targets==="all")for(const a of plans){const r=solve(a.cipher,a.lens,a.p,a.key);result.plants.push({source:a.source,...r});}
  if(targets!=="plants"){const cs=targets==="all"?[0,8]:targets.split(",").map(Number);for(const j of cs){const ws=chapters[j],r=solve(ws.flat(),ws.map(w=>w.length));result.original.push({chapter:j,...r});}}
  return result;
 };
 module.exports={run,paths};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path');console.log(JSON.stringify(run(paths.map(p=>fs.readFileSync(path.resolve(__dirname,'..',p),'utf8')),Number(process.argv[2]||10000),process.argv[3]||"word",Number(process.argv[4]||1),process.argv[5]||"plants",Number(process.argv[6]||.7),Number(process.argv[7]||0x49b333),Number(process.argv[8]||1),process.argv[9]||"longest"),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path');console.log(JSON.stringify(run(paths.map(p=>fs.readFileSync(path.resolve(__dirname,'..',p),'utf8')),Number(process.argv[2]||10000),process.argv[3]||"word",Number(process.argv[4]||1),process.argv[5]||"plants",Number(process.argv[6]||.7),Number(process.argv[7]||0x49b333),Number(process.argv[8]||1),process.argv[9]||"longest",process.argv[10]==="permutation"),null,2));}
