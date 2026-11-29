@@ -1,0 +1,266 @@
+{
+  "mode": "controls",
+  "tokens": 29157,
+  "forms": 40730,
+  "trieNodes": 98074,
+  "priorByLength": [
+    0,
+    37791.5,
+    231182.8333333333,
+    233436.22222222222,
+    162942.5277777778,
+    112142.38888888877,
+    98492.62499999987,
+    81195.1250000001,
+    61137.736111111204,
+    39666.77777777777,
+    23952.847222222194,
+    12327.736111111135,
+    6743.208333333333,
+    2887.2500000000005,
+    1001.4722222222224,
+    275.3333333333333,
+    89.24999999999999,
+    11.166666666666668,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "authenticReplay": 85,
+  "controls": [
+    {
+      "name": "0_koan_1",
+      "key": [
+        1,
+        0
+      ],
+      "seed": 357901,
+      "inVocab": 58,
+      "trueEdges": 58,
+      "truthRank": 1,
+      "positive": {
+        "N": 780,
+        "selected": 59,
+        "best": {
+          "a": 1,
+          "b": 0,
+          "score": 8.072269755634741,
+          "covered": 58
+        },
+        "second": {
+          "a": 1,
+          "b": 12,
+          "score": -2.1422717153611206,
+          "covered": 7
+        },
+        "maxCovered": 58
+      },
+      "falseBoundary": {
+        "N": 780,
+        "selected": 59,
+        "best": {
+          "a": 27,
+          "b": 22,
+          "score": -2.379597703102939,
+          "covered": 7
+        },
+        "second": {
+          "a": 28,
+          "b": 16,
+          "score": -2.3839228668880685,
+          "covered": 7
+        },
+        "maxCovered": 9
+      },
+      "wrongFamily": {
+        "N": 780,
+        "selected": 59,
+        "best": {
+          "a": 3,
+          "b": 6,
+          "score": -2.44371219094219,
+          "covered": 7
+        },
+        "second": {
+          "a": 28,
+          "b": 9,
+          "score": -2.4759706629338964,
+          "covered": 8
+        },
+        "maxCovered": 9
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "key": [
+        7,
+        11
+      ],
+      "seed": 357902,
+      "inVocab": 56,
+      "trueEdges": 56,
+      "truthRank": 1,
+      "positive": {
+        "N": 755,
+        "selected": 60,
+        "best": {
+          "a": 7,
+          "b": 11,
+          "score": 7.98120867676076,
+          "covered": 56
+        },
+        "second": {
+          "a": 7,
+          "b": 16,
+          "score": -2.3781558074545086,
+          "covered": 8
+        },
+        "maxCovered": 56
+      },
+      "falseBoundary": {
+        "N": 755,
+        "selected": 60,
+        "best": {
+          "a": 9,
+          "b": 18,
+          "score": -2.500028729159143,
+          "covered": 7
+        },
+        "second": {
+          "a": 10,
+          "b": 11,
+          "score": -2.525604107975371,
+          "covered": 6
+        },
+        "maxCovered": 8
+      },
+      "wrongFamily": {
+        "N": 755,
+        "selected": 60,
+        "best": {
+          "a": 14,
+          "b": 17,
+          "score": -2.475819430828196,
+          "covered": 8
+        },
+        "second": {
+          "a": 16,
+          "b": 24,
+          "score": -2.5394640871679433,
+          "covered": 8
+        },
+        "maxCovered": 8
+      }
+    },
+    {
+      "name": "0_welcome",
+      "key": [
+        19,
+        4
+      ],
+      "seed": 357903,
+      "inVocab": 31,
+      "trueEdges": 31,
+      "truthRank": 1,
+      "positive": {
+        "N": 515,
+        "selected": 34,
+        "best": {
+          "a": 19,
+          "b": 4,
+          "score": 10.099912084623334,
+          "covered": 31
+        },
+        "second": {
+          "a": 19,
+          "b": 25,
+          "score": -2.181713898712786,
+          "covered": 3
+        },
+        "maxCovered": 31
+      },
+      "falseBoundary": {
+        "N": 515,
+        "selected": 34,
+        "best": {
+          "a": 3,
+          "b": 27,
+          "score": -2.400872682486039,
+          "covered": 3
+        },
+        "second": {
+          "a": 2,
+          "b": 26,
+          "score": -2.5409450454000693,
+          "covered": 3
+        },
+        "maxCovered": 4
+      },
+      "wrongFamily": {
+        "N": 515,
+        "selected": 34,
+        "best": {
+          "a": 21,
+          "b": 19,
+          "score": -2.3531474340931804,
+          "covered": 3
+        },
+        "second": {
+          "a": 21,
+          "b": 2,
+          "score": -2.4043209192238617,
+          "covered": 3
+        },
+        "maxCovered": 3
+      }
+    }
+  ],
+  "gate": {
+    "minPositive": 7.98120867676076,
+    "maxNegative": -2.3531474340931804,
+    "pass": true
+  }
+}
