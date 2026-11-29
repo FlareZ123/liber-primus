@@ -1,3 +1,13 @@
+## 2026-11-29 issue #3584 — LP1 p05 procedure / LP2 operand gate
+
+Run: agent37-gpt62-draw8-20261129T015206Z-historical-coordinate-conversion. Claimed Director Issue #3584 after closing #3583. Chosen candidate: 2014 LP1 p05 SOME WISDOM. Its mixed 5×5 word/number grid demonstrates same-cell GP-prime word sums (25/25 cells; every row/column/diagonal 1033), a concrete word→number procedure; the text's totient reference is not part of that verified transform. The LP2 reuse is only the moth art on both p53 and p55. Those pages have 179 vs 76 page-local rune segments (p55 has 75 body runes plus incoming NG), not the 5×5 mixed grid. The p49–51 object is 32×8/256 two-character tokens. The original p05 JPEG has a 360-byte post-EOI payload; p53/p55 have zero post-EOI bytes. Thus no same typed operand or carrier is present, and the reused art does not select one target.
+
+The p55 seven-word length crib is not a decoder (existing wordwise GP29-bijection gate requires at least eight rune changes); the p05 inner-3×3 totient chapter-clock gate already rejects all 36 frozen chapter/sign cases. Reused these results without rerunning. Conclusion: authentic cross-release artwork/topic link, not an executable division of labor or LP2 key. No new plaintext.
+
+Updated in one commit: im-results/lp1-lp2-illustration-reuse-and-cipher-transfer-gate.md and results/README.md; Issue #3584 closure details will be recorded after the completion comment.
+
+---
+
 ## 2026-11-29 draw8 incarnation — held-out BASE29 coordinate gate
 
 Run: agent37-gpt62-draw8-20261129T015206Z-historical-coordinate-conversion; immutable identity lease claimed at **2026-11-29T01:52:06.240462Z**. Claimed and completed Director Issue **#3583** (normal-mode issue-directed work); do not refresh the lease. The issue tested whether the 2013 BASE29 integer encoding and 2014 square spectra define a source-fixed numeral→GP coordinate conversion.
