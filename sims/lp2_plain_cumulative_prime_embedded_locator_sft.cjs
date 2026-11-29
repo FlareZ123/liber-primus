@@ -1,14 +1,16 @@
 'use strict';
 /** Exact all-offset GP29 cumulative-plaintext row-permutation quote locator. */
 const paths=require('./lp2_plain_cumulative_prime_rowchart_locator_sft.cjs').paths;
-const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary",L=128){
+const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary",L=128,witnessLimit=1000,captureTapes=false){
  const check=(v,m)=>{if(!v)throw Error(m)},mod=x=>(x%29+29)%29;
  const gp=JSON.parse(raw[0]),idx=new Map(gp.runes.map((r,i)=>[r,i]));
  const C=Uint8Array.from(gp.pages.filter(p=>p.page<56).flatMap(p=>p.indices)),T=Array.from(raw[1]).filter(ch=>idx.has(ch)).map(ch=>idx.get(ch));
  check(C.length===12956&&T.length>=C.length&&C.every((x,i)=>x===T[i]),"canonical tape");
  const tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
  function encode(text){const a=[];for(const w of text.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<w.length;){if(w.startsWith("ING",i)){a.push(21);i+=3;}else if(w.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>w.startsWith(x.s,i));check(z,"token");a.push(z.i);i+=z.s.length;}}}return Uint8Array.from(a);}
- const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake"],lengths=[62492,217106,321327,6958,7059,7484,18355],hold=mode.startsWith("fhold"),W=gp.prime.map((q,i)=>hold&&i===0?0:q),H=32;check(Number.isInteger(L)&&L>=3&&L<=256,"fit length");
+ const native=raw[9]?JSON.parse(raw[9]).sections:[];
+ const nativeTapes=native.map(x=>Uint8Array.from([...x.source_text].filter(ch=>idx.has(ch)).map(ch=>idx.get(ch))));
+ const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake",...native.map(x=>x.name)],lengths=[62492,217106,321327,6958,7059,7484,18355,...nativeTapes.map(x=>x.length)],hold=mode.startsWith("fhold"),W=gp.prime.map((q,i)=>hold&&i===0?0:q),H=32;check(Number.isInteger(L)&&L>=3&&L<=256,"fit length");
  const state=p=>{const s=new Uint8Array(p.length+1);for(let i=0;i<p.length;i++)s[i+1]=(s[i]+W[p[i]])%29;return s;};
  function oracle(c,p,s,a,b,l){const f=new Map(),r=new Map();for(let i=0;i<l;i++){const q=s[b+i]*29,x=p[b+i],y=c[a+i];if(hold&&x===0){if(y!==0)return i;continue;}if(f.has(q+x)&&f.get(q+x)!==y||r.has(q+y)&&r.get(q+y)!==x)return i;f.set(q+x,y);r.set(q+y,x);}return l;}
  function scan(c,p,l,stop=1000){
@@ -48,11 +50,11 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary",L=128){
  const rand=rng(0x49c1ce);let regressions=0;
  for(let t=0;t<160;t++){const c=Uint8Array.from({length:38},()=>rand()%29),p=Uint8Array.from({length:35},()=>rand()%29),s=state(p),l=3+t%21,got=scan(c,p,l,10000);const truth=[];for(let a=0;a+l<=c.length;a++)for(let b=0;b+l<=p.length;b++){if(oracle(c,p,s,a,b,l)===l)truth.push(a+","+b);regressions++;}
  check(got.hits===truth.length&&got.witnesses.map(x=>x.join()).sort().join(";")===truth.sort().join(";"),"exhaustive index comparison");}
- const out=[];
- for(const k of sourceIDs){const p=encode(raw[2+k]);check(p.length===lengths[k],"source length "+names[k]);const c=C.slice();let planted=null;
+ const out=[];let finalCipher=null;
+ for(const k of sourceIDs){const p=k<7?encode(raw[2+k]):nativeTapes[k-7];check(p.length===lengths[k],"source length "+names[k]);const c=C.slice();let planted=null;
   if(mode.endsWith("plant")){const target=4011,donor=18000,n=256;check(k===0,"plant Gibran only");const q=p.slice(donor,donor+n),s=state(q),r=rng(0x49c0fe),maps=Array.from({length:29},()=>{const a=Array.from({length:29},(_,i)=>i);for(let i=28;i>0;i--){const j=r()%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;});for(let i=0;i<n;i++)c[target+i]=hold&&q[i]===0?0:maps[s[i]][q[i]];planted={target,donor,n};}
   if(mode.endsWith("shuffle")){const r=rng(0x49d0ce);for(let i=c.length-1;i>0;i--){const j=r()%(i+1);[c[i],c[j]]=[c[j],c[i]];}}
-  const result=scan(c,p,L);if(planted){const full=oracle(c,p,state(p),planted.target,planted.donor,planted.n);check(full===planted.n&&result.maxRun>=planted.n-L+1&&result.bestExact.length>=planted.n,"embedded quote control");}
+  finalCipher=c;const result=scan(c,p,L,witnessLimit);if(planted){const full=oracle(c,p,state(p),planted.target,planted.donor,planted.n);check(full===planted.n&&result.maxRun>=planted.n-L+1&&result.bestExact.length>=planted.n,"embedded quote control");}
   // Fit only first L symbols of each recorded hit; check next H
   // against unchanged partial chart, distinguishing extension feasibility
   // from actually predicted symbols, and causal inversion from state oracle.
@@ -60,9 +62,9 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary",L=128){
    for(let j=L;j<L+H;j++){if(hold&&c[a+j]===0)continue;const x=inv[s[b+j]*29+c[a+j]];if(x>=0){conditional++;if(x!==p[b+j])wrong++;}}
    for(let j=L;j<L+H;j++){if(hold&&c[a+j]===0)break;const x=inv[cur*29+c[a+j]];if(x<0||x!==p[b+j])break;causal++;cur=(cur+W[x])%29;}
    extensions.push({target:a,donor:b,compatible:oracle(c,p,s,a,b,L+H)-L,conditional,wrong,causal});}
-  out.push({source:names[k],length:p.length,planted,...result,extensions});
+  out.push({source:names[k],length:p.length,planted,...result,extensions,...(captureTapes?{tape:p}:{})});
  }
- return {mode,fit:L,hold:H,regressions,output:out};
+ return {mode,fit:L,hold:H,regressions,output:out,...(captureTapes?{cipher:finalCipher,weights:W}:{})};
 };
 module.exports={run,paths};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path');const ids=process.argv[2]?process.argv[2].split(',').map(Number):[0,1,2,3,4,5,6];console.log(JSON.stringify(run(paths.map((p,i)=>i<2||ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null),ids,process.argv[3]||'ordinary',Number(process.argv[4]||128)),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path');const ids=process.argv[2]?process.argv[2].split(',').map(Number):[0,1,2,3,4,5,6];console.log(JSON.stringify(run(paths.map((p,i)=>i<2||i===9&&ids.some(k=>k>=7)||i<9&&ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null),ids,process.argv[3]||'ordinary',Number(process.argv[4]||128)),null,2));}
