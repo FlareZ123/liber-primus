@@ -1,0 +1,177 @@
+{
+  "L": 128,
+  "mode": "prime",
+  "sourceSpec": "3,4,5,6",
+  "weights": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109
+  ],
+  "regressions": 32520,
+  "plants": [
+    {
+      "additive": false,
+      "seed": 4840705,
+      "quoteLength": 1000,
+      "cipherQuoteStart": 373,
+      "donorQuoteStart": 400,
+      "located": 1000,
+      "longest": 1000,
+      "top": [
+        {
+          "cipherStart": 373,
+          "donorStart": 400,
+          "length": 1000
+        },
+        {
+          "cipherStart": 374,
+          "donorStart": 401,
+          "length": 999
+        },
+        {
+          "cipherStart": 375,
+          "donorStart": 402,
+          "length": 998
+        }
+      ],
+      "seedHits": 875,
+      "known": 448,
+      "compact": false,
+      "conditionalKnown": 779,
+      "causal": 3,
+      "holdLength": 1000
+    },
+    {
+      "additive": true,
+      "seed": 4840706,
+      "quoteLength": 1000,
+      "cipherQuoteStart": 373,
+      "donorQuoteStart": 400,
+      "located": 1000,
+      "longest": 1000,
+      "top": [
+        {
+          "cipherStart": 373,
+          "donorStart": 400,
+          "length": 1000
+        },
+        {
+          "cipherStart": 374,
+          "donorStart": 401,
+          "length": 999
+        },
+        {
+          "cipherStart": 375,
+          "donorStart": 402,
+          "length": 998
+        }
+      ],
+      "seedHits": 877,
+      "known": 448,
+      "compact": true,
+      "conditionalKnown": 779,
+      "causal": 1000,
+      "holdLength": 1000
+    }
+  ],
+  "original": [
+    {
+      "source": "Crowley I",
+      "L": 128,
+      "cipherWindows": 12829,
+      "donorWindows": 6831,
+      "alignments": 87634899,
+      "anchorCandidates": 2708864,
+      "equalityPasses": 0,
+      "seedHits": 0,
+      "maxLength": 0,
+      "unanchoredWindows": 0,
+      "exactEvents": 0,
+      "minConstraints": 6,
+      "maxConstraints": 28,
+      "meanConstraints": 15.96764748938662,
+      "top": [],
+      "targetFound": null
+    },
+    {
+      "source": "Crowley II",
+      "L": 128,
+      "cipherWindows": 12829,
+      "donorWindows": 6932,
+      "alignments": 88930628,
+      "anchorCandidates": 2658449,
+      "equalityPasses": 0,
+      "seedHits": 0,
+      "maxLength": 0,
+      "unanchoredWindows": 0,
+      "exactEvents": 0,
+      "minConstraints": 3,
+      "maxConstraints": 29,
+      "meanConstraints": 15.839873052510098,
+      "top": [],
+      "targetFound": null
+    },
+    {
+      "source": "Crowley III",
+      "L": 128,
+      "cipherWindows": 12829,
+      "donorWindows": 7357,
+      "alignments": 94382953,
+      "anchorCandidates": 2855301,
+      "equalityPasses": 0,
+      "seedHits": 0,
+      "maxLength": 0,
+      "unanchoredWindows": 0,
+      "exactEvents": 0,
+      "minConstraints": 4,
+      "maxConstraints": 28,
+      "meanConstraints": 15.656109827375289,
+      "top": [],
+      "targetFound": null
+    },
+    {
+      "source": "Blake",
+      "L": 128,
+      "cipherWindows": 12829,
+      "donorWindows": 18228,
+      "alignments": 233847012,
+      "anchorCandidates": 6795865,
+      "equalityPasses": 0,
+      "seedHits": 0,
+      "maxLength": 0,
+      "unanchoredWindows": 0,
+      "exactEvents": 0,
+      "minConstraints": 5,
+      "maxConstraints": 32,
+      "meanConstraints": 15.038292736449419,
+      "top": [],
+      "targetFound": null
+    }
+  ]
+}
