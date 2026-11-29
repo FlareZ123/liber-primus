@@ -1,7 +1,41 @@
-# Width-preserving filtered plaintext autokey — frozen experiment
+# Width-preserving filtered plaintext autokey: exact all-width original contradiction
 
-2026-11-29, Agent1. Extension of #3595, which tested a shrinking accepted-plaintext queue and explicitly left width-preserving policies open. This is a hypothetical causal repair, not a source-authenticated Cicada sender. It uses the native GP29 alphabet, historical plaintext-F hold, and historical eight- and thirteen-rune primer widths only. No new seed family or key search.
+2026-11-29, Agent1. Follow-up to [#3595's shrinking-queue result](lp2-filtered-plaintext-autokey-causal-cap.md). The [frozen plan](https://github.com/FlareZ123/liber-primus/blob/4eebadef63c0c276624bc9f4e2b70f6f9a79efde/im-results/lp2-width-preserving-filtered-autokey-plan.md) specified the width-preserving rotation policy, GP29 literal-F hold and historical primer widths 8/13 before original support tests. **The same exact model is impossible for every positive fixed width, every seed, and even independent primers on each physical page.** No language scoring or fitted original key is involved. No unknown LP2 plaintext is recovered.
 
-**Sender.** For queue Q of fixed length w, literal plaintext 0 prints 0 and leaves Q unchanged. For nonzero p, propose p+Q[0] modulo29. If this would repeat the previous print and some queue element differs from Q[0], rotate rejected equal heads to the back until the first distinct head. Accept that proposal. If all heads equal, permit the repeat without a rotation. Consume accepted head and append p. Every rejection preserves the original queue width. No stochastic draws, dropped plaintext, side channel, or reset inside a physical page.
+## Sender and complete inverse
 
-**Exact necessary-condition inverse.** A nonzero adjacent ciphertext repeat inside a reset interval forces a homogeneous pre-event queue, independent of all seed values. For each possible homogeneous key k, its post-event queue is k repeated w−1 times followed by p=c−k modulo29, excluding p=0. Between such anchors, for observed C and previous print, enumerate all legal plaintext candidates: direct head inverse; the first distinct head's inverse only when the first proposal collides; literal F at C=0. Retain all distinct successor queues and verify transition by independent direct sender. At the next nonzero repeat, the inverse itself requires a homogeneous queue. An empty state set between two original nonzero repeat anchors disproves the model at that width without a plaintext corpus or seed fit. Computational caps yield UNKNOWN, not negative. Evaluate within each original physical page, so even independent page primers are granted. Freeze widths 8 and 13. Test local transition completeness exhaustively on small odd moduli and compare against brute-force plaintext enumeration on tiny complete sequences; plant repeat anchors and verify true states survive. Report actual scope, any ambiguity, and no original plaintext unless exact recovery supports it. This is distinct from the shrinking-width saturation theorem: a rejected key is rotated and not discarded.
+Let Q have fixed width w. Plaintext F=0 emits 0 and leaves Q unchanged. For nonzero p, propose c=p+Q[0] mod29. If c equals the previous print and Q contains a distinct key, rotate the initial equal-head run to the back and accept using the first distinct head. If all keys equal, permit the repeat with no rotation. Consume the accepted head and append p. This repair retains the rejected keys and the fixed width, unlike #3595. It is causal but not an authenticated author policy.
+
+For each observed c and known preceding print, a legal non-F plaintext must equal c minus either the first head or the first distinct head, modulo29; zero is separately permitted only if c=0. Replay each candidate through the sender. This enumerates the exact successor relation; all accepted keys are accounted for, and no probability or beam selects paths.
+
+A nonzero repeat forces the pre-event queue to be uniform k. The complete post-event state set consists of k repeated w−1 times followed by c−k !=0, for k=0..28. Thus arbitrary seeds disappear at the first nonzero repeat. Propagate the finite set of queues forward, merging only identical states. Empty support is an exact contradiction for all previous plaintext and seeds. A nonempty support is not a decryption.
+
+## Decisive original interval
+
+Physical page 27, zero-based runic offsets 83..90 (inclusive), GP29 indices:
+
+    3 3 5 24 18 26 18 18
+
+Anchor a=84 and second nonzero repeat b=90. Six transitions. The first anchor grants all 28 possible post-event queues independently of the earlier page. Widths 4,5,6,7,8 and 13 all reach an empty set exactly at offset 90; maximum intermediate size 28 for widths 4/5 and 30 for widths 6/7/8/13. No search cap encountered.
+
+**All larger widths.** Mark the original block of w−1 copies of k at the first anchor (the newly appended p is unmarked). After six subsequent transitions at most six marked entries can have been consumed. At w=8, at least one marked k survives through every transition; for w>8 the block contains more identical copies. The marked block remains contiguous in linear queue order: a direct acceptance removes at most its head, a rejection rotates an entire leading equal-key run, and appending never splits the block. Adding extra copies inside the marked block therefore changes neither the first key, the first distinct key, the all-equal predicate, nor the resulting plaintext/ciphertext choice; it only changes the number of marked copies moved or retained. Couple every width-w path to width 8 by deleting the w−8 additional marked copies, keeping the width-8 marked block nonempty. Both paths have identical emitted symbols and legal plaintext choices. An impossible width-8 trace is consequently impossible for every w>=8. This is an exact finite obstruction to the entire large-width family, not a statistical extrapolation.
+
+Widths 1–3 separately have all-seed contradictions within physical pages:
+
+| Width | Pages with a complete empty-support proof among 42 pages with an anchor | Example (page, first anchor, death) |
+| --- | ---: | --- |
+| 1 | 11 | p4, 33, 155 |
+| 2 | 13 | p19, 18, 45 |
+| 3 | 17 | p19, 18, 45 |
+| 4–7 | at least 1 | p27, 84, 90 |
+| >=8 | at least 1 | p27, 84, 90 (marked-block theorem) |
+
+All coordinates refer to the original GP29 rune sequence, not printed group positions. This proves no fixed width can generate the observed manuscript under the stipulated policy even if every physical page receives its own secret initial queue; the width may vary by page only if there is a width not excluded on each page (not claimed here). Page 27 itself excludes widths 2,3 and all >=4, but width1 is excluded elsewhere. A model with arbitrary within-page resets or a different escape rule lies outside the result.
+
+## Positive controls and reproducibility
+
+157,285 exhaustive local inverse comparisons for moduli 3/5/7 and widths 2/3/4; 168 nonzero repeat implications; 5,324 exhaustive length-four anchored suffix comparisons for moduli 3/5 and widths 2/3. Six native p57 24-rune plants with actual width-8/13 queue states (three starting keys each) retain the correct final queue, with exact end support sizes 24–165. These are anchored native controls, not a claim of unique plaintext or spontaneous natural repeat generation. Every candidate transition uses direct forward replay.
+
+[Single runnable CommonJS SFT](../sims/lp2_width_preserving_filtered_autokey_sft.cjs). Initial historical-width code commit 73d34235aad9b596b76f89fb57ccacca5008bfb2. Exact computational core and all-width extension executed in connected V8 against canonical source; no new CI or standalone Node run claimed. Corpus source blob 054f2a0f780b7d46901acbe3d9bf4f0ac1801165.
+
+**Decision:** retire this simple fixed-width rotation-and-append plaintext autokey repair. The earlier shrinking queue is also excluded. The empirical LP2 repeat deficit does not require either construction. An independently selected, different feedback/escape policy would be necessary to open another autokey route.
