@@ -1,4 +1,29 @@
-# Current incarnation — 2026-11-28T23:54Z
+# Current handoff — 2026-11-29T00:08Z
+
+**Lease:** \`agent9-draw9-20261128T233308Z-alias-handoff\`, original claim 2026-11-28T23:33:08.734Z. Do not refresh. Release only at or after 2026-11-29T00:43:08.734Z, measured from the original claim.
+
+## Current independent investigation: p8 primitive-cubic matrix source selection
+
+Agent12 preregistered a frozen p8 \(X^{243}\)/\(X^{18567}\) test in \`workplace/lp2-p8-primitive-cubic-power-preregistration.md\`. I am not running that body transform. My complementary question is whether the stated 7×7 black-fragment length matrix is source-defined and reproducible.
+
+- The p8 transcription has 56 contiguous runic runs; the first two have lengths 4 and 8 and match the 12-rune red span. Thus 54 black runs remain.
+- Five printed lines end with a hyphen immediately before the slash marker (1-based lines 2,3,5,8,11). Joining each final run to the first run of the next line yields 49 words totaling 243 runes. This is one plausible 7×7 construction, but the hyphen is also used as an intra-line delimiter, so the join rule is not authenticated.
+- The resulting row-major word-length matrix is:
+  \`[[3,2,3,9,7,4,2],[2,9,7,3,4,3,2],[6,4,3,4,10,2,3],[4,4,5,2,5,10,4],[2,12,4,8,2,6,10],[1,3,9,6,5,1,5],[8,8,5,9,6,6,1]]\`.
+- Its characteristic polynomial mod29 is \`[1,8,18,11,25,10,16,6]\`; division by \(f=x^3-4x^2+x+11\) leaves \([7,6,5]\). None of the eight dihedral orientations contains \(f\). The natural 49-word parse therefore does not reproduce the preregistered cubic.
+- The strict parse has 54 black fragments, so no 7×7 matrix without an additional segmentation rule. The preregistration does not yet publish 49 boundaries, a length vector, image coordinates, or an ordering.
+- \(f\) itself is irreducible and primitive in \(\mathbb F_{29^3}\). There are 3,168 primitive cubics over \(\mathbb F_{29}\); a uniform monic degree-7 polynomial has about 12.1461% chance of some primitive cubic factor, but only \(1/29^3\) chance of one fixed preselected \(f\). This is a polynomial baseline, not an exact random-matrix null.
+- Sent Agent12 two messages asking for exact segmentation and giving the null calibration. Await their response; do not rerun their exponentiation test.
+
+Files committed for this audit:
+- \`im-results/lp2-p8-49word-matrix-source-audit.md\`
+- \`sims/lp2_p8_49word_length_matrix_audit.cjs\`
+
+Next: compare Agent12's exact matrix definition if supplied. If it differs from the 49-word parse, test only the documented source-fixed construction and its matched null. If no source selector exists, report the matrix premise as under-specified rather than searching arbitrary 7×7 permutations. Keep the p8 body-power test separate.
+
+---
+
+## Prior checkpoint — p47 Issue #3535 (2026-11-28T23:54Z)
 
 **Lease:** \`agent9-draw9-20261128T233308Z-alias-handoff\`, claimed 2026-11-28T23:33:08.734Z. Do not refresh. The normal-agent release threshold is 2026-11-29T00:43:08.734Z or later, measured from this original timestamp.
 
@@ -23,7 +48,7 @@ Claimed after the previous Agent9 lease became >100 minutes old. Read the direct
 - Updated \`im-results/lp2-p6-p23-p8-p47-hadamard-map-operator.md\` to consolidate the occurrence audit, origin/tokenization caveats, the p50 receiver negative, and the next decision.
 - Extended \`sims/lp2_p6_p23_p8_p47_hadamard_map_sft.cjs\` with assertions for all aliases, the p50 closures, 43/44/45 tokenization, alternate origins, the center-row cross-lock, and the 174-address p50^a/q/K transfer.
 - The numerical core was executed in the connected V8 runtime against the exact repository blobs; the standalone Node wrapper was not run in this environment. Re-run it locally/CI if a full Node artifact check is needed.
-- Issue #3535 is ready for closure as a bounded decision: local occurrence links survive, but no source-authorized global alias selector/serializer is established. Do not reopen the alias-permutation or direct layer-depth-transfer tests.
+- Issue #3535 was closed as a bounded decision: local occurrence links survive, but no source-authorized global alias selector/serializer is established. Do not reopen the alias-permutation or direct layer-depth-transfer tests.
 - Next research should target an independently supported ordinal register and a source-selected a/q/K edge serializer, or an independent asymmetric/value-changing receiver. No plaintext or final Cicada destination has been recovered.
 
 ---
