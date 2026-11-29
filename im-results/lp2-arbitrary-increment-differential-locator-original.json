@@ -1,0 +1,1015 @@
+{
+  "regressions": 112,
+  "results": [
+    {
+      "name": "full",
+      "lo": 0,
+      "hi": 12956,
+      "transitions": 12955,
+      "equations": 12926,
+      "gap1": 436,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 49538,
+          "counts": {
+            "gap1": 49538,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204152,
+          "counts": {
+            "gap1": 204152,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 308373,
+          "counts": {
+            "gap1": 308373,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 0,
+          "counts": {
+            "gap1": 0,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 0,
+          "counts": {
+            "gap1": 0,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 0,
+          "counts": {
+            "gap1": 0,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 5401,
+          "counts": {
+            "gap1": 5401,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter0",
+      "lo": 0,
+      "hi": 729,
+      "transitions": 728,
+      "equations": 699,
+      "gap1": 22,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 61765,
+          "counts": {
+            "gap1": 61765,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 216379,
+          "counts": {
+            "gap1": 216379,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 320600,
+          "counts": {
+            "gap1": 320600,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 6231,
+          "counts": {
+            "gap1": 6231,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 6332,
+          "counts": {
+            "gap1": 6332,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 6757,
+          "counts": {
+            "gap1": 6757,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 17628,
+          "counts": {
+            "gap1": 17628,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter1",
+      "lo": 729,
+      "hi": 1874,
+      "transitions": 1144,
+      "equations": 1115,
+      "gap1": 35,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 61349,
+          "counts": {
+            "gap1": 61349,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 215963,
+          "counts": {
+            "gap1": 215963,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 320184,
+          "counts": {
+            "gap1": 320184,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5815,
+          "counts": {
+            "gap1": 5815,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 5916,
+          "counts": {
+            "gap1": 5916,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 6341,
+          "counts": {
+            "gap1": 6341,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 17212,
+          "counts": {
+            "gap1": 17212,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter2",
+      "lo": 1874,
+      "hi": 3603,
+      "transitions": 1728,
+      "equations": 1699,
+      "gap1": 61,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 60765,
+          "counts": {
+            "gap1": 60765,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 215379,
+          "counts": {
+            "gap1": 215379,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 319600,
+          "counts": {
+            "gap1": 319600,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5231,
+          "counts": {
+            "gap1": 5231,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 5332,
+          "counts": {
+            "gap1": 5332,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 5757,
+          "counts": {
+            "gap1": 5757,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 16628,
+          "counts": {
+            "gap1": 16628,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter3",
+      "lo": 3603,
+      "hi": 5506,
+      "transitions": 1902,
+      "equations": 1873,
+      "gap1": 76,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 60591,
+          "counts": {
+            "gap1": 60591,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 215205,
+          "counts": {
+            "gap1": 215205,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 319426,
+          "counts": {
+            "gap1": 319426,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5057,
+          "counts": {
+            "gap1": 5057,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 5158,
+          "counts": {
+            "gap1": 5158,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 5583,
+          "counts": {
+            "gap1": 5583,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 16454,
+          "counts": {
+            "gap1": 16454,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter4",
+      "lo": 5506,
+      "hi": 6527,
+      "transitions": 1020,
+      "equations": 991,
+      "gap1": 25,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 61473,
+          "counts": {
+            "gap1": 61473,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 216087,
+          "counts": {
+            "gap1": 216087,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 320308,
+          "counts": {
+            "gap1": 320308,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5939,
+          "counts": {
+            "gap1": 5939,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 6040,
+          "counts": {
+            "gap1": 6040,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 6465,
+          "counts": {
+            "gap1": 6465,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 17336,
+          "counts": {
+            "gap1": 17336,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter5",
+      "lo": 6527,
+      "hi": 7960,
+      "transitions": 1432,
+      "equations": 1403,
+      "gap1": 47,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 61061,
+          "counts": {
+            "gap1": 61061,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 215675,
+          "counts": {
+            "gap1": 215675,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 319896,
+          "counts": {
+            "gap1": 319896,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5527,
+          "counts": {
+            "gap1": 5527,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 5628,
+          "counts": {
+            "gap1": 5628,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 6053,
+          "counts": {
+            "gap1": 6053,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 16924,
+          "counts": {
+            "gap1": 16924,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter6",
+      "lo": 7960,
+      "hi": 9640,
+      "transitions": 1679,
+      "equations": 1650,
+      "gap1": 52,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 60814,
+          "counts": {
+            "gap1": 60814,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 215428,
+          "counts": {
+            "gap1": 215428,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 319649,
+          "counts": {
+            "gap1": 319649,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 5280,
+          "counts": {
+            "gap1": 5280,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 5381,
+          "counts": {
+            "gap1": 5381,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 5806,
+          "counts": {
+            "gap1": 5806,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 16677,
+          "counts": {
+            "gap1": 16677,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter7",
+      "lo": 9640,
+      "hi": 12648,
+      "transitions": 3007,
+      "equations": 2978,
+      "gap1": 107,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 59486,
+          "counts": {
+            "gap1": 59486,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 214100,
+          "counts": {
+            "gap1": 214100,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 318321,
+          "counts": {
+            "gap1": 318321,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 3952,
+          "counts": {
+            "gap1": 3952,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 4053,
+          "counts": {
+            "gap1": 4053,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 4478,
+          "counts": {
+            "gap1": 4478,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 15349,
+          "counts": {
+            "gap1": 15349,
+            "linear": 0,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter8",
+      "lo": 12648,
+      "hi": 12956,
+      "transitions": 307,
+      "equations": 278,
+      "gap1": 11,
+      "rows": [
+        {
+          "name": "Gibran",
+          "windows": 62186,
+          "counts": {
+            "gap1": 59422,
+            "linear": 2764,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 216800,
+          "counts": {
+            "gap1": 208004,
+            "linear": 8796,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Emerson",
+          "windows": 321021,
+          "counts": {
+            "gap1": 308840,
+            "linear": 12181,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley I",
+          "windows": 6652,
+          "counts": {
+            "gap1": 6388,
+            "linear": 264,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley II",
+          "windows": 6753,
+          "counts": {
+            "gap1": 6488,
+            "linear": 265,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Crowley III",
+          "windows": 7178,
+          "counts": {
+            "gap1": 6898,
+            "linear": 280,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        },
+        {
+          "name": "Blake",
+          "windows": 18049,
+          "counts": {
+            "gap1": 17286,
+            "linear": 763,
+            "bijection": 0,
+            "underdetermined": 0,
+            "witness": 0
+          },
+          "ranks": {},
+          "examples": []
+        }
+      ]
+    }
+  ]
+}
