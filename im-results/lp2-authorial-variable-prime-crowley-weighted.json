@@ -1,0 +1,84 @@
+{
+  "name": "Crowley",
+  "source": {
+    "N": 12956,
+    "W": 2896,
+    "R": 86,
+    "WI": 63,
+    "L": 104,
+    "O": 2105,
+    "Seam": 23
+  },
+  "fixed": {
+    "edits": 287,
+    "lag": 306
+  },
+  "weighted": [
+    {
+      "D": 4,
+      "a": 1,
+      "b": 0,
+      "score": 288,
+      "edits": 26,
+      "repeats": 184,
+      "lag": 100
+    },
+    {
+      "D": 2,
+      "a": 1,
+      "b": 0,
+      "score": 203,
+      "edits": 75,
+      "repeats": 53,
+      "lag": 209
+    },
+    {
+      "D": 1,
+      "a": 1,
+      "b": 0,
+      "score": 124,
+      "edits": 124,
+      "repeats": 0,
+      "lag": 312
+    },
+    {
+      "D": 1,
+      "a": 2,
+      "b": 0,
+      "score": 124,
+      "edits": 124,
+      "repeats": 0,
+      "lag": 312
+    },
+    {
+      "D": 1,
+      "a": 3,
+      "b": 0,
+      "score": 124,
+      "edits": 124,
+      "repeats": 0,
+      "lag": 312
+    },
+    {
+      "D": 1,
+      "a": 4,
+      "b": 0,
+      "score": 124,
+      "edits": 124,
+      "repeats": 0,
+      "lag": 312
+    },
+    {
+      "D": 4,
+      "a": 4,
+      "b": 1,
+      "score": 88,
+      "edits": 185,
+      "repeats": 0,
+      "lag": 652
+    }
+  ],
+  "upper": 75,
+  "lower": 59,
+  "elapsedSeconds": 127.403
+}
