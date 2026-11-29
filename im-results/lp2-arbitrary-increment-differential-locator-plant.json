@@ -1,0 +1,236 @@
+{
+  "regressions": 112,
+  "mode": "plant",
+  "plant": {
+    "start": 18000,
+    "w": [
+      3,
+      0,
+      11,
+      18,
+      21,
+      6,
+      6,
+      20,
+      19,
+      17,
+      27,
+      11,
+      12,
+      24,
+      20,
+      18,
+      24,
+      10,
+      25,
+      7,
+      28,
+      27,
+      5,
+      4,
+      24,
+      5,
+      8,
+      23,
+      18
+    ],
+    "h": [
+      0,
+      3,
+      28,
+      10,
+      21,
+      24,
+      4,
+      9,
+      6,
+      1,
+      15,
+      18,
+      8,
+      25,
+      27,
+      7,
+      14,
+      26,
+      20,
+      2,
+      5,
+      17,
+      19,
+      16,
+      13,
+      12,
+      23,
+      11,
+      22
+    ],
+    "s": 9,
+    "length": 728,
+    "rows": [
+      {
+        "name": "Gibran",
+        "windows": 61765,
+        "counts": {
+          "gap1": 60301,
+          "linear": 1463,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 1
+        },
+        "ranks": {
+          "26": 1
+        },
+        "examples": [
+          {
+            "start": 18000,
+            "status": 2,
+            "stage": "witness",
+            "rank": 26,
+            "w": [
+              3,
+              0,
+              11,
+              18,
+              21,
+              6,
+              6,
+              20,
+              19,
+              17,
+              27,
+              11,
+              0,
+              24,
+              20,
+              18,
+              24,
+              10,
+              25,
+              7,
+              28,
+              27,
+              0,
+              4,
+              24,
+              0,
+              8,
+              23,
+              18
+            ],
+            "s0": 9,
+            "F": [
+              0,
+              3,
+              28,
+              10,
+              21,
+              24,
+              4,
+              9,
+              6,
+              1,
+              15,
+              18,
+              8,
+              25,
+              27,
+              7,
+              14,
+              26,
+              20,
+              2,
+              5,
+              17,
+              19,
+              16,
+              13,
+              12,
+              23,
+              11,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shakespeare",
+        "windows": 216379,
+        "counts": {
+          "gap1": 212147,
+          "linear": 4232,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      },
+      {
+        "name": "Emerson",
+        "windows": 320600,
+        "counts": {
+          "gap1": 314607,
+          "linear": 5993,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      },
+      {
+        "name": "Crowley I",
+        "windows": 6231,
+        "counts": {
+          "gap1": 6118,
+          "linear": 113,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      },
+      {
+        "name": "Crowley II",
+        "windows": 6332,
+        "counts": {
+          "gap1": 6204,
+          "linear": 128,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      },
+      {
+        "name": "Crowley III",
+        "windows": 6757,
+        "counts": {
+          "gap1": 6614,
+          "linear": 143,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      },
+      {
+        "name": "Blake",
+        "windows": 17628,
+        "counts": {
+          "gap1": 17296,
+          "linear": 332,
+          "bijection": 0,
+          "underdetermined": 0,
+          "witness": 0
+        },
+        "ranks": {},
+        "examples": []
+      }
+    ]
+  }
+}
