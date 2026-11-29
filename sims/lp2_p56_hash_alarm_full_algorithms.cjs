@@ -19,6 +19,9 @@ if (!/^[0-9a-f]{128}$/.test(target)) throw new Error('Expected 512-bit lowercase
 
 const srcRoot = path.join(hashAlarmRoot, 'src');
 const workerFile = path.join(srcRoot, 'hashing_worker.js');
+global.require = require;
+global.module = module;
+global.exports = exports;
 global.self = { location: { href: workerFile } };
 global.__filename = workerFile;
 global.__dirname = srcRoot;
