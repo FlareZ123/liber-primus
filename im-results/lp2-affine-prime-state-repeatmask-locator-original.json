@@ -1,0 +1,895 @@
+{
+  "regressions": 64,
+  "sourceLengths": [
+    [
+      "Gibran",
+      62492
+    ],
+    [
+      "Shakespeare",
+      217106
+    ],
+    [
+      "Emerson",
+      321327
+    ],
+    [
+      "Crowley I",
+      6958
+    ],
+    [
+      "Crowley II",
+      7059
+    ],
+    [
+      "Crowley III",
+      7484
+    ],
+    [
+      "Blake",
+      18355
+    ]
+  ],
+  "results": [
+    {
+      "name": "full",
+      "lo": 0,
+      "hi": 12956,
+      "length": 12955,
+      "repeatCount": 86,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 49538,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 204152,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 308373,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 0,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 0,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 0,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 5401,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter0",
+      "lo": 0,
+      "hi": 729,
+      "length": 728,
+      "repeatCount": 4,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 61765,
+          "repeatWindows": 2205,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 2205,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 216379,
+          "repeatWindows": 7603,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 7631,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 320600,
+          "repeatWindows": 11293,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 11293,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 6231,
+          "repeatWindows": 226,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 226,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 6332,
+          "repeatWindows": 201,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 201,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 6757,
+          "repeatWindows": 222,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 222,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 17628,
+          "repeatWindows": 630,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 630,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter1",
+      "lo": 729,
+      "hi": 1874,
+      "length": 1144,
+      "repeatCount": 6,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 61349,
+          "repeatWindows": 3,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 3,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 215963,
+          "repeatWindows": 4,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 4,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 320184,
+          "repeatWindows": 16,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 16,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5815,
+          "repeatWindows": 1,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 1,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 5916,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 6341,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 17212,
+          "repeatWindows": 1,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 1,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter2",
+      "lo": 1874,
+      "hi": 3603,
+      "length": 1728,
+      "repeatCount": 9,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 60765,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 215379,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 319600,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5231,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 5332,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 5757,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 16628,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter3",
+      "lo": 3603,
+      "hi": 5506,
+      "length": 1902,
+      "repeatCount": 10,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 60591,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 215205,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 319426,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5057,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 5158,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 5583,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 16454,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter4",
+      "lo": 5506,
+      "hi": 6527,
+      "length": 1020,
+      "repeatCount": 11,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 61473,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 216087,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 320308,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5939,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 6040,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 6465,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 17336,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter5",
+      "lo": 6527,
+      "hi": 7960,
+      "length": 1432,
+      "repeatCount": 13,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 61061,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 215675,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 319896,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5527,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 5628,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 6053,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 16924,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter6",
+      "lo": 7960,
+      "hi": 9640,
+      "length": 1679,
+      "repeatCount": 12,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 60814,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 215428,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 319649,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 5280,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 5381,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 5806,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 16677,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter7",
+      "lo": 9640,
+      "hi": 12648,
+      "length": 3007,
+      "repeatCount": 18,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 59486,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 214100,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 318321,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 3952,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 4053,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 4478,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 15349,
+          "repeatWindows": 0,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 0,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "name": "chapter8",
+      "lo": 12648,
+      "hi": 12956,
+      "length": 307,
+      "repeatCount": 3,
+      "rows": [
+        {
+          "donor": "Gibran",
+          "windows": 62186,
+          "repeatWindows": 60059,
+          "maskWindows": 1,
+          "chartWindows": 0,
+          "eqTriples": 61907,
+          "maskTriples": 1,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Shakespeare",
+          "windows": 216800,
+          "repeatWindows": 209643,
+          "maskWindows": 10,
+          "chartWindows": 0,
+          "eqTriples": 216951,
+          "maskTriples": 10,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Emerson",
+          "windows": 321021,
+          "repeatWindows": 310363,
+          "maskWindows": 8,
+          "chartWindows": 0,
+          "eqTriples": 321255,
+          "maskTriples": 8,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley I",
+          "windows": 6652,
+          "repeatWindows": 6446,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 6670,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley II",
+          "windows": 6753,
+          "repeatWindows": 6540,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 6792,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Crowley III",
+          "windows": 7178,
+          "repeatWindows": 6925,
+          "maskWindows": 0,
+          "chartWindows": 0,
+          "eqTriples": 7121,
+          "maskTriples": 0,
+          "chartTriples": 0,
+          "examples": []
+        },
+        {
+          "donor": "Blake",
+          "windows": 18049,
+          "repeatWindows": 17449,
+          "maskWindows": 1,
+          "chartWindows": 0,
+          "eqTriples": 18149,
+          "maskTriples": 1,
+          "chartTriples": 0,
+          "examples": []
+        }
+      ]
+    }
+  ]
+}
