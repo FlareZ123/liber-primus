@@ -74,12 +74,12 @@ function run(raw,base,config){
    const m=base.model(raw,mode),K=nums.map(x=>x%m.mod);checks.push({mode,K,count:check(base,m,K)});
    for(const source of ["gibran","emerson","shakespeare"]){
      const offset=config.sourceOffsets[source],seed=config.seeds[source];
-     // Whole-book plant; local result is an actual prefix of the same plant.
-     const z=base.sender(m.tests[source].slice(offset),K,m,12956,seed);
-     let k=0,end=0;for(;end<z.events.length;end++)if(z.events[end].keep&&++k===1883){end++;break;}
-     A(k===1883,"prefix missing");
-     for(const events of [z.events.slice(0,end),z.events]){
-       const result=exact(events,K,m);rows.push({mode,source,offset,seed,K,...result});
+     // Same deterministic plant prefix at each length. Do not replace a
+     // preregistered donor offset if its remaining text is insufficient.
+     for(const visible of [1883,12956]){
+       let z;try{z=base.sender(m.tests[source].slice(offset),K,m,visible,seed);}
+       catch(e){if(e.message!=="plant too short")throw e;rows.push({mode,source,offset,seed,K,visible,availablePlaintext:m.tests[source].length-offset,unavailable:"plant too short"});continue;}
+       const result=exact(z.events,K,m);rows.push({mode,source,offset,seed,K,...result});
      }
    }
  }
