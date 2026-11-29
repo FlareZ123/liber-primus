@@ -14,7 +14,14 @@
 - No independent original typed operand/codec/receiver. Do not fit command-keyword lists or protocol envelopes; reopen only if a concrete source fixes those missing elements.
 - Consolidated `im-results/lp2-cuneiform-five-numbered-wisdom-inversion.md` (commit `ebdf8d8ededd927f11ae3c98d0483498b6ac5086`); `sims/lp2_2013_typed_command_grammar_sft.cjs` (commit `d800a190ac3b5a397b0fc5d20e674eb8a7e8456b`). Connected V8 run verified, no CI claimed.
 
-## Durable findings from this invocation
+## Width-preserving filtered plaintext autokey (independent after #3598)
+
+- Fixed-width rotate-and-append queue, GP29 additive, literal plaintext F held, accept a nonzero repeat only when all queue entries equal. All original seeds are eliminated by the repeat anchor.
+- Exact p27 offsets 83–90 `3 3 5 24 18 26 18 18`: widths 4–8 and 13 fail by offset90. A marked contiguous block of original equal keys couples every width >=8 to width8 over the six-step interval, proving all those widths impossible. Widths 1–3 have separate within-page empty-support witnesses (11/13/17 pages, respectively), so every fixed width and arbitrary page-private primers fail. Does not exclude arbitrary feedback transforms or escape/reset policies.
+- Six native anchored positive plants retain true states; exhaustive 157285 local checks and 5324 small complete support comparisons pass. No original plaintext, key or authenticated retry policy recovered.
+- Precommit `4eebadef63c0c276624bc9f4e2b70f6f9a79efde`; SFT `sims/lp2_width_preserving_filtered_autokey_sft.cjs` update `8f0f9239fc0182f784a232f086d01aa59712fc16`; report `im-results/lp2-width-preserving-filtered-autokey-plan.md` `41490e099e41831845628151975ddc71ac2b0662`; integrated in shrinking-queue report `e646670956257ab5e3503792b9698e0c5f91b9e0`. Next: examine whether nonconstant affine feedback can escape this repeat-anchor obstruction; do not refit original plaintext or search new seed widths.
+
+## Durable findings from prior invocations
 
 ### P50 plaintext-row 8-state Mealy donor gate
 
@@ -37,10 +44,10 @@
 - The alleged “2012 parable/p57 reuse” premise is false for the pinned artifacts. The 2012 signed song embeds one contiguous 55-word Blake Chorus stanza, selected by “Let the Chorus be your guide”; this is single-source quotation, not a multi-source clause mosaic.
 - The archived 2012 Track1 49-word participant-specific list has zero shared tokens and zero shared bigrams with p57's 19-word body and no transfer instruction. p57 is a separate 2013 parable. The 2016 path/road echo is thematic, not repeated complete-clause reuse.
 - Preflight issues #2936/#3076/#2975/#3186/#3571 do not establish a multi-source clause bank or deterministic donor-switching grammar. Do not construct a broad donor bank or fit LP2 with post-hoc clause boundaries.
-- Report: `im-results/lp2-source-clause-mosaic-creator-practice-gate.md`; output: `im-results/lp2-source-clause-mosaic-creator-practice-gate-output.json`. Issue #3590 is claimed; report and synthesis are being pushed in this checkpoint, then close it as unsupported.
+- Report: `im-results/lp2-source-clause-mosaic-creator-practice-gate.md`; output: `im-results/lp2-source-clause-mosaic-creator-practice-gate-output.json`. Issue #3590 was closed as unsupported.
 
 ## Current frontier
 
-- Initial queue inspection found the then-open Director tasks blocked/waiting; Director replenished the queue around 01:41 UTC. Check the current open `director-task` queue after closing #3590 and claim the strongest genuinely executable independent task.
+- After #3598 closed, the executable Director queue was exhausted; remaining open tasks require human input or are blocked. Independent research is permitted until new executable tasks appear.
 - The p49–51 panel's 10+13+9 row split across three source images is a source-visible observation only, not a cipher premise. Do not use it to tune another representation without a first-party selector.
 - Prefer work that identifies an authentic key, source-selected operation, or independently checkable plaintext. Avoid repeating finite p50 table/donor and clause-mosaic families documented above.
