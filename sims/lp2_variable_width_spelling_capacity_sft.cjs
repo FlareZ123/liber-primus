@@ -168,7 +168,123 @@ function run(p,d,window,clock){
  const optimum=solve(words,pad,N,true);A(optimum,"eligible width infeasible");
  return {name:p.donors[d].name,clock,window,greedy,optimum,jointRejected:optimum.minR>R};
 }
-module.exports={paths,orthography,primePad,stats,enc,prepare,census,solve,checks,run};
+
+// Exact lag-rate optimization with a repeat budget. A reverse repeat-distance
+// potential makes the forward resource the excess above the global optimum,
+// rather than the entire repeat budget; all reduced edge costs are nonnegative.
+function solveJoint(words,pad,n,budget,witness=true){
+ const m=words.length,preMax=new Int32Array(m+1),preCap=new Int32Array(m+1),preF=new Int32Array(m+1);
+ for(let i=0;i<m;i++){preMax[i+1]=preMax[i]+words[i].max;preCap[i+1]=preCap[i]+words[i].cap;preF[i+1]=preF[i]+words[i].f;}
+ const D=preMax[m]-n;if(D<0||D>preCap[m])return null;
+ const width=(D+1)*30,idx=(c,h)=>30*c+h,range=i=>[Math.max(0,D-(preCap[m]-preCap[i])),Math.min(D,preCap[i])];
+ const BIG=65535,reverse=Array.from({length:m+1},()=>{const a=new Uint16Array(width);a.fill(BIG);return a;});
+ for(let h=0;h<30;h++)reverse[m][idx(D,h)]=0;
+ function options(i,c,fn){
+   const word=words[i],[lo,hi]=range(i+1),j=preMax[i]-c-preF[i];
+   for(let a=0;a<word.variants.length;a++){
+     const w=word.variants[a],d=c+word.max-w.length;if(d<lo||d>hi)continue;
+     const x=metric(w,pad,j);fn(w,d,x,a);
+   }
+ }
+ for(let i=m-1;i>=0;i--){
+   const dst=reverse[i],next=reverse[i+1],[lo,hi]=range(i);
+   for(let c=lo;c<=hi;c++){
+     const by=new Uint16Array(29);by.fill(BIG);
+     options(i,c,(w,d,x)=>{const z=next[idx(d,x.last)];if(z!==BIG)by[x.first]=Math.min(by[x.first],z+x.r);});
+     let best=BIG,second=BIG,arg=-1;
+     for(let f=0;f<29;f++){const v=by[f];if(v<best){second=best;best=v;arg=f;}else if(v<second)second=v;}
+     if(best===BIG)continue;
+     for(let h=0;h<30;h++)dst[idx(c,h)]=Math.min(h===arg?second:best,h<29&&by[h]!==BIG?by[h]+1:BIG);
+   }
+ }
+ const minR=reverse[0][idx(0,29)];if(minR===BIG||minR>budget)return {minR,feasible:false};
+ const E=budget-minR,stride=E+1,S=width*stride,BASE=m+1,NEG=-1e15;
+ const at=(c,h,e)=>idx(c,h)*stride+e,empty=()=>{const a=new Float64Array(S);a.fill(NEG);return a;};
+ let dp=empty();dp[at(0,29,0)]=0;
+ function step(old,i){
+   const dst=empty(),[lo,hi]=range(i),v=reverse[i],vn=reverse[i+1];
+   for(let c=lo;c<=hi;c++){
+     let active=false;for(let h=0;h<30&&!active;h++)for(let e=0;e<=E;e++)if(old[at(c,h,e)]!==NEG){active=true;break;}
+     if(!active)continue;
+     options(i,c,(w,d,x,a)=>{
+       const z=vn[idx(d,x.last)];if(z===BIG)return;
+       const reward=(O*x.lag-L*x.slots)*BASE-Number(a!==0);
+       for(let h=0;h<30;h++){
+         const v0=v[idx(c,h)];if(v0===BIG)continue;
+         const excess=x.r+Number(h===x.first)+z-v0;
+         A(excess>=0,"negative reduced repeat cost");if(excess>E)continue;
+         const src=at(c,h,0),dest=at(d,x.last,excess);
+         for(let e=0;e<=E-excess;e++){const u=old[src+e];if(u!==NEG&&u+reward>dst[dest+e])dst[dest+e]=u+reward;}
+       }
+     });
+   }
+   return dst;
+ }
+ const block=48,checkpoints=new Map([[0,dp]]);
+ for(let i=0;i<m;i++){dp=step(dp,i);if(witness&&(i+1)%block===0)checkpoints.set(i+1,dp);}
+ const frontier=[];let best=NEG,h=-1,e=-1;
+ for(let q=0;q<=E;q++){
+   let z=NEG,hh=-1;for(let k=0;k<29;k++)if(dp[at(D,k,q)]>z){z=dp[at(D,k,q)];hh=k;}
+   if(z===NEG){frontier.push({repeats:minR+q,feasible:false});continue;}
+   const surplus=Math.ceil(z/BASE);frontier.push({repeats:minR+q,feasible:true,maxRateSurplus:surplus,minChangesAtSurplus:surplus*BASE-z});
+   if(z>best){best=z;h=hh;e=q;}
+ }
+ A(best!==NEG,"reverse reachable but forward empty");
+ const surplus=Math.ceil(best/BASE),changes=surplus*BASE-best,R=minR+e;
+ if(!witness)return {minR,feasible:true,frontier,maxRateSurplus:surplus,changes,repeats:R};
+ const chosen=new Array(m);let c=D;
+ for(let end=m;end>0;){
+   const start=Math.floor((end-1)/block)*block,seq=[checkpoints.get(start)];
+   for(let i=start;i<end;i++)seq.push(step(seq.at(-1),i));
+   for(let i=end-1;i>=start;i--){
+     const word=words[i],prior=seq[i-start],value=seq[i-start+1][at(c,h,e)];let found=null;
+     for(let a=0;a<word.variants.length;a++){
+       const w=word.variants[a],p=c-word.max+w.length;if(p<0||p>D)continue;
+       const x=metric(w,pad,preMax[i]-p-preF[i]);if(x.last!==h)continue;
+       const reward=(O*x.lag-L*x.slots)*BASE-Number(a!==0);
+       for(let last=0;last<30;last++){
+         const v=reverse[i][idx(p,last)];if(v===BIG)continue;
+         const ex=x.r+Number(last===x.first)+reverse[i+1][idx(c,h)]-v;
+         if(ex<0||ex>e)continue;
+         const z=prior[at(p,last,e-ex)];if(z!==NEG&&z+reward===value){found={w,p,last,e:e-ex};break;}
+       }
+       if(found)break;
+     }
+     A(found,"joint witness backtrack "+i);chosen[i]=found.w;c=found.p;h=found.last;e=found.e;
+   }
+   end=start;
+ }
+ A(c===0&&h===29&&e===0,"joint witness initial");
+ const metrics=stats(enc(chosen,pad)),expanded=chosen.flatMap((w,i)=>w.join()===words[i].variants[0].join()?[]:[{i,latin:words[i].w,greedy:words[i].variants[0],chosen:w}]);
+ A(metrics.n===n&&metrics.repeats===R&&metrics.rateSurplus===surplus&&expanded.length===changes,"joint replay");
+ return {minR,feasible:true,frontier,maxRateSurplus:surplus,changes,repeats:R,metrics,expanded,witness:chosen.map(w=>w.join(","))};
+}
+function jointChecks(gp){
+ const {make}=orthography(gp),sets=[["THING","THAT","DEATH","FOLLOWING"],["IO","AE","WEALTH","NOTHING"],["F","AFFECTION","YOURSELF","CIRCUMFERENCE"]];
+ const primes=primePad(100),pads=[j=>welcome[j%8],j=>primes[j]];let count=0;
+ for(const ws of sets){const words=ws.map(make),min=words.reduce((s,w)=>s+w.min,0),max=words.reduce((s,w)=>s+w.max,0);
+   for(const pad of pads){const all=[];
+     function walk(i,chosen,changes){if(i===words.length){all.push({...stats(enc(chosen,pad)),changes});return;}
+       words[i].variants.forEach((w,a)=>walk(i+1,[...chosen,w],changes+Number(a!==0)));
+     }walk(0,[],0);
+     for(let n=min;n<=max;n++)for(let budget=0;budget<=4;budget++){
+       const rows=all.filter(x=>x.n===n&&x.repeats<=budget).sort((a,b)=>b.rateSurplus-a.rateSurplus||a.changes-b.changes);
+       const x=solveJoint(words,pad,n,budget,true);
+       A(Boolean(rows.length)===x.feasible,"tiny joint feasibility");
+       if(rows.length)A(rows[0].rateSurplus===x.maxRateSurplus&&rows[0].changes===x.changes,"tiny joint optimum");
+       count++;
+     }
+   }
+ }
+ return count;
+}
+function slotBounds(words,n){
+ const max=words.reduce((s,w)=>s+w.max,0),D=max-n;
+ const maxSlots=words.reduce((s,w)=>s+Math.max(0,w.max-5),0),minSlots=words.reduce((s,w)=>s+Math.max(0,w.min-5),0);
+ return {min:Math.max(minSlots,maxSlots-D),max:Math.min(maxSlots,n),target:O};
+}
+
+module.exports={paths,orthography,primePad,stats,enc,prepare,census,solve,checks,run,solveJoint,jointChecks,slotBounds};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),p=prepare(paths.map(f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8')));
  const censusResult=p.donors.map(d=>({name:d.name,...census(d.words)})),rows=[];
