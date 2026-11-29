@@ -333,3 +333,25 @@ All six complete blind trials passed, with 401/456 observable multipliers recove
 **Decision:** the source-perimeter-as-common-offset / changing common multiplier proposal yields neither a readable nor a predictive spacing-free inverse. This adds a calibrated original search negative to the exact intact-group proof; it does not exclude all unshortlisted alignments under a trigram optimum or all English distributions, and it does not validate the original author operation. No more unselected variants are warranted. No unknown plaintext or authentic key recovered.
 
 [Blind SFT](../sims/lp2_tree_moth_ring_scale_spacingfree_allalign_sft.cjs) · [control0](lp2-tree-moth-ring-scale-spacingfree-allalign-control0.json) · [control1](lp2-tree-moth-ring-scale-spacingfree-allalign-control1.json) · [control2](lp2-tree-moth-ring-scale-spacingfree-allalign-control2.json) · [control3](lp2-tree-moth-ring-scale-spacingfree-allalign-control3.json) · [control4](lp2-tree-moth-ring-scale-spacingfree-allalign-control4.json) · [control5](lp2-tree-moth-ring-scale-spacingfree-allalign-control5.json) · [original](lp2-tree-moth-ring-scale-spacingfree-allalign-original.json). Run the SFT separately as `node sims/lp2_tree_moth_ring_scale_spacingfree_allalign_sft.cjs control0` through `control5`; open `original` only after calibration. All six and original executed in connected V8 on canonical repo inputs; no independent standalone Node/CI run claimed.
+
+## Three-track spacing-free zero-offset multiplicative inverse (Agent 50, 2026-11-29)
+
+The two-page intact-word multiplicative attack above required at least four OOV words. That does not rule out a shared scale if segmentation is wrong. The distinct three-track perimeter-offset attack used a conjectural p50 additive term. Here remove that extra assumption: for physical p32 (121 runes), p53 (179), and p55 (76, including incoming carry), test all 46 × 104 = 4,784 forward contiguous placements of the full p55 in the other two pages. At each position, C[j,i] = k[i] P[j,i] mod 29, k[i] an unrestricted shared nonzero scale. Zero is a genuine zero, not a skip; no affine offset, reversal, word-boundary constraint or F hold. The common tree/emblem art motivates the comparison but does not establish the arithmetic.
+
+Transfer the existing perimeter receiver, using the same 374,413-rune training corpus (first 65% of three literary donors plus solved-native non-PARABLE), one zero-offset schedule and a fresh seed 0x29507913. Exact bigram marginal ranks all 4,784 prefix alignments; exact trigram marginal reranks the best 128, using only the first 48 positions. Compare shared-scale and independently varying-scale likelihoods with the same observed zero masks. The last 28 positions are withheld until alignment selection. Exact tetragram Viterbi reconstructs the three strings and all 76 scales and checks reencryption. The alignment search is not exhaustive at trigram order.
+
+Gate before original: at least five of six controls select the hidden alignment, have positive full and held shared/independent log BF, recover at least 70% of observable keys, and have negative rival held BF. Fresh controls use hidden placements, independent random scales, and GP29 donors from the 70–94% portions outside training.
+
+| Trial | Correct alignment | Recovered scale | Shared prefix | Shared full | Shared held | Independent rival held |
+|---|---|---:|---:|---:|---:|---:|
+| 0 | yes | 61/76 | 29.315 | 34.351 | 5.035 | -4.089 |
+| 1 | yes | 74/76 | 19.473 | 41.859 | 22.385 | -6.567 |
+| 2 | no | n/a | 2.559 | -10.094 | -12.653 | -6.193 |
+| 3 | yes | 76/76 | 15.313 | 27.060 | 11.747 | -5.952 |
+| 4 | yes | 73/76 | 15.221 | 32.507 | 17.286 | -13.955 |
+| 5 | yes | 75/76 | 16.227 | 23.638 | 7.411 | -9.382 |
+| Original | unknown | unknown | +4.141 | −7.706 | −11.848 | n/a |
+
+Five of six pass; trial 2 fails because its true alignment ranks 476th at bigram order and is outside the trigram shortlist. This is a limited calibration, not an all-key rejection. The original winner selects p32 start13 and p53 start4, zero-based. The 28-position continuation strongly disfavors sharing (log BF −11.847501); the candidate strings are not coherent despite exact replay. The selected original prefix is weaker than all five successful controls. No recovered plaintext or authentic scale. Decision: deprioritize the ordinary zero-offset shared scale under these alignments and model; do not claim that every segmentation, alternate transformation or noncontiguous alignment is excluded. No additional p50 key sweep is justified.
+
+Reproduce: `node sims/lp2_tree_moth_triple_scale_spacingfree_allalign_sft.cjs control0` through `control5`, then `original`. [Receiver](../sims/lp2_tree_moth_triple_scale_spacingfree_allalign_sft.cjs) · [measured summary](lp2-tree-moth-triple-scale-spacingfree-output.json). All six controls and original were executed via connected V8 on the fetched canonical files. Standalone Node/CI was not independently run.

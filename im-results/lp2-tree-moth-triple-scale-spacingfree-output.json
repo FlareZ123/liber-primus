@@ -1,0 +1,312 @@
+{
+  "trainRunes": 374413,
+  "controls": [
+    {
+      "trial": 0,
+      "trueOffsets": [
+        28,
+        61
+      ],
+      "ranks": [
+        203,
+        13,
+        1
+      ],
+      "correct": 61,
+      "plainCorrect": [
+        61,
+        61,
+        61
+      ],
+      "positive": {
+        "prefix": 29.315326011163393,
+        "full": 34.35064588512898,
+        "held": 5.035319873965591
+      },
+      "negative": {
+        "prefix": 5.463187416799599,
+        "full": 1.3742398027559375,
+        "held": -4.088947614043661
+      },
+      "donorOffsets": [
+        172349,
+        39519,
+        270153
+      ],
+      "passed": true
+    },
+    {
+      "trial": 1,
+      "trueOffsets": [
+        10,
+        50
+      ],
+      "ranks": [
+        31,
+        3,
+        1
+      ],
+      "correct": 74,
+      "plainCorrect": [
+        74,
+        74,
+        75
+      ],
+      "positive": {
+        "prefix": 19.473356042640717,
+        "full": 41.85883181126326,
+        "held": 22.38547576862254
+      },
+      "negative": {
+        "prefix": 7.035462846719099,
+        "full": 0.4686931829118066,
+        "held": -6.5667696638072925
+      },
+      "donorOffsets": [
+        170993,
+        37781,
+        238275
+      ],
+      "passed": true
+    },
+    {
+      "trial": 2,
+      "trueOffsets": [
+        26,
+        3
+      ],
+      "ranks": [
+        2819,
+        476,
+        0
+      ],
+      "correct": null,
+      "plainCorrect": null,
+      "positive": {
+        "prefix": 2.559074140688722,
+        "full": -10.094296943382119,
+        "held": -12.65337108407084
+      },
+      "negative": {
+        "prefix": 5.244928738806323,
+        "full": -0.9485380442320093,
+        "held": -6.193466783038332
+      },
+      "donorOffsets": [
+        203016,
+        38166,
+        248413
+      ],
+      "passed": false
+    },
+    {
+      "trial": 3,
+      "trueOffsets": [
+        19,
+        83
+      ],
+      "ranks": [
+        252,
+        2,
+        1
+      ],
+      "correct": 76,
+      "plainCorrect": [
+        76,
+        76,
+        76
+      ],
+      "positive": {
+        "prefix": 15.313317554015953,
+        "full": 27.059937114911122,
+        "held": 11.74661956089517
+      },
+      "negative": {
+        "prefix": 3.5009118964122763,
+        "full": -2.451432239720134,
+        "held": -5.95234413613241
+      },
+      "donorOffsets": [
+        180547,
+        34305,
+        274409
+      ],
+      "passed": true
+    },
+    {
+      "trial": 4,
+      "trueOffsets": [
+        26,
+        29
+      ],
+      "ranks": [
+        157,
+        5,
+        1
+      ],
+      "correct": 73,
+      "plainCorrect": [
+        73,
+        73,
+        73
+      ],
+      "positive": {
+        "prefix": 15.22141839254931,
+        "full": 32.507244866121596,
+        "held": 17.285826473572286
+      },
+      "negative": {
+        "prefix": 4.690405979092191,
+        "full": -9.26446618992179,
+        "held": -13.954872169013981
+      },
+      "donorOffsets": [
+        182491,
+        39772,
+        230841
+      ],
+      "passed": true
+    },
+    {
+      "trial": 5,
+      "trueOffsets": [
+        34,
+        79
+      ],
+      "ranks": [
+        283,
+        29,
+        1
+      ],
+      "correct": 75,
+      "plainCorrect": [
+        75,
+        75,
+        75
+      ],
+      "positive": {
+        "prefix": 16.22665371062368,
+        "full": 23.63784679514515,
+        "held": 7.4111930845214715
+      },
+      "negative": {
+        "prefix": 7.334318627778316,
+        "full": -2.0475925679512557,
+        "held": -9.381911195729572
+      },
+      "donorOffsets": [
+        187789,
+        36175,
+        269929
+      ],
+      "passed": true
+    }
+  ],
+  "actual": {
+    "candidates": 4784,
+    "shortlists": [
+      4784,
+      128
+    ],
+    "selected": {
+      "s": 0,
+      "a": 13,
+      "b": 4,
+      "u": 2.797614303133535,
+      "v": 5.877349091552958,
+      "w": 4.14141494339583
+    },
+    "scores": {
+      "prefix": 4.14141494339583,
+      "full": -7.706086303062193,
+      "held": -11.847501246458023
+    },
+    "margin": 0.8807512955587526,
+    "decode": {
+      "score": -558.4903472796545,
+      "key": [
+        25,
+        3,
+        27,
+        27,
+        7,
+        7,
+        11,
+        4,
+        2,
+        15,
+        4,
+        9,
+        23,
+        23,
+        3,
+        2,
+        14,
+        11,
+        5,
+        15,
+        5,
+        9,
+        12,
+        8,
+        19,
+        12,
+        9,
+        13,
+        14,
+        21,
+        13,
+        21,
+        23,
+        27,
+        21,
+        11,
+        28,
+        1,
+        11,
+        18,
+        14,
+        24,
+        23,
+        23,
+        16,
+        28,
+        6,
+        6,
+        28,
+        18,
+        13,
+        9,
+        4,
+        4,
+        5,
+        13,
+        25,
+        4,
+        24,
+        13,
+        15,
+        1,
+        6,
+        25,
+        17,
+        8,
+        1,
+        12,
+        1,
+        14,
+        20,
+        21,
+        22,
+        15,
+        6,
+        17
+      ],
+      "latin": [
+        "OTWESEPLERTHEINSUFFERMIRATONMEFRUTHDOESCWISHOWSODIGSTERYJAISEUNCHALLJHUNGRPATHYIE",
+        "HICHTHEHATSALUMNIASITWASHACSENWEEDYOULDYOUNDOSENCYWHIMOUEUEDAYANYIFLEFATTUSAUF",
+        "THECAUIALEAUOLUMEFRESIGRIPOFHOLETTHEREONISITOFTHEHATHOUUOLETOBEOBEWSINTHEIRCULARCOR"
+      ]
+    }
+  }
+}
