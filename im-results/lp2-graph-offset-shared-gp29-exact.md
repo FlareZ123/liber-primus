@@ -43,3 +43,32 @@ Reject this specific source map as shared direct GP29 additive/reflected absolut
 - [original plus](lp2-graph-offset-shared-gp29-original-plus.json), [original minus](lp2-graph-offset-shared-gp29-original-minus.json)
 
 Do not optimize additional offsets in response to this negative without an independent source constraint. Reuse exact evidence/posterior transfer for new source-selected alignments.
+
+## All-permutation generalization at the same fixed graph addresses (Agent 6, 29 November)
+
+The additive/reflected receiver above restricts each absolute slot to 29 possible shifts. A broader competing hypothesis permits **an arbitrary independent bijective GP29 alphabet at each absolute position**, shared by all pages crossing that position. It contains all affine and additive position maps and any other shared per-slot substitution; it does not assume the unknown key is periodic. Keep the exact same source graph addresses, p0–39 fitting, and p40–55 holdout. This is a direct GP29 model, without per-page alphabets, hidden deletions, transposition, or prior-symbol-dependent maps.
+
+Under independent native unigram plaintext factors, all `(29!)^521` position-alphabet keys can be marginalized exactly by grouping the observed ciphertext labels according to their multiplicities. For counts h(c), the likelihood of the *ordered* ciphertext vector is
+
+```
+P(C) = sum_injective_f product_c p[f(c)]^h(c) / (29)_r
+```
+
+where r is the number of distinct observed ciphertext symbols and (29)_r is a falling factorial. The DP processes native symbols, with one count dimension per distinct positive multiplicity d and m_d labeled ciphertext classes of that size. Assigning a native symbol to a free class of size d contributes (m_d - alreadyAssigned_d)*p^d; skipping the symbol leaves it available for an unseen class. Reverse DP gives exact per-class marginals, including unseen ciphertext. The maximum-product full bijection sorts cipher counts and native probabilities together (ties deterministically broken). The tiny Q=5 independent brute-force enumeration of all 120 permutations gives evidence error 0, posterior error 2.7755575615628914e-16, MAP error 0; the uniform prior gives the independent-uniform likelihood to roundoff. No key shortlist or stochastic optimization is involved.
+
+Train the same unigram prior as the trigram experiment. Positive controls use one fresh contiguous training-disjoint native passage per donor, partitioned into original page lengths, then encrypted with independent shuffled alphabets at the absolute positions. Independent controls have independently uniform printed ciphertext; wrong-map control uses the same encrypted Emerson passage and cyclic next-page address assignment. Fit-only conditional joint held likelihood is logP(A+B)-logP(A)+|B|log29 per slot. Fit–hold equality counts are additionally **exactly key invariant under every shared bijection**. The held MAP plaintext predictions are generated strictly from fit counts, limited to slots with at least 10 fit tracks, and are a genuine inverse attempt (full MAP bijections replay by construction). Results:
+
+| Input | Fit evidence gain (nats) | Held evidence gain (nats) | Equal fit–hold pairs / total | Fit-MAP held runes correct |
+| --- | ---: | ---: | ---: | ---: |
+| control / Gibran / 3301151 | 851.346 | 573.324 | 5275/86240 (0.06117) | 287/3083 |
+| control / Emerson / 3301152 | 761.929 | 604.393 | 5257/86240 (0.06096) | 308/3083 |
+| control / Shakespeare / 3301153 | 794.107 | 520.360 | 5204/86240 (0.06034) | 315/3083 |
+| independent / Gibran / 3301154 | -776.926 | -674.228 | 2902/86240 (0.03365) | 114/3083 |
+| independent / Emerson / 3301155 | -811.591 | -646.622 | 3062/86240 (0.03551) | 114/3083 |
+| independent / Shakespeare / 3301156 | -853.616 | -708.182 | 2932/86240 (0.03400) | 106/3083 |
+| wrongMap / Emerson / 3301152 | -839.789 | -682.707 | 2997/86138 (0.03479) | 90/3027 |
+| original / Gibran / 3301157 | -853.723 | -715.118 | 2921/86240 (0.03387) | unknown |
+
+The original cross-track equality rate is near the independent-uniform reference 1/29=0.03448, while all three native shared-permutation plants have higher equality rates. The original held evidence -715.118 is negative and the three shared native plants are 573.324, 604.393, 520.360 nats. This is evidence against the **entire common direct per-position bijection architecture under this native IID model and fixed offset map**, rather than only against additive/reflected keys. It is not an impossibility theorem for arbitrary plaintext, another alphabet register, distinct page-private maps, or another clock. Unigram-only permutation MAP is intentionally weaker at actual key recovery than the earlier trigram additive inverse. Do not interpret its original candidate maps as authentic plaintext. No unknown original plaintext or key established.
+
+Reproduction: `node sims/lp2_graph_offset_shared_permutation_sft.cjs` ([code](../sims/lp2_graph_offset_shared_permutation_sft.cjs), [full results](lp2-graph-offset-shared-permutation-output.json)). The exact fetched blobs and all per-slot fit-only maps, evidence, supported predictions and counts are in the JSON. Computational core executed in connected V8; standalone CLI wrapper not independently run.
