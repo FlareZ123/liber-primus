@@ -1,0 +1,105 @@
+{
+  "scope": "Executed measurements; no original value fit",
+  "boundPrecommit": "0de01e0b71ed6fed4a7a843a8ab4c00a198ea705",
+  "patternPrecommit": "ffc1e57d50c663546201b16ca65541765978e6bd",
+  "controls": {
+    "boundChecks": 400,
+    "seedTrials": 16025,
+    "exactRelaxed": 396,
+    "patternChecks": 2400,
+    "knownSeedPass": 800,
+    "wrongTargets": 1600
+  },
+  "donors": [
+    {
+      "name": "emerson",
+      "windows": 310128,
+      "continuousMin": {
+        "8": 505,
+        "13": 496,
+        "64": 434
+      },
+      "chapterMin": {
+        "8": 438,
+        "13": 381,
+        "64": 39
+      },
+      "pageMin": {
+        "8": 95,
+        "13": 7,
+        "64": 4
+      },
+      "chapterCountSurvivors64": 0,
+      "pageCountSurvivors64": 6377,
+      "pagePatternSurvivors64": 0,
+      "p19IndependentWindows": 322813,
+      "p19IndependentSurvivors": 0
+    },
+    {
+      "name": "gibran",
+      "windows": 49741,
+      "continuousMin": {
+        "8": 497,
+        "13": 494,
+        "64": 418
+      },
+      "chapterMin": {
+        "8": 409,
+        "13": 355,
+        "64": 36
+      },
+      "pageMin": {
+        "8": 87,
+        "13": 4,
+        "64": 2
+      },
+      "chapterCountSurvivors64": 0,
+      "pageCountSurvivors64": 5141,
+      "pagePatternSurvivors64": 0,
+      "p19IndependentWindows": 62426,
+      "p19IndependentSurvivors": 0
+    },
+    {
+      "name": "shakespeare",
+      "windows": 204689,
+      "continuousMin": {
+        "8": 467,
+        "13": 460,
+        "64": 389
+      },
+      "chapterMin": {
+        "8": 385,
+        "13": 328,
+        "64": 30
+      },
+      "pageMin": {
+        "8": 81,
+        "13": 5,
+        "64": 1
+      },
+      "chapterCountSurvivors64": 0,
+      "pageCountSurvivors64": 22818,
+      "pagePatternSurvivors64": 0,
+      "p19IndependentWindows": 217374,
+      "p19IndependentSurvivors": 0
+    }
+  ],
+  "p19": {
+    "len": 271,
+    "repeatOffsets": [
+      18,
+      45,
+      110,
+      151,
+      212
+    ],
+    "repeatValues": [
+      3,
+      19,
+      8,
+      7,
+      23
+    ]
+  },
+  "originalWithinRepeats": 86
+}
