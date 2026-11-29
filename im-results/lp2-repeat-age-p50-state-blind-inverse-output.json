@@ -1,0 +1,621 @@
+{
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "blob": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-grid-256.json",
+      "blob": "2550eae357442912220e05dc51147523a61dd75a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "blob": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "blob": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "blob": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "result": {
+    "N": 12956,
+    "postEventRunes": 12833,
+    "training": 30000,
+    "original": {
+      "shared": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          30,
+          662
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 6305,
+            "score": -4.541268516249017,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plain": "O-S-OE-A-M-R-J-M-C-W-A-B-R-F-EA-R-W-U-EO-IA-O-J-EA-P-S-W-J-E-AE-I-U-P-A-R-AE-H-E-AE-U-S-IA-EA-F-TH-P-C-I-EO-J-C-R-TH-T-EO-P-X-EA-IA-P-G-AE-A-W-W-I-W-C-NG-D-N-T-N-Y-H-I-Y-G-H-H-O-C-D-D-H-C-E-X-TH-S-TH-N-OE-OE-I-EO-H-J-P-N-I"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 6478,
+            "score": -4.519618424165669,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plain": "E-X-S-EA-R-P-B-R-B-P-M-X-Y-R-L-E-T-I-X-G-R-P-TH-P-NG-P-EO-I-EA-J-H-X-TH-TH-P-U-G-R-Y-F-I-AE-P-TH-P-R-AE-O-I-E-S-D-T-R-R-D-B-IA-W-H-EA-M-EA-EO-EA-J-U-G-OE-AE-N-L-C-Y-T-EA-B-TH-F-T-NG-G-A-AE-EO"
+            }
+          }
+        ]
+      },
+      "eventH": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          32,
+          853
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 6196,
+            "score": -4.571563284561653,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plain": "O-TH-EA-IA-T-AE-J-Y-P-P-X-C-X-F-EA-IA-TH-AE-E-EO-I-O-S-EO-U-W-J-N-W-EA-U-NG-R-C-AE-H-E-TH-U-S-L-EA-F-TH-A-M-U-D-AE-R-P-D-I-NG-X-EO-P-EO-X-I-NG-C-R-R-X-X-R-W-EO-C-T-H-J-L-C-S-I-X-OE-G-C-O-NG-J-H-OE-EA-O-G-Y-AE-D-W-P-U-H-J-E-T-P"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 5689,
+            "score": -4.5397346501171985,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plain": "A-W-EA-J-O-W-AE-M-EA-NG-N-A-Y-B-OE-T-G-X-EO-S-A-C-J-P-NG-P-B-M-D-OE-T-AE-G-G-L-M-G-P-X-F-D-I-P-L-Y-AE-J-B-I-S-OE-X-AE-EO-B-D-P-NG-W-H-EA-R-X-R-C-M-R-E-A-OE-Y-OE-D-S-EO-Y-J-I-F-T-D-B-AE-H-D"
+            }
+          }
+        ]
+      },
+      "eventL": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          35,
+          1024
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 6305,
+            "score": -4.546614546282818,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plain": "S-B-E-X-F-R-IA-T-I-OE-N-G-M-E-AE-J-Y-IA-W-Y-Y-J-U-IA-F-W-D-E-AE-R-B-NG-A-TH-H-R-H-EA-S-AE-D-TH-C-B-H-O-T-AE-N-TH-EA-W-D-C-J-EA-TH-P-P-G-AE-TH-N-G-OE-X-R-E-NG-U-OE-P-I-NG-P-N-P-EO-I-OE-N-H-A-G-S-I-C-W-L-X-D-J-W-J-O-F-IA-E-G-N"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 6237,
+            "score": -4.543547466922331,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plain": "Y-R-S-EA-T-B-B-AE-NG-M-U-TH-A-L-EO-TH-F-A-X-A-I-I-NG-B-N-NG-AE-TH-J-L-F-P-E-W-J-EA-B-J-O-F-I-X-T-L-R-C-D-N-EO-B-B-B-TH-R-Y-EA-O-TH-G-S-L-B-EA-EO-X-EO-W-F-L-S-J-TH-M-S-EO-W-TH-P-R-U-C-L-X-X-EO"
+            }
+          }
+        ]
+      },
+      "eventHL": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          55,
+          1236
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 5736,
+            "score": -4.55163575673107,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plain": "C-B-TH-W-EA-OE-IA-Y-C-W-IA-R-OE-E-F-A-E-W-A-A-C-P-A-H-IA-W-J-E-IA-J-TH-W-D-TH-H-TH-H-X-AE-F-G-EA-G-R-H-O-T-C-TH-M-I-T-L-Y-P-W-NG-EA-P-G-AE-TH-OE-G-OE-EA-X-B-TH-U-OE-H-J-L-IA-T-NG-EA-T-L-S-O-NG-EA-F-W-S-EO-L-X-D-X-I-I-F-H-J-D-N-OE"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 5347,
+            "score": -4.542327616144311,
+            "truthScore": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plain": "E-X-AE-X-D-P-N-U-D-NG-B-IA-Y-R-L-E-A-H-G-D-T-AE-TH-P-U-P-EO-TH-P-X-C-U-G-G-L-R-Y-O-M-B-T-W-P-G-EO-M-E-EA-NG-I-N-D-E-T-EA-N-W-OE-H-F-F-E-X-H-T-AE-AE-I-IA-J-Y-OE-X-U-C-P-TH-P-M-O-NG-R-T-F-U"
+            }
+          }
+        ]
+      }
+    },
+    "plants": {
+      "shared": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            325,
+            662
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6305,
+              "score": -2.7611847018796354,
+              "truthScore": -2.6697000601906526,
+              "correct": 6025,
+              "first": {
+                "start": 6651,
+                "plain": "O-R-IA-L-A-N-U-S-N-O-S-I-R-Y-E-T-O-F-T-W-H-E-N-B-L-O-W-S-H-A-U-E-M-A-D-E-M-E-S-T-A-Y-I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-O-U-S-O-O-TH-E-D-N-O-T-TH-E-R-E-F-O-R-E-H-U-R-T-N-O-T-B-U-T-Y-O-U-R-P-EO-P-L-E-I-L-O-U-E"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 6478,
+              "score": -2.9728412078153794,
+              "truthScore": -2.6826690552273127,
+              "correct": 5600,
+              "first": {
+                "start": 123,
+                "plain": "O-R-S-H-I-P-S-M-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-A-S-M-O-R-E-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-H-E-R-E-I-S-H-E-W-O-U-N-D-E-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            331,
+            662
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6305,
+              "score": -2.7630934235146376,
+              "truthScore": -2.657627110288818,
+              "correct": 5995,
+              "first": {
+                "start": 6651,
+                "plain": "A-R-E-I-N-C-E-S-S-A-N-T-A-N-D-A-L-L-W-O-R-L-D-L-Y-R-E-L-A-T-IA-N-S-H-A-NG-U-E-R-Y-L-O-O-S-E-L-Y-A-B-O-U-T-H-I-M-B-E-C-O-M-NG-A-S-I-T-W-E-R-E-A-T-R-A-N-S-P-A-R-E-N-T-F-L-U-I-D-M-E-M-B-R-A-N-E-TH-R-O-U-G-H"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 6478,
+              "score": -2.9174588045340437,
+              "truthScore": -2.6490362869278368,
+              "correct": 5614,
+              "first": {
+                "start": 123,
+                "plain": "W-E-A-R-E-P-R-I-C-C-E-D-A-N-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U"
+              }
+            }
+          ]
+        }
+      ],
+      "eventH": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            441,
+            853
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6196,
+              "score": -2.9895103302899466,
+              "truthScore": -2.6699241315743585,
+              "correct": 5220,
+              "first": {
+                "start": 6651,
+                "plain": "O-R-IA-L-A-N-U-S-N-O-S-I-R-Y-E-T-O-F-T-W-H-E-N-B-L-O-W-S-H-A-U-E-M-A-D-E-M-E-S-T-A-Y-I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-O-U-S-O-O-TH-E-D-N-O-T-TH-E-R-E-F-O-R-E-H-U-R-T-N-O-T-B-U-T-Y-O-U-R-P-EO-P-L-E-I-L-O-U-E"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 5689,
+              "score": -2.9112577602994443,
+              "truthScore": -2.69362677890091,
+              "correct": 5070,
+              "first": {
+                "start": 123,
+                "plain": "O-R-S-H-I-P-S-M-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-A-S-M-O-R-E-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-H-E-R-E-I-S-H-E-W-O-U-N-D-E-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            408,
+            853
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6196,
+              "score": -3.0222515761037507,
+              "truthScore": -2.6566576452656983,
+              "correct": 5068,
+              "first": {
+                "start": 6651,
+                "plain": "A-R-E-I-N-C-E-S-S-A-N-T-A-N-D-A-L-L-W-O-R-L-D-L-Y-R-E-L-A-T-IA-N-S-H-A-NG-U-E-R-Y-L-O-O-S-E-L-Y-A-B-O-U-T-H-I-M-B-E-C-O-M-NG-A-S-I-T-W-E-R-E-A-T-R-A-N-S-P-A-R-E-N-T-F-L-U-I-D-M-E-M-B-R-A-N-E-TH-R-O-U-G-H"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 5689,
+              "score": -2.8839830470838534,
+              "truthScore": -2.649870670406364,
+              "correct": 5009,
+              "first": {
+                "start": 123,
+                "plain": "W-E-A-R-E-P-R-I-C-C-E-D-A-N-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U"
+              }
+            }
+          ]
+        }
+      ],
+      "eventL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            452,
+            1024
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6305,
+              "score": -2.987856661391008,
+              "truthScore": -2.6697000601906526,
+              "correct": 5373,
+              "first": {
+                "start": 6651,
+                "plain": "O-R-IA-L-A-N-U-S-N-O-S-I-R-Y-E-T-O-F-T-W-H-E-N-B-L-O-W-S-H-A-U-E-M-A-D-E-M-E-S-T-A-Y-I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-O-U-S-O-O-TH-E-D-N-O-T-TH-E-R-E-F-O-R-E-H-U-R-T-N-O-T-B-U-T-Y-O-U-R-P-EO-P-L-E-I-L-O-U-E"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 6237,
+              "score": -3.0508141857345783,
+              "truthScore": -2.6860556069447963,
+              "correct": 5198,
+              "first": {
+                "start": 123,
+                "plain": "O-R-S-H-I-P-S-M-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-A-S-M-O-R-E-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-H-E-R-E-I-S-H-E-W-O-U-N-D-E-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            455,
+            1024
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 6305,
+              "score": -2.958106915361562,
+              "truthScore": -2.657627110288818,
+              "correct": 5399,
+              "first": {
+                "start": 6651,
+                "plain": "A-R-E-I-N-C-E-S-S-A-N-T-A-N-D-A-L-L-W-O-R-L-D-L-Y-R-E-L-A-T-IA-N-S-H-A-NG-U-E-R-Y-L-O-O-S-E-L-Y-A-B-O-U-T-H-I-M-B-E-C-O-M-NG-A-S-I-T-W-E-R-E-A-T-R-A-N-S-P-A-R-E-N-T-F-L-U-I-D-M-E-M-B-R-A-N-E-TH-R-O-U-L-H"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 6237,
+              "score": -2.9902404015185313,
+              "truthScore": -2.647479644740546,
+              "correct": 5113,
+              "first": {
+                "start": 123,
+                "plain": "W-E-A-R-E-P-R-I-C-C-E-D-A-N-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U"
+              }
+            }
+          ]
+        }
+      ],
+      "eventHL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            490,
+            1236
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 5736,
+              "score": -3.137485169126603,
+              "truthScore": -2.6753593679930487,
+              "correct": 4417,
+              "first": {
+                "start": 6651,
+                "plain": "O-R-IA-L-A-N-U-S-J-O-S-I-R-Y-E-T-O-F-T-W-H-E-N-B-L-O-W-S-H-A-U-E-M-A-D-E-M-E-S-T-A-Y-I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-I-U-S-O-O-TH-M-N-N-O-T-TH-R-R-E-F-O-R-E-H-U-R-T-N-O-T-B-U-T-Y-E-TH-EA-G-G-TH-D-E-I-C-O-U-E"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 5347,
+              "score": -3.358542251603961,
+              "truthScore": -2.6963525529600276,
+              "correct": 3655,
+              "first": {
+                "start": 123,
+                "plain": "O-R-S-H-I-P-S-M-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-A-S-M-O-R-E-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-A-E-R-O-T-C-H-E-W-O-U-N-D-E-D-U-O-L-H-C-N-IA-I-TH-E-S-H-O-A-J-T-R-T-W-B-J-I"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "blocks": 86,
+          "split": [
+            43,
+            43
+          ],
+          "agreement": [
+            494,
+            1236
+          ],
+          "folds": [
+            {
+              "total": 6305,
+              "covered": 5736,
+              "score": -3.175656182360522,
+              "truthScore": -2.6477711221236335,
+              "correct": 4366,
+              "first": {
+                "start": 6651,
+                "plain": "A-R-E-I-N-C-E-S-S-A-N-T-A-N-D-A-L-L-W-O-R-L-D-L-Y-R-E-L-A-T-IA-N-S-H-A-NG-U-E-R-Y-L-O-O-S-E-L-Y-A-B-O-U-T-H-I-M-B-E-C-O-M-NG-A-S-I-T-W-E-R-E-A-T-R-A-N-S-P-A-R-E-T-T-F-L-U-I-D-M-E-NG-S-G-O-N-E-TH-R-O-U-E-OE"
+              }
+            },
+            {
+              "total": 6528,
+              "covered": 5347,
+              "score": -3.234879247679376,
+              "truthScore": -2.6423363101994615,
+              "correct": 3779,
+              "first": {
+                "start": 123,
+                "plain": "W-E-A-R-E-P-R-I-C-C-E-D-A-N-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-NG-I-S-E-EO-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-TH-IA-EO-P-TH-E-C-S"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "actual": {
+      "shared": {
+        "blocks": 433,
+        "split": [
+          216,
+          217
+        ],
+        "agreement": [
+          103,
+          130
+        ],
+        "folds": [
+          {
+            "total": 6302,
+            "covered": 6302,
+            "score": -2.6675467778898065,
+            "truthScore": -2.666456235568702,
+            "correct": 6300,
+            "first": {
+              "start": 6885,
+              "plain": "F-E-C-T-S-A-N-D-D-I-S-P-R-O-P-O-R-T-IA-N-I-N-TH-E-B-E-H-A-U-IA-R-O-F-TH-E-O-TH-E-R-H-E-N-C-E-A-R-I-S-E-S-U-R-P-R-I-S-E-E-X-P-O-S-T-U-L-A-T-IA-N-A-N-D-P-A-I-N-Y-E-T-TH-A-T-W-H-I-C-H-D-R-E-W-TH-E-M-T-O-EA"
+            }
+          },
+          {
+            "total": 6645,
+            "covered": 6592,
+            "score": -2.6997000901208894,
+            "truthScore": -2.637667826350094,
+            "correct": 6405,
+            "first": {
+              "start": 920,
+              "plain": "D-J-EA-N-P-A-U-L-R-I-C-H-T-E-R-S-I-G-N-I-F-Y-W-H-E-N-H-E-S-A-I-D-T-O-M-U-S-I-C-A-W-A-Y-A-W-A-Y-TH-O-U-S-P-EA-C-E-S-T-T-O-M-E-O-F-TH-NG-S-W-H-I-C-H-I-N-A-L-L-M-Y-E-N-D"
+            }
+          }
+        ]
+      },
+      "eventHL": {
+        "blocks": 409,
+        "split": [
+          204,
+          205
+        ],
+        "agreement": [
+          250,
+          435
+        ],
+        "folds": [
+          {
+            "total": 6398,
+            "covered": 6266,
+            "score": -2.736531134800273,
+            "truthScore": -2.6670135991791852,
+            "correct": 6052,
+            "first": {
+              "start": 8563,
+              "plain": "E-P-R-O-F-U-S-E-B-EA-U-T-Y-W-I-TH-W-H-I-C-H-TH-E-I-N-S-T-I-N-C-T-S-D-E-C-C-TH-E-N-U-P-T-IA-L-B-O-W-E-R-A-N-D-N-A-T-U-R-E-A-N-D-I-N-T-E-L-L-E-C-T-A-N-D-A-R-T-E-M-U-L-A-T-E-EA-C-H-O-TH"
+            }
+          },
+          {
+            "total": 6545,
+            "covered": 6433,
+            "score": -2.851380214312997,
+            "truthScore": -2.63657919151694,
+            "correct": 5753,
+            "first": {
+              "start": 26,
+              "plain": "TH-A-T-R-EA-S-O-N-TH-E-L-O-U-E-R-N-E-U-E-R-S-E-E-S-P-E-R-S-O-N-A-L-R-E-S-E-M-B-L-A-N-C-E-S-I-N-H-I-S-M-I-S-T-R-E-S-S-T-M-H-E-R-TH-I-N-D-X-I-D-O-H-P-O-O-TH-H-N-T-I-NG-N-EA-R-I-E-N-D-EA-W-S-J-U-OE-G-F-IA-AE-U-X-S"
+            }
+          }
+        ]
+      }
+    },
+    "independent": {
+      "shared": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          19,
+          662
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 6305,
+            "score": -4.55690443209158,
+            "truthScore": -2.6573358851354967,
+            "correct": 217,
+            "first": {
+              "start": 6651,
+              "plain": "T-M-A-U-AE-W-A-C-OE-EA-EO-X-P-C-F-C-A-H-T-J-NG-EO-TH-X-P-TH-W-W-H-B-X-EO-H-H-G-D-J-D-B-I-X-C-EO-I-D-NG-EO-E-F-G-W-B-L-A-EO-B-B-EO-X-N-L-F-TH-M-TH-I-X-F-IA-F-H-E-E-Y-N-J-G-X-I-T-B-U-I-P-F-D-F-L-H-D-Y-J-J-F-J-G-F-T-NG-S"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 6478,
+            "score": -4.5541209580276965,
+            "truthScore": -2.629476256691611,
+            "correct": 236,
+            "first": {
+              "start": 123,
+              "plain": "R-C-C-EA-O-D-Y-D-OE-M-J-W-S-R-TH-P-A-OE-Y-TH-OE-Y-P-R-E-OE-U-EO-EO-R-M-EA-C-T-IA-U-E-B-W-S-E-L-W-L-P-I-A-AE-E-C-E-OE-F-B-X-OE-EA-EO-E-X-O-M-F-T-EA-EO-B-N-B-B-F-S-C-G-L-EO-S-O-S-J-EO-A-I-A-EO"
+            }
+          }
+        ]
+      },
+      "eventHL": {
+        "blocks": 86,
+        "split": [
+          43,
+          43
+        ],
+        "agreement": [
+          48,
+          1236
+        ],
+        "folds": [
+          {
+            "total": 6305,
+            "covered": 5736,
+            "score": -4.512845846837756,
+            "truthScore": -2.655731432701134,
+            "correct": 204,
+            "first": {
+              "start": 6651,
+              "plain": "O-P-L-TH-T-E-E-X-R-R-B-A-H-F-H-AE-D-N-E-OE-I-Y-W-IA-X-P-R-O-D-IA-U-A-X-O-R-M-EA-AE-M-I-T-Y-U-NG-W-NG-OE-NG-U-H-A-O-M-J-T-J-IA-T-H-R-B-EO-AE-IA-J-S-EO-EO-IA-B-X-F-T-H-J-G-O-TH-TH-U-M-EO-P-C-W-IA-Y-D-I-J-IA-N-I-A-AE-IA-D-AE-EA-G"
+            }
+          },
+          {
+            "total": 6528,
+            "covered": 5347,
+            "score": -4.507310909713594,
+            "truthScore": -2.6350412557553544,
+            "correct": 212,
+            "first": {
+              "start": 123,
+              "plain": "TH-S-W-NG-L-E-B-T-U-TH-G-F-AE-I-H-B-D-M-I-I-P-S-Y-M-S-S-P-AE-J-E-X-EO-G-H-W-X-B-H-C-EA-W-O-N-J-AE-S-T-EO-T-AE-L-D-AE-R-G-G-C-OE-X-A-OE-O-I-S-W-O-N-AE-IA-TH-S-T-F-U-T-B-L-D-M-AE-EO-O-EA-T-P"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
