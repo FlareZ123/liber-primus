@@ -1,0 +1,489 @@
+{
+  "sources": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/latin-vulgate-gp-wholewords.txt",
+      "sha": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+    },
+    {
+      "path": "resources/liber-primus/lp1-plaintext-reference.txt",
+      "sha": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d"
+    }
+  ],
+  "banks": [
+    {
+      "name": "Gibran",
+      "length": 62492
+    },
+    {
+      "name": "Shakespeare",
+      "length": 217106
+    },
+    {
+      "name": "Emerson",
+      "length": 321327
+    },
+    {
+      "name": "Latin",
+      "length": 204802
+    },
+    {
+      "name": "solved-editorial",
+      "length": 3158
+    }
+  ],
+  "controls": [
+    {
+      "book": "solved-editorial",
+      "off": 37,
+      "n": 700,
+      "cut": 525,
+      "hits": [
+        {
+          "book": "solved-editorial",
+          "start": 37,
+          "rootCount": 7
+        }
+      ],
+      "held": {
+        "knownEmission": 26,
+        "knownIncrement": 26,
+        "heldTotal": 175,
+        "heldPredicted": 175,
+        "heldCorrect": 175
+      },
+      "rivalCycleFailsAt": 33
+    },
+    {
+      "book": "solved-editorial",
+      "off": 1300,
+      "n": 700,
+      "cut": 525,
+      "hits": [
+        {
+          "book": "solved-editorial",
+          "start": 1300,
+          "rootCount": 11
+        }
+      ],
+      "held": {
+        "knownEmission": 24,
+        "knownIncrement": 24,
+        "heldTotal": 175,
+        "heldPredicted": 175,
+        "heldCorrect": 175
+      },
+      "rivalCycleFailsAt": 23
+    },
+    {
+      "book": "Gibran",
+      "off": 1234,
+      "n": 729,
+      "cut": 546,
+      "hits": [
+        {
+          "book": "Gibran",
+          "start": 1234,
+          "rootCount": 9
+        }
+      ],
+      "held": {
+        "knownEmission": 25,
+        "knownIncrement": 25,
+        "heldTotal": 183,
+        "heldPredicted": 183,
+        "heldCorrect": 183
+      },
+      "rivalCycleFailsAt": 27
+    },
+    {
+      "book": "Shakespeare",
+      "off": 4371,
+      "n": 2407,
+      "cut": 1805,
+      "hits": [
+        {
+          "book": "Shakespeare",
+          "start": 4371,
+          "rootCount": 5
+        }
+      ],
+      "held": {
+        "knownEmission": 27,
+        "knownIncrement": 27,
+        "heldTotal": 602,
+        "heldPredicted": 55,
+        "heldCorrect": 55
+      },
+      "rivalCycleFailsAt": 35
+    }
+  ],
+  "original": [
+    {
+      "lo": 0,
+      "hi": 2,
+      "n": 729,
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 61764,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 59,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 61764,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 60,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 216378,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 70,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 216378,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 72,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 320599,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 77,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 320599,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 77,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 204074,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 62,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 204074,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 60,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": false,
+          "positions": 2430,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 57,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": true,
+          "positions": 2430,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 47,
+          "maxCyclePrefix": 0,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "lo": 16,
+      "hi": 22,
+      "n": 1744,
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 60749,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 63,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 60749,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 66,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 215363,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 72,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 215363,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 72,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 319584,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 81,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 319584,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 77,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 203059,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 62,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 203059,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 55,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": false,
+          "positions": 1415,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 50,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": true,
+          "positions": 1415,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 47,
+          "maxCyclePrefix": 0,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "lo": 40,
+      "hi": 48,
+      "n": 2408,
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 60085,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 57,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 60085,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 60,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 214699,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 70,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 214699,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 72,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 318920,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 79,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 318920,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 77,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 202395,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 56,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 202395,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 58,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": false,
+          "positions": 751,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 50,
+          "maxCyclePrefix": 0,
+          "hits": []
+        },
+        {
+          "book": "solved-editorial",
+          "rev": true,
+          "positions": 751,
+          "pairPass": 0,
+          "cyclePass": 0,
+          "allDiffPass": 0,
+          "maxGatePrefix": 47,
+          "maxCyclePrefix": 0,
+          "hits": []
+        }
+      ]
+    }
+  ]
+}
