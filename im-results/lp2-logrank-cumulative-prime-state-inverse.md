@@ -45,3 +45,28 @@ The unknown incoming state absorbs the donor's absolute prefix origin. Choose tw
 The seven pinned donors are the same Gibran/Shakespeare/Emerson/Crowley I–III/Blake encodings as Agent49's rowchart locator; their exact source lengths are 62492/217106/321327/6958/7059/7484/18355. These scopes use physical visual chapter cuts [0,729,1874,3603,5506,6527,7960,9640,12648,12956], each with its own arbitrary IV and key. No source matches the full book or any entire chapter's transitions. [Original exact output](lp2-affine-prime-state-repeatmask-locator-original.json).
 
 **Decision:** retire the specified compact exponent receiver on the opening and the broader affine-prime-state direct contiguous donor route, even with a private arbitrary rank permutation per chapter. This does not exclude a fresh source, embedded short quotes, other state update, alternate rank clocks, F holds, altered segmentation/order, or another layer. Both exact cores executed in connected V8 on pinned GitHub sources; standalone wrappers not separately run. No authentic unknown plaintext or key.
+
+## Exact extension: completely arbitrary plaintext-dependent increment table
+
+Drop the affine-prime increment restriction. Let (S_{t+1}=S_t+w[P_t]) over GF(29), where all 29 entries of (w) are independent, and retain an arbitrary rank bijection (h) fixing zero, (D_t=h(P_t-S_t)). Every pair of equal ciphertext differences at indices i,j yields the linear necessary equation
+```
+sum_{k=i}^{j-1} w[P_k] = P_j-P_i (mod 29).
+```
+Only consecutive occurrences of each difference are needed. In particular, equal consecutive differences require (w[P_i]=P_{i+1}-P_i); contradictory demands on one rune reject the entire candidate irrespective of the secret state, rank alphabet, or increment table. Remaining equations are solved by GF(29) elimination on donor prefix-count vectors. If a particular solution fails the chart test with unassigned degrees of freedom, the algorithm reports unresolved, not rejection.
+
+[Frozen solver](../sims/lp2_arbitrary_increment_differential_permutation_source_locator_sft.cjs) e521390899ebe13524ce6ddf3f36f004929f6544. 112 controls: 64 random valid witnesses and 48 brute-force checks of three active increment weights. [Independent plant](lp2-arbitrary-increment-differential-locator-plant.json) d14ec49bb8702cee1dfd83f15ce610d1355798b9: unique source offset 18000 among 635692 windows; GF(29) rank26, three unobserved increment entries (12,22,25), exact IV9 and all 29 rank entries recovered.
+
+| Scope | Windows | Consecutive equal differences | Gap-one rejects | Remaining linear rejects | Witnesses | Unresolved |
+|---|---:|---:|---:|---:|---:|---:|
+| Full | 567464 | 436 | 567464 | 0 | 0 | 0 |
+| p0–2 | 635692 | 22 | 635692 | 0 | 0 | 0 |
+| p3–7 | 632780 | 35 | 632780 | 0 | 0 | 0 |
+| p8–14 | 628692 | 61 | 628692 | 0 | 0 | 0 |
+| p15–22 | 627474 | 76 | 627474 | 0 | 0 | 0 |
+| p23–26 | 633648 | 25 | 633648 | 0 | 0 | 0 |
+| p27–32 | 630764 | 47 | 630764 | 0 | 0 | 0 |
+| p33–39 | 629035 | 52 | 629035 | 0 | 0 | 0 |
+| p40–53 | 619739 | 107 | 619739 | 0 | 0 | 0 |
+| p54–55 | 638639 | 11 | 613326 | 25313 | 0 | 0 |
+
+[Original output](lp2-arbitrary-increment-differential-locator-original.json), commit 0c79feb8d9dfb6e0134021c6dd3d1ac0972ffec0. Across 6,243,927 scope-window tests (overlapping, not independent), every donor candidate fails before rank-permutation construction. This excludes direct contiguous reuse of these seven donors over any tested complete chapter or whole-book scope even with independent arbitrary 29-entry increment functions and arbitrary rank permutations. No unresolved cases. The proof does not reject fresh prose, shorter embedded passages, hidden skips, altered ordering or other state laws. No recovered authentic plaintext/key. Core executed in connected V8; standalone wrapper not separately run.
