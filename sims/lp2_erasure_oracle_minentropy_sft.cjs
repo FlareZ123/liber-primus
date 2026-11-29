@@ -68,6 +68,37 @@ function check(base,m,K){
  }
  return n;
 }
+
+// Hölder top-M mass bound for every alpha>1. This is exact weighted
+// forward evaluation on the same oracle lattice, not an extra prior fit.
+function powerPartition(events,K,m,alpha){
+ let w=new Float64Array(m.mod),logZ=0,prev=[];
+ const pi=Float64Array.from(m.pi,x=>x**alpha),B=m.B.map(row=>Float64Array.from(row,x=>x**alpha));
+ for(let t=0;t<events.length;t++){
+   const e=events[t],cs=choices(e,K,m),next=new Float64Array(m.mod);
+   if(t===0){for(const x of cs)next[x.c]=pi[x.p];}
+   else for(const x of cs)for(const y of prev)if(w[y.c]&&edge(y.c,x,K,m,events[t-1].j,e.j))next[x.c]+=w[y.c]*B[y.p][x.p];
+   const z=next.reduce((a,b)=>a+b,0);A(z>0,"power partition zero");logZ+=Math.log(z);
+   for(let c=0;c<next.length;c++)next[c]/=z;w=next;prev=cs;
+ }
+ return logZ;
+}
+function renyi(events,K,m,base){
+ const alphas=[1.01,1.02,1.05,1.1,1.2,1.3,1.5,2,3,4,8,16];
+ const rows=alphas.map(alpha=>{
+   const logZalpha=powerPartition(events,K,m,alpha),logPower=(logZalpha-alpha*base.logZ)/LN2;
+   const H=logPower/(1-alpha);
+   A(H>=base.minEntropyBits-1e-5&&H<=base.shannonEntropyBits+1e-5,"Renyi ordering");
+   return {alpha,entropyBits:H,logPower};
+ });
+ const budgets=base.budgets.map(b=>{
+   let best={alpha:"infinity",log2Upper:b.conditionalSuccessLog2Upper};
+   for(const z of rows){const log2Upper=Math.min(0,(1-1/z.alpha)*(b.bits-z.entropyBits));if(log2Upper<best.log2Upper)best={alpha:z.alpha,log2Upper};}
+   return {bits:b.bits,...best,log10Upper:best.log2Upper*Math.log10(2)};
+ });
+ return {rows,budgets};
+}
+
 function run(raw,base,config){
  const nums=[3299,3298,3296,3294,3288,3278,3258,3222,3152,3038,2838,2472,1820,708,1206,4516],rows=[],checks=[];
  for(const mode of ["delete","silent"]){
@@ -79,13 +110,13 @@ function run(raw,base,config){
      for(const visible of [1883,12956]){
        let z;try{z=base.sender(m.tests[source].slice(offset),K,m,visible,seed);}
        catch(e){if(e.message!=="plant too short")throw e;rows.push({mode,source,offset,seed,K,visible,availablePlaintext:m.tests[source].length-offset,unavailable:"plant too short"});continue;}
-       const result=exact(z.events,K,m);rows.push({mode,source,offset,seed,K,...result});
+       const result=exact(z.events,K,m);rows.push({mode,source,offset,seed,K,...result,renyi:renyi(z.events,K,m,result)});
      }
    }
  }
  return {checks,rows};
 }
-module.exports={exact,brute,choices,edge,check,run};
+module.exports={exact,brute,choices,edge,check,run,powerPartition,renyi};
 if(require.main===module){
  const fs=require("node:fs"),path=require("node:path"),root=path.resolve(__dirname,".."),read=p=>fs.readFileSync(path.join(root,p),"utf8");
  const raw={gp:read("resources/liber-primus/lp2-corpus.json"),gibran:read("resources/control/gibran_prophet_58585.txt"),emerson:read("resources/control/emerson_essays_2944.txt"),shakespeare:read("resources/control/shakespeare_first300k.txt")};
