@@ -46,12 +46,30 @@ const run=function run(raw,tier="textblob",mode="ordinary",slopeSpec="all",wantM
   for(const p of domains[root]){const key=assign(new Int8Array(29).fill(-1),p,0);if(dfs(key,rest,[{j:root,p,s:0}]))break;if(cut)break;}
   return {sat:answer!==null,cut,nodes,tests,witness:answer};
  }
+ // Enumerate compatible partial-chart subsets once rather than restarting
+ // a separate CSP for every subset size. The smallest included anchor is
+ // the gauge root; every support subset has exactly one such root.
+ function solveMax(domains,limit=10000000){
+  let best=0,witness=null,nodes=0,tests=0,cut=false;
+  function dfs(key,after,chosen){
+   if(++nodes>limit){cut=true;return;}
+   if(chosen.length>best){best=chosen.length;witness={key:[...key],chosen:chosen.map(({j,p,s})=>({j,label:p.label,p:p.p,s}))};}
+   if(chosen.length+domains.length-after<=best)return;
+   const allowed=masks(key);
+   for(let j=after;j<domains.length;j++){
+    if(chosen.length+domains.length-j<=best)break;
+    for(const p of domains[j]){tests++;let m=match(p,allowed);while(m){const bit=m&-m,s=31-Math.clz32(bit);m^=bit;dfs(assign(key,p,s),j+1,[...chosen,{j,p,s}]);if(cut||best===domains.length)return;}}
+   }
+  }
+  for(let i=0;i<domains.length;i++){if(domains.length-i<=best)break;for(const p of domains[i]){dfs(assign(new Int8Array(29).fill(-1),p,0),i+1,[{j:i,p,s:0}]);if(cut||best===domains.length)break;}if(cut||best===domains.length)break;}
+  return {maximum:best,witness,nodes,tests,cut};
+ }
  function subsets(n,k){const out=[];function f(i,a){if(a.length===k){out.push(a);return;}for(let j=i;j<=n-(k-a.length);j++)f(j+1,[...a,j]);}f(0,[]);return out;}
  const slopes=slopeSpec==="all"?Array.from({length:28},(_,i)=>i+1):slopeSpec.split(",").map(Number);
  const results=[];
  for(const u of slopes){
   const d=anchors.map(a=>domain(a.c,u));const sizes=d.map(a=>a.length),all=solve(d,anchors.map((_,i)=>i),10000000);let maximum=all.sat?7:null,partial=null,nodes=all.nodes,tests=all.tests,cut=all.cut||false;
-  if(wantMax&&!all.sat&&!cut){for(let k=6;k>=1;k--){let hit=false;for(const sub of subsets(7,k)){const z=solve(d,sub,10000000);nodes+=z.nodes;tests+=z.tests;cut ||= z.cut||false;if(z.sat){partial={subset:sub,...z};maximum=k;hit=true;break;}if(cut)break;}if(hit||cut)break;}if(maximum===null&&!cut)maximum=0;}
+  if(wantMax&&!all.sat&&!cut){const z=solveMax(d);nodes+=z.nodes;tests+=z.tests;cut ||= z.cut;maximum=z.maximum;partial=z.witness;}
   results.push({u,sizes,all,maximum,partial,nodes,tests,cut});
  }
  // Exact mask-versus-naive rotation check. Includes unknown chart entries.
