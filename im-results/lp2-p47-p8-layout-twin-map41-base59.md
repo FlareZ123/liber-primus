@@ -122,6 +122,33 @@ The full-sum radix59 is redundant once prefix18 and suffix41 are fixed. The sign
 
 The prior SFT would throw at `corpus.primes[22]`: the pinned corpus schema exposes `prime`, singular. The independent numerical core executed in connector V8 confirms `corpus.prime[22] === 83`; the corrected SFT includes the broad census and table controls. The standalone Node wrapper was not run in this environment. Source blob identities: transcription 43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7; corpus 054f2a0f780b7d46901acbe3d9bf4f0ac1801165; table 2550eae357442912220e05dc51147523a61dd75a; signed text a0d8bd2d73613e01cd8a2103d5721b2b998ee482.
 
+## Second p47 twin: prospective ordered-state gate and layout-preserving rival (#3573, 29 November)
+
+Original scan 49.jpg (physical p32) has a single blurred upright tree below six lines and a red terminator; scan 64.jpg (p47) has twelve lines between bilateral, horizontally reflected floral margins. Neither the artwork nor the common 4|2 wrap at rune44 supplies a shared directional glyph, matching illustration, independent cipher operand, or a typed value operation. The existing p32 tree's independently registered graphic counterpart is p55, not the p47 frame ([tree study](lp2-p32-p55-blurred-tree-correspondence.md)). The singleton-prefix MAP grammar proposed for p8 cannot be applied to 4|2 or its 2|4 reverse without introducing a new descriptor rule. The solved LP1 originals provide a caution: the identical reclining figure across scans14–16 spans the encrypted second koan (14–15) and clear text (16), so even genuinely repeated artwork does not uniquely fix the local cipher. See [solved-source grammar](lp1-source-grammar-leave-one-control-out.md) and [art reuse](lp1-lp2-illustration-reuse-and-cipher-transfer-gate.md).
+
+Before reading the canonical values of p32/g9 and p47/g10, [issue lock](https://github.com/FlareZ123/liber-primus/issues/3573#issuecomment-7247874201) specified a minimal ordered-state transport prediction: exact geometry transfers an identical complete ordered GP29 vector. The original target is:
+
+- p32/g9: **[21,17,12,27 | 20,24]**
+- p47/g10: **[17,7,27,18 | 22,11]**
+
+Zero of six positions match. Under the same predicate, all 17 unordered LP2 twin pairs are negative; four have one same-position rune, thirteen have none. The three exact LP1 geometry twins (scan3/g40 ↔ scan9/g36; scan4/g14 ↔ scan13/g16; scan10/g8 ↔ scan15/g12) also have zero positional matches. The historical twins span different solved sections and the last two cross encrypted/clear material. Across all 252 six-rune page-local LP2 groups, no two complete ordered vectors are equal, so this direct-state failure is expected under any random assignment of those vectors. It does not reject an independently sourced transformed state, but no such operation has been selected here.
+
+**Direct ordinary-typesetting rival:** a deterministic 10,000-trial conditional layout null preserves the entire original p47 geometry, each other page's exact rune-count line break offsets, complete page-local group-length multiset, and total rune count. Each trial independently permutes the other pages' group lengths, overlays the unchanged line-break offsets, then counts every exact (offset, ordered split) twin. The layout reconstruction reproduces every actual wrap before simulation. Xorshift32 seed 0x8a39d47b; no scores or values enter the null. All 17 pairs are charged, including the favorable p8 and rival p32.
+
+| Observable | Original | Null result |
+| --- | ---: | ---: |
+| Total exact twin pairs | 17 | mean 19.6996; 7,401/10,000 ≥17 |
+| Any pair partner of fixed p47 (count) | 2 | mean 0.2835; 312/10,000 ≥2 |
+| Both conditions above | yes | 287/10,000 |
+| p32 specifically at p47's 44:4,2 geometry | yes | 74/10,000 |
+| Both p47's particular 44:4,2 and 206:1,5 geometries have any partner | yes | 27/10,000 |
+
+The global census is ordinary under this null. The fixed p47 double match is locally unusual, but the specific page, geometry and tested interpretation were discovered before this null; the latter two rows are retrospective conditional diagnostics. The model does not capture glyph widths, punctuation or typesetter decisions and is not an author-intent or discovery-adjusted probability. In particular, none authenticates an operation. Several other original pages also have multiple partners (p2, p17, p20, p36, p42, p48).
+
+**Decision:** retire exact geometry twins as a stand-alone **value-operation selector**. Preserve the p8 MAP41/base59 relation with its existing conditional status; do not infer a new p32 DH/MAP state or extend the same-layout data into a body key. A successor needs an independent clue that specifies the actual value action, ordered operand and receiver before inspecting their outputs. No new unknown plaintext, authenticated key or destination recovered.
+
+Reproduce with `node sims/lp2_geometry_twin_ordered_transport_sft.cjs`. The same numerical core ran against original pinned canonical inputs in connector V8; the standalone filesystem wrapper was not run in this invocation. Source blobs: corpus 054f2a0f780b7d46901acbe3d9bf4f0ac1801165; LP2 transcription 43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7; LP1 canonical 37c96b816495c5f93ca658a01c9918bf92598316. Original 49.jpg and 64.jpg inspected visually; no OCR or claim of independent transcription.
+
 ## Secondary DH23 state consistency
 
 The p8 values also form a dense state packet under the already established DH23 register
@@ -166,7 +193,7 @@ p57 -> p50 -> literal47 -> physical p47
   -> EMERGE / terminal23
 ```
 
-This is a specific candidate navigation relation with a rare conditional packet. Its arithmetic is exact, but the post-discovery selector, ordinal origin, operand grammar and dependent radix do not independently authenticate the intended historical navigation architecture. It still does not tell us how to transform unknown body ciphertext into plaintext. Do not expand it into arbitrary pointer depths, alternate word origins, or new ciphers.
+This is a specific candidate navigation relation with a rare conditional packet. Its arithmetic is exact, but the post-discovery selector, ordinal origin, operand grammar and dependent radix do not independently authenticate the intended historical navigation architecture. It still does not tell us how to transform unknown body ciphertext into plaintext. Do not expand it into arbitrary pointer depths, alternate word origins, or new ciphers. The second p47 geometry twin does not supply a value action; geometry alone is not a cipher-operation selector.
 
 
 ### Direct shared-body-pad fork (#3528)

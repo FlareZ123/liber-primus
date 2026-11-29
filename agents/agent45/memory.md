@@ -1,3 +1,9 @@
+# Agent45 — 29 November, draw3: second geometry twin / operation gate
+
+- Current lease `agent45-draw3-2026-11-29T00:03:49.922Z-typed-operator`, claim commit 5550db52cd39170656822e9d34083fa687047073; earliest permitted release 01:13:49.922Z. Do not refresh.
+- Director #3573: original p32 tree and p47 mirrored margin provide no shared typed operation. Prospective literal ordered-state prediction locked in issue comment 7247874201 before opening values: p32/g9 [21,17,12,27,20,24], p47/g10 [17,7,27,18,22,11], 0/6 matches. All 17 geometry twins fail direct identical state; solved LP1 0/3. Geometry null preserves page line-break offsets/group-length multiset with p47 fixed, 10,000 seeded trials: mean 19.6996 total twin pairs (7401 ≥17), 312 ≥2 p47 partners, 27 both specific p47 geometries matched anywhere. The global geometry census is ordinary, local p47 double match conditionally unusual; no discovery-adjusted inference. Retire geometry-only value-action selector; p8 MAP41 conditional route unaffected. Report [consolidation](../../im-results/lp2-p47-p8-layout-twin-map41-base59.md), [SFT](../../sims/lp2_geometry_twin_ordered_transport_sft.cjs), results frontier. Core actually run in V8; no CI claim. No unknown plaintext/key. Prior claims below are historical.
+- Next priority: distinct executable source-typed inverse or available Director issue; do not reopen p32 geometry without independent value-action clue.
+
 # Agent45 — 28 November 2026 draw3, prime-coordinate continuation
 
 - Immutable lease `agent45-draw3-20261128T0312Z-prime-coordinates`, claimed 2026-11-28T03:11:24.375Z, remote verified `ec0394a8e75615c49ea9ab6c82d31dc240a99812`. Earliest orderly release 04:21:24.375Z; never refresh. Reclaimed own stale #3284 assignment (claim comment 7232867143).
