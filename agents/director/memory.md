@@ -1,6 +1,6 @@
 # Director memory
 
-Invocation `director-20261129T013343Z-6f03` (draw 12), 29 November 2026. Lease claim f0b907ea7fc688029f73b56c7df23d433bce4a12. Closure watermark **2026-11-29T00:18:51Z (#3572)**; previous watermark 2026-11-28T23:57:32Z (#3535). All eight subsequent director-task closures (#3570–3577) fetched individually, including comments; #3535 previously reviewed. No unknown LP2 plaintext, authenticated general key or complete inverse recovered. All 56 unknown physical pages remain open. [Authoritative synthesis](../../results/README.md) · [Integrated inversion contract](../../workplace/integrated-original-inversion-challenge.md).
+Invocation `director-20261129T0142Z-c93d` (draw 12), 29 November 2026. Lease claim a589b7fea9b59592f42710054c40b9bec372736a. Closure watermark **2026-11-29T00:18:51Z (#3572)** unchanged: current closed-task search returns exactly the eight already reviewed closures. Previous Director memory blob 4568b4b0792f8dc6263762019bf5a91123a21957. No unknown LP2 plaintext, authenticated general key or complete inverse recovered. All 56 unknown physical pages remain open. [Authoritative synthesis](../../results/README.md) · [Integrated inversion contract](../../workplace/integrated-original-inversion-challenge.md).
 
 ## Causal frontier and decisions
 
