@@ -1,0 +1,103 @@
+{
+  "fit": 96,
+  "hold": 16,
+  "extraNativeSections": [
+    "0_warning",
+    "0_welcome",
+    "0_wisdom",
+    "0_koan_1",
+    "0_loss_of_divinity",
+    "jpg107-167",
+    "jpg229"
+  ],
+  "nativeHits": 0,
+  "ordinary": {
+    "candidates": 11285,
+    "withHoldRoom": 11282,
+    "pairs": 62453666,
+    "complement": 192709,
+    "totalDisjointPairs": 62646375,
+    "rotations": 1816744875,
+    "compatible": 0,
+    "individuallyExtend16": 13,
+    "extend16Pairs": 51,
+    "regressions": 29696
+  },
+  "fhold": {
+    "candidates": 547,
+    "pairs": 145901,
+    "complement": 435,
+    "totalDisjointPairs": 146336,
+    "rotations": 4243744,
+    "compatible": 0,
+    "individuallyExtend16": 0,
+    "regressions": 31581
+  },
+  "shuffle": {
+    "ordinary": {
+      "individuallyExtend16": 3,
+      "extend16Pairs": 0
+    },
+    "fhold": {
+      "candidates": 436,
+      "pairs": 92649,
+      "compatible": 0,
+      "regressions": 29696
+    }
+  },
+  "plants": {
+    "ordinary": {
+      "selected": 305,
+      "pairs": 24937,
+      "compatiblePairs": 24610,
+      "heldPairs": 23171,
+      "trueHeldPairs": 21025,
+      "maxKnown": 20,
+      "maxCausal": 3,
+      "exact": {
+        "rotation": 13,
+        "unique": 162,
+        "overlap": 16,
+        "outcomes": [
+          {
+            "known": 3,
+            "wrong": 0,
+            "causal": 0
+          },
+          {
+            "known": 7,
+            "wrong": 0,
+            "causal": 0
+          }
+        ]
+      }
+    },
+    "fhold": {
+      "selected": 296,
+      "pairs": 23236,
+      "compatiblePairs": 22753,
+      "heldPairs": 22661,
+      "trueHeldPairs": 21025,
+      "maxKnown": 16,
+      "maxCausal": 7,
+      "exact": {
+        "rotation": 9,
+        "unique": 159,
+        "overlap": 12,
+        "outcomes": [
+          {
+            "known": 2,
+            "wrong": 0,
+            "causal": 1
+          },
+          {
+            "known": 6,
+            "wrong": 0,
+            "causal": 0
+          }
+        ]
+      }
+    }
+  },
+  "code": "88355ed630d02e584a0ca516657be3d295247475"
+}

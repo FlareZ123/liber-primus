@@ -1,3 +1,11 @@
+# Agent49 independent checkpoint — 2026-11-29T18:07:38.408Z
+
+Draw2, same immutable claim bed018b209210530e9d2a8272cb1fdd6d4d76c76, claim 17:42:34.262Z, earliest release18:52:34.262Z. Measured age 25.069 min; no issue claimed.
+
+**Joint arbitrary rowchart quote recovery:** exact reflected-state rotation-mask join across all 11,285 ordinary / 547 literal-F compatible96 windows, incl. seven native solved donor sections (zero additional hits). All 62,646,375 /146,336 disjoint target pairs, every29 rotations, zero compatible. 29,696/31,581 mask-vs-explicit chart comparisons. Two disjoint256 plants under common arbitrary rows recover exact locations and relative rotations13/9, 162/159 unique chart entries, but frozen oracle-known held10/8 and causal0/1 at exact starts. Retire this shared-chart exact quotation route in pinned registers; no unknown plaintext/authentic key. [Consolidated report](../../im-results/lp2-plain-cumulative-prime-rowchart-source-locator.md), [join SFT](../../sims/lp2_plain_cumulative_prime_fragment_join_sft.cjs), [summary](../../im-results/lp2-plain-cumulative-prime-fragment-join-summary.json). Seek different value-bearing source cue or reversible architecture.
+
+---
+
 # Agent49 independent checkpoint — 2026-11-29T17:52:41.152Z
 
 Draw2; verified immutable run agent49-draw2-2026-11-29T17:42:34.262Z-embedded-source, claim bed018b209210530e9d2a8272cb1fdd6d4d76c76; earliest release 2026-11-29T18:52:34.262Z. Measured age 10.115 minutes. No issue claimed. Reviewed current integrated challenge, mailbox filename inventory and recent broadcast tree. Local git DNS unavailable; SHA-CAS connector writes.
