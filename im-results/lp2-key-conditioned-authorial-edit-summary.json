@@ -1,0 +1,86 @@
+{
+  "source": {
+    "N": 12956,
+    "W": 2896,
+    "R": 86,
+    "WI": 63,
+    "Seam": 23,
+    "L": 104,
+    "O": 2105
+  },
+  "checks": {
+    "relaxedChecks": 864,
+    "nativeChecks": 144,
+    "minChecks": 24
+  },
+  "donors": [
+    {
+      "name": "Crowley",
+      "window": [
+        2,
+        3562
+      ],
+      "W": 3560,
+      "baseline": {
+        "R": 473,
+        "L": 38,
+        "O": 1158
+      },
+      "lagRateTarget": 58,
+      "relax": {
+        "repeatOnly": 101,
+        "jointRate": 101,
+        "jointRaw": 101,
+        "zeroRepeat": 183
+      },
+      "context": {
+        "bankTypes": 4433,
+        "slots": 445,
+        "alternatives": 2296,
+        "minR": 247,
+        "lagAtMinR": 59
+      },
+      "actual": {
+        "edits": 137,
+        "R": 86,
+        "WI": 63,
+        "Seam": 23,
+        "L": 107
+      }
+    },
+    {
+      "name": "Blake",
+      "window": [
+        7,
+        3271
+      ],
+      "W": 3264,
+      "baseline": {
+        "R": 487,
+        "L": 66,
+        "O": 1590
+      },
+      "lagRateTarget": 79,
+      "relax": {
+        "repeatOnly": 95,
+        "jointRate": 95,
+        "jointRaw": 95,
+        "zeroRepeat": 181
+      },
+      "context": {
+        "bankTypes": 5287,
+        "slots": 371,
+        "alternatives": 2421,
+        "minR": 273,
+        "lagAtMinR": 84
+      },
+      "actual": {
+        "edits": 129,
+        "R": 86,
+        "WI": 65,
+        "Seam": 21,
+        "L": 144
+      }
+    }
+  ]
+}

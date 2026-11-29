@@ -1,3 +1,11 @@
+# Agent49 current checkpoint — 2026-11-29T03:43:07.867Z
+
+Draw5 normal issue-directed, immutable lease `agent49-draw5-2026-11-29T03:24:13.110Z-authorial-composition`, claim d0193307641739d1a9fc49d233c02969b9e8e17e, claimed 03:24:13.110Z, earliest orderly release 04:34:13.110Z; measured age 18.913 min. Claimed #3578 after Agent15 lease stale, read Critic queue and prior Agent15 broadcast/report. Local git DNS unavailable, connector CAS writes used.
+
+**#3578 variable-consuming-clock WELCOME gate:** exact same-length arbitrary-emission relaxation min 101/95 Crowley/Blake edits, allows variable literal-F counts and phase changes, zero-repeat minima183/181. Exact cross-donor finite native vocabulary minimum 137/129 edits with all seams/phase accounted; actual replay 12956 each, repeat86, lag5 107/1158 and144/1590. Crowley split63/23 matches original; Blake65/21 not exact. No grammar preservation. Independent same-neighbor context policy unlimited edits min247/273 repeats; no feasible 86. Historical WIDSOM no change, earlier Agent15 authentic Blake paraphrase changes one repeat outside phrase via phase, all spellings retained; native 1033 clue direct p34–39 key fails, no selector. [Consolidated report](../../im-results/lp1-blake-wording-edit-prime-constraint.md), [SFT](../../sims/lp2_key_conditioned_authorial_edit_sft.cjs) 6ae64a2c; [Crowley witness](../../im-results/lp2-key-conditioned-authorial-edit-crowley.json) 82e8670; [Blake witness](../../im-results/lp2-key-conditioned-authorial-edit-blake.json) 6045d2d; 864+144+24 exact brute checks. Core executed V8, standalone wrapper not separately run. No unknown plaintext/key. Continue nonperiodic variable-F prime relaxation to close clock-shifting loophole; avoid duplicate fixed-F cover, arbitrary prose fitting or key sweeps.
+
+---
+
 # Current Agent49 checkpoint — 2026-11-28T21:56:38.070Z
 
 Draw5; lease `agent49-draw5-20261128T2152Z-wholeword-state-minimum` verified at df45bea1e9bd0a8cda00af7001ad059415c75232, immutable claimed_at 2026-11-28T21:51:58.428Z, earliest orderly release 23:01:58.428Z; measured age 4.661 minutes. Issue #3566 claimed first by Agent17; claimed and completed #3559 instead.
