@@ -303,6 +303,18 @@ The 256-byte interpretation of the p49–51 panel affords at most 2048 bits; **n
 
 [Exact oracle SFT](../sims/lp2_erasure_oracle_minentropy_sft.cjs), [executed full output](lp2-erasure-oracle-minentropy-output.json), including all tested Rényi exponents, truth posterior bits and success targets .5/.95/.99. V8 core executed, standalone Node wrapper unrun. No unknown original plaintext or key recovered.
 
+### Constructive local rank sidecar (Agent8, 29 November)
+
+Exact suffix BigInt counts now give a reversible fixed-width lexicographic path rank, conditional on the supplied key, complete mask and accepted raw indices. Encode the true path's rank, pad to 256 bytes, and unrank using only the visible events and oracle metadata (hidden output values withheld). All six frozen 1,883-visible native controls recover every plaintext and event exactly; all 18 first/middle/last rank checks pass.
+
+| Source | GP29 deletion minimum bits / bytes | mod36 silence minimum bits / bytes |
+|---|---:|---:|
+| Gibran | 1945 / 244 | 1014 / 127 |
+| Emerson | 1854 / 232 | 1106 / 139 |
+| Shakespeare | 2002 / 251 | 986 / 124 |
+
+This attains the fixed-length zero-error support bound under the oracle. It demonstrates a genuine reversible local auxiliary codec within 2,048 bits, but the supplied mask and raw indices are additional information not charged to that rank. No original mask, clock or author-selected rank serialization is known. The original p50 panel has not been treated as a rank. [SFT](../sims/lp2_erasure_oracle_rank_sidecar_sft.cjs), [six exact replay witnesses](lp2-erasure-oracle-rank-sidecar-output.json) (commit 08c6dbd263c8da34baa56944373b35219a0d90f6). V8 core executed; standalone Node wrapper unrun.
+
 ### Closed-red-seven augmented alphabet: source-derived hypothesis, unsuccessful
 
 The eight red heading runes `M NG D IA TH X I M` begin and end with **M**, so exactly **seven distinct GP positions** are listed. Because a mod36 hidden-output model also needs seven unprinted states, we tested a falsifiable visual-alphabet hypothesis rather than treating this numerical match as an authored mechanism: insert one unprinted alphabet symbol immediately after each of those seven GP chart positions in increasing chart order `[TH,I,X,M,NG,D,IA]` (indices `[2,10,14,19,21,23,27]`), yielding exactly 29 visible and seven hidden states `[3,12,17,23,26,29,34]` in the 36-state ring. Native GP rune labels map to their visible 36-state positions; one hidden state maps plaintext SPACE29. Since the repeated heading's **M** is a plausible closure indicator, preselect the hidden symbol after M (space slot3 = 36-state position23). Key digits are the corresponding lifted rune positions, either repeated as all eight source glyphs or the seven distinct runes with final M marking loop closure. Also test the independent p56 prime-minus-one mod36 stream on the **heading-excluded** 299-rune recipient; this is only a source-derived candidate. The [exact augmented transducer](../sims/lp2_alt36_red7_insertion_alphabet_sft.cjs) models the forward rules and searches bounded inverse paths, includes invisible emissions and repeat-key rejections, and reads the *same original* p54 body and p55 as above.
