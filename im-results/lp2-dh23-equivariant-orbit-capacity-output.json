@@ -1,0 +1,110 @@
+{
+  "N": 12956,
+  "cs": [
+    399,
+    401,
+    414,
+    424,
+    434,
+    436,
+    438,
+    439,
+    439,
+    442,
+    443,
+    445,
+    445,
+    445,
+    446,
+    448,
+    450,
+    450,
+    454,
+    455,
+    458,
+    458,
+    458,
+    460,
+    460,
+    470,
+    471,
+    482,
+    492
+  ],
+  "stats": [
+    {
+      "donor": 0,
+      "encodedLength": 62492,
+      "windows": 49537,
+      "maxFixed": 3,
+      "exactFixed": 0,
+      "feasible22": 0,
+      "feasible23": 0,
+      "meanProbe": 57.26123907382361,
+      "maxUsed": 127,
+      "first": []
+    },
+    {
+      "donor": 1,
+      "encodedLength": 217106,
+      "windows": 204151,
+      "maxFixed": 5,
+      "exactFixed": 0,
+      "feasible22": 0,
+      "feasible23": 0,
+      "meanProbe": 57.005662475324634,
+      "maxUsed": 127,
+      "first": []
+    },
+    {
+      "donor": 2,
+      "encodedLength": 321327,
+      "windows": 308372,
+      "maxFixed": 4,
+      "exactFixed": 0,
+      "feasible22": 0,
+      "feasible23": 0,
+      "meanProbe": 57.52363703578794,
+      "maxUsed": 127,
+      "first": []
+    }
+  ],
+  "controls": [
+    {
+      "donor": 0,
+      "g": 22,
+      "m": 22,
+      "fixed": 7
+    },
+    {
+      "donor": 0,
+      "g": 23,
+      "m": 23,
+      "fixed": 6
+    },
+    {
+      "donor": 1,
+      "g": 22,
+      "m": 22,
+      "fixed": 7
+    },
+    {
+      "donor": 1,
+      "g": 23,
+      "m": 23,
+      "fixed": 6
+    },
+    {
+      "donor": 2,
+      "g": 22,
+      "m": 22,
+      "fixed": 7
+    },
+    {
+      "donor": 2,
+      "g": 23,
+      "m": 23,
+      "fixed": 6
+    }
+  ]
+}
