@@ -10,6 +10,8 @@
       "minArbitraryBags": 1806,
       "minArbitraryRefills": 1805,
       "longestGreedyBag": 21,
+      "maxDistinct": 21,
+      "maxDistinctAt": 4096,
       "exhaustionOnlyUnknownPhase": {
         "tested": 29,
         "minDuplicates": 4493,
@@ -151,6 +153,8 @@
       "minArbitraryBags": 1776,
       "minArbitraryRefills": 1775,
       "longestGreedyBag": 21,
+      "maxDistinct": 21,
+      "maxDistinctAt": 3949,
       "exhaustionOnlyUnknownPhase": {
         "tested": 28,
         "minDuplicates": 4329,
@@ -285,5 +289,26 @@
         "typed": false
       }
     }
-  ]
+  ],
+  "mixed": {
+    "fullBagImpossible": true,
+    "minimumHiddenRefills": {
+      "none": 1775,
+      "page": 1753,
+      "line": 1489,
+      "large": 1765,
+      "pageLarge": 1747,
+      "pageLineLarge": 1486,
+      "allPrinted": 553
+    },
+    "minimumHiddenWithUnknownInitialPhase": {
+      "none": 1774,
+      "page": 1752,
+      "line": 1488,
+      "large": 1764,
+      "pageLarge": 1746,
+      "pageLineLarge": 1485,
+      "allPrinted": 553
+    }
+  }
 }

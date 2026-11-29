@@ -76,6 +76,8 @@ function solve(gp,tr,ink){
   for(const x of C){if(!hold||x!==0)a.push(x);clock.push(a.length);}
   const m=hold?28:29,transform=s=>new Set([...s].map(x=>clock[x]).filter(x=>x!==undefined));
   const g=greedy(a),phase=[];
+  let maxDistinct=0,maxDistinctAt=0,left=0;const last=new Map();
+  for(let i=0;i<a.length;i++){left=Math.max(left,(last.get(a[i])??-1)+1);last.set(a[i],i);if(i-left+1>maxDistinct){maxDistinct=i-left+1;maxDistinctAt=left;}}
   for(let first=1;first<=m;first++)phase.push(strict(a,new Set([first]),m).invalid);
   const rows={};
   for(const [name,s] of Object.entries(families)){
@@ -87,9 +89,13 @@ function solve(gp,tr,ink){
   const first=rows.pageLineLarge.strict.first;
   const adjacent=[],typed=transform(families.pageLineLarge);
   for(let i=1;i<a.length;i++)if(a[i]===a[i-1])adjacent.push({i,physical:coords(inverse[i]),value:a[i],typed:typed.has(i)});
-  modes.push({hold,alphabet:m,n:a.length,minArbitraryBags:g.length,minArbitraryRefills:g.length-1,longestGreedyBag:Math.max(...g.map(([s,t])=>t-s)),exhaustionOnlyUnknownPhase:{tested:phase.length,minDuplicates:Math.min(...phase),zeroPhases:phase.filter(x=>x===0).length},rows,firstCombinedContradiction:first?.map(i=>coords(inverse[i])),adjacentCount:adjacent.length,adjacentWithoutCombinedTypedCut:adjacent.filter(x=>!x.typed).length,firstUntypedAdjacent:adjacent.find(x=>!x.typed)});
+  modes.push({hold,alphabet:m,n:a.length,minArbitraryBags:g.length,minArbitraryRefills:g.length-1,longestGreedyBag:Math.max(...g.map(([s,t])=>t-s)),maxDistinct,maxDistinctAt,exhaustionOnlyUnknownPhase:{tested:phase.length,minDuplicates:Math.min(...phase),zeroPhases:phase.filter(x=>x===0).length},rows,firstCombinedContradiction:first?.map(i=>coords(inverse[i])),adjacentCount:adjacent.length,adjacentWithoutCombinedTypedCut:adjacent.filter(x=>!x.typed).length,firstUntypedAdjacent:adjacent.find(x=>!x.typed)});
  }
- return {checks,sourceRunes:C.length,sourcePages:pages.length,modes};
+ // Mixed F: every full bag must contain all 28 nonzero symbols, consecutive
+ // in the nonzero projection. Its longest unique interval is <28.
+ assert(modes[1].maxDistinct<28);
+ const mixed={fullBagImpossible:true,minimumHiddenRefills:Object.fromEntries(Object.entries(modes[1].rows).map(([k,v])=>[k,v.minimumHiddenRefills])),minimumHiddenWithUnknownInitialPhase:Object.fromEntries(Object.entries(modes[1].rows).map(([k,v])=>[k,v.minimumHiddenWithUnknownInitialPhase]))};
+ return {checks,sourceRunes:C.length,sourcePages:pages.length,modes,mixed};
 }
 if(require.main===module){const read=p=>fs.readFileSync(path.join(root,p),'utf8');console.log(JSON.stringify(solve(JSON.parse(read('resources/liber-primus/lp2-corpus.json')),read('resources/liber-primus/lp2-transcription.txt'),JSON.parse(read('resources/liber-primus/lp2-ink-annotations.json'))),null,2));}
 module.exports={solve};
