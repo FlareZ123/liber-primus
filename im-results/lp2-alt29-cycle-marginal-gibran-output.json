@@ -1,0 +1,116 @@
+{
+  "options": {
+    "source": "gibran",
+    "offset": 12000,
+    "keySeed": 3251254017,
+    "deleteSeed": 2654435769
+  },
+  "gate": true,
+  "truth": {
+    "K": [
+      13,
+      1,
+      8,
+      23,
+      9,
+      18,
+      20,
+      26,
+      12,
+      0,
+      0,
+      20,
+      19,
+      14,
+      6,
+      14
+    ],
+    "cyclicMatch": 16,
+    "oracle": {
+      "fit": -3.004402579608032,
+      "held": -3.050826302713318,
+      "total": -3.014362847337472
+    },
+    "heldAccuracy": 0.8366336633663373,
+    "heldGap": 0
+  },
+  "best": {
+    "K": [
+      9,
+      18,
+      20,
+      26,
+      12,
+      0,
+      0,
+      20,
+      19,
+      14,
+      6,
+      14,
+      13,
+      1,
+      8,
+      23
+    ],
+    "score": {
+      "fit": -3.0044025796080325,
+      "held": -3.050826302713318
+    }
+  },
+  "posterior": {
+    "held": {
+      "n": 404,
+      "expectedAccuracy": 0.8486824227191005,
+      "meanEntropy": 0.5225641771427467,
+      "modeAccuracy": 0.8366336633663373,
+      "trueLogLoss": 0.4210199401563563,
+      "thresholds": [
+        {
+          "threshold": 0.5,
+          "n": 382,
+          "coverage": 0.9455445544554455,
+          "observedAccuracy": 0.8586387434554974,
+          "expectedAccuracy": 0.8721747213619058
+        },
+        {
+          "threshold": 0.7,
+          "n": 309,
+          "coverage": 0.7648514851485149,
+          "observedAccuracy": 0.9223300970873787,
+          "expectedAccuracy": 0.9375455854264548
+        },
+        {
+          "threshold": 0.8,
+          "n": 271,
+          "coverage": 0.6707920792079208,
+          "observedAccuracy": 0.959409594095941,
+          "expectedAccuracy": 0.9635414111330128
+        },
+        {
+          "threshold": 0.9,
+          "n": 231,
+          "coverage": 0.5717821782178217,
+          "observedAccuracy": 0.9653679653679653,
+          "expectedAccuracy": 0.9829190274938718
+        },
+        {
+          "threshold": 0.95,
+          "n": 196,
+          "coverage": 0.48514851485148514,
+          "observedAccuracy": 0.9744897959183674,
+          "expectedAccuracy": 0.9922632745337211
+        },
+        {
+          "threshold": 0.99,
+          "n": 152,
+          "coverage": 0.37623762376237624,
+          "observedAccuracy": 0.9802631578947368,
+          "expectedAccuracy": 0.998278440921561
+        }
+      ]
+    }
+  },
+  "seconds": 250.241,
+  "note": "Actual completed connected V8 run. Original full-output write returned HTTP409 branch-head conflict after summary emitted. This reduced record transcribes returned gate measurements, not a regenerated full posterior. Exact source/config committed; rerun deterministically if full rows required."
+}
