@@ -1,0 +1,247 @@
+{
+  "fit128": {
+    "pairs": 8209174468,
+    "sources": [
+      {
+        "name": "Gibran",
+        "pairs": 800080585,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 0,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Shakespeare",
+        "pairs": 2783623591,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 2,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Emerson",
+        "pairs": 4120674800,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 35,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Crowley I",
+        "pairs": 87634899,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 0,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Crowley II",
+        "pairs": 88930628,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 0,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Crowley III",
+        "pairs": 94382953,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 0,
+        "fholdExactChecks": 0
+      },
+      {
+        "name": "Blake",
+        "pairs": 233847012,
+        "ordinaryHits": 0,
+        "fholdHits": 0,
+        "ordinaryExactChecks": 0,
+        "fholdExactChecks": 0
+      }
+    ]
+  },
+  "fit96": {
+    "pairs": 8232531876,
+    "sources": [
+      {
+        "name": "Gibran",
+        "pairs": 802487817,
+        "ordinary": [
+          1400,
+          108
+        ],
+        "fhold": [
+          45,
+          104
+        ],
+        "shuffle": [
+          958,
+          109
+        ],
+        "fholdShuffle": [
+          39,
+          103
+        ]
+      },
+      {
+        "name": "Shakespeare",
+        "pairs": 2790978471,
+        "ordinary": [
+          2629,
+          118
+        ],
+        "fhold": [
+          405,
+          104
+        ],
+        "shuffle": [
+          2360,
+          110
+        ],
+        "fholdShuffle": [
+          317,
+          102
+        ]
+      },
+      {
+        "name": "Emerson",
+        "pairs": 4131364752,
+        "ordinary": [
+          4470,
+          114
+        ],
+        "fhold": [
+          78,
+          103
+        ],
+        "shuffle": [
+          3584,
+          114
+        ],
+        "fholdShuffle": [
+          66,
+          103
+        ]
+      },
+      {
+        "name": "Crowley I",
+        "pairs": 88265043,
+        "ordinary": [
+          73,
+          107
+        ],
+        "fhold": [
+          0,
+          0
+        ],
+        "shuffle": [
+          70,
+          107
+        ],
+        "fholdShuffle": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Crowley II",
+        "pairs": 89564004,
+        "ordinary": [
+          384,
+          114
+        ],
+        "fhold": [
+          19,
+          100
+        ],
+        "shuffle": [
+          414,
+          109
+        ],
+        "fholdShuffle": [
+          14,
+          100
+        ]
+      },
+      {
+        "name": "Crowley III",
+        "pairs": 95029929,
+        "ordinary": [
+          129,
+          107
+        ],
+        "fhold": [
+          0,
+          0
+        ],
+        "shuffle": [
+          115,
+          105
+        ],
+        "fholdShuffle": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Blake",
+        "pairs": 234841860,
+        "ordinary": [
+          2200,
+          111
+        ],
+        "fhold": [
+          0,
+          0
+        ],
+        "shuffle": [
+          1723,
+          109
+        ],
+        "fholdShuffle": [
+          0,
+          0
+        ]
+      }
+    ],
+    "metric": "[compatible windows, longest exact shared-chart interval]; zero interval means no fit"
+  },
+  "regressionsPerMode": 104008,
+  "plant": {
+    "target": 4011,
+    "donor": 18000,
+    "plantedLength": 256,
+    "ordinary": {
+      "windows": 136,
+      "diagonals": 1,
+      "longestRun": 136,
+      "longestRunUnion": 263,
+      "unionCompatible": 205,
+      "bestExact": {
+        "target": 4010,
+        "donor": 17999,
+        "length": 262
+      },
+      "truePlantExact": 256,
+      "full32Extensions": 104,
+      "maxCausal": 3
+    },
+    "fhold": {
+      "windows": 131,
+      "diagonals": 1,
+      "longestRun": 131,
+      "longestRunUnion": 258,
+      "unionCompatible": 165,
+      "bestExact": {
+        "target": 4010,
+        "donor": 17999,
+        "length": 257
+      },
+      "truePlantExact": 256,
+      "full32Extensions": 99,
+      "maxCausal": 4
+    }
+  },
+  "fit96Caveat": "all compatible windows counted and all exact extensions checked for bestExact; detailed frozen 32-rune extension summaries retained only for first 1000 hits/source",
+  "code": "4b836b0bbd7cfc22acff999d6c6dba31d8595025"
+}

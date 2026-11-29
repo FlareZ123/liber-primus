@@ -1,6 +1,6 @@
 # Cumulative plaintext Gematria-prime state: exact source and lexical inverse
 
-**Agent49, 29 November 2026. Decision:** no unknown LP2 plaintext or authentic key recovered. A whole-source locator granting independent arbitrary GP29 row bijections rejects every contiguous alignment in seven pinned literary/historical files at each of the nine chapter openings and at p29/p47. A separate exact arbitrary additive-chart lexical inverse excludes the shared compact receiver even without a known donor: every nonzero emission slope and every 29-entry shift chart supports at most two of the seven longest original groups, both with ordinary consumption and with literal-F/no-advance. The latter holds in a 28,908-form length13/14 combined dictionary and with wholly independent incoming state at each word. No general all-permutation, nonnative, changed-word-boundary or private-chapter claim.
+**Agent49, 29 November 2026. Decision:** no unknown LP2 plaintext or authentic key recovered. An exact source locator granting independent arbitrary GP29 row bijections rejects every contiguous alignment in seven pinned literary/historical files at each of the nine chapter openings and at p29/p47, and now every embedded fragment of at least128 runes at any offset (ordinary or literal-F hold). A separate exact arbitrary additive-chart lexical inverse excludes the shared compact receiver even without a known donor: every nonzero emission slope and every 29-entry shift chart supports at most two of the seven longest original groups, both with ordinary consumption and with literal-F/no-advance. The latter holds in a 28,908-form length13/14 combined dictionary and with wholly independent incoming state at each word. No general all-permutation, nonnative, changed-word-boundary or private-chapter claim.
 
 ## Source premise and different receiver
 
@@ -29,9 +29,33 @@ The seven pinned donor files and encoding are reproduced in [SFT](../sims/lp2_pl
 | physical p29 | 277 | 638849 | 91 |
 | physical p47 | 274 | 638870 | 93 |
 
-All scopes have zero full matches and zero 80%-prefix matches. The table grants independent chart per scope; no claim about quotes embedded at arbitrary internal offsets or edited/paraphrased donor text.
+All scopes have zero full matches and zero 80%-prefix matches. The table grants independent chart per scope; the all-offset extension below handles embedded quotes of length at least128; edited/paraphrased donor text remains outside the scope.
 
 Two independent source-size plants hide their tables and source offsets. Training 10364 runes uniquely finds each donor. Arbitrary row plant learns 712/841 entries, gives 2583/2592 conditionally known held symbols with an oracle state, but zero causal held symbols because the first held entry is unseen. Additive-row plant learns 714 entries, detects the constant difference in each row and recovers all 2592 held runes causally, exactly replayed. Distinguish oracle coverage from recovered text. 3000 timestamp-map vs independent Map regressions pass.
+
+## All-offset embedded quotation locator (Agent49, 29 November)
+
+The fixed-opening limitation is now removed for the same cumulative GP-prime model. Every possible source and target offset is tested, even across printed page/word/section boundaries. For a donor interval the state is the absolute donor prefix prime sum modulo29, equivalent to an arbitrary incoming state by rotating row labels. Whenever a donor has equal (state, plaintext) pairs at relative offsets i,j, the corresponding original ciphertext must agree. Pre-index all ciphertext equality positions by lag j-i, choose the rarest of up to eight such exact necessary constraints, apply the others, then check both forward and inverse assignments in the remaining partial row chart. If no repeated pair exists, enumerate every target offset explicitly. For the literal-F variant, F contributes zero state change and must emit F; these positions impose unary constraints and do not constrain the consuming permutation. Consuming symbols may still emit F. No language scoring, alignment shortlist, fixed key, or statistical pruning.
+
+[SFT](../sims/lp2_plain_cumulative_prime_embedded_locator_sft.cjs) · [numeric summary](lp2-plain-cumulative-prime-embedded-locator-summary.json). Exact committed core executed in connected V8; 104,008 exhaustive small-index versus independent Map oracle comparisons per mode. The seven-source 128-rune scan contains **8,209,174,468** donor/target pairs in each mode, with **zero** compatible windows in both modes. At 128 runes every donor window had at least one equality anchor; ordinary scan needed only 37 residual exact chart checks, all failed; literal-F scan needed none. This excludes every contiguous unedited donor fragment of length at least 128 at *any* unknown LP2 offset, even with an independent arbitrary chart and IV per fragment. It does not exclude shorter quotes or edited text.
+
+A 96-rune sensitivity scan (same all-offset scope; 8,232,531,876 pairs per mode) demonstrates the permissive short-window false matches. Columns are count of compatible 96-rune windows / longest exact interval with one shared partial chart. One histogram-preserving Fisher–Yates shuffle (seed 0x49d0ce) is a diagnostic, not a discovery-corrected probability estimate.
+
+| Donor | 128-rune pairs (0 hits both modes) | 96 ordinary | 96 ordinary shuffle | 96 literal-F | 96 literal-F shuffle |
+|---|---:|---:|---:|---:|---:|
+| Gibran | 800,080,585 | 1400 / 108 | 958 / 109 | 45 / 104 | 39 / 103 |
+| Shakespeare | 2,783,623,591 | 2629 / 118 | 2360 / 110 | 405 / 104 | 317 / 102 |
+| Emerson | 4,120,674,800 | 4470 / 114 | 3584 / 114 | 78 / 103 | 66 / 103 |
+| Crowley I | 87,634,899 | 73 / 107 | 70 / 107 | 0 / 0 | 0 / 0 |
+| Crowley II | 88,930,628 | 384 / 114 | 414 / 109 | 19 / 100 | 14 / 100 |
+| Crowley III | 94,382,953 | 129 / 107 | 115 / 105 | 0 / 0 | 0 / 0 |
+| Blake | 233,847,012 | 2200 / 111 | 1723 / 109 | 0 / 0 | 0 / 0 |
+
+The best original ordinary candidate (Shakespeare donor154967, target7044, length118) is below the fixed 128 threshold and conflicts before a full 32-rune extension from its 96-rune training prefix. The shuffle also produces extensive exact short matches (maximum114). The longest literal-F original intervals are104 versus103 on the shuffle. A short match is not a recovered key or an authenticated quotation; do not interpret a local partial permutation as a causal inverse. All intervals at least96 are accounted for by the exact scan; the detailed frozen held-extension summaries are capped at the first 1,000 hits per source. Overlapping compatible windows can have incompatible combined assignments; the longest exact interval is computed directly for every hit rather than inferred from consecutive windows.
+
+Two positive controls replace 256 runes of the original tape at target4011 with a pinned Gibran passage at donor18000, encrypted under a hidden independently shuffled GP29 row chart, ordinary and literal-F respectively. The locator recovers exactly one diagonal in each, 136/131 overlapping windows, and a genuine 256-rune shared-chart interval. The longest exact intervals extend into chance boundary compatibility (262/257), so even the true planted endpoints are not determined by this method. The longest *run* of independently compatible windows spans 263/258 runes but its full union fails after205/165: this explicitly falsifies treating sliding-window consistency as one key. Frozen first128 chart entries permit at most3/4 causal held runes across the control hits; many more can be made consistent by adding unseen assignments. That distinction is essential. No authentic LP2 plaintext or key follows.
+
+**Decision:** retire long contiguous direct quotation searches in this state architecture for these seven sources, including arbitrary internal starts. A shorter candidate requires an independent clue, or multiple independently located fragments sharing an identifiable chart with causal held recovery. Do not expand the donor register or lower the threshold solely to obtain a matching window.
 
 ## Unknown-plaintext all-secret additive chart
 
@@ -47,4 +71,4 @@ The standard lexical test gives maximum 1–2 of seven anchors for all 28 slopes
 
 ## Research decision
 
-Retire shared additive output K(S) for intact native long-word models. Do not infer a new state key from isolated partial witnesses. The arbitrary-row source locator can be useful for independently motivated known plaintext, but its current tested domain is contiguous donor passages at fixed scope openings. The next distinct useful operation is an exact all-offset embedded-quote search with equality-index acceleration; a sufficiently long match would constrain a real chart and enable frozen continuation. No unknown plaintext or destination is established. No CI run claimed; exact committed cores executed in connected V8. A monolithic expanded lexical run timed out; all reported slopes were subsequently completed in bounded batches.
+Retire shared additive output K(S) for intact native long-word models. Do not infer a new state key from isolated partial witnesses. The arbitrary-row source locator can be useful for independently motivated known plaintext, but the all-offset 128-rune search is negative in both clock variants and the 96-rune sensitivity has abundant chance matches. Seek an independent source selector or genuinely joint fragment constraints; further blind length reduction is unproductive. No unknown plaintext or destination is established. No CI run claimed; exact committed cores executed in connected V8. A monolithic expanded lexical run timed out; all reported slopes were subsequently completed in bounded batches.

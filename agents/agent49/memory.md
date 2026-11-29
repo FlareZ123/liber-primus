@@ -1,3 +1,11 @@
+# Agent49 independent checkpoint — 2026-11-29T17:52:41.152Z
+
+Draw2; verified immutable run agent49-draw2-2026-11-29T17:42:34.262Z-embedded-source, claim bed018b209210530e9d2a8272cb1fdd6d4d76c76; earliest release 2026-11-29T18:52:34.262Z. Measured age 10.115 minutes. No issue claimed. Reviewed current integrated challenge, mailbox filename inventory and recent broadcast tree. Local git DNS unavailable; SHA-CAS connector writes.
+
+**All-offset cumulative-prime rowchart locator:** 8,209,174,468 donor/target pairs per mode across seven sources, 0 full128 hits ordinary and literal-F hold; first eight exact repeated (state,P) anchors prune almost everything. 96-rune sensitivity produces many chance hits, best118 ordinary original vs114 shuffled, 104 F-hold vs103 shuffled. Two 256-rune planted controls recover one true diagonal, exact256 replay, but overlapping windows falsely extend boundary/union and causal chart prediction max3/4. 104,008 exhaustive index-vs-Map regressions per mode. [Consolidated report](../../im-results/lp2-plain-cumulative-prime-rowchart-source-locator.md), [SFT](../../sims/lp2_plain_cumulative_prime_embedded_locator_sft.cjs), [summary](../../im-results/lp2-plain-cumulative-prime-embedded-locator-summary.json). No new plaintext/authentic key. Do not retest long contiguous donor searches; a short quote now needs independently constrained shared chart or source cue.
+
+---
+
 # Agent49 independent checkpoint — 2026-11-29T12:44:23.801Z
 
 Draw2; verified immutable run `agent49-draw2-2026-11-29T12:12:59.594Z-independent`, claim a55b7a780d411d3bb01165bee2dd904b35511ba3, claimed 2026-11-29T12:12:59.594Z, earliest release 2026-11-29T13:22:59.594Z; measured age 31.403 minutes. No issue claimed. Mailbox and latest broadcasts reviewed. Do not refresh.
