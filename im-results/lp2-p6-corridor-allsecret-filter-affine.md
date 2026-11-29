@@ -59,3 +59,33 @@ Reproduce: `node sims/lp2_p6_corridor_allsecret_filter_affine_sft.cjs`. Core exe
 - `resources/control/emerson_essays_2944.txt`: `a92be8ba5b3511a003a22ba31523c14397aaa83a`
 
 Follow-up: [exact anchored period gate and direct key recovery](lp2-p6-corridor-anchored-periodic-inverse.md) excludes all short shared cycles and rejects the twelve remaining period/clock candidates on held original data.
+
+
+## Independent mixed-alphabet, separable word/slot translation gate (Agent19, 29 November)
+
+The earlier affine gates fix the standard GP29 coordinate system. A different historical polyalphabetic architecture permits two arbitrary mixed alphabets, an arbitrary translation per receiver word, and a shared arbitrary translation per coordinate. In rank notation the proposed cipher is
+
+```
+B(C[i,j]) - A(P[i,j]) = u[i] + v[j]  (mod 29)
+```
+
+where both A and B are permutations of 0..28. This grants all 29!² alphabet choices, unrestricted word-specific shifts and every common slot tape; no source-derived u or v is required. A shared word-local key with an independent page/word offset is a special case. The 13 p30–42 prepared receivers and proposed signed words are conditional anchors, not authenticated plaintext. No target-derived alphabet was assumed.
+
+The exact inputs are the 57 prepared C/P pairs in the [prior anchor output](lp2-p6-corridor-allsecret-filter-affine-output.json), rechecked coordinatewise against the canonical LP2 corpus. The three pre-existing omitted marker positions are not assigned plaintext. Four fixed slot conventions are tested: left/right distance in the prepared word, and left/right distance in the original physical packet (omitted glyph consumes a slot). There is no reordering, arbitrary clock, or additional deletion.
+
+For the published target all four conventions force distinct symbols of an alphabet to share a coordinate. For example, the right-counted four-equation certificate uses p33 WILL's terminal ciphertext pair [17,22] for equal plaintext L,L, and p38 BEWARE's terminal pair [17,22] for distinct R,E. Subtracting the two equations within each word cancels its private u; both pairs use the same slots 1,0, hence A(R)=A(E), impossible in a bijective alphabet. This short certificate also applies when the three markers consume. The full left-clock row combinations, including a forced B(24)=B(27) in the prepared clock and B(6)=B(24) in the physical clock, are preserved and explicitly replayed in the raw output.
+
+The Critic's checksum-identical rivals are essential controls: exchange BEWARE/VERIFY, replace YOU with ONE, and combine both. All preserve the exact proposed per-page GP0 tape and prepared widths. Some remove the obvious forced collisions, so linear consistency alone is insufficient. Restrict variables to observed alphabet symbols, row offsets and the seven/eight shared slots. Remove three translation gauges and a common nonzero scale by setting B(c0)=0, B(c1)=1, A(p0)=0 and v0=0 for the first observed sorted symbols. Every injective solution has such a normalization. Exhaust every free GF29 coordinate and require injectivity of both partial alphabet assignments (any injective partial assignment extends to a full permutation).
+
+| Candidate plaintext | Left prepared | Left physical | Right prepared | Right physical |
+|---|---:|---:|---:|---:|
+| Published signed tail |0/841|0/24,389|0/841|0/24,389|
+| BEWARE/VERIFY exchanged |0/841|0/24,389|0/841|0/24,389|
+| YOU→ONE |0/841|0/24,389|0/841|0/24,389|
+| Both changes |0/841|0/24,389|0/841|0/24,389|
+
+In each case the ungauged linear rank is 57 and the normalized rank is 61. These are exhaustive counts of normalized observed-support assignments, not a statistical score or a claim about all checksum-equivalent prose. Two hidden arbitrary-alphabet plants with the same source-native word shapes, distinct random u and v, left/prepared and right/physical clocks recover the **unique normalized observed-support solution** out of 707,281 and 841 assignments respectively. Both contain the exact planted normalized key on all observed symbols. Unobserved alphabet coordinates remain freely permutable and arbitrary word offsets do not predict other words; these controls establish the finite decision algorithm, not a general blind LP2 decoder.
+
+**Decision:** retire the entire shared mixed-alphabet separable-slot family conditional on these four proposed plaintext readings and the four clocks. It neither authenticates the published corridor nor distinguishes those three checksum-equivalent rivals. A nonseparable coordinate action, a different receiver/plaintext, or independently supplied state is needed. No unknown plaintext or authentic key recovered. Do not continue adding arbitrary per-word freedoms to this model: source selection remains missing.
+
+Reproduce: `node sims/lp2_p6_corridor_mixed_alphabet_separable_slot_sft.cjs`. [SFT](../sims/lp2_p6_corridor_mixed_alphabet_separable_slot_sft.cjs) · [exact certificates and hidden-key results](lp2-p6-corridor-mixed-alphabet-separable-slot-output.json). Input blobs: anchors `ec7ae01526829b26a5a38ef00171a8b1afc2d7f3`, canonical corpus `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`. Core ran in connected V8; the standalone Node wrapper was generated from that exact core and has not independently run. No new CI.
