@@ -5,7 +5,7 @@ function experiment(raw, mode="base"){
   const tokens=corpus.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
   function native(s){const out=[];for(const w of s.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<w.length;){if(w.startsWith("ING",i)){out.push(21);i+=3;}else if(w.startsWith("IO",i)){out.push(27);i+=2;}else{const t=tokens.find(t=>w.startsWith(t.s,i));if(!t)throw Error(w.slice(i));out.push(t.i);i+=t.s.length;}}}return Uint8Array.from(out);}
   const solved=native(texts[4].split(/\r?\n/).filter(l=>!l.startsWith("#")&&!l.startsWith("[")&&!l.startsWith("(")&&!(/^[\da-f]{30,}$/i.test(l))&&!/continued/i.test(l)).join("\n"));
-  const banks=[...texts.slice(0,3).map(native),Uint8Array.from(texts[3].split(/\r?\n/).filter(t=>t.trim()&&!t.trim().startsWith("#")).join("").replace(/\s/g,"").split("").map(c=>"0123456789ABCDEFGHIJKLMNOPQRS".indexOf(c))),solved,...texts.slice(5).map(native)];
+  const banks=[...texts.slice(0,3).map(native),Uint8Array.from(texts[3].split(/\r?\n/).filter(t=>t.trim()&&!t.trim().startsWith("#")).join("").replace(/\s/g,"").split("").map(c=>"0123456789ABCDEFGHIJKLMNOPQRS".indexOf(c))),solved,...(mode==="extension"?texts.slice(5).map(native):[])];
   const names=["Gibran","Shakespeare","Emerson","Latin","solved-editorial","Crowley I","Crowley II","Crowley III","Blake"];
   if(banks.slice(0,4).some((d,i)=>d.length!==[62492,217106,321327,204802][i]||d.some(x=>x>28)))throw Error("bank registration");
   const delta=C=>Uint8Array.from(C.slice(1),(x,i)=>mod(x-C[i]));
