@@ -1,0 +1,1338 @@
+{
+  "status": "Optional spelling, transparent-F, private origins",
+  "longTypes": 7499,
+  "rare": [
+    {
+      "i": 1967,
+      "page": 36,
+      "n": 5
+    },
+    {
+      "i": 1353,
+      "page": 25,
+      "n": 10
+    },
+    {
+      "i": 754,
+      "page": 13,
+      "n": 15
+    },
+    {
+      "i": 1220,
+      "page": 22,
+      "n": 25
+    },
+    {
+      "i": 519,
+      "page": 9,
+      "n": 25
+    },
+    {
+      "i": 2148,
+      "page": 39,
+      "n": 50
+    },
+    {
+      "i": 631,
+      "page": 11,
+      "n": 60
+    },
+    {
+      "i": 2752,
+      "page": 52,
+      "n": 70
+    },
+    {
+      "i": 833,
+      "page": 16,
+      "n": 80
+    },
+    {
+      "i": 1500,
+      "page": 27,
+      "n": 80
+    },
+    {
+      "i": 444,
+      "page": 8,
+      "n": 135
+    },
+    {
+      "i": 1498,
+      "page": 27,
+      "n": 135
+    }
+  ],
+  "prefix": [
+    {
+      "n": 3,
+      "indices": [
+        1967,
+        1353,
+        754
+      ],
+      "status": "SAT",
+      "nodes": 3,
+      "checks": 34,
+      "deep": 3,
+      "ms": 2,
+      "held": {
+        "n": 106,
+        "covered": 103,
+        "unique": 3,
+        "trueIn": null,
+        "uniqueCorrect": null,
+        "totalCandidates": 14878,
+        "exactRunes": null,
+        "examples": [
+          {
+            "i": 1220,
+            "page": 22,
+            "cipher": [
+              7,
+              17,
+              19,
+              4,
+              9,
+              19,
+              8,
+              19,
+              10,
+              9,
+              24,
+              23
+            ],
+            "word": "consternation"
+          },
+          {
+            "i": 519,
+            "page": 9,
+            "cipher": [
+              7,
+              27,
+              28,
+              4,
+              25,
+              7,
+              27,
+              23,
+              24,
+              2,
+              5
+            ],
+            "word": "resurrection"
+          },
+          {
+            "i": 1498,
+            "page": 27,
+            "cipher": [
+              1,
+              27,
+              4,
+              0,
+              11,
+              12,
+              4,
+              27,
+              2,
+              18,
+              1,
+              16
+            ],
+            "word": "constituency"
+          }
+        ]
+      },
+      "fitWords": [
+        {
+          "i": 1967,
+          "s": "tapestries",
+          "p": [
+            16,
+            24,
+            13,
+            18,
+            15,
+            16,
+            4,
+            10,
+            18,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 0
+        },
+        {
+          "i": 1353,
+          "s": "accommodations",
+          "p": [
+            24,
+            5,
+            5,
+            3,
+            19,
+            19,
+            3,
+            23,
+            24,
+            16,
+            10,
+            3,
+            9,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 1
+        },
+        {
+          "i": 754,
+          "s": "sequestrectomy",
+          "p": [
+            15,
+            18,
+            5,
+            7,
+            18,
+            15,
+            16,
+            4,
+            18,
+            5,
+            16,
+            3,
+            19,
+            26
+          ],
+          "mask": 0,
+          "phase": 1,
+          "t": 1,
+          "h": 3
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "indices": [
+        1967,
+        1353,
+        754,
+        1220
+      ],
+      "status": "SAT",
+      "nodes": 4,
+      "checks": 85,
+      "deep": 4,
+      "ms": 3,
+      "held": {
+        "n": 105,
+        "covered": 87,
+        "unique": 6,
+        "trueIn": null,
+        "uniqueCorrect": null,
+        "totalCandidates": 1500,
+        "exactRunes": null,
+        "examples": [
+          {
+            "i": 2067,
+            "page": 38,
+            "cipher": [
+              9,
+              13,
+              5,
+              8,
+              4,
+              26,
+              7,
+              20,
+              14,
+              4,
+              17
+            ],
+            "word": "challengingly"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              17,
+              28,
+              0,
+              14,
+              10,
+              19,
+              1,
+              5,
+              13,
+              8,
+              21,
+              20,
+              12
+            ],
+            "word": "ulyulyulyulyu"
+          },
+          {
+            "i": 167,
+            "page": 3,
+            "cipher": [
+              4,
+              20,
+              20,
+              18,
+              17,
+              7,
+              9,
+              8,
+              19,
+              0,
+              22,
+              17
+            ],
+            "word": "overwhelmingly"
+          },
+          {
+            "i": 1476,
+            "page": 27,
+            "cipher": [
+              12,
+              4,
+              9,
+              15,
+              3,
+              3,
+              5,
+              24,
+              18,
+              26,
+              18,
+              18
+            ],
+            "word": "overshadowing"
+          },
+          {
+            "i": 2169,
+            "page": 40,
+            "cipher": [
+              16,
+              4,
+              22,
+              6,
+              28,
+              9,
+              25,
+              17,
+              1,
+              18,
+              17,
+              1
+            ],
+            "word": "unsympathizing"
+          },
+          {
+            "i": 2781,
+            "page": 52,
+            "cipher": [
+              25,
+              20,
+              24,
+              11,
+              27,
+              18,
+              6,
+              14,
+              27,
+              9,
+              14,
+              16
+            ],
+            "word": "overwhelmingly"
+          }
+        ]
+      },
+      "fitWords": [
+        {
+          "i": 1967,
+          "s": "tapestries",
+          "p": [
+            16,
+            24,
+            13,
+            18,
+            15,
+            16,
+            4,
+            10,
+            18,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 0
+        },
+        {
+          "i": 1353,
+          "s": "accommodations",
+          "p": [
+            24,
+            5,
+            5,
+            3,
+            19,
+            19,
+            3,
+            23,
+            24,
+            16,
+            10,
+            3,
+            9,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 1
+        },
+        {
+          "i": 754,
+          "s": "sequestrectomy",
+          "p": [
+            15,
+            18,
+            5,
+            7,
+            18,
+            15,
+            16,
+            4,
+            18,
+            5,
+            16,
+            3,
+            19,
+            26
+          ],
+          "mask": 0,
+          "phase": 1,
+          "t": 1,
+          "h": 3
+        },
+        {
+          "i": 1220,
+          "s": "consternation",
+          "p": [
+            5,
+            3,
+            9,
+            15,
+            16,
+            18,
+            4,
+            9,
+            24,
+            16,
+            27,
+            9
+          ],
+          "mask": 0,
+          "phase": 4,
+          "t": 9,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "indices": [
+        1967,
+        1353,
+        754,
+        1220,
+        519
+      ],
+      "status": "SAT",
+      "nodes": 2586,
+      "checks": 13237,
+      "deep": 5,
+      "ms": 1209,
+      "held": {
+        "n": 104,
+        "covered": 64,
+        "unique": 17,
+        "trueIn": null,
+        "uniqueCorrect": null,
+        "totalCandidates": 328,
+        "exactRunes": null,
+        "examples": [
+          {
+            "i": 90,
+            "page": 1,
+            "cipher": [
+              11,
+              0,
+              10,
+              9,
+              27,
+              5,
+              26,
+              28,
+              10,
+              27
+            ],
+            "word": "ledderhose"
+          },
+          {
+            "i": 2010,
+            "page": 37,
+            "cipher": [
+              24,
+              10,
+              11,
+              15,
+              4,
+              24,
+              16,
+              15,
+              21,
+              16
+            ],
+            "word": "individual"
+          },
+          {
+            "i": 2354,
+            "page": 43,
+            "cipher": [
+              17,
+              27,
+              23,
+              28,
+              25,
+              17,
+              28,
+              5,
+              14,
+              0
+            ],
+            "word": "individual"
+          },
+          {
+            "i": 325,
+            "page": 6,
+            "cipher": [
+              7,
+              10,
+              27,
+              15,
+              13,
+              20,
+              2,
+              24,
+              15,
+              11
+            ],
+            "word": "shrivelling"
+          },
+          {
+            "i": 1205,
+            "page": 21,
+            "cipher": [
+              10,
+              13,
+              24,
+              21,
+              15,
+              23,
+              22,
+              3,
+              21,
+              19
+            ],
+            "word": "shrivelling"
+          },
+          {
+            "i": 2572,
+            "page": 47,
+            "cipher": [
+              0,
+              1,
+              14,
+              15,
+              14,
+              10,
+              2,
+              25,
+              15,
+              19
+            ],
+            "word": "shrivelling"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              17,
+              28,
+              0,
+              14,
+              10,
+              19,
+              1,
+              5,
+              13,
+              8,
+              21,
+              20,
+              12
+            ],
+            "word": "ulyulyulyulyu"
+          },
+          {
+            "i": 5,
+            "page": 0,
+            "cipher": [
+              9,
+              18,
+              7,
+              17,
+              24,
+              15,
+              22,
+              12,
+              10,
+              21,
+              1
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 159,
+            "page": 3,
+            "cipher": [
+              12,
+              8,
+              21,
+              5,
+              2,
+              16,
+              25,
+              11,
+              16,
+              14,
+              8
+            ],
+            "word": "industrially"
+          },
+          {
+            "i": 578,
+            "page": 10,
+            "cipher": [
+              3,
+              5,
+              13,
+              5,
+              23,
+              24,
+              14,
+              1,
+              19,
+              21,
+              22
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 626,
+            "page": 11,
+            "cipher": [
+              20,
+              24,
+              4,
+              25,
+              22,
+              2,
+              3,
+              9,
+              22,
+              10,
+              18
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 1764,
+            "page": 32,
+            "cipher": [
+              7,
+              21,
+              8,
+              7,
+              17,
+              19,
+              15,
+              22,
+              18,
+              10,
+              27
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 2357,
+            "page": 43,
+            "cipher": [
+              17,
+              3,
+              13,
+              25,
+              3,
+              21,
+              8,
+              12,
+              18,
+              12,
+              25
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 2394,
+            "page": 44,
+            "cipher": [
+              10,
+              15,
+              18,
+              26,
+              2,
+              24,
+              27,
+              21,
+              22,
+              12,
+              20
+            ],
+            "word": "voluntarily"
+          },
+          {
+            "i": 1167,
+            "page": 21,
+            "cipher": [
+              19,
+              0,
+              2,
+              14,
+              2,
+              25,
+              15,
+              13,
+              26,
+              3,
+              0
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 1997,
+            "page": 36,
+            "cipher": [
+              12,
+              21,
+              17,
+              20,
+              10,
+              1,
+              26,
+              0,
+              22,
+              9,
+              22
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 2388,
+            "page": 43,
+            "cipher": [
+              19,
+              21,
+              26,
+              24,
+              21,
+              0,
+              14,
+              10,
+              22,
+              6,
+              20
+            ],
+            "word": "thoroughbred"
+          }
+        ]
+      },
+      "fitWords": [
+        {
+          "i": 1967,
+          "s": "tapestries",
+          "p": [
+            16,
+            24,
+            13,
+            18,
+            15,
+            16,
+            4,
+            10,
+            18,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 0
+        },
+        {
+          "i": 1353,
+          "s": "accommodations",
+          "p": [
+            24,
+            5,
+            5,
+            3,
+            19,
+            19,
+            3,
+            23,
+            24,
+            16,
+            10,
+            3,
+            9,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 10
+        },
+        {
+          "i": 754,
+          "s": "sequestrectomy",
+          "p": [
+            15,
+            18,
+            5,
+            7,
+            18,
+            15,
+            16,
+            4,
+            18,
+            5,
+            16,
+            3,
+            19,
+            26
+          ],
+          "mask": 0,
+          "phase": 1,
+          "t": 1,
+          "h": 8
+        },
+        {
+          "i": 519,
+          "s": "requirement",
+          "p": [
+            4,
+            18,
+            5,
+            7,
+            10,
+            4,
+            18,
+            19,
+            18,
+            9,
+            16
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 25,
+          "h": 4
+        },
+        {
+          "i": 1220,
+          "s": "consternation",
+          "p": [
+            5,
+            3,
+            9,
+            15,
+            16,
+            18,
+            4,
+            9,
+            24,
+            16,
+            27,
+            9
+          ],
+          "mask": 0,
+          "phase": 4,
+          "t": 18,
+          "h": 6
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "indices": [
+        1967,
+        1353,
+        754,
+        1220,
+        519,
+        2148
+      ],
+      "status": "SAT",
+      "nodes": 2728,
+      "checks": 29646,
+      "deep": 6,
+      "ms": 1305,
+      "held": {
+        "n": 103,
+        "covered": 29,
+        "unique": 13,
+        "trueIn": null,
+        "uniqueCorrect": null,
+        "totalCandidates": 47,
+        "exactRunes": null,
+        "examples": [
+          {
+            "i": 2807,
+            "page": 53,
+            "cipher": [
+              1,
+              21,
+              11,
+              12,
+              6,
+              0,
+              21,
+              4,
+              10,
+              2
+            ],
+            "word": "luxuriously"
+          },
+          {
+            "i": 1689,
+            "page": 30,
+            "cipher": [
+              26,
+              14,
+              9,
+              16,
+              25,
+              14,
+              15,
+              2,
+              24,
+              7,
+              19
+            ],
+            "word": "bloodlessly"
+          },
+          {
+            "i": 147,
+            "page": 2,
+            "cipher": [
+              2,
+              27,
+              25,
+              5,
+              20,
+              16,
+              7,
+              18,
+              10,
+              5
+            ],
+            "word": "overshadow"
+          },
+          {
+            "i": 442,
+            "page": 8,
+            "cipher": [
+              19,
+              10,
+              12,
+              20,
+              28,
+              8,
+              2,
+              19,
+              28,
+              26
+            ],
+            "word": "injuriously"
+          },
+          {
+            "i": 1161,
+            "page": 21,
+            "cipher": [
+              18,
+              22,
+              3,
+              13,
+              20,
+              3,
+              6,
+              10,
+              22,
+              28
+            ],
+            "word": "injuriously"
+          },
+          {
+            "i": 1341,
+            "page": 24,
+            "cipher": [
+              24,
+              14,
+              12,
+              21,
+              15,
+              18,
+              12,
+              10,
+              8,
+              9
+            ],
+            "word": "phleboliths"
+          },
+          {
+            "i": 1898,
+            "page": 35,
+            "cipher": [
+              5,
+              2,
+              18,
+              9,
+              1,
+              10,
+              25,
+              10,
+              1,
+              27
+            ],
+            "word": "injuriously"
+          },
+          {
+            "i": 1934,
+            "page": 35,
+            "cipher": [
+              27,
+              12,
+              10,
+              12,
+              22,
+              14,
+              5,
+              7,
+              24,
+              18
+            ],
+            "word": "ulyulyulyu"
+          },
+          {
+            "i": 2623,
+            "page": 47,
+            "cipher": [
+              27,
+              20,
+              18,
+              6,
+              19,
+              21,
+              7,
+              8,
+              4,
+              15
+            ],
+            "word": "biographies"
+          },
+          {
+            "i": 2877,
+            "page": 54,
+            "cipher": [
+              8,
+              28,
+              24,
+              5,
+              10,
+              19,
+              14,
+              11,
+              19,
+              18
+            ],
+            "word": "injuriously"
+          },
+          {
+            "i": 650,
+            "page": 12,
+            "cipher": [
+              14,
+              28,
+              13,
+              24,
+              3,
+              6,
+              0,
+              5,
+              27,
+              11
+            ],
+            "word": "judgeships"
+          },
+          {
+            "i": 1504,
+            "page": 27,
+            "cipher": [
+              28,
+              4,
+              5,
+              10,
+              13,
+              23,
+              0,
+              19,
+              21,
+              8
+            ],
+            "word": "despairingly"
+          },
+          {
+            "i": 1970,
+            "page": 36,
+            "cipher": [
+              14,
+              25,
+              26,
+              4,
+              25,
+              26,
+              0,
+              0,
+              19,
+              27
+            ],
+            "word": "phleboliths"
+          }
+        ]
+      },
+      "fitWords": [
+        {
+          "i": 1967,
+          "s": "tapestries",
+          "p": [
+            16,
+            24,
+            13,
+            18,
+            15,
+            16,
+            4,
+            10,
+            18,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 0
+        },
+        {
+          "i": 1353,
+          "s": "accommodations",
+          "p": [
+            24,
+            5,
+            5,
+            3,
+            19,
+            19,
+            3,
+            23,
+            24,
+            16,
+            10,
+            3,
+            9,
+            15
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 1,
+          "h": 10
+        },
+        {
+          "i": 754,
+          "s": "sequestrectomy",
+          "p": [
+            15,
+            18,
+            5,
+            7,
+            18,
+            15,
+            16,
+            4,
+            18,
+            5,
+            16,
+            3,
+            19,
+            26
+          ],
+          "mask": 0,
+          "phase": 1,
+          "t": 11,
+          "h": 1
+        },
+        {
+          "i": 519,
+          "s": "requirement",
+          "p": [
+            4,
+            18,
+            5,
+            7,
+            10,
+            4,
+            18,
+            19,
+            18,
+            9,
+            16
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 25,
+          "h": 4
+        },
+        {
+          "i": 1220,
+          "s": "consternation",
+          "p": [
+            5,
+            3,
+            9,
+            15,
+            16,
+            18,
+            4,
+            9,
+            24,
+            16,
+            27,
+            9
+          ],
+          "mask": 0,
+          "phase": 4,
+          "t": 18,
+          "h": 6
+        },
+        {
+          "i": 2148,
+          "s": "visualized",
+          "p": [
+            1,
+            10,
+            15,
+            1,
+            24,
+            20,
+            10,
+            15,
+            18,
+            23
+          ],
+          "mask": 0,
+          "phase": 0,
+          "t": 5,
+          "h": 3
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "indices": [
+        1967,
+        1353,
+        754,
+        1220,
+        519,
+        2148,
+        631,
+        2752
+      ],
+      "status": "UNSAT",
+      "nodes": 29859,
+      "checks": 498536,
+      "deep": 6,
+      "ms": 15164
+    }
+  ],
+  "controls": [
+    {
+      "donor": 2,
+      "status": "CAP",
+      "nodes": 508,
+      "checks": 2500001,
+      "deep": 7,
+      "ms": 12949
+    },
+    {
+      "donor": 3,
+      "status": "CAP",
+      "nodes": 246,
+      "checks": 2500001,
+      "deep": 6,
+      "ms": 13468
+    }
+  ],
+  "inputBlobs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-transcription.txt",
+      "sha": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    },
+    {
+      "path": "resources/control/english_wordfreq_textblob.txt",
+      "sha": "140e1d22b5f8c45deddd2e8b25549d9d6307d938"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/liber-primus/lp1-plaintext-reference.txt",
+      "sha": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d"
+    }
+  ]
+}
