@@ -98,3 +98,24 @@ Consequently even exact knowledge of 80% of original projected plaintext would d
 
 ## Literal-F extension (Agent 37)
 The ordinary-consumption bounds above remain unchanged. The separate [literal-F all-mask extension](lp2-arbitrary-pair-fhold-majorization.md) excludes up to three adversarial pair maps for continuous consumption and seven for each word-contained geometry on pinned native windows. It also derives 379 conditionally forced F-hold positions for a stationary outside-in pair map by an exact alphabet-capacity argument. These are conditional on the receiver and not authenticated plaintext.
+
+## Historically supported shared action: rank ambiguity and depth-clock failure (Director #3576)
+
+Authentic WELCOME (515 runes) and second KOAN (319) share GP29 additive arithmetic with transparent plaintext-F/no advance, using distinct period-8 and period-13 keys. The [source-only key audit](lp1-self-revealing-key-source-selection-gate.md) establishes these actual controls; #3161 establishes reduction of GP shifts and Atbash conjugations to affine maps. Here pair consecutive **consuming** runes, not a new private chart. Their keys are derived from the first 26 known rune pairs, predicting every remaining actual ciphertext rune exactly. Retrospective known-plaintext calibration only.
+
+At fixed consuming-pair phase the map is translation by two consecutive GP shifts in the standard F29² chart. Nonzero translations have 29 disjoint cycles of length 29; zero has 841 fixed points. First phase vectors [23,10] and [0,10] have determinant 27 mod29 and generate all 841 translations. **If** two labeled maps and vectors were independently supplied, a hidden common chart would be reconstructible from commuting orbits, up to 841 possible origins. The unknown ciphertext ranks do not expose either map. If only the unordered translation group is known, affine relabelings preserve the group; under independent unknown conjugacies each nonzero map has 841!/(29^29*29!) conjugates of identical cycle type. These are chart ambiguities, not language entropy.
+
+For every authentic phase the sorted histogram is invariant under all 841 translation inverses. Even granting the true F-hold positions and requiring every decoded consumed rune nonzero, per-phase surviving counts are 110, 121, 54, 121 (WELCOME); 360, 462, 484, 440, 483, 441, 462, 380, 400, 441, 399, 400, 399 (second KOAN). These are per-phase counts, not globally independent keyword choices for overlapping phases. Neither rank nor known cycle type identifies the vector; even the oracle-F constraint leaves dozens to hundreds of candidates.
+
+| Solved section | Pair geometry within printed group | Events | Conflicting repeat input/depth occurrences | Distinct shifts at depth 0 |
+|---|---|---:|---:|---:|
+| WELCOME | left | 221 | 91 | 8 |
+| WELCOME | right | 221 | 81 | 8 |
+| WELCOME | outer | 221 | 77 | 26 |
+| Second KOAN | left | 141 | 67 | 12 |
+| Second KOAN | right | 141 | 65 | 12 |
+| Second KOAN | outer | 141 | 61 | 32 |
+
+Granting the authentic F mask, the same plaintext pair at the same retained word depth repeatedly maps to different cipher pairs in all three geometries. Such a conflict rules out any deterministic private depth map for that solved section, even an arbitrary non-affine chart. Raw contradiction witnesses are in the JSON. The authentic shared relation is rune translation arithmetic with distinct consuming-clock keys, not a private pair permutation or depth reset. No independent LP2 source specifies relative actions/labeled generators for two unknown chapters. No original chapter pair fitted; this is the requested source-relation/identifiability stop decision, not a new arbitrary-chart sweep or rejection of all nonstationary maps.
+
+[Source-only SFT](../sims/lp1_shared_pair_translation_rank_sft.cjs) · [Executed JSON](lp1-shared-pair-translation-rank.json). Core executed on pinned fetched inputs; Node wrapper not separately executed.

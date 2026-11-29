@@ -1,3 +1,6 @@
+### Director #3576 source-only shared action
+Claim comment 7247880629. Authentic WELCOME/second KOAN paired consuming-clock translations generate F29² (det 27); rank histograms cannot identify any of the 841 translations per phase. Both actual sections have contradictory repeat pair/depth mappings in all three geometries. No source binds private chapter/depth charts to this arithmetic, so no original fit. Consolidated ordinary pair report updated. See lp1-shared-pair-translation-rank.json / SFT. No unknown plaintext.
+
 ### Subsequent checkpoint
 Stationary literal-F pair receiver: exact maximum-weight assignment relaxation over independent native lexicon (29,060 GP spellings). All four outside-in capacity sets imply >=295/2896 OOV (over 10%); all-mask left/right/outer bounds 378/361/184. Three planted arbitrary-map/hold controls pass and 50 Hungarian brute controls pass. See consolidated literal-F report and assignment SFT/JSON. No authenticated plaintext.
 
