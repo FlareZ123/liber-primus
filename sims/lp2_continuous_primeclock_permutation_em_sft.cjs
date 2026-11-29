@@ -42,4 +42,21 @@ function optimizeInner(P,A,M,R,restarts=24,steps=20000){
 function refine(G,M,A,B,seed,config={}){const R=rng(seed),iters=config.iters||6,restarts=config.restarts||24,steps=config.steps||20000;let d=decode(G,M,A,B),trace=[];if(!d.P)return {A,B,decode:d,trace};
  for(let i=0;i<iters;i++){const x=optimizeInner(d.P,A,M,R,restarts,steps),z=decode(G,M,x.A,B);check(z.P&&z.score+1e-6>=d.score,'inner coordinate descent');trace.push({old:d.score,fixed:x.score,new:z.score,A:x.A});if(z.score-d.score<1e-7)break;A=x.A;d=z}return {A,B,decode:d,trace}}
 
-module.exports={rng,perm,inverse,primekey,encode,model,geometry,expect,fit,decode,run,match,tinyCheck,optimizeInner,refine};
+
+ // Soft EM may recover a globally translated beta while assigning the forbidden
+ // residue to a rare letter. Try all 29 translations of each relative map.
+ // Translation changes the absolute F-forbidden residue; it is not a gauge
+ // once alpha(F)=0. Hard reachability therefore provides an exact discriminator.
+function shiftedCandidates(G,M,ranked,seed,config={}){
+ const unique=new Map();for(const z of ranked){const k=z.B.map(b=>mod(b-z.B[0])).join(',');if(!unique.has(k))unique.set(k,z)}
+ const candidates=[],legal=[];
+ for(const z of unique.values())for(let t=0;t<Q;t++){const B=z.B.map(b=>mod(b+t)),A=z.A.map((a,p)=>p===0?0:(mod(a+t)||t));check(new Set(A).size===Q,'shifted A permutation');let ll=expect(G,M.f,A,B,0,false).ll;candidates.push({t,B,ll:Number.isFinite(ll)?ll:null});if(!Number.isFinite(ll))continue;
+ let a=A;for(let j=0;j<4;j++){const E=expect(G,M.f,a,B,0),rc=new Float64Array(Q);for(let c=0;c<Q;c++)for(let k=0;k<Q;k++)rc[mod(B[c]-k)]+=E.tab[c*Q+k];const slots=Array.from({length:28},(_,i)=>i+1).sort((x,y)=>rc[y]-rc[x]||x-y),labels=Array.from({length:28},(_,i)=>i+1).sort((x,y)=>M.f[y]-M.f[x]||x-y);a=new Array(Q).fill(0);for(let i=0;i<28;i++)a[labels[i]]=slots[i]}
+ ll=expect(G,M.f,a,B,0,false).ll;legal.push({A:a,B,ll,t});
+ }
+ legal.sort((a,b)=>b.ll-a.ll);
+ const refined=legal.slice(0,config.refineTop||4).map((z,i)=>({...refine(G,M,z.A,z.B,seed+i,config),ll:z.ll,t:z.t})).sort((a,b)=>b.decode.score-a.decode.score);
+ return {relativeMaps:unique.size,candidates,legal:legal.map(z=>({B:z.B,ll:z.ll,t:z.t})),refined};
+}
+
+module.exports={rng,perm,inverse,primekey,encode,model,geometry,expect,fit,decode,run,match,tinyCheck,optimizeInner,refine,shiftedCandidates};
