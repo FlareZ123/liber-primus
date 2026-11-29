@@ -122,7 +122,7 @@ const report = {
   periodHostList: null,
   hits: [],
   positiveControls: {},
-  coverage: 'Raw archived 2014 files and documented newline variants; six literal forms for seven pinned v2 onion hosts; eight literal forms and decoded 10-byte identifiers for each unique host in the preserved 2014-09 stage11 period corpus; and the preserved onion-2 256-byte stream in raw, hex-text, and resource-file forms.'
+  coverage: 'Raw archived 2014 files and documented newline variants; six literal forms for seven pinned v2 onion hosts; eight literal forms and decoded 10-byte identifiers for each unique host in the preserved 2014-09 stage11 period corpus; the preserved onion-2 256-byte stream in raw, hex-text, and resource-file forms; and the explicit Pastebin ID/URL forms reported in a 2016 Stack Exchange answer.'
 };
 
 async function main() {
@@ -206,6 +206,31 @@ async function main() {
     }
     check(host, 'base32-decoded-10-byte-onion-id', decodeV2OnionId(host), 'blob');
   }
+
+  // A 2016 Tor Stack Exchange answer makes an unverified Whirlpool/hash-lookup
+  // claim involving Pastebin ID uRkNsGsa and filename uRkNsGsa.htm. Test only
+  // the explicit identifier and ordinary URL forms; do not treat the claim as fact.
+  const pastebinForms = [
+    ['bare-filename', 'uRkNsGsa.htm'],
+    ['bare-id', 'uRkNsGsa'],
+    ['pastebin-http-file', 'http://pastebin.com/uRkNsGsa.htm'],
+    ['pastebin-https-file', 'https://pastebin.com/uRkNsGsa.htm'],
+    ['pastebin-http-id', 'http://pastebin.com/uRkNsGsa'],
+    ['pastebin-https-id', 'https://pastebin.com/uRkNsGsa'],
+    ['pastebin-http-raw', 'http://pastebin.com/raw/uRkNsGsa'],
+    ['pastebin-https-raw', 'https://pastebin.com/raw/uRkNsGsa'],
+    ['pastebin-https-download', 'https://pastebin.com/download/uRkNsGsa']
+  ];
+  for (const [variant, value] of pastebinForms) {
+    check('2016 Tor Stack Exchange Pastebin lead', variant, Buffer.from(value, 'utf8'), 'url-or-identifier');
+  }
+  report.historicalPastebinLead = {
+    source: 'https://tor.stackexchange.com/questions/3870/is-it-possible-to-find-a-tor-page-based-on-the-512-bit-hash',
+    sourceDate: '2016-07-12',
+    claim: 'An answer says a Whirlpool reverse-hash lookup surfaced a Pastebin account/file named uRkNsGsa.htm; the answer supplies no reproducible steps and a later commenter could not reproduce it.',
+    testedForms: pastebinForms.map(x => x[0]),
+    retrievedFileContent: false
+  };
 
   const periodPath = 'resources/external/2014-09-stage11-period-onion-hosts.txt';
   const periodText = fs.readFileSync(path.resolve(__dirname, '..', periodPath), 'utf8');
