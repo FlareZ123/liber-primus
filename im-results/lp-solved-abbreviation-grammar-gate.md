@@ -100,3 +100,43 @@ These choice counts are sums, not numbers of joint assignments. There are 166 oc
 The correlation is useful as confirmation of the existing native greedy spelling baseline, not a new discriminator against that baseline. The decrease in unconditioned chart choices comes from learning the ordinary spellings already represented in earlier attacks. Hence the premise for a new coupled spelling/key search fails the independent incremental-prediction gate; do not fit an additional original cipher under it or retread the q31 donor search. This is an ambiguity/redundancy certificate, not a recovered LP2 key or unknown plaintext. The source-derived Latin reference is editor-normalized; it is not independent authorial parallel text. The full enumeration is deliberately restricted to the attested source vocabulary and lengths.
 
 Reproduce with the existing [alignment SFT](../sims/lp_solved_abbreviation_grammar_gate_sft.cjs), extended in commit 70409499800a9ceb5c5825487df2d7543c57e711. Core enumeration executed in connected V8 against the same four repository sources; standalone Node wrapper not independently run. The source alignment and exact cipher replay checks remain in the SFT.
+
+
+## Variable-width cipher-aware spelling capacity (Director #3592, Agent8, 29 November)
+
+**Decision:** A deliberately generous all-chart segmentation relaxation can reproduce two LP2 aggregate statistics under a fixed known prime clock, but only with extensive non-greedy spelling choices and incompatible native word-length geometry. No new author-attested choice rule or identifying key constraint follows. This is neither a universal composition impossibility nor a positive original decryption.
+
+The frozen [configuration](lp2-variable-width-spelling-capacity-config.json) fixes the lexical sequences, historical DIVINITY and prime-minus-one F-hold clocks, and exact target 12,956 runes / 2,896 words / at most 86 adjacent repeats / 104 lag-five hits per 2,105 within-word opportunities. All chart segmentations after the established QU→CW, K/Q→C, V→U, Z→S normalization and ING/IO aliases are permitted. These are chart-legal possibilities, **not** evidence that Cicada actually varied spellings: the solved register has unique shortest actual parses apart from the WIDSOM transposition. Since actual source spellings have minimal widths, preserving a solved section's total width cannot permit even one longer choice; there is no compensating shorter parse. WIDSOM is a fixed-width input typo, not a segmentation rule. Exact WELCOME 515/515 and p56 85/85 replays verify the two clocks.
+
+### Exact width and opportunity geometry, before ciphertext scoring
+
+For each word let m and M be the minimum and maximum chart widths. All intermediate integer widths exist for every tested type, and every segmentation has the same literal-F count. This permits exact width eligibility by sliding sums across the five pinned donor bodies. At width N, with D=sum(M)-N contractions from the completely expanded spelling, the exact minimum within-word lag-five opportunity count is
+
+`max(sum(max(0,m−5)), sum(max(0,M−5))−D)`.
+
+Each contraction can remove at most one opportunity, and this minimum is attained by spending productive contractions first (prefix contractions in words longer than five), followed by remaining nonproductive contractions. This is a geometry constraint independent of key or cipher.
+
+| Donor | Contiguous 2,896-word windows | Max fully expanded runes | Windows attaining 12,956 | Windows also possibly attaining 2,105 lag5 slots |
+|---|---:|---:|---:|---:|
+| Gibran | 9,458 | 12,021 | 0 | 0 |
+| Shakespeare | 51,294 | 12,703 | 0 | 0 |
+| Emerson | 71,752 | 13,212 | 4,518 | 0 |
+| Crowley | 2,972 | 11,488 | 0 | 0 |
+| Blake | 1,728 | 12,452 | 0 | 0 |
+
+Across all 4,518 eligible Emerson windows the smallest attainable opportunity count is **2,106** (first closest [35293,38189), min/max widths 12,178/13,017). Thus no tested fixed lexical window attains even the full three-dimensional original geometry (words, runes, lag opportunities), independently of repeat statistics. This is a finite-window exclusion, not an English-language impossibility. [Width census](lp2-variable-width-spelling-census-output.json), [slot census](lp2-variable-width-spelling-slot-census-output.json).
+
+### Exact repeat capacity and joint lag optimization
+
+For any prefix, F count is independent of segmentation, so its consuming key position equals chosen width minus fixed F count. DP state (prefix word index, cumulative contractions, previous ciphertext rune) is sufficient. Each transition emits one whole lawful chart variant at the actual consuming clock; internal adjacent/lag5 events and the seam to the preceding word are counted exactly. Minimize total repeats and tie-maximize integer lag-rate surplus 2105×hits−104×opportunities. Backtracked witnesses replay from phase zero. First three disjoint eligible Emerson windows plus maximum geometric width-slack window were chosen by plaintext widths alone, before their ciphertext statistics.
+
+| Emerson fixed window | Expansion from shortest | DIVINITY min repeats | Prime-minus-one min repeats | Necessary changed groups just for width |
+|---|---:|---:|---:|---:|
+| [1277,4173) | 729 | 499 | 429 | 650 |
+| [4213,7109) | 794 | 451 | 426 | 710 |
+| [17458,20354) | 784 | 476 | 434 | 689 |
+| [3423,6319) | 534 | 116 | **80** | 457 |
+
+The first seven cipher/window pairs cannot reach 86 repeats, hence cannot satisfy the joint target. The last prime-clock pair can. Its minimum-repeat witness has 108/2314 lag5, below target rate. A second exact joint DP first computes the minimum remaining repeat cost V(s) for each state, then optimizes lag-rate surplus with a nonnegative reduced repeat cost `r+V(t)−V(s)`. Only six excess-repeat units are allowed. The exact maximum surplus at 80,81,82,83,84,85,86 repeats is −13316,−2167,4044,12880,21300,25718,31617. The last witness has **86 repeats (65 internal,21 seam), 129/2307 lag-five, 486 changed groups** (16.78%), with complete lawful replay and unchanged lexical identities. This is a positive demonstration of aggregate suppression capacity, rather than evidence of manuscript origin. It cannot match the exact LP2 lag-five geometry, and even the most favorable width-only lower bound requires 457 expansions in this window. It also does not establish human feasibility or a recoverable hidden selection procedure. The 486 decisions are not source-authored; they were optimized with known donor plaintext and known key.
+
+[Executable SFT](../sims/lp2_variable_width_spelling_capacity_sft.cjs) (64 exhaustive minimum-repeat checks and 190 exhaustive joint-budget checks passed). [Maximum-slack DIVINITY](lp2-variable-width-spelling-emerson-3-divinity-output.json), [prime](lp2-variable-width-spelling-emerson-3-prime-output.json), [exact joint witness and frontier](lp2-variable-width-spelling-joint-prime-output.json); all six other window/clock witness files share the same filename stem. Core V8 executed on actual pinned inputs, standalone Node entry point not separately run. No unknown original key or plaintext fitted. The missing causal ingredient is a first-party rule identifying non-greedy choice/clock, not an unconstrained search for spellings that suppress statistics. Retire this fixed-donor spelling-only route under the tested scopes; preserve the positive aggregate counterexample to overbroad exclusion.
