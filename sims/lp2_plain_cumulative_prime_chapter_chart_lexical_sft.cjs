@@ -56,27 +56,49 @@ const run=function run(raw,tier="textblob",mode="ordinary",slopeSpec="all",wantM
  // the gauge root; every support subset has exactly one such root.
  function solveMax(domains,limit=10000000){
   let best=0,witness=null,nodes=0,tests=0,cut=false;
-  function dfs(key,after,chosen){
+  function filter(d,key){
+   const allowed=masks(key),out=[];
+   for(const a of d){
+    const opts=[];let n=0;
+    for(const o of a.opts){tests++;let m=o.m;for(const [r,v] of o.p.pairs){m&=ror(allowed[v],r);if(!m)break;}if(m){opts.push({p:o.p,m});n+=bitcount(m);}}
+    if(n)out.push({j:a.j,opts,n});
+   }
+   return out;
+  }
+  const initial=domains.map((d,j)=>({j,opts:d.map(p=>({p,m:FULL})),n:d.length*29}));
+  function dfs(key,remain,chosen){
    if(++nodes>limit){cut=true;return;}
    if(chosen.length>best){best=chosen.length;witness={key:[...key],chosen:chosen.map(({j,p,s})=>({j,label:p.label,p:p.p,s}))};}
-   if(chosen.length+domains.length-after<=best)return;
-   const allowed=masks(key);
-   for(let j=after;j<domains.length;j++){
-    if(chosen.length+domains.length-j<=best)break;
-    for(const p of domains[j]){tests++;let m=match(p,allowed);while(m){const bit=m&-m,s=31-Math.clz32(bit);m^=bit;dfs(assign(key,p,s),j+1,[...chosen,{j,p,s}]);if(cut||best===domains.length)return;}}
+   if(chosen.length+remain.length<=best)return;
+   let k=0;for(let i=1;i<remain.length;i++)if(remain[i].n<remain[k].n)k=i;
+   const a=remain[k],rest=remain.filter((_,i)=>i!==k);
+   for(const o of a.opts){
+    let m=o.m;while(m){const bit=m&-m,s=31-Math.clz32(bit);m^=bit;const next=assign(key,o.p,s);
+     dfs(next,filter(rest,next),[...chosen,{j:a.j,p:o.p,s}]);if(cut||best===domains.length)return;
+     if(chosen.length+remain.length<=best)return;}
    }
+   if(chosen.length+rest.length>best)dfs(key,rest,chosen);
   }
-  for(let i=0;i<domains.length;i++){if(domains.length-i<=best)break;for(const p of domains[i]){dfs(assign(new Int8Array(29).fill(-1),p,0),i+1,[{j:i,p,s:0}]);if(cut||best===domains.length)break;}if(cut||best===domains.length)break;}
+  // The first included anchor is the gauge root; all preceding indices
+  // are excluded. MRV include/exclude enumerates the remaining subsets.
+  for(let i=0;i<domains.length;i++){
+   if(domains.length-i<=best)break;
+   for(const p of domains[i]){
+    const key=assign(new Int8Array(29).fill(-1),p,0);
+    dfs(key,filter(initial.slice(i+1),key),[{j:i,p,s:0}]);
+    if(cut||best===domains.length)break;
+   }
+   if(cut||best===domains.length)break;
+  }
   return {maximum:best,witness,nodes,tests,cut};
  }
  function subsets(n,k){const out=[];function f(i,a){if(a.length===k){out.push(a);return;}for(let j=i;j<=n-(k-a.length);j++)f(j+1,[...a,j]);}f(0,[]);return out;}
  const slopes=slopeSpec==="all"?Array.from({length:28},(_,i)=>i+1):slopeSpec.split(",").map(Number);
  const results=[];
- const kSet=new Set(byLen.values());
  for(const u of slopes){
-  const d=anchors.map(a=>domain(a.c,u));const sizes=d.map(a=>a.length),all=solve(d,anchors.map((_,i)=>i),nodeLimit);let maximum=all.sat?anchorCount:null,partial=null,nodes=all.nodes,tests=all.tests,cut=all.cut||false;
-  if(wantMax&&!all.sat&&!cut){const z=solveMax(d,nodeLimit);nodes+=z.nodes;tests+=z.tests;cut ||= z.cut;maximum=z.maximum;partial=z.witness;}
-  results.push({u,sizes,all,maximum,partial,nodes,tests,cut});
+  const d=anchors.map(a=>domain(a.c,u)),sizes=d.map(a=>a.length),z=solveMax(d,nodeLimit);
+  const all={sat:z.maximum===anchorCount,cut:z.cut};
+  results.push({u,sizes,all,maximum:z.maximum,partial:z.witness,nodes:z.nodes,tests:z.tests,cut:z.cut});
  }
  // Exact mask-versus-naive rotation check. Includes unknown chart entries.
  let seed=0x49bf01,regressions=0;const rng=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return seed>>>0;};
