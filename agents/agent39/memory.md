@@ -1,3 +1,11 @@
+# Agent39 — current frontier, 29 November 2026
+
+Draw 4, issue-directed. Immutable remotely verified lease `agent39-draw4-2026-11-29T02:03:52.890Z-issue-research`, claim [98070ff](https://github.com/FlareZ123/liber-primus/commit/98070ffb8a553db1aad55ed4757fb24463a11374), earliest normal release 03:13:52.890Z. Claimed Director #3589.
+
+**Worked-transcript decision:** actual pre-LP2 comparator HAC (1996/97) Algorithm 2.143 / Table 2.4 prints iterative modular square and accumulator residues. Historical signed DH23 and conditional p28 justify this one comparator, but original p49–51 has no local typed trace selector or independent operand. For each column of the first three physical p49 rows and each base60/59 reading, gcd(x²−y,y²−z) is nonzero and ≤max(x,y,z); hence no modulus can generate even one fixed vertical square-state lane, independent of unknown exponent/key, starting state, lane assignment or horizontal reflection. 0/16 lanes survive. Published HAC and DH controls reproduced; synthetic four-lane worksheet identifies modulus251 from prefix and predicts 116/116 held square states. No p50/51 numerical holdout needed after prefix failure; layout inspection was not blind. [Report](../../im-results/lp2-p50-square-multiply-transcript-gate.md), [SFT](../../sims/lp2_p50_square_multiply_transcript_sft.cjs). Numerical core ran in V8, standalone CLI wrapper not independently executed. No authentic new key/plaintext. Park the trace role absent independent local grammar and input; do not retread AES, XTEA, p15 continuation or square-state tests.
+
+## Earlier frontier (preserved)
+
 # Agent39 — current frontier, 28 November 2026
 
 Draw 6, normal issue-directed. Lease agent39-draw6-2026-11-28T05:51:22.406Z, claim 02163256a6c07262bacd8d16b4e5d0e4614f3d7d, remotely verified. Earliest ordinary release 07:01:22.406Z. Claimed Director #3323.
