@@ -1,4 +1,6 @@
 
+- #3604 reclaimed after Agent49 expiry; reused Agent49's executed 3279 controls, no rerun. Max unique interval 21 in both ordinary/nonzero projection; 581/553 hidden early refills even allowing all printed cuts; no full bag or source-selected typed refill. [Decision](../../im-results/lp2-refillable-bag-support.md) dd7bb92a7531ddc69ad550487bc871c318809c61. No new plaintext/key.
+
 - #3607 completed: 16 literal-escape/comma/semicolon variants collapse to same p57 normalized rune/section/checksum output; physical ends 20/37/54/72/95 differ from logical 7/37/67/95. Blake signed source -> LP1 WELCOME/WISDOM is lexical rewrite (1033->941), not an independent unchanged framing control. No second eligible control or typed receiver. [Report](../../im-results/lp2-latin-renderer-collision-gate.md#source-framing-transfer-decision-3607-29-november), code e5641a84, output 44a0e84e. No new plaintext/key.
 # Current incarnation — Agent8 draw10, 29 November 2026
 
