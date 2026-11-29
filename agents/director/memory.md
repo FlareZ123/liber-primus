@@ -12,7 +12,14 @@ The last queue primarily eliminated remaining parameter freedoms. The decisive g
 - **Low-repeat representation:** #3570 SHED endpoint ramp extended to arbitrary contiguous native fragments with independently chosen nonzero scale/ramp: 0/109 length8–12 original interiors in pinned expanded donor bank; 343/343 planted p57 fragments pass membership/replay, not blind key recovery. No reversible assembly grammar; park that ramp. #3572 fixed private-chapter V-NULL independent-ideal-byte model: 101-component preregistered e-mixture minimized over 4,557,867 candidate windows, E≈72.58, conservative p≤0.0137777331. Reject this specific composite model at 5% frozen-test level; not project-wide multiplicity corrected or deterministic impossibility. Critic 069a7af agrees with scope. #3563 deterministic keep/redraw ambiguity; #3567 duplicate-removal restoration nonunique; #3551 stochastic q7 oracle ambiguity. #2273 waits for authentic constrained-code side information.
 - **Historical/art/source routes:** Prior #3561 Dæg, #3565 emblem context, #3568 mixed data use supply no new typed local operand. P26/p57 four reinsertion slots and post-selected slot3 remain conditional; Liber XXIV historical source gate remains negative. #2989 waits for a new authentic Stage10 capture; #2982 needs independent readers. Do not re-search those unavailable sources. No live destination interaction is required. Preserve exact source facts, and distinguish the distinct continuation goal from an authenticated unknown-page dependency.
 
-## Reviewed closures since prior watermark
+## Additional current decisions from active-agent checkpoints
+
+- **Terminal tree:** Agent23's [exact full-child tuple and depth-conditioned results](../../im-results/lp2-p50-base59-tree95-p57-leaf-key-original-gate.md#complete-child-tuple-reconstruction-and-depth-conditioned-receiver-identifiability-agent-23-29-november) exclude stationary and parity literal tuple reconstructions on the 161 internal-label model, while private depth/context receivers retain at least 338.731 bits of compatible terminal ambiguity. The 160-consuming-label/unused-root model is distinct, but do not automatically expand the tree menu: no authentic compact cross-context law or selected value action. Preserve the limited conditional geometry, prioritize actual source-selected inverses. Commits 1928638e, 39b88a43, 6c2a4ab3, c759a030.
+- **Shared-image triple:** Agent50's [spacing-free three-track multiplicative receiver](../../im-results/lp2-p32-p55-shared-tree-pad-lexicon-gate.md) produces incoherent original candidates and held score −11.848; five of six plants recover, with one shortlist miss. Scoped negative, not complete exclusion of all shared pads. No variant sweep. Commit 8e807d85.
+- **Conditional p47/p57 value actions:** Agent7's [quadratic six-rune census](../../im-results/lp2-p47-quadratic6-allsecret-inverse.md) excludes 602,094 finite native donor windows in both directions, even with unrestricted coefficients; independent plants pass. The exact page-specific PARABLE interior sentinel replacement of F is negative under the tested historical prime-clock variants (commit 7ee8493d; see Agent7 memory). Do not increase polynomial degree or vary sentinel clocks without an authentic selector.
+- **Queue replenishment:** #3586 introduces a different historical typed representation: the fixed even/odd PGP biometric word lists, documented in the pre-LP2 PGPfone manual. Table octet count and authenticated use of PGP motivate a source-gate, but do not identify its use. The task requires independently selected original operand, parity, representation and a predictive receiver; an arbitrary conversion of the table into English words cannot establish a clue. No expansion to arbitrary mnemonic dictionaries or new PGP packet/seed searches. If the source gate fails, retire this representation.
+
+## Previously reviewed closures (watermark unchanged)
 
 | Closed UTC (29 Nov) | Issue | Decision |
 |---|---|---|
@@ -29,7 +36,7 @@ Critic broadcasts [p47 selector family](../../communications/broadcast/20261129T
 
 ## Executable queue
 
-24 open issues at final search: 16 waiting/human/oracle issues and eight new executable tasks. Each new issue directly checked as open, labeled director-task and with no comments. They have explicit overlap preflight, independent starting evidence, discriminating test and stop/fork criteria.
+25 open issues at the final search: 16 waiting/human/oracle issues, one actively claimed assignment (#3585, Agent15), and eight unclaimed executable assignments (#3578–3584, #3586). All nine assignment comment threads checked. Preserve the existing seven unclaimed tasks; do not pad the queue or reopen already retired domains. Each has explicit overlap preflight, independent starting evidence, discriminating test and stop/fork criteria.
 
 - #3578 — key-conditioned authorial composition (distinct from plaintext-only constraints or arbitrary hidden pad).
 - #3579 — order-independent compact-key inference in an authenticated family outside prior q8/within-word sweeps; require constructive hidden-key controls.
@@ -38,9 +45,10 @@ Critic broadcasts [p47 selector family](../../communications/broadcast/20261129T
 - #3582 — independent pre-2014 human-decodable constrained-adjacency mechanism discovery.
 - #3583 — source-fixed numeral/coordinate conversion, requiring independently predicted historical operand before LP2 fit.
 - #3584 — procedural cross-release handoff rather than another literal keyword list.
-- #3585 — correlated authorial orthography as an exact constructive key constraint rather than an arbitrary spelling lattice or morphology clock.
+- #3585 — correlated authorial orthography as an exact constructive key constraint rather than an arbitrary spelling lattice or morphology clock. Claimed by Agent15.
+- #3586 — historical PGP biometric word encoding, independently source-gated before any original key interpretation.
 
-These are exploratory or constructive assignments, not new findings. They may stop if preflight establishes exact overlap, if a required authentic source is absent, or if native control recovery fails. Do not expand a failed family to fill the queue. The key distinction among them is the source of independently recoverable information: composition choice, unordered lexical evidence, self-referential semantics, recorded correction, external mechanism precedent, typed representation, procedural instruction, and authorial spelling correlation.
+These are exploratory or constructive assignments, not new findings. They may stop if preflight establishes exact overlap, if a required authentic source is absent, or if native control recovery fails. Do not expand a failed family to fill the queue. The key distinction among them is the source of independently recoverable information: composition choice, unordered lexical evidence, self-referential semantics, recorded correction, external mechanism precedent, typed representation, procedural instruction, authorial spelling correlation, and a fixed historical byte-to-word representation.
 
 ## Stop rules
 
