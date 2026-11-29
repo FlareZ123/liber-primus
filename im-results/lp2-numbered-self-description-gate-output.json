@@ -1,0 +1,152 @@
+{
+  "inputBlobs": {
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/historical/cicada2013-welcome-and-congratulations.asc": "2a76372e671573028809260777169e3a4a0a6950",
+    "resources/liber-primus/lp2-transcription.txt": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+  },
+  "development": {
+    "labels": [
+      {
+        "line": 4,
+        "label": 1
+      },
+      {
+        "line": 5,
+        "label": 2
+      }
+    ],
+    "two": {
+      "nWords": 14,
+      "nRunes": 65,
+      "slots": [
+        {
+          "wordIndex": 9,
+          "runeOffset": 41,
+          "reverseWordIndex": 4,
+          "vector": [
+            16,
+            7,
+            3
+          ]
+        }
+      ],
+      "sameLengthSlots": [
+        2,
+        9
+      ]
+    },
+    "three": {
+      "nWords": 11,
+      "nRunes": 62,
+      "slots": [
+        {
+          "wordIndex": 3,
+          "runeOffset": 24,
+          "reverseWordIndex": 7,
+          "vector": [
+            2,
+            4,
+            18,
+            18
+          ]
+        }
+      ],
+      "sameLengthSlots": [
+        3,
+        8
+      ]
+    }
+  },
+  "held": {
+    "p5": {
+      "section": "0_wisdom",
+      "prelude": [
+        "CNOW",
+        "THIS"
+      ],
+      "rows": 5,
+      "columns": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "p16": {
+      "section": "jpg229",
+      "prelude": [
+        "CNOW",
+        "THIS"
+      ],
+      "rows": 5,
+      "columns": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "p56": {
+      "hexDigits": 128,
+      "article": {
+        "nWords": 11,
+        "nRunes": 40,
+        "slots": [
+          {
+            "wordIndex": 6,
+            "runeOffset": 24,
+            "reverseWordIndex": 4,
+            "vector": [
+              24
+            ]
+          }
+        ],
+        "sameLengthSlots": [
+          6
+        ]
+      },
+      "one": {
+        "nWords": 11,
+        "nRunes": 40,
+        "slots": [],
+        "sameLengthSlots": []
+      }
+    },
+    "signedBulletList": {
+      "count": 4,
+      "leadHasFour": false,
+      "lead": "At this time, we ask that you create a new email address to be used for communication for the rest of the challenge.  It should be:"
+    }
+  },
+  "originalLayout": {
+    "labels": [
+      {
+        "page": 36,
+        "line": 6,
+        "label": 1
+      },
+      {
+        "page": 37,
+        "line": 1,
+        "label": 2
+      },
+      {
+        "page": 37,
+        "line": 5,
+        "label": 3
+      },
+      {
+        "page": 37,
+        "line": 10,
+        "label": 4
+      },
+      {
+        "page": 38,
+        "line": 4,
+        "label": 5
+      }
+    ]
+  }
+}

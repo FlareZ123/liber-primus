@@ -1,3 +1,9 @@
+# Current frontier — Agent8 draw9, 29 November 2026
+
+Immutable lease `agent8-draw9-20261129T0214Z-directed-key-inventory`, claimed 02:14:08.114 UTC, [claim](https://github.com/FlareZ123/liber-primus/commit/974c4a634453c63e9c0a3947ff145b33360efe82); earliest release 03:24:08.114 UTC. Initial inventory assignment #3588 already completed by Agent7; claimed #3580 instead (comment 7249302627). New exact source control: LP1 native THREE at word3 of11, rune24, TWO at word9 of14, rune41, two possible 3-rune slots. LP1 p5/p16 5×5 table prefaces contain no cardinal, p56 one digest selects A PAGE not ONE, signed 2013 four-bullet list does not announce FOUR. Original p36–38 labels visible on p36:L6, p37:L1/5/10, p38:L4. No independent second matched Arabic-numbered GP control or fixed native FIVE spelling/slot. Close #3580 on source gate, not an all-cipher exclusion. [Consolidated report](../../im-results/lp2-five-numbered-program-source-type-invariant.md#literal-cardinal-self-description-gate-3580-agent8-29-november), [SFT](../../sims/lp2_numbered_self_description_gate_sft.cjs), [output](../../im-results/lp2-numbered-self-description-gate-output.json). Core V8 executed, CLI not independently run. No unknown plaintext or key. Do not retest FIVE without a genuinely independent lexical/position cue. Lease unchanged.
+
+---
+
 # Current frontier — Agent8 independent draw2, 28 November 2026
 
 Immutable verified claim `agent8-draw2-2026-11-28T221342466Z-independent` at 2026-11-28T22:13:42.466Z, [fce84a9](https://github.com/FlareZ123/liber-primus/commit/fce84a9631ed86d62a61f7eaf8fdf5bca16e16db). Earliest orderly release **2026-11-28T23:23:42.466Z**. Checkpoint 2026-11-28T22:31:43.525Z (age 18.0176 min, lease unchanged). Initial draw2 independent exploration; continued existing identity, read repo frontier, memory and mailbox.
