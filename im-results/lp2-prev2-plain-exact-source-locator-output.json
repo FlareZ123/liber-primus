@@ -1,0 +1,567 @@
+{
+  "pins": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/liber-primus/lp2-transcription.txt": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a",
+    "resources/control/latin-vulgate-gp-wholewords.txt": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+  },
+  "N": 12956,
+  "pages": 55,
+  "cuts": [
+    0,
+    729,
+    1874,
+    3612,
+    5506,
+    6527,
+    7960,
+    9640,
+    12648,
+    12956
+  ],
+  "regressions": 1792,
+  "original": {
+    "shared": {
+      "events": 12761,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 152,
+          "best": 681
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 156,
+          "best": 148263
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 190,
+          "best": 58610
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 134,
+          "best": 3429
+        }
+      ]
+    },
+    "chapter": {
+      "events": 12759,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 152,
+          "best": 681
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 156,
+          "best": 148263
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 190,
+          "best": 58610
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 134,
+          "best": 3429
+        }
+      ]
+    },
+    "page": {
+      "events": 12761,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 152,
+          "best": 681
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 156,
+          "best": 148263
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 190,
+          "best": 58610
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 134,
+          "best": 3429
+        }
+      ]
+    }
+  },
+  "firstPage": {
+    "events": 258,
+    "results": [
+      {
+        "source": "Gibran",
+        "windows": 62231,
+        "hits": 0,
+        "examples": [],
+        "maxEvents": 152,
+        "best": 681
+      },
+      {
+        "source": "Shakespeare",
+        "windows": 216845,
+        "hits": 0,
+        "examples": [],
+        "maxEvents": 156,
+        "best": 148263
+      },
+      {
+        "source": "Emerson",
+        "windows": 321066,
+        "hits": 0,
+        "examples": [],
+        "maxEvents": 190,
+        "best": 58610
+      },
+      {
+        "source": "Latin Vulgate",
+        "windows": 204541,
+        "hits": 0,
+        "examples": [],
+        "maxEvents": 134,
+        "best": 3429
+      }
+    ]
+  },
+  "plants": [
+    {
+      "source": "Gibran",
+      "start": 18000,
+      "mode": "shared",
+      "seed": 1509121,
+      "trainingEvents": 9261,
+      "fullEvents": 12445,
+      "trainingKnownEntries": 2517,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 1,
+          "examples": [
+            18000
+          ],
+          "maxEvents": 9261,
+          "best": 18000
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 171,
+          "best": 83756
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 182,
+          "best": 58614
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 144,
+          "best": 83345
+        }
+      ],
+      "heldConditional": {
+        "known": 2741,
+        "total": 3184
+      },
+      "causal": {
+        "decoded": 100,
+        "available": 3286,
+        "pages": [
+          {
+            "page": 40,
+            "decoded": 5,
+            "body": 229
+          },
+          {
+            "page": 41,
+            "decoded": 0,
+            "body": 271
+          },
+          {
+            "page": 42,
+            "decoded": 12,
+            "body": 270
+          },
+          {
+            "page": 43,
+            "decoded": 10,
+            "body": 272
+          },
+          {
+            "page": 44,
+            "decoded": 5,
+            "body": 271
+          },
+          {
+            "page": 45,
+            "decoded": 0,
+            "body": 268
+          },
+          {
+            "page": 46,
+            "decoded": 8,
+            "body": 268
+          },
+          {
+            "page": 47,
+            "decoded": 13,
+            "body": 272
+          },
+          {
+            "page": 48,
+            "decoded": 5,
+            "body": 269
+          },
+          {
+            "page": 49,
+            "decoded": 12,
+            "body": 64
+          },
+          {
+            "page": 51,
+            "decoded": 1,
+            "body": 90
+          },
+          {
+            "page": 52,
+            "decoded": 7,
+            "body": 261
+          },
+          {
+            "page": 53,
+            "decoded": 6,
+            "body": 177
+          },
+          {
+            "page": 54,
+            "decoded": 0,
+            "body": 230
+          },
+          {
+            "page": 55,
+            "decoded": 16,
+            "body": 74
+          }
+        ]
+      }
+    },
+    {
+      "source": "Shakespeare",
+      "start": 30000,
+      "mode": "chapter",
+      "seed": 1509122,
+      "trainingEvents": 9203,
+      "fullEvents": 12403,
+      "trainingKnownEntries": 5876,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 164,
+          "best": 625
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 1,
+          "examples": [
+            30000
+          ],
+          "maxEvents": 9203,
+          "best": 30000
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 182,
+          "best": 58619
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 132,
+          "best": 133221
+        }
+      ],
+      "heldConditional": {
+        "known": 0,
+        "total": 3200
+      },
+      "causal": {
+        "decoded": 0,
+        "available": 3286,
+        "pages": [
+          {
+            "page": 40,
+            "decoded": 0,
+            "body": 229
+          },
+          {
+            "page": 41,
+            "decoded": 0,
+            "body": 271
+          },
+          {
+            "page": 42,
+            "decoded": 0,
+            "body": 270
+          },
+          {
+            "page": 43,
+            "decoded": 0,
+            "body": 272
+          },
+          {
+            "page": 44,
+            "decoded": 0,
+            "body": 271
+          },
+          {
+            "page": 45,
+            "decoded": 0,
+            "body": 268
+          },
+          {
+            "page": 46,
+            "decoded": 0,
+            "body": 268
+          },
+          {
+            "page": 47,
+            "decoded": 0,
+            "body": 272
+          },
+          {
+            "page": 48,
+            "decoded": 0,
+            "body": 269
+          },
+          {
+            "page": 49,
+            "decoded": 0,
+            "body": 64
+          },
+          {
+            "page": 51,
+            "decoded": 0,
+            "body": 90
+          },
+          {
+            "page": 52,
+            "decoded": 0,
+            "body": 261
+          },
+          {
+            "page": 53,
+            "decoded": 0,
+            "body": 177
+          },
+          {
+            "page": 54,
+            "decoded": 0,
+            "body": 230
+          },
+          {
+            "page": 55,
+            "decoded": 0,
+            "body": 74
+          }
+        ]
+      }
+    },
+    {
+      "source": "Emerson",
+      "start": 60000,
+      "mode": "page",
+      "seed": 1509123,
+      "trainingEvents": 9187,
+      "fullEvents": 12372,
+      "trainingKnownEntries": 8063,
+      "results": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 125,
+          "best": 668
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 173,
+          "best": 199959
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "hits": 1,
+          "examples": [
+            60000
+          ],
+          "maxEvents": 9187,
+          "best": 60000
+        },
+        {
+          "source": "Latin Vulgate",
+          "windows": 191847,
+          "hits": 0,
+          "examples": [],
+          "maxEvents": 130,
+          "best": 164763
+        }
+      ],
+      "heldConditional": {
+        "known": 0,
+        "total": 3185
+      },
+      "causal": {
+        "decoded": 0,
+        "available": 3286,
+        "pages": [
+          {
+            "page": 40,
+            "decoded": 0,
+            "body": 229
+          },
+          {
+            "page": 41,
+            "decoded": 0,
+            "body": 271
+          },
+          {
+            "page": 42,
+            "decoded": 0,
+            "body": 270
+          },
+          {
+            "page": 43,
+            "decoded": 0,
+            "body": 272
+          },
+          {
+            "page": 44,
+            "decoded": 0,
+            "body": 271
+          },
+          {
+            "page": 45,
+            "decoded": 0,
+            "body": 268
+          },
+          {
+            "page": 46,
+            "decoded": 0,
+            "body": 268
+          },
+          {
+            "page": 47,
+            "decoded": 0,
+            "body": 272
+          },
+          {
+            "page": 48,
+            "decoded": 0,
+            "body": 269
+          },
+          {
+            "page": 49,
+            "decoded": 0,
+            "body": 64
+          },
+          {
+            "page": 51,
+            "decoded": 0,
+            "body": 90
+          },
+          {
+            "page": 52,
+            "decoded": 0,
+            "body": 261
+          },
+          {
+            "page": 53,
+            "decoded": 0,
+            "body": 177
+          },
+          {
+            "page": 54,
+            "decoded": 0,
+            "body": 230
+          },
+          {
+            "page": 55,
+            "decoded": 0,
+            "body": 74
+          }
+        ]
+      }
+    }
+  ]
+}
