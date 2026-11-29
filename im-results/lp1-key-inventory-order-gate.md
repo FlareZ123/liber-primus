@@ -1,0 +1,16 @@
+# Director #3588: exact hidden order of authentic native key inventory
+
+The historical WELCOME operation is additive GP29, phase zero, plaintext F transparent and non-consuming. The real key DIVINITY has inventory [1,9,10,10,10,16,23,26], giving exactly 8!/3! = 6720 distinct ordered keys. No plaintext crib supplied to the scorer. Enumerate each multiset order and all legal F-hold/consume paths; Viterbi scores native unigram/bigram/trigram with alpha=.1, target excluded. Fit first160 cipher runes; freeze key AND best prefix state and decode held continuation. Compare all 6720 wrong-inventory orders (23→24) and 6720 seeded distinct arbitrary q8 keys with identical actual clock. The latter is a matched-budget sample, not exhaustive. For unrestricted q8, all-consuming legal keys alone number at least the product of the 8 phase domains excluding ciphertext-equal shifts; they form a rigorous lower bound on the true F-hold family.
+
+| Control | True-inventory legal prefix keys | Best key | Heldout exact | Wrong inventory best legal suffix? | Arbitrary sample best legal suffix? |
+|---|---:|---|---:|---|---|
+| Original WELCOME |1047|23,10,1,10,9,10,16,26|350/355|No|No|
+| Native LOSS OF DIVINITY encrypted with shuffled true inventory |4882|10,23,9,26,10,1,16,10|595/595|No|No|
+
+Prefix score margins 15.45638 and 1.11614 nats; correct key orders recovered on both. Total native matches 509/515, 738/755. WELCOME differs at 159,161–165; frozen prefix phase/context is wrong around F-hold at159. Plant errors are all in prefix (17), no heldout errors. Every prediction reencrypts. Prefix total legal paths 24604 and 157532. Exact all-consuming unrestricted lower bounds 4,389,396,480 and 3,181,127,040 keys; full unconstrained space 500,246,412,961. Attempted exact union of all F-hold-conditioned key-domain boxes timed out; no exact unrestricted total claimed. No claim wrong inventories have no legal key at all; only selected winner failed suffix.
+
+Code [SFT](../sims/lp1_key_inventory_order_recovery_sft.cjs) and frozen [predictions](lp1-key-inventory-order-prediction.json) committed 3a68dd2 and f73030d before comparison. Executed numerical core in connected V8; no standalone CI claim.
+
+## Original-source gate and decision
+
+Preflight #2710/#2920/#2695 constrain *plaintext* word anagram routes; #3027 addresses unrelated common-cycle inference. #3384 documents target-dependent p41/p42 key-shell roles, not independent inventory selection. Historical [WELCOME discovery](lp1-2014-warning-welcome-player-decision-tree.md) shows partially recovered ordered numeric shifts followed by the WELCOME crib and only then semantic DIVINITY recognition. [Second KOAN history](lp1-self-revealing-key-source-selection-gate.md) similarly places the crib before the modified CIRCUMFERENCE key; solved donor terms and p57 supply semantic words but do not assign a key inventory to a new receiver. None supplies a source-fixed unknown LP2 key inventory, order ambiguity, actual clock and receiver. The control inventory is deliberately disclosed experimental information, not an original author clue. No original unknown fitting; retire pending independent inventory selector. The exact inverse is valuable if such evidence appears.
