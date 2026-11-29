@@ -8,9 +8,9 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
  check(C.length===12956&&T.length>=C.length&&C.every((x,i)=>x===T[i]),"canonical tape");
  const tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
  function encode(text){const a=[];for(const w of text.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<w.length;){if(w.startsWith("ING",i)){a.push(21);i+=3;}else if(w.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>w.startsWith(x.s,i));check(z,"token");a.push(z.i);i+=z.s.length;}}}return Uint8Array.from(a);}
- const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake"],lengths=[62492,217106,321327,6958,7059,7484,18355],W=gp.prime,L=128,H=32;
+ const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake"],lengths=[62492,217106,321327,6958,7059,7484,18355],hold=mode.startsWith("fhold"),W=gp.prime.map((q,i)=>hold&&i===0?0:q),L=128,H=32;
  const state=p=>{const s=new Uint8Array(p.length+1);for(let i=0;i<p.length;i++)s[i+1]=(s[i]+W[p[i]])%29;return s;};
- function oracle(c,p,s,a,b,l){const f=new Map(),r=new Map();for(let i=0;i<l;i++){const q=s[b+i]*29,x=p[b+i],y=c[a+i];if(f.has(q+x)&&f.get(q+x)!==y||r.has(q+y)&&r.get(q+y)!==x)return i;f.set(q+x,y);r.set(q+y,x);}return l;}
+ function oracle(c,p,s,a,b,l){const f=new Map(),r=new Map();for(let i=0;i<l;i++){const q=s[b+i]*29,x=p[b+i],y=c[a+i];if(hold&&x===0){if(y!==0)return i;continue;}if(f.has(q+x)&&f.get(q+x)!==y||r.has(q+y)&&r.get(q+y)!==x)return i;f.set(q+x,y);r.set(q+y,x);}return l;}
  function scan(c,p,l,stop=1000){
   const s=state(p),cn=c.length-l+1,pn=p.length-l+1;
   if(cn<=0||pn<=0)return {pairs:0,hits:0,diagonals:0,witnesses:[],checks:0,noAnchor:0};
@@ -19,28 +19,30 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
   // necessary constraints are used; no score, sampling or shortlist.
   const eq=Array.from({length:l},(_,d)=>{const a=[];if(d)for(let j=0;j+d<c.length;j++)if(c[j]===c[j+d])a.push(j);return Int32Array.from(a);});
   const last=new Int16Array(841),stamp=new Int32Array(841),fs=new Int32Array(841),bs=new Int32Array(841),f=new Uint8Array(841),b=new Uint8Array(841);
-  const A=new Int16Array(8),B=new Int16Array(8);
-  let epoch=0,checks=0,hits=0,anchors=0,noAnchor=0,anchorCandidates=0,secondarySurvivors=0,maxRun=0,maxWitness=null;
+  const A=new Int16Array(8),B=new Int16Array(8),F=new Int16Array(l);
+  let epoch=0,checks=0,hits=0,anchors=0,noAnchor=0,anchorCandidates=0,secondarySurvivors=0,maxRun=0,maxWitness=null,bestExact=null;
   const ds=new Map(),witnesses=[];
-  function verify(a,z){checks++;const id=++epoch;let i=0;for(;i<l;i++){const q=s[z+i]*29,x=p[z+i],y=c[a+i];if(fs[q+x]===id&&f[q+x]!==y||bs[q+y]===id&&b[q+y]!==x)return;fs[q+x]=id;f[q+x]=y;bs[q+y]=id;b[q+y]=x;}
-   hits++;const diagonal=z-a,prev=ds.get(diagonal);if(!prev||a>prev.last+1)ds.set(diagonal,{first:a,last:a,length:1});else{prev.last=a;prev.length++;}
+  function verify(a,z){checks++;const id=++epoch;let i=0;for(;i<l;i++){const q=s[z+i]*29,x=p[z+i],y=c[a+i];if(hold&&x===0){if(y!==0)return;continue;}if(fs[q+x]===id&&f[q+x]!==y||bs[q+y]===id&&b[q+y]!==x)return;fs[q+x]=id;f[q+x]=y;bs[q+y]=id;b[q+y]=x;}
+   hits++;const extent=oracle(c,p,s,a,z,Math.min(c.length-a,p.length-z));if(!bestExact||extent>bestExact.length)bestExact={target:a,donor:z,length:extent};const diagonal=z-a,prev=ds.get(diagonal);if(!prev||a>prev.last+1)ds.set(diagonal,{first:a,last:a,length:1});else{prev.last=a;prev.length++;}
    const d=ds.get(diagonal);if(d.length>maxRun){maxRun=d.length;maxWitness={target:d.first,donor:d.first+diagonal,run:d.length,unionLength:l+d.length-1};}
    if(witnesses.length<stop)witnesses.push([a,z]);}
   for(let z=0;z<pn;z++){
-   let n=0,best=-1,rare=Infinity;const id=z+1;
-   for(let j=0;j<l&&n<8;j++){
+   let n=0,nf=0,best=-1,rare=Infinity;const id=z+1;
+   for(let j=0;j<l;j++){
+    if(hold&&p[z+j]===0){F[nf++]=j;continue;}
+    if(n===8)continue;
     const k=s[z+j]*29+p[z+j];
     if(stamp[k]===id){const i=last[k],count=eq[j-i].length;A[n]=i;B[n]=j;if(count<rare){rare=count;best=n;}n++;}
     stamp[k]=id;last[k]=j;
    }
    if(best<0){noAnchor++;for(let a=0;a<cn;a++)verify(a,z);continue;}
    anchors++;const i=A[best],d=B[best]-i,list=eq[d];
-   for(let k=0;k<list.length;k++){const a=list[k]-i;if(a<0||a>=cn)continue;anchorCandidates++;let ok=true;for(let t=0;t<n;t++)if(t!==best&&c[a+A[t]]!==c[a+B[t]]){ok=false;break;}if(ok){secondarySurvivors++;verify(a,z);}}
+   for(let k=0;k<list.length;k++){const a=list[k]-i;if(a<0||a>=cn)continue;anchorCandidates++;let ok=true;for(let t=0;t<nf;t++)if(c[a+F[t]]!==0){ok=false;break;}if(!ok)continue;for(let t=0;t<n;t++)if(t!==best&&c[a+A[t]]!==c[a+B[t]]){ok=false;break;}if(ok){secondarySurvivors++;verify(a,z);}}
   }
   // A sequence of individually compatible overlapping windows need not
   // admit ONE common chart. Verify the union separately.
   let unionCompatible=null;if(maxWitness)unionCompatible=oracle(c,p,s,maxWitness.target,maxWitness.donor,maxWitness.unionLength);
-  return {pairs:cn*pn,hits,diagonals:ds.size,anchors,noAnchor,anchorCandidates,secondarySurvivors,checks,maxRun,maxWitness,unionCompatible,witnesses};
+  return {pairs:cn*pn,hits,diagonals:ds.size,anchors,noAnchor,anchorCandidates,secondarySurvivors,checks,maxRun,maxWitness,unionCompatible,bestExact,witnesses};
  }
  function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return seed>>>0;};}
  const rand=rng(0x49c1ce);let regressions=0;
@@ -48,15 +50,15 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
  check(got.hits===truth.length&&got.witnesses.map(x=>x.join()).sort().join(";")===truth.sort().join(";"),"exhaustive index comparison");}
  const out=[];
  for(const k of sourceIDs){const p=encode(raw[2+k]);check(p.length===lengths[k],"source length "+names[k]);const c=C.slice();let planted=null;
-  if(mode==="plant"){const target=4011,donor=18000,n=256;check(k===0,"plant Gibran only");const q=p.slice(donor,donor+n),s=state(q),r=rng(0x49c0fe),maps=Array.from({length:29},()=>{const a=Array.from({length:29},(_,i)=>i);for(let i=28;i>0;i--){const j=r()%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;});for(let i=0;i<n;i++)c[target+i]=maps[s[i]][q[i]];planted={target,donor,n};}
+  if(mode.endsWith("plant")){const target=4011,donor=18000,n=256;check(k===0,"plant Gibran only");const q=p.slice(donor,donor+n),s=state(q),r=rng(0x49c0fe),maps=Array.from({length:29},()=>{const a=Array.from({length:29},(_,i)=>i);for(let i=28;i>0;i--){const j=r()%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;});for(let i=0;i<n;i++)c[target+i]=hold&&q[i]===0?0:maps[s[i]][q[i]];planted={target,donor,n};}
   if(mode==="shuffle"){const r=rng(0x49d0ce);for(let i=c.length-1;i>0;i--){const j=r()%(i+1);[c[i],c[j]]=[c[j],c[i]];}}
-  const result=scan(c,p,L);if(planted)check(result.maxRun>=planted.n-L+1&&result.unionCompatible>=planted.n,"embedded quote control");
+  const result=scan(c,p,L);if(planted){const full=oracle(c,p,state(p),planted.target,planted.donor,planted.n);check(full===planted.n&&result.maxRun>=planted.n-L+1&&result.bestExact.length>=planted.n,"embedded quote control");}
   // Fit only first L symbols of each recorded hit; check next H
   // against unchanged partial chart, distinguishing extension feasibility
   // from actually predicted symbols, and causal inversion from state oracle.
-  const s=state(p),extensions=[];for(const [a,b] of result.witnesses){if(a+L+H>c.length||b+L+H>p.length)continue;const inv=new Int8Array(841).fill(-1);for(let j=0;j<L;j++)inv[s[b+j]*29+c[a+j]]=p[b+j];let conditional=0,wrong=0,causal=0,cur=s[b+L];
-   for(let j=L;j<L+H;j++){const x=inv[s[b+j]*29+c[a+j]];if(x>=0){conditional++;if(x!==p[b+j])wrong++;}}
-   for(let j=L;j<L+H;j++){const x=inv[cur*29+c[a+j]];if(x<0||x!==p[b+j])break;causal++;cur=(cur+W[x])%29;}
+  const s=state(p),extensions=[];for(const [a,b] of result.witnesses){if(a+L+H>c.length||b+L+H>p.length)continue;const inv=new Int8Array(841).fill(-1);for(let j=0;j<L;j++)if(!hold||p[b+j]!==0)inv[s[b+j]*29+c[a+j]]=p[b+j];let conditional=0,wrong=0,causal=0,cur=s[b+L];
+   for(let j=L;j<L+H;j++){if(hold&&c[a+j]===0)continue;const x=inv[s[b+j]*29+c[a+j]];if(x>=0){conditional++;if(x!==p[b+j])wrong++;}}
+   for(let j=L;j<L+H;j++){if(hold&&c[a+j]===0)break;const x=inv[cur*29+c[a+j]];if(x<0||x!==p[b+j])break;causal++;cur=(cur+W[x])%29;}
    extensions.push({target:a,donor:b,compatible:oracle(c,p,s,a,b,L+H)-L,conditional,wrong,causal});}
   out.push({source:names[k],length:p.length,planted,...result,extensions});
  }
