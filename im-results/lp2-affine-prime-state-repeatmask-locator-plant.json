@@ -1,0 +1,130 @@
+{
+  "mode": "plant",
+  "regressions": 64,
+  "plant": {
+    "a": 22,
+    "b": 17,
+    "iv": 9,
+    "start": 18000,
+    "len": 728,
+    "repeats": 22,
+    "rows": [
+      {
+        "donor": "Gibran",
+        "windows": 61765,
+        "repeatWindows": 1,
+        "maskWindows": 1,
+        "chartWindows": 1,
+        "eqTriples": 1,
+        "maskTriples": 1,
+        "chartTriples": 1,
+        "examples": [
+          {
+            "start": 18000,
+            "a": 22,
+            "b": 17,
+            "iv": 9,
+            "entries": 29,
+            "F": [
+              0,
+              19,
+              6,
+              14,
+              10,
+              4,
+              22,
+              8,
+              13,
+              11,
+              15,
+              16,
+              7,
+              21,
+              12,
+              2,
+              1,
+              18,
+              27,
+              3,
+              25,
+              20,
+              9,
+              26,
+              28,
+              17,
+              23,
+              24,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "donor": "Shakespeare",
+        "windows": 216379,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      },
+      {
+        "donor": "Emerson",
+        "windows": 320600,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      },
+      {
+        "donor": "Crowley I",
+        "windows": 6231,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      },
+      {
+        "donor": "Crowley II",
+        "windows": 6332,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      },
+      {
+        "donor": "Crowley III",
+        "windows": 6757,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      },
+      {
+        "donor": "Blake",
+        "windows": 17628,
+        "repeatWindows": 0,
+        "maskWindows": 0,
+        "chartWindows": 0,
+        "eqTriples": 0,
+        "maskTriples": 0,
+        "chartTriples": 0,
+        "examples": []
+      }
+    ]
+  }
+}
