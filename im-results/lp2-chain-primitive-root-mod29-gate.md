@@ -20,7 +20,7 @@ One unusually economical candidate follows from two independent facts:
 A primitive root \(g\) modulo 29 enumerates every nonzero residue exactly once in 28 steps. Freeze
 
 \[
-K_i=g^{(\phi+i)\bmod28}\bmod29,\qquad
+K_i=g^{(r+i)\bmod28}\bmod29,\qquad
 P_i=(D_i-K_i)\bmod29.
 \]
 
@@ -42,7 +42,7 @@ For each root, all 28 phases are evaluated under three explicit alignment conven
 
 This is 1,008 candidates total. The 12,956 original rune indices come from the canonical LP2 corpus; the page-reset modes use 12,901 within-page differences across 55 rune-bearing pages.
 
-Candidates are scored with a Laplace-smoothed GP29 bigram model trained on the nine original solved-GP29 source records (2,979 runes). Leave-one-section-out calibration gives a mean held-out score of −2.719022, range −2.974345 to −2.584369. The expected score of an independent uniform-rune sequence under the full model is −4.645869.
+Candidates are scored with a Laplace-smoothed GP29 bigram model trained on the nine published solved-GP29 text records from relikd/LiberPrayground (2,979 runes). These are externally transcribed solved texts, not source-original Cicada bytes; they are used only as a language-model control. Leave-one-section-out calibration gives a mean held-out score of −2.719022, range −2.974345 to −2.584369. The expected score of an independent uniform-rune sequence under the full model is −4.645869.
 
 ## Result
 
