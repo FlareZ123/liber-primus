@@ -284,10 +284,29 @@ function slotBounds(words,n){
  return {min:Math.max(minSlots,maxSlots-D),max:Math.min(maxSlots,n),target:O};
 }
 
-module.exports={paths,orthography,primePad,stats,enc,prepare,census,solve,checks,run,solveJoint,jointChecks,slotBounds};
+
+function slotCensus(words,n=N,w=W,targetSlots=O){
+ let lo=0,hi=0,sl=0,sh=0,eligible=0,possible=0,minSlot=Infinity,closest=null;
+ for(let i=0;i<words.length;i++){
+   const x=words[i];lo+=x.min;hi+=x.max;sl+=Math.max(0,x.min-5);sh+=Math.max(0,x.max-5);
+   if(i>=w){const y=words[i-w];lo-=y.min;hi-=y.max;sl-=Math.max(0,y.min-5);sh-=Math.max(0,y.max-5);}
+   if(i<w-1||lo>n||hi<n)continue;
+   eligible++;
+   // A contraction can remove at most one lag-five opportunity. This lower
+   // bound is attained: use productive prefix contractions in longer words
+   // first, then any remaining contractions after reaching width five.
+   const min=Math.max(sl,sh-(hi-n));
+   if(min<minSlot){minSlot=min;closest={start:i-w+1,end:i+1,lo,hi,minSlots:min,maxSlots:sh};}
+   if(min<=targetSlots&&sh>=targetSlots)possible++;
+ }
+ return {eligible,necessarySlotCompatible:possible,minSlots:Number.isFinite(minSlot)?minSlot:null,closest};
+}
+
+module.exports={paths,orthography,primePad,stats,enc,prepare,census,solve,checks,run,solveJoint,jointChecks,slotBounds,slotCensus};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),p=prepare(paths.map(f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8')));
  const censusResult=p.donors.map(d=>({name:d.name,...census(d.words)})),rows=[];
  for(let d=0;d<p.donors.length;d++)for(const win of censusResult[d].selected)for(const clock of ["divinity","prime"])rows.push(run(p,d,win,clock));
- console.log(JSON.stringify({target:p.target,replays:p.replays,checks:checks(p.gp),census:censusResult,rows},null,2));
+ const joint=rows.filter(r=>!r.jointRejected).map(r=>({name:r.name,clock:r.clock,window:r.window,...solveJoint(p.donors.find(d=>d.name===r.name).words.slice(r.window.start,r.window.end),p.pads[r.clock],N,R,true)}));
+ console.log(JSON.stringify({target:p.target,replays:p.replays,checks:checks(p.gp),jointChecks:jointChecks(p.gp),census:censusResult,slotCensus:p.donors.map(d=>({name:d.name,...slotCensus(d.words)})),rows,joint},null,2));
 }
