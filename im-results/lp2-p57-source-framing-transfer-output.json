@@ -1,0 +1,98 @@
+{
+  "source": "Like the instar, tunneling to the surface\\nWe must shed our own circumferences;\\nFind the divinity within and emerge.",
+  "headingLength": 7,
+  "sourceClauses": [
+    {
+      "words": [
+        4,
+        2,
+        6,
+        7,
+        2,
+        2,
+        7
+      ],
+      "runeLength": 30,
+      "primeSum": 1259
+    },
+    {
+      "words": [
+        2,
+        4,
+        4,
+        3,
+        3,
+        14
+      ],
+      "runeLength": 30,
+      "primeSum": 1031
+    },
+    {
+      "words": [
+        4,
+        2,
+        8,
+        5,
+        3,
+        6
+      ],
+      "runeLength": 28,
+      "primeSum": 1229
+    }
+  ],
+  "literalEscapes": [
+    41,
+    79
+  ],
+  "sourceChecksum": 1595277641,
+  "physicalLineLengths": [
+    20,
+    17,
+    17,
+    18,
+    23
+  ],
+  "physicalLineEnds": [
+    20,
+    37,
+    54,
+    72,
+    95
+  ],
+  "clauseAndHeadingEnds": [
+    7,
+    37,
+    67,
+    95
+  ],
+  "physicalBreaksCoincident": [
+    37
+  ],
+  "sourceVariants": 16,
+  "variantsWithBothLiteralEscapes": 4,
+  "distinctRenderedStreams": 1,
+  "blakeComparison": {
+    "sourceWordLengths": [
+      3,
+      5,
+      2,
+      3,
+      5,
+      2,
+      4
+    ],
+    "targetWordLengths": [
+      3,
+      3,
+      3,
+      5,
+      2,
+      4
+    ],
+    "sourceSum": 1033,
+    "targetSum": 941,
+    "literalReplay": false,
+    "targetSection": "0_welcome",
+    "sourceKnownBeforeThisRun": true
+  }
+}
