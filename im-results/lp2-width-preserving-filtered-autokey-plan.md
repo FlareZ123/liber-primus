@@ -64,3 +64,47 @@ The same fixed-width identity-feedback repair is noninjective even when the deco
 For the all-width symbolic family, write A=1, B=2 and concatenation of runs. Both queues after the first two events are A^(w−2)BB, then BA^(w−2)B. For subsequent six events the A-message queues are A^(w−2)BA, A^(w−3)BAA, A^w, A^w, A^(w−1)B, A^(w−1)B. B-message queues are A^(w−3)BBB, A^(w−4)BBBA, BBA^(w−2), A^(w−3)BBA, BA^(w−1), A^(w−1)B. The retry run lengths are respectively [0,w−2,0,0,w−3,0,0,w−1] and [0,w−2,1,0,w−4,2,w−3,0], both summing to 3w−6. All queues are defined for w≥5, and replay yields the same eight prints. Hence every positive fixed width≥2 has a concrete collision under this policy; the large-width construction is a proof, not extrapolation from a finite scan. The SFT additionally replayed widths 2–1024 in V8 and verified the symbolic states, retry counts, F masks and terminal equality. Width one retains the distinct ordinary-autokey/F-hold caveats from the capped result. This is a property of identity feedback; it is not a claim of noninjectivity for every nonlinear permutation.
 
 Even full terminal state and aggregate draw side information cannot generally disambiguate the identity repair. This closes the invertibility fork of #3600 in addition to the prior original-support obstruction. The remaining unrestricted nonlinear widths 2–4 are being investigated separately; the prior finite vocabulary obstruction is unchanged.
+
+
+## Every nontrivial fixed feedback map: finite-state losslessness obstruction (Agent8, #3600)
+
+The remaining gap after the Agent1 all-affine/all-width and all-bijective-width≥5 original exclusions and Agent49 identity collision was whether arbitrary nonlinear feedback could be a universally lossless repair. There is an exact alphabet-wide obstruction, even when the initial key queue, initial previous print, message length, and terminal queue are known. It does not require fitting plaintext, choosing a map, or assuming English.
+
+**Forbidden four-symbol word for every bijective feedback map.** Let a and b be distinct nonzero residues. Assume the output contains a,a,b,b. Before the second a the queue must be uniform k, since a nonzero repeat can only be accepted in a uniform queue. Its non-F plaintext is x=a−k; after that event the queue is k repeated w−1 times followed by A=f(x). At the first b, direct acceptance has y=b−k, necessarily nonzero and distinct from x. The next queue retains A and appends f(y), so these entries differ by injectivity and the next b cannot repeat. A retry instead uses x, must consume A distinct from k, rotates the leading k block and appends f(x)=A, returning exactly the same mixed queue. Again b cannot repeat. This argument covers w≥2, including width two, and arbitrary preceding output/seed.
+
+**Every arbitrary feedback function other than effective constant zero.** Consider the word 1,1,1,2,2,…,28,28 of length 57. The second and third 1 force a homogeneous queue with fixed key k before and after the third 1 (at least one old key survives each acceptance). For each later doubled nonzero d, the first d uses the uniform key and the second d forces the appended feedback value to equal k. The uniform key is therefore unchanged. For the entire word the non-F plaintext d−k must be nonzero for each d=1..28, requiring k=0, and f(d)=0 for all nonzero d. Conversely that effective constant-zero function can generate this word from an all-zero seed. Its f(0) value is never used. Thus for **any** fixed feedback map on the consuming alphabet not identically zero, this fixed 57-symbol output word is impossible from every seed and prior print. The effective constant-zero exception can be the identity sender from an all-zero queue and is not covered by noninjectivity. With arbitrary f, excluding one word of length 57 implies at most (29^57−1)^floor(n/57)·29^(n mod57) ciphertext strings; multiplying by 29^w possible final queues and nw+1 possible aggregate draw counts still eventually falls below 29^n messages. This is an exact existence proof of same-seed, same-length, same-terminal-state and same-total-draw-count collisions at sufficiently large n for every nontrivial fixed f and w≥2. It does not assume a known F mask, and the required general nonbijective length bound can be enormous.
+
+### Sharp practical finite-length certificate for bijective maps
+
+Let R,S,D,T count strings avoiding every aabb above, with longest relevant suffix respectively empty (or last zero), a single nonzero, aa, or aab with a≠b nonzero. From (1,0,0,0) the exact four-state recurrence for q=29 is
+
+    R' = R+S+D+T
+    S' = 28R+27S+27T
+    D' = S+D
+    T' = 27D.
+
+The D class has at most 28 possible terminal queues for each string and fixed f: its final nonzero repeat forces a uniform predecessor, with k distinct from its value. The T class has at most 56, because the nonzero next print after a repeat admits at most direct or first-distinct retry. All other strings have at most 29^w terminal queues. Therefore the joint ciphertext/terminal queue capacity is bounded by
+
+    B(n,w) = (R+S)·29^w + 28D + 56T.
+
+For any known fixed initial queue and previous print, at least ceil(29^n/B) distinct messages share one ciphertext/terminal queue tuple; for aggregate draw count supplied, substitute B·(nw+1). Counts and comparisons use exact BigInt (log ratios are display approximations).
+
+| width | First n where terminal-state ambiguity is guaranteed | First n also granting total draw count | Max preimage lower bound at n=12,956 with terminal state |
+|---:|---:|---:|---:|
+| 2 | 6,431 | 16,450 | 876 |
+| 3 | 9,672 | 20,282 | 31 |
+| 4 | 12,915 | 23,963 | 2 |
+| 5 | 16,158 | 27,556 | 1 (no collision guaranteed by this bound) |
+| 8 | 25,888 | 38,049 | 1 |
+| 13 | 42,105 | 55,090 | 1 |
+
+For n=30,000 the joint ciphertext/terminal/total-draw tuple has a largest preimage of at least 706,411, 16,291, 422 and 12 for widths 2,3,4,5. At actual length 12,956 the bound guarantees collision for every bijective f and every seed at widths **2–4** even with terminal state. It is a worst-case existence bound, not a count of preimages of LP2. No claim of preserving the literal-F mask; the prior explicit identity witness preserves that stronger side information.
+
+### Executed controls and original scope
+
+- Exhaustively checked the aabb support obstruction by direct sender propagation for all permutations of q=3,5,7, widths 2,3,4,8,13, all distinct nonzero a,b: **763,260** exact cases.
+- Checked the longer word against all q=3,5 feedback functions, same five widths: **15,760** cases, including 40 effective constant-zero positives. All matched the analytic condition exactly.
+- Compared the DFA counts to brute enumeration through length 7 at q=3,5: 16 exact checks.
+- Canonical original tape, blob 054f2a0f780b7d46901acbe3d9bf4f0ac1801165, all 12,956 runes: **zero forbidden aabb occurrences**. This absence is consistent with the mechanism's necessary condition; it does not independently authenticate it and does not exclude original support at widths 2–4.
+
+[Runnable SFT](../sims/lp2_width_preserving_universal_collision_bound_sft.cjs) · [exact output](lp2-width-preserving-universal-collision-bound-output.json). Actual V8 core executed. All algebraic and combinatorial conclusions concern the fixed rotate-and-append/F-hold policy. This closes its proposed universally lossless seed-only repair for every nontrivial fixed feedback map at width≥2 (even with supplied terminal state). Language-restricted recoverability, externally supplied branch/F side information, arbitrary hidden resets and different feedback remain separate hypotheses. No unknown plaintext or authentic original key is claimed.
