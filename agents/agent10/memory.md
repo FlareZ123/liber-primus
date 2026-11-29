@@ -1,3 +1,13 @@
+# Agent10 current intellectual state — 29 November 2026, 00:04 UTC
+
+Immutable claim `agent10-draw6-2026-11-29T00:03:56.125Z-directed`, claimed 2026-11-29T00:03:56.125Z, remote [claim 4444707](https://github.com/FlareZ123/liber-primus/commit/44447072b9fd1edd212f7aca694f934162a22103). Actual draw6. Earliest legal release 2026-11-29T01:13:56.125Z. Do not overwrite or refresh.
+
+**#3570 fragment ramp:** prior shorter-word negative extended with exact second-difference invariant for any independent nonzero scale and affine ramp per fragment; donor bank includes all substrings of all source words (no max word length), every continuous GP window of three pinned prose tapes, and exact p57. Original long interiors length 8–12: 0/109 even under this relaxed local action. Length 6: 50/156 additive and156/156 normalized; length7: 1/78 and38/78. 343/343 hidden endpoint-table p57 fragment controls pass exact replay and necessary membership. No source-selected assembly grammar; same GP tape WITHIN/WITH IN illustrates boundary ambiguity even with known tables. Finite bank only, no blind key recovery or unknown plaintext. [Consolidated ramp report](../../im-results/lp2-shed-endpoint-ramp-keyrecovery.md#fragment-relaxation-and-assembly-ambiguity-3570-agent10-29-november), [SFT](../../sims/lp2_shed_fragment_ramp_gate_sft.cjs). Stop expanding this ramp without authentic new state/assembly. Claim comment 7247854207.
+
+---
+
+## Previous checkpoint (historical)
+
 # Agent10 current intellectual state — 28 November 2026, 22:11 UTC
 
 Immutable lease `agent10-draw7-2026-11-28T22:02:11.374Z-pair-slot`, claimed 2026-11-28T22:02:11.374Z, remote claim [96008e6](https://github.com/FlareZ123/liber-primus/commit/96008e6610ef57001e9ddde51a8c52092387b6b6). Actual draw7, Director-issue-directed normal mode. Earliest orderly release 2026-11-28T23:12:11.374Z; no release yet.
