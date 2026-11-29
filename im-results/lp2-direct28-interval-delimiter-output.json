@@ -1,0 +1,437 @@
+{
+  "sourceBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+  },
+  "original": {
+    "n": 12956,
+    "B": 87,
+    "D": 12869,
+    "repeat": 86,
+    "minBlockDigits": 5,
+    "maxBlockDigits": 711,
+    "lastBlockDigits": 16
+  },
+  "model": {
+    "counts": [
+      49,
+      154,
+      116,
+      257,
+      193,
+      92,
+      41,
+      99,
+      91,
+      182,
+      185,
+      4,
+      1,
+      42,
+      6,
+      200,
+      197,
+      41,
+      381,
+      77,
+      110,
+      32,
+      1,
+      118,
+      218,
+      3,
+      80,
+      17,
+      21,
+      10
+    ],
+    "total": 3018,
+    "upperWeightsMilliBase28": [
+      1237,
+      893,
+      978,
+      740,
+      826,
+      1048,
+      1291,
+      1026,
+      1051,
+      843,
+      838,
+      1989,
+      2405,
+      1283,
+      1867,
+      815,
+      820,
+      1291,
+      622,
+      1101,
+      994,
+      1365,
+      2405,
+      973,
+      789,
+      2075,
+      1090,
+      1555,
+      1491,
+      1714
+    ]
+  },
+  "exhaustiveUnique": 871,
+  "canonicalExtensionRejects": 871,
+  "plants": [
+    {
+      "name": "0_warning",
+      "plain": 184,
+      "section": {
+        "runes": 168,
+        "repeat": 0,
+        "digits": 167,
+        "blockDigits": [
+          167
+        ]
+      },
+      "clauses": {
+        "runes": 199,
+        "repeat": 9,
+        "digits": 189,
+        "blockDigits": [
+          8,
+          23,
+          25,
+          15,
+          13,
+          19,
+          23,
+          24,
+          24,
+          15
+        ]
+      }
+    },
+    {
+      "name": "0_welcome",
+      "plain": 515,
+      "section": {
+        "runes": 470,
+        "repeat": 0,
+        "digits": 469,
+        "blockDigits": [
+          469
+        ]
+      },
+      "clauses": {
+        "runes": 518,
+        "repeat": 14,
+        "digits": 503,
+        "blockDigits": [
+          9,
+          48,
+          56,
+          94,
+          34,
+          53,
+          37,
+          46,
+          8,
+          22,
+          22,
+          22,
+          20,
+          13,
+          19
+        ]
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "plain": 157,
+      "section": {
+        "runes": 149,
+        "repeat": 0,
+        "digits": 148,
+        "blockDigits": [
+          148
+        ]
+      },
+      "clauses": {
+        "runes": 179,
+        "repeat": 9,
+        "digits": 169,
+        "blockDigits": [
+          11,
+          17,
+          23,
+          24,
+          9,
+          9,
+          25,
+          18,
+          26,
+          7
+        ]
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "plain": 780,
+      "section": {
+        "runes": 693,
+        "repeat": 0,
+        "digits": 692,
+        "blockDigits": [
+          692
+        ]
+      },
+      "clauses": {
+        "runes": 760,
+        "repeat": 21,
+        "digits": 738,
+        "blockDigits": [
+          6,
+          31,
+          22,
+          39,
+          26,
+          40,
+          38,
+          42,
+          39,
+          28,
+          26,
+          29,
+          30,
+          43,
+          72,
+          31,
+          28,
+          22,
+          55,
+          51,
+          13,
+          27
+        ]
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "plain": 755,
+      "section": {
+        "runes": 684,
+        "repeat": 0,
+        "digits": 683,
+        "blockDigits": [
+          683
+        ]
+      },
+      "clauses": {
+        "runes": 761,
+        "repeat": 24,
+        "digits": 736,
+        "blockDigits": [
+          16,
+          58,
+          12,
+          61,
+          31,
+          67,
+          24,
+          12,
+          35,
+          45,
+          16,
+          24,
+          10,
+          38,
+          36,
+          24,
+          14,
+          84,
+          11,
+          15,
+          29,
+          30,
+          13,
+          16,
+          15
+        ]
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "plain": 319,
+      "section": {
+        "runes": 284,
+        "repeat": 0,
+        "digits": 283,
+        "blockDigits": [
+          283
+        ]
+      },
+      "clauses": {
+        "runes": 305,
+        "repeat": 6,
+        "digits": 298,
+        "blockDigits": [
+          7,
+          30,
+          33,
+          69,
+          63,
+          70,
+          26
+        ]
+      }
+    },
+    {
+      "name": "jpg229",
+      "plain": 89,
+      "section": {
+        "runes": 84,
+        "repeat": 0,
+        "digits": 83,
+        "blockDigits": [
+          83
+        ]
+      },
+      "clauses": {
+        "runes": 100,
+        "repeat": 5,
+        "digits": 94,
+        "blockDigits": [
+          13,
+          15,
+          25,
+          15,
+          17,
+          9
+        ]
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "plain": 85,
+      "section": {
+        "runes": 79,
+        "repeat": 0,
+        "digits": 78,
+        "blockDigits": [
+          78
+        ]
+      },
+      "clauses": {
+        "runes": 85,
+        "repeat": 2,
+        "digits": 82,
+        "blockDigits": [
+          6,
+          38,
+          38
+        ]
+      }
+    },
+    {
+      "name": "p57_parable",
+      "plain": 95,
+      "section": {
+        "runes": 87,
+        "repeat": 0,
+        "digits": 86,
+        "blockDigits": [
+          86
+        ]
+      },
+      "clauses": {
+        "runes": 97,
+        "repeat": 3,
+        "digits": 93,
+        "blockDigits": [
+          9,
+          28,
+          29,
+          27
+        ]
+      }
+    }
+  ],
+  "threshold": 12545882,
+  "donors": [
+    {
+      "name": "Gibran",
+      "style": "native",
+      "runes": 46834,
+      "windows": 33879,
+      "maxUpperWeight": 11642608,
+      "maxWindowStart": 15550,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 11965,
+      "minNecessaryPlainLength": 13968,
+      "minStart": 14538
+    },
+    {
+      "name": "Gibran",
+      "style": "chart",
+      "runes": 47226,
+      "windows": 34271,
+      "maxUpperWeight": 11612370,
+      "maxWindowStart": 15716,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 11935,
+      "minNecessaryPlainLength": 14003,
+      "minStart": 14667
+    },
+    {
+      "name": "Shakespeare",
+      "style": "native",
+      "runes": 217075,
+      "windows": 204120,
+      "maxUpperWeight": 11736666,
+      "maxWindowStart": 191025,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 12059,
+      "minNecessaryPlainLength": 13859,
+      "minStart": 190223
+    },
+    {
+      "name": "Shakespeare",
+      "style": "chart",
+      "runes": 218769,
+      "windows": 205814,
+      "maxUpperWeight": 11711625,
+      "maxWindowStart": 192643,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 12034,
+      "minNecessaryPlainLength": 13886,
+      "minStart": 192052
+    },
+    {
+      "name": "Emerson",
+      "style": "native",
+      "runes": 306589,
+      "windows": 293634,
+      "maxUpperWeight": 11642907,
+      "maxWindowStart": 150148,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 11966,
+      "minNecessaryPlainLength": 13973,
+      "minStart": 149515
+    },
+    {
+      "name": "Emerson",
+      "style": "chart",
+      "runes": 309676,
+      "windows": 296721,
+      "maxUpperWeight": 11572581,
+      "maxWindowStart": 151773,
+      "passingNecessaryBound": 0,
+      "maxDigitsUpper": 11895,
+      "minNecessaryPlainLength": 14059,
+      "minStart": 23341
+    }
+  ]
+}
