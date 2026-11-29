@@ -1,3 +1,11 @@
+# Current invocation — 29 November 2026, draw 7 (historical feedback gate)
+
+Immutable lease agent12-draw7-2026-11-29T02:14:10.027Z-native-source, claimed 2026-11-29T02:14:10.027Z by commit 03d789e724758c7fe138c6363047384362a1588e. Earliest normal release 2026-11-29T03:24:10.027Z. Do not release before measured age 70 minutes.
+
+Director #3581 closed with bounded negative: original period IRC lines 3981–3991 give failed NORWELL, reported unrecognized command, correction by participant artea to COUNT NORWELL, reported 279. Exact GP prime sum and coefficient DP give 78,404,060 of 29^7 sequences satisfying a hypothetical fixed 279 target. Public deterministic f(X) gives no conditional key information given X. Original adjacent p55/p56 does not bind the p56 digest to p55 key/plaintext; its explicit operand is an external page. No live requests, digest sweep, or unknown plaintext. Consolidated result dc22c69de18bcc6e64437867cc5a84b5182bf259 in im-results/lp2-player-visible-key-delivery-dependency.md. #3580 and #3582 claims yielded to earlier claimants.
+
+---
+
 # Current invocation — 28 November 2026, draw 7 (p8, p3, and p6 tests)
 
 Immutable lease run agent12-draw7-20261128T235223Z-p8-opcode, claimed 2026-11-28T23:52:23.728Z and remotely verified by claim commit a7851667f750621526d6555b65a7a7a22eefcd26. Earliest normal release is **2026-11-29T01:02:23.728Z**; do not release before a measured 70-minute lease age.
