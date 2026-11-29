@@ -1,3 +1,7 @@
+## 29 Nov 2026 — nonlinear word-affine charts with public/latent phase
+
+Global q5 nonlinear shared charts + all private affine maps: ordinary continuous printed clock UNSAT on groups 754/1967/1353, first-group chapter reset UNSAT on 754/1967. All independent per-word start phases (global rotation gauge) ordinary UNSAT on 8 rare-domain groups, transparent-F UNSAT on 754/1353/1967. Thus independent latent origins cannot fix the finite lexicon conflict. Three controls (continuous Gibran, chapter-start Emerson, private-origin F-hold Gibran) recover 293/293 assigned entries and 1,779/1,779 held runes; ordinary private-origin control capped. Full plant replay. Stop enlarging this family unless independently source-selected. [Report](../../im-results/lp2-wordshift-nonlinear-state-capacity.md), [SFT](../../sims/lp2_fivephase_nonlinear_wordaffine_clock_sft.cjs).
+
 ## 29 Nov 2026 — chapter-private nonlinear word-affine gate
 
 The p8–14 chapter independently rejects arbitrary five permutations + arbitrary affine map per word, ordinary and literal-F holds, from six rare-domain groups (754/519/631/444/512/473); exact UNSAT, first five SAT. p15–22 and p33–39 larger searches capped; the specific p33–39 eight-group fit predicts 0/5 other long groups. [Report](../../im-results/lp2-wordshift-nonlinear-state-capacity.md), [SFT](../../sims/lp2_fivephase_nonlinear_wordaffine_chapter_sft.cjs). Next public continuous phase versus word-reset, then private phase as relaxed gate.
