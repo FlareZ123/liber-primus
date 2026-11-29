@@ -1,9 +1,6 @@
 name: LP2 p14 credited DuPage illustrations (bounded acquisition)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/p14-dupage-older-edition-acquisition.yml'
 permissions:
   contents: read
 jobs:
