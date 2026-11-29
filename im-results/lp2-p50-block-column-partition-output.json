@@ -1,0 +1,484 @@
+{
+  "length": 12956,
+  "banks": [
+    {
+      "name": "Gibran",
+      "length": 62492
+    },
+    {
+      "name": "Shakespeare",
+      "length": 217106
+    },
+    {
+      "name": "Emerson",
+      "length": 321327
+    },
+    {
+      "name": "Latin",
+      "length": 204802
+    }
+  ],
+  "original": [
+    {
+      "w": 8,
+      "n": 1617,
+      "anchorStart": 8,
+      "distinct": 29,
+      "prefix": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        2,
+        6,
+        7,
+        3,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        2,
+        15,
+        16,
+        8,
+        17,
+        18,
+        16,
+        7,
+        10,
+        10,
+        11,
+        19,
+        20,
+        21,
+        3,
+        16,
+        0,
+        22,
+        4,
+        6,
+        23,
+        19,
+        0,
+        4,
+        17,
+        14,
+        8,
+        0,
+        2,
+        8,
+        0
+      ],
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 49564,
+          "maxPrefix": 16,
+          "matches": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 49564,
+          "maxPrefix": 14,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 204178,
+          "maxPrefix": 16,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 204178,
+          "maxPrefix": 17,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 308399,
+          "maxPrefix": 15,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 308399,
+          "maxPrefix": 15,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 191874,
+          "maxPrefix": 13,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 191874,
+          "maxPrefix": 14,
+          "matches": []
+        }
+      ]
+    },
+    {
+      "w": 32,
+      "n": 402,
+      "anchorStart": 32,
+      "distinct": 29,
+      "prefix": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        0,
+        6,
+        7,
+        8,
+        7,
+        9,
+        3,
+        2,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        9,
+        1,
+        4,
+        4,
+        16,
+        13,
+        3,
+        17,
+        16,
+        4,
+        18,
+        12,
+        14,
+        19,
+        3,
+        8,
+        19,
+        20,
+        2,
+        15,
+        21,
+        22,
+        23,
+        14,
+        1,
+        23,
+        24
+      ],
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 49660,
+          "maxPrefix": 11,
+          "matches": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 49660,
+          "maxPrefix": 11,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 204274,
+          "maxPrefix": 14,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 204274,
+          "maxPrefix": 13,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 308495,
+          "maxPrefix": 13,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 308495,
+          "maxPrefix": 14,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 191970,
+          "maxPrefix": 13,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 191970,
+          "maxPrefix": 12,
+          "matches": []
+        }
+      ]
+    },
+    {
+      "w": 256,
+      "n": 48,
+      "anchorStart": 256,
+      "distinct": 27,
+      "prefix": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        9,
+        15,
+        15,
+        16,
+        2,
+        17,
+        4,
+        9,
+        18,
+        19,
+        8,
+        7,
+        20,
+        16,
+        21,
+        14,
+        22,
+        23,
+        12,
+        24,
+        3,
+        12,
+        4,
+        13,
+        25,
+        8,
+        21,
+        1,
+        26,
+        22,
+        9,
+        17
+      ],
+      "results": [
+        {
+          "book": "Gibran",
+          "rev": false,
+          "positions": 50460,
+          "maxPrefix": 14,
+          "matches": []
+        },
+        {
+          "book": "Gibran",
+          "rev": true,
+          "positions": 50460,
+          "maxPrefix": 16,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": false,
+          "positions": 205074,
+          "maxPrefix": 16,
+          "matches": []
+        },
+        {
+          "book": "Shakespeare",
+          "rev": true,
+          "positions": 205074,
+          "maxPrefix": 17,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": false,
+          "positions": 309295,
+          "maxPrefix": 16,
+          "matches": []
+        },
+        {
+          "book": "Emerson",
+          "rev": true,
+          "positions": 309295,
+          "maxPrefix": 17,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": false,
+          "positions": 192770,
+          "maxPrefix": 15,
+          "matches": []
+        },
+        {
+          "book": "Latin",
+          "rev": true,
+          "positions": 192770,
+          "maxPrefix": 14,
+          "matches": []
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "w": 8,
+      "N": 1619,
+      "fit": 1214,
+      "off": 1000,
+      "anchorMatches": [
+        {
+          "book": "Gibran",
+          "n": 1,
+          "maxPrefix": 1213
+        },
+        {
+          "book": "Shakespeare",
+          "n": 0,
+          "maxPrefix": 12
+        },
+        {
+          "book": "Emerson",
+          "n": 0,
+          "maxPrefix": 12
+        },
+        {
+          "book": "Latin",
+          "n": 0,
+          "maxPrefix": 12
+        }
+      ],
+      "survivors": [
+        {
+          "book": "Gibran",
+          "start": 1000,
+          "permutationExact": true,
+          "fitKnown": 202,
+          "heldKnown": 3239,
+          "heldCorrect": 3239,
+          "heldTotal": 3240
+        }
+      ]
+    },
+    {
+      "w": 32,
+      "N": 404,
+      "fit": 303,
+      "off": 2111,
+      "anchorMatches": [
+        {
+          "book": "Gibran",
+          "n": 0,
+          "maxPrefix": 10
+        },
+        {
+          "book": "Shakespeare",
+          "n": 1,
+          "maxPrefix": 302
+        },
+        {
+          "book": "Emerson",
+          "n": 0,
+          "maxPrefix": 10
+        },
+        {
+          "book": "Latin",
+          "n": 0,
+          "maxPrefix": 10
+        }
+      ],
+      "survivors": [
+        {
+          "book": "Shakespeare",
+          "start": 2111,
+          "permutationExact": true,
+          "fitKnown": 761,
+          "heldKnown": 3200,
+          "heldCorrect": 3200,
+          "heldTotal": 3232
+        }
+      ]
+    },
+    {
+      "w": 256,
+      "N": 50,
+      "fit": 37,
+      "off": 3222,
+      "anchorMatches": [
+        {
+          "book": "Gibran",
+          "n": 0,
+          "maxPrefix": 8
+        },
+        {
+          "book": "Shakespeare",
+          "n": 0,
+          "maxPrefix": 11
+        },
+        {
+          "book": "Emerson",
+          "n": 1,
+          "maxPrefix": 36
+        },
+        {
+          "book": "Latin",
+          "n": 0,
+          "maxPrefix": 10
+        }
+      ],
+      "survivors": [
+        {
+          "book": "Emerson",
+          "start": 3222,
+          "permutationExact": true,
+          "fitKnown": 4203,
+          "heldKnown": 2740,
+          "heldCorrect": 2740,
+          "heldTotal": 3328
+        }
+      ]
+    }
+  ]
+}
