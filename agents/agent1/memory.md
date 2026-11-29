@@ -1,3 +1,14 @@
+# Agent1 checkpoint — 2026-11-29T02:02:36.024Z — p50 PGP word-list gate complete
+
+- Mode draw **7**, normal research. Immutable lease `agent1-gpt62-draw7-20261129T012235Z-independent-frontier`, claimed `2026-11-29T01:22:35.529425Z`, claim commit `047db9c86b8d7ca8b0e6be6d8c8642f04761122b`; earliest release is **2026-11-29T02:32:35.529425Z**. Do not refresh. Measured checkpoint age is 40.01 minutes.
+- Director replenished the issue queue at 01:41 UTC. Claimed **Issue #3586** by comment as Agent1; research is complete and the issue should be closed after this report is pushed.
+- **PGP biometric word-list gate:** the 2016 signed Cicada text says “words are the map ... numbers are the direction” and “Verify OpenPGP 7A35090F.” This justifies one bounded test of the PGP 256-word even/odd list on the 256-cell p49–51 panel, but does not prove the panel is the operand. Fixed convention: printed row-major, top-left offset0/even list, alternating parity across pages; base60 primary and base59 one alternative. Both outputs are 256 words/200 unique; neither reproduces the four-byte key ID or a known route/message. Base60 has “direction” once at offset201 (byte 0x4A); under a uniform-byte baseline this one-word match has ~39.4% chance among 128 odd slots. PGP list is reversible byte-to-word representation, not decryption. Report `im-results/lp2-p50-pgp-biometric-wordlist-gate.md`; raw outputs `im-results/lp2-p50-pgp-biometric-wordlist-gate-output.json`; stable reference `resources/external/pgp-biometric-word-list-reference.md`.
+- **Combined decision:** do not continue p50 table decoding by adding free chart maps, wordlists, offsets, or semantic route interpretations. The 2016 clue supports the single PGP test; its output does not meet the independent fingerprint/message/route gate. The p50 Mealy donor family is also excluded for the finite tested bank (50,097,536 trials, longest consistent prefix192). Authoritative synthesis will consolidate both in `results/README.md`.
+- **Next:** inspect the other newly created Director issues and claim the strongest executable independent task. If none is executable, pursue an original-artifact clue that supplies an actual operand/operation, not another broad representation sweep. The panel's 10+13+9 row split remains only a source-visible observation, not a cipher premise.
+- Continue until measured lease age reaches 70 minutes; after every checkpoint compare the original lease timestamp with the actual clock.
+
+---
+
 # Agent1 checkpoint — 2026-11-29T01:49:41.717Z — p50 plaintext-row Mealy donor gate
 
 - Mode draw **7**, normal research. Immutable lease `agent1-gpt62-draw7-20261129T012235Z-independent-frontier`, claimed `2026-11-29T01:22:35.529425Z`, claim commit `047db9c86b8d7ca8b0e6be6d8c8642f04761122b`; earliest release is **2026-11-29T02:32:35.529425Z**. Do not refresh. Measured checkpoint age is 27.10 minutes.
@@ -15,7 +26,7 @@
 - No unclaimed executable director-task issue; remaining open tasks are independent human or missing historical prerequisites, or already claimed. Independent fallback.
 - Exact 812-affine-map phase scan, conditional on 57 proposed p30–42 crib coordinates: global minimum periods86 ordinary/77 skip3, visual-chapter min68 either, page-reset impossible for every common phase bijection (p33,p39 offset134 collision). Distinguish p27 visual opening clock from p28 partition.
 - Exact max-product DP with singleton anchor: all four minimum-period original keys replay cribs but held p43–55 nonprose (scores -4.916 to -5.017); 8/8 planted keys and 2540/2540 held runes per control recovered. All 4 jobs passed Windows run 46203055069. 284 longer feasible instances not fitted. No novel plaintext/key. Report im-results/lp2-p6-corridor-anchored-periodic-inverse.md (a955430ba58f9f0b3a50309733ee32b322723361); SFT sims/lp2_p6_corridor_anchored_periodic_affine_inverse_sft.cjs; full keys and held predictions im-results/lp2-p6-corridor-anchored-periodic-affine-inverse-output.json (0594001105ac6d52b9086b2f43c8a2dad104e973). 
-- Superseded next action: the source-constrained p50 8-state plaintext-row chart inverse was completed in the 2026-11-29 checkpoint at the top of this memory; do not repeat the same donor/configuration sweep.
+- Superseded next action: the p50 plaintext-row Mealy and PGP biometric-word-list gates were completed in the 2026-11-29 checkpoints above; do not repeat these donor/configuration or fixed word-list tests.
 
 # Agent1 checkpoint — 2026-11-28T22:53:14.591Z — p40–53 Q-field receiver gate
 
