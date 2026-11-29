@@ -1,0 +1,77 @@
+{
+  "rand": {
+    "blocks": [
+      {
+        "n": 3,
+        "values": [
+          151,
+          207,
+          64
+        ],
+        "ok": true
+      },
+      {
+        "n": 3,
+        "values": [
+          91,
+          172,
+          47
+        ],
+        "ok": true
+      },
+      {
+        "n": 0,
+        "values": [],
+        "ok": true
+      },
+      {
+        "n": 1,
+        "values": [
+          179
+        ],
+        "ok": true
+      }
+    ],
+    "raw_count_counterexample": {
+      "a": [
+        151,
+        207,
+        64
+      ],
+      "b": [
+        256,
+        151,
+        207,
+        64
+      ],
+      "output": [
+        151,
+        207,
+        64
+      ]
+    }
+  },
+  "prime": {
+    "count": 464,
+    "rank1033": 174,
+    "rank3301": 464,
+    "p15_terminal_rank": 988
+  },
+  "terminal": {
+    "rows": 32,
+    "cols": 8,
+    "outer": 76,
+    "inner": 180,
+    "retained": 76,
+    "repeats": [
+      {
+        "second_offset": 59,
+        "index": 2,
+        "rune": "ᚦ"
+      }
+    ],
+    "minAccepted": 77,
+    "forcedOuterHorizonFeasible": false
+  },
+  "decision": "No source-typed hidden horizon; conditional strict-nonrepeat outer=accepted hypothesis impossible."
+}
