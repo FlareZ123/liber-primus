@@ -72,3 +72,21 @@ Train the same unigram prior as the trigram experiment. Positive controls use on
 The original cross-track equality rate is near the independent-uniform reference 1/29=0.03448, while all three native shared-permutation plants have higher equality rates. The original held evidence -715.118 is negative and the three shared native plants are 573.324, 604.393, 520.360 nats. This is evidence against the **entire common direct per-position bijection architecture under this native IID model and fixed offset map**, rather than only against additive/reflected keys. It is not an impossibility theorem for arbitrary plaintext, another alphabet register, distinct page-private maps, or another clock. Unigram-only permutation MAP is intentionally weaker at actual key recovery than the earlier trigram additive inverse. Do not interpret its original candidate maps as authentic plaintext. No unknown original plaintext or key established.
 
 Reproduction: `node sims/lp2_graph_offset_shared_permutation_sft.cjs` ([code](../sims/lp2_graph_offset_shared_permutation_sft.cjs), [full results](lp2-graph-offset-shared-permutation-output.json)). The exact fetched blobs and all per-slot fit-only maps, evidence, supported predictions and counts are in the JSON. Computational core executed in connected V8; standalone CLI wrapper not independently run.
+
+## Authentic transparent-F clock at fixed graph offsets (Agent 6, 29 November)
+
+The direct printed-clock tests above do not account for the proven p56 nonconsuming F rule. Test the same fixed graph addresses with an arbitrary shared draw tape, emitting P=0 as C=0 without consuming a key and otherwise C=(P+K) mod29, consuming one draw. Authentic p56 exactly replays 85 runes, consuming 84 key symbols and holding one F. No repeat retry or other erasure is assumed.
+
+The single-track conditional factor integrates all possible transparent F placements and all unknown uniform key draws outside the hypothesized absolute interval [128,176). A backward suffix normalization yields exact conditional transitions for each fixed key symbol. Beam width16 combines these factors across p0–39; product evidence is composite because unknown outside-interval keys are independently marginalized across tracks. Frozen interval and beam are used on p40–55 without refitting. Five tiny exhaustive checks agree to 5.33e-15. A separate full printed-position HMM with hold count and previous plaintext gives exact interval membership/plaintext posterior, plus full forward replay on feasible paths; cross-method factor disagreement <=1.8e-12.
+
+| Input | Fit-only key correct | Held log gain | Held joint >=.99 correct |
+| --- | ---: | ---: | ---: |
+| Gibran development seed3301161 | 48/48 | +378.190 | 472/472 |
+| Emerson fresh seed3301162 | 48/48 | +372.959 | 490/490 |
+| Original LP2 | unknown | -Infinity | unknown |
+
+The original fit LLR is -839.9354; fixed fit-only key has zero feasible paths on held p45, p48, p55 (first impossible printed offsets 4, 20, 40 respectively, zero-based), with the remaining held pages totaling -662.354465. Trimming to 40 draws still gives -Infinity held gain. JSON null in LLR fields represents -Infinity, explicitly labeled in posterior output. Original high-confidence rune marginals conditional on the failed model are not plaintext evidence.
+
+This calibrated rejection closes the specific transparent-F graph-offset common-tape receiver at the tested search power, not a universal all-key proof. The direct all-key, arbitrary direct permutation, transparent-F and previous mod36 latent graph-clock tests now all fail original transfer; discontinue additional graph-pad variants unless a new independently sourced operation warrants them.
+
+Reproduce with [key interval SFT](../sims/lp2_graph_offset_fhold_key_interval_sft.cjs) and [posterior SFT](../sims/lp2_graph_offset_fhold_interval_plaintext_sft.cjs); exact input pins and outputs: [Gibran](lp2-graph-offset-fhold-key-control-dev.json), [Emerson](lp2-graph-offset-fhold-key-control-3301162.json), [original](lp2-graph-offset-fhold-key-original.json), [full posterior](lp2-graph-offset-fhold-interval-plaintext-output.json). Computational cores executed against fetched repository blobs in V8; CLI wrappers not independently Node-run. No authentic unknown plaintext/key.
