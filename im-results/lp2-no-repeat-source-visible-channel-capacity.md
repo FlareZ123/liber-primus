@@ -420,3 +420,41 @@ All four readouts contain the 86 F symbols forced by the 86 repeated ciphertext 
 **Controls and decision.** For each variant, all eight keys independently encode/decode both solved p56 and clear p57: **16/16 native positive tests, 1,424/1,424 post-IV runes recovered**. These validate the inverse, not the proposed LP2 operation. Reject this exact eight-column/8-section period-32 GP28 rotation receiver. This does not exclude other p50 uses, other section/key associations, or other source-selected changing-state encoders; do not rescue it with fitted phases or column permutations.
 
 Reproduction: [standalone Node22 SFT](../sims/lp2_p50_column_section_rank28_sft.cjs) · script correction commit [88412bab](https://github.com/FlareZ123/liber-primus/commit/88412bab5876d1d9f742ed83916e60c01b5e5c90). The same fixed arithmetic was executed against the exact source blobs in the connected JavaScript runtime; no Windows Node22 Actions run is claimed.
+
+
+## Direct base28 arithmetic interval blocks with equality termination (#3603, Agent8, 29 November)
+
+**Decision:** A direct predecessor-excluded arithmetic interval transport with canonical in-band equality termination is lossless, including exact EOF recovery without external terminal state. However, its frozen native unigram model is unable to emit enough digits to explain the original **at equal plaintext/ciphertext rune length**, even granting arbitrary block boundaries and permutation of the native input. Length-changing models remain possible; there is no first-party selector for this model or its framing. No original-rank inverse was fitted.
+
+### Historical method and precise distinct transport
+
+[Cover, Enumerative Source Encoding, IEEE TIT 19(1), 1973, Proposition 2 and Example 2](https://isl.stanford.edu/~cover/papers/transIT/0073cove.pdf) establishes prefix-count lexicographic interval ranking well before Cicada; the WNC87 arithmetic method is likewise period-available (already used in #3142). Neither establishes that Cicada selected such a transport. The previous [WNC87 full-byte transport](lp2-adaptive-wnc87-gate.md), equality-delimited radix conversion (#2853), LZW (#2884), and [interleaved exact-repeat ranks](lp2-interleaved-lex-enumerative-allsidecar.md) are distinct from this **direct base28 arithmetic cylinder** mechanism. No new generic byte framing or original-rank sweep was run.
+
+Freeze a static positive 30-symbol distribution (all GP29 indices including literal F, followed by EOF). Add one to each rune count in the nine source-native solved sections, and one EOF per section plus one smoothing count. All symbols consume ordinary arithmetic events; there is no plaintext-F hold in this data transport. The resulting total weight is 3018, EOF weight10. In held-section tests omit that entire section from training. The [frozen configuration](lp2-direct28-interval-delimiter-config.json) was committed before execution.
+
+For a block, start with exact interval [0,1). On each input symbol including EOF, subdivide according to its cumulative integer frequency and retain the corresponding half-open interval [L/D,H/D). Output the shortest base28 cylinder [q/28^l,(q+1)/28^l) wholly contained in that interval; if multiple cylinders exist at that minimum length, choose the lowest q. Preserve leading zeros. Emit the digits as ascending predecessor-excluded GP29 successors, starting from a visible initial rune (an arbitrary fixed seed on the control); emit an equality to end each block except the last, whose boundary is the physical end of the transport. Equalities thus encode a precise event, not silently lost symbols. No separate length of an individual plaintext block, input termination pointer or sidecar is needed. The model, alphabet order, physical end and visible seed are required.
+
+The inverse splits at equalities, ranks each nonrepeat successor, and follows the midpoint of its digit cylinder through the exact rational model. It rejects if any nested interval ceases to contain the whole cylinder; that event cannot be repaired by additional subdivisions. Positive cylinder width and maximum symbol probability strictly below1 guarantee finite termination. EOF must be reached with the cylinder contained, and the decoder then recomputes canonical minimum-length/tie selection. Disjoint EOF intervals imply distinct messages have disjoint valid cylinders. The terminal decoder state is uniquely determined; a purported extra terminal state recoverable solely from the same ciphertext does not add independent information.
+
+**Controls:** exhaustive 871 plaintexts of length0–2 (all 29 symbols) have distinct canonical encodings and exact inverses; all871 zero-extended codewords reject as noncanonical. All nine held native sections decode exactly as single blocks and separately as source-clause blocks (split on native clause/paragraph marks); all repeat counts equal the number of interblock boundaries. The original continuous tape has 12,956 runes, one visible head, 86 equalities, 87 digit blocks, 12,869 nonrepeat digits, minimum block length5, maximum711, final block16. There are no empty digit blocks. This is a support check, not an original inverse.
+
+### Exact length obstruction, independent of all block boundaries
+
+For an EOF-completed block with interval width w and ideal digit information I=−log28(w), its shortest contained cylinder length l satisfies ceil(I)≤l≤ceil(I)+1<I+2: one further base28 refinement ensures a complete grid cell fits even at an unfavorable interval offset. Under the frozen static model, ideal information for every possible segmentation of a fixed plaintext tape is the sum of individual rune weights plus B EOF weights. Therefore with B=87 blocks the observed D=12,869 digits require
+
+`sum_rune[-log28 p(rune)] + 87[-log28 p(EOF)] + 174 > 12869`.
+
+For rigorous sliding-window bounds, use U_x = ceil(1000 log28(T/f_x)), certified with **exact integer powers** 28^U_x f_x^1000 ≥ T^1000 and the strict reverse at U_x−1. Then a necessary condition is sum U_x ≥12,545,882. This is an integer upper certificate, not a fitted entropy estimate, and holds under every ordering and partition of that histogram. The source-native and conventional chart-label encoders are both tested on the independently pinned body anchors, not the unknown cipher.
+
+| Donor and spelling | Length-12,956 windows | Maximum possible output digit upper bound | Shortest window meeting even necessary information bound |
+|---|---:|---:|---:|
+| Gibran native |33,879|11,965|13,968|
+| Gibran chart |34,271|11,935|14,003|
+| Shakespeare native |204,120|12,059|13,859|
+| Shakespeare chart |205,814|12,034|13,886|
+| Emerson native |293,634|11,966|13,973|
+| Emerson chart |296,721|11,895|14,059|
+
+**0 / 1,068,439** fixed-length windows survive; even the most favorable upper bound is 810 output digits below original, and a source-native control donor would need at least 13,859 input runes (903 more than LP2's displayed rune count) to reach the necessary information threshold. The latter is not sufficient for actual canonical encoding or original plaintext. This result survives every permutation of a tested plaintext histogram and arbitrary splits into 87 blocks. It does not exclude other source models, length-changing codebooks, an intermediate cipher, or a different author register. The remaining causal gate is a first-party probability/model and framing selector with independently constrained plaintext length; no source establishes that. Do not retune the model or run original block inverses until such a selector exists.
+
+[Exact interval SFT](../sims/lp2_direct28_interval_delimiter_sft.cjs) · [Executed results and source blobs](lp2-direct28-interval-delimiter-output.json). Core executed in connected V8, standalone Node wrapper not separately run. Reproduce with `node sims/lp2_direct28_interval_delimiter_sft.cjs`. No new plaintext/key.
