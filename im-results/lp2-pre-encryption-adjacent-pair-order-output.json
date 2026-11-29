@@ -125,6 +125,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 22,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -253,6 +257,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 22,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -352,6 +360,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 61,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -448,6 +460,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 61,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -567,6 +583,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 15,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -679,6 +699,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 15,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -782,6 +806,10 @@
           "seam": 1,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 104,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -898,6 +926,10 @@
           "seam": 1,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 104,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -1017,6 +1049,10 @@
           "seam": 1,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 90,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -1153,6 +1189,10 @@
           "seam": 1,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 90,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -1292,6 +1332,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 43,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -1428,6 +1472,10 @@
           "seam": 0,
           "log2CountFloor": 31,
           "minimumWorstCaseOrderBits": 12
+        },
+        "rawBudget": {
+          "log2CountFloor": 43,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -1563,6 +1611,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 9,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -1695,6 +1747,10 @@
           "seam": 0,
           "log2CountFloor": 3,
           "minimumWorstCaseOrderBits": 6
+        },
+        "rawBudget": {
+          "log2CountFloor": 9,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -1798,6 +1854,10 @@
           "seam": 0,
           "log2CountFloor": 9,
           "minimumWorstCaseOrderBits": 3
+        },
+        "rawBudget": {
+          "log2CountFloor": 12,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -1837,6 +1897,10 @@
           "seam": 0,
           "log2CountFloor": 8,
           "minimumWorstCaseOrderBits": 4
+        },
+        "rawBudget": {
+          "log2CountFloor": 12,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     },
@@ -1984,6 +2048,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 10,
+          "minimumWorstCaseOrderBits": 0
         }
       },
       "prime": {
@@ -2128,6 +2196,10 @@
           "seam": 0,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 10,
+          "minimumWorstCaseOrderBits": 0
         }
       }
     }
@@ -2244,6 +2316,10 @@
           "seam": 23,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
         }
       },
       "prime": {
@@ -2344,6 +2420,10 @@
           "seam": 23,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": 944,
+          "minimumWorstCaseOrderBits": 504
         }
       }
     },
@@ -2470,6 +2550,10 @@
           "seam": 23,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
         }
       },
       "prime": {
@@ -2572,6 +2656,10 @@
         "budget": {
           "inside": 57,
           "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
         }
@@ -2684,6 +2772,10 @@
           "seam": 23,
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
         }
       },
       "prime": {
@@ -2782,6 +2874,10 @@
         "budget": {
           "inside": 59,
           "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        },
+        "rawBudget": {
           "log2CountFloor": null,
           "minimumWorstCaseOrderBits": null
         }
