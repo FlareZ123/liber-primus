@@ -15,13 +15,25 @@ function exp(g,c){
      if(action==="shift"){
        let keys=Array.from({length:29},(_,i)=>i).filter(k=>known.every(([p,z])=>bypass&&p===0?z===0:mod(p+k)===z));
        if(!keys.length){contradictions++;continue}
-       let possibilities=unknown.map(z=>new Set(keys.flatMap(k=>{let p=mod(z-k);return bypass?(z===0?[0,...(p!==0?[p]:[])]:p!==0?[p]:[]):[p]})));
-       // Some keys cannot explain a nonzero output without emitting plaintext F.
+       // A nonzero ciphertext cannot arise from transparent plaintext F.
        keys=keys.filter(k=>unknown.every(z=>!bypass||z===0||mod(z-k)!==0));
        if(!keys.length){contradictions++;continue}
-       possibilities=unknown.map(z=>new Set(keys.flatMap(k=>{let p=mod(z-k);return bypass&&z===0?[0,...(p!==0?[p]:[])]:[p]})));
+       const possibilities=unknown.map(z=>new Set(keys.flatMap(k=>{let p=mod(z-k);return bypass&&z===0?[0,...(p!==0?[p]:[])]:[p]})));
        forced+=possibilities.filter(x=>x.size===1).length;
-       // We do not count shifts here; they are classified by consistency and forced labels.
+       if(unknown.length){
+         if(!bypass)total*=BigInt(keys.length);
+         else {
+           const m0=unknown.filter(z=>z===0).length;
+           const binary=1n<<BigInt(m0);
+           if(m0===unknown.length){
+             // Distinct nonzero shifts share only the all-F output tape.
+             total*=1n+BigInt(keys.filter(k=>k!==0).length)*(binary-1n);
+           }else {
+             // A nonzero ciphertext position distinguishes every eligible shift.
+             total*=keys.reduce((n,k)=>n+(k===0?1n:binary),0n);
+           }
+         }
+       }
        continue;
      }
      const f=new Map(),inv=new Map();let bad=false;
@@ -45,7 +57,7 @@ function exp(g,c){
      }
      total*=local;
    }
-   return {contradictions,knownContexts,forced,ambiguityBits:action==="perm"&&!contradictions?lg(total):null};
+   return {contradictions,knownContexts,forced,ambiguityBits:!contradictions?lg(total):null};
  }
  for(const [ln,lo] of Object.entries(leaves))for(const [inn,io] of Object.entries(internals))for(const rev of [false,true])for(const first of [false,true]){
    const v=Array(256).fill(null),p=rev?p57.slice().reverse():p57;
@@ -61,7 +73,7 @@ function exp(g,c){
       const ctl=measure(groups(planted),action,bypass);check(ctl.contradictions===0,"planted original-shaped context");plants++;
    }
  }
- const summary={};for(const depthMode of ["parity","exact"])for(const action of ["shift","perm"])for(const bypass of [false,true]){const x=rows.filter(y=>y.depthMode===depthMode&&y.action===action&&y.bypass===bypass),s=x.filter(y=>!y.contradictions);summary[[depthMode,action,bypass].join("/") ]={layouts:x.length,surviving:s.length,minContradictionContexts:Math.min(...x.map(y=>y.contradictions)),forcedRange:s.length?[Math.min(...s.map(y=>y.forced)),Math.max(...s.map(y=>y.forced))]:null,ambiguityBitsRange:action==="perm"&&s.length?[Math.min(...s.map(y=>y.ambiguityBits)),Math.max(...s.map(y=>y.ambiguityBits))]:null,best:s.sort((a,b)=>b.forced-a.forced)[0]||null}}
+ const summary={};for(const depthMode of ["parity","exact"])for(const action of ["shift","perm"])for(const bypass of [false,true]){const x=rows.filter(y=>y.depthMode===depthMode&&y.action===action&&y.bypass===bypass),s=x.filter(y=>!y.contradictions);summary[[depthMode,action,bypass].join("/") ]={layouts:x.length,surviving:s.length,minContradictionContexts:Math.min(...x.map(y=>y.contradictions)),forcedRange:s.length?[Math.min(...s.map(y=>y.forced)),Math.max(...s.map(y=>y.forced))]:null,ambiguityBitsRange:s.length?[Math.min(...s.map(y=>y.ambiguityBits)),Math.max(...s.map(y=>y.ambiguityBits))]:null,best:s.sort((a,b)=>b.forced-a.forced)[0]||null}}
  check(rows.length===480&&plants===480,"census");return {summary,plants,rows};
 }
 console.log(JSON.stringify(exp(load('lp2-grid-256.json'),load('lp2-corpus.json')),null,2));
