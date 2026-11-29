@@ -60,3 +60,51 @@ function high(j,maxGap=11,cap=250000){
  return {rows,cert,alive};
 }
 module.exports={send,inverse,initial,support,pairs,maps,high};
+
+function run(j,native){
+ const assert=require('node:assert/strict');let local=0;
+ // Independent local completeness checks for every feedback affine map at small moduli.
+ function allq(m,w,fn,q=[]){if(q.length===w){fn(q);return;}for(let x=0;x<m;x++)allq(m,w,fn,q.concat(x));}
+ for(const m of [3,5])for(let a=1;a<m;a++)for(let b=0;b<m;b++)for(const w of [1,2,3]){
+  allq(m,w,q=>{for(let prev=0;prev<m;prev++)for(let c=0;c<m;c++){
+   const expected=[];for(let p=0;p<m;p++){const t=send(q,prev,p,a,b,m);if(t.c===c)expected.push(p);}
+   assert.deepEqual(inverse(q,prev,c,a,b,m).map(x=>x.p).sort((a,b)=>a-b),expected);local++;
+  }});
+ }
+ const h=high(j);assert.equal(h.alive.length,0);assert.equal(h.rows[0].unsat,812);
+ const rows=[];
+ for(let w=1;w<=7;w++){
+  let alive=maps(),rr=[];
+  for(const x of pairs(j).filter(x=>x.g<=30)){
+   let next=[],unknown=0;
+   for(const [a,b]of alive){const r=support(x.c,x.i,x.j,w,a,b);if(r.status!=='UNSAT'){next.push([a,b]);if(r.status==='UNKNOWN')unknown++;}}
+   rr.push({page:x.page,i:x.i,j:x.j,g:x.g,eliminated:alive.length-next.length,unknown,left:next.length});alive=next;
+   if(!alive.length)break;
+  }
+  const pageRows=[];
+  if(alive.length)for(const p of j.pages.filter(p=>p.page<=55&&p.indices.length)){
+   const i=p.indices.findIndex((x,i)=>i>0&&x!==0&&x===p.indices[i-1]);if(i<0)continue;
+   const next=[];let unknown=0;
+   for(const [a,b]of alive){const r=support(p.indices,i,p.indices.length-1,w,a,b);if(r.status!=='UNSAT'){next.push([a,b]);if(r.status==='UNKNOWN')unknown++;}}
+   if(next.length!==alive.length||unknown)pageRows.push({page:p.page,eliminated:alive.length-next.length,left:next.length,unknown});
+   alive=next;if(!alive.length)break;
+  }
+  assert.equal(alive.length,0);rows.push({w,rr,pageRows,alive});
+ }
+ // Native anchored plants retain at least one legal path under the actual feedback.
+ const controls=[];
+ for(const w of [2,8,13])for(const [a,b]of [[1,0],[20,10],[28,17]]){
+  const k=7,p0=3,c0=(p0+k)%29;let q=send(Array(w).fill(k),c0,p0,a,b).q;
+  const c=[c0];for(const p of native.slice(7,31)){
+   const t=send(q,c.at(-1),p,a,b);assert(inverse(q,c.at(-1),t.c,a,b).some(x=>x.p===p&&enc(x.q)===enc(t.q)));q=t.q;c.push(t.c);
+  }
+  const r=support(c,0,c.length-1,w,a,b);assert.equal(r.status,'SAT');controls.push({w,a,b,...r});
+ }
+ return {local,high:h.rows,rows,controls};
+}
+module.exports.run=run;
+if(require.main===module){
+ const fs=require('node:fs');
+ const j=JSON.parse(fs.readFileSync('resources/liber-primus/lp2-corpus.json','utf8'));
+ console.log(JSON.stringify(run(j,j.pages.find(p=>p.page===57).indices),null,2));
+}
