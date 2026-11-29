@@ -1,0 +1,289 @@
+{
+  "checks": 3279,
+  "sourceRunes": 12956,
+  "sourcePages": 56,
+  "modes": [
+    {
+      "hold": false,
+      "alphabet": 29,
+      "n": 12956,
+      "minArbitraryBags": 1806,
+      "minArbitraryRefills": 1805,
+      "longestGreedyBag": 21,
+      "exhaustionOnlyUnknownPhase": {
+        "tested": 29,
+        "minDuplicates": 4493,
+        "zeroPhases": 0
+      },
+      "rows": {
+        "none": {
+          "internalTypedCuts": 0,
+          "strict": {
+            "blocks": 447,
+            "invalid": 4532,
+            "badSegments": 1,
+            "segments": 1,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1805,
+          "minimumHiddenWithUnknownInitialPhase": 1804
+        },
+        "page": {
+          "internalTypedCuts": 54,
+          "strict": {
+            "blocks": 478,
+            "invalid": 4412,
+            "badSegments": 55,
+            "segments": 55,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1784,
+          "minimumHiddenWithUnknownInitialPhase": 1783
+        },
+        "line": {
+          "internalTypedCuts": 593,
+          "strict": {
+            "blocks": 594,
+            "invalid": 3583,
+            "badSegments": 589,
+            "segments": 594,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1529,
+          "minimumHiddenWithUnknownInitialPhase": 1528
+        },
+        "large": {
+          "internalTypedCuts": 28,
+          "strict": {
+            "blocks": 462,
+            "invalid": 4470,
+            "badSegments": 26,
+            "segments": 29,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1796,
+          "minimumHiddenWithUnknownInitialPhase": 1795
+        },
+        "pageLarge": {
+          "internalTypedCuts": 73,
+          "strict": {
+            "blocks": 487,
+            "invalid": 4387,
+            "badSegments": 71,
+            "segments": 74,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1778,
+          "minimumHiddenWithUnknownInitialPhase": 1777
+        },
+        "pageLineLarge": {
+          "internalTypedCuts": 604,
+          "strict": {
+            "blocks": 605,
+            "invalid": 3563,
+            "badSegments": 594,
+            "segments": 605,
+            "first": [
+              0,
+              8
+            ]
+          },
+          "minimumHiddenRefills": 1526,
+          "minimumHiddenWithUnknownInitialPhase": 1525
+        },
+        "allPrinted": {
+          "internalTypedCuts": 3315,
+          "strict": {
+            "blocks": 3316,
+            "invalid": 667,
+            "badSegments": 553,
+            "segments": 3316,
+            "first": [
+              58,
+              61
+            ]
+          },
+          "minimumHiddenRefills": 581,
+          "minimumHiddenWithUnknownInitialPhase": 581
+        }
+      },
+      "firstCombinedContradiction": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "adjacentCount": 86,
+      "adjacentWithoutCombinedTypedCut": 82,
+      "firstUntypedAdjacent": {
+        "i": 122,
+        "physical": [
+          0,
+          122
+        ],
+        "value": 2,
+        "typed": false
+      }
+    },
+    {
+      "hold": true,
+      "alphabet": 28,
+      "n": 12498,
+      "minArbitraryBags": 1776,
+      "minArbitraryRefills": 1775,
+      "longestGreedyBag": 21,
+      "exhaustionOnlyUnknownPhase": {
+        "tested": 28,
+        "minDuplicates": 4329,
+        "zeroPhases": 0
+      },
+      "rows": {
+        "none": {
+          "internalTypedCuts": 0,
+          "strict": {
+            "blocks": 447,
+            "invalid": 4341,
+            "badSegments": 1,
+            "segments": 1,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1775,
+          "minimumHiddenWithUnknownInitialPhase": 1774
+        },
+        "page": {
+          "internalTypedCuts": 54,
+          "strict": {
+            "blocks": 480,
+            "invalid": 4285,
+            "badSegments": 55,
+            "segments": 55,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1753,
+          "minimumHiddenWithUnknownInitialPhase": 1752
+        },
+        "line": {
+          "internalTypedCuts": 593,
+          "strict": {
+            "blocks": 594,
+            "invalid": 3450,
+            "badSegments": 589,
+            "segments": 594,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1489,
+          "minimumHiddenWithUnknownInitialPhase": 1488
+        },
+        "large": {
+          "internalTypedCuts": 28,
+          "strict": {
+            "blocks": 461,
+            "invalid": 4338,
+            "badSegments": 26,
+            "segments": 29,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1765,
+          "minimumHiddenWithUnknownInitialPhase": 1764
+        },
+        "pageLarge": {
+          "internalTypedCuts": 73,
+          "strict": {
+            "blocks": 489,
+            "invalid": 4263,
+            "badSegments": 71,
+            "segments": 74,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1747,
+          "minimumHiddenWithUnknownInitialPhase": 1746
+        },
+        "pageLineLarge": {
+          "internalTypedCuts": 604,
+          "strict": {
+            "blocks": 605,
+            "invalid": 3433,
+            "badSegments": 594,
+            "segments": 605,
+            "first": [
+              0,
+              7
+            ]
+          },
+          "minimumHiddenRefills": 1486,
+          "minimumHiddenWithUnknownInitialPhase": 1485
+        },
+        "allPrinted": {
+          "internalTypedCuts": 3308,
+          "strict": {
+            "blocks": 3309,
+            "invalid": 633,
+            "badSegments": 526,
+            "segments": 3309,
+            "first": [
+              59,
+              61
+            ]
+          },
+          "minimumHiddenRefills": 553,
+          "minimumHiddenWithUnknownInitialPhase": 553
+        }
+      },
+      "firstCombinedContradiction": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "adjacentCount": 95,
+      "adjacentWithoutCombinedTypedCut": 89,
+      "firstUntypedAdjacent": {
+        "i": 115,
+        "physical": [
+          0,
+          122
+        ],
+        "value": 2,
+        "typed": false
+      }
+    }
+  ]
+}
