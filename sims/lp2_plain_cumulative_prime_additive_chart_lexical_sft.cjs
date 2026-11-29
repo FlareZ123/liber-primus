@@ -5,7 +5,7 @@ const run=function run(raw,tier="textblob",mode="ordinary",slopeSpec="all",wantM
  const check=(v,m)=>{if(!v)throw Error(m)},mod=x=>(x%29+29)%29,FULL=(1<<29)-1;
  const gp=JSON.parse(raw[0]),idx=new Map(gp.runes.map((r,i)=>[r,i])),tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
  const words=(raw[1].split("%").slice(0,55).join("").replace(/\/\r?\n/g,"").replace(/[\r\n%]/g,"").match(new RegExp("["+gp.runes.join("")+"]+","gu"))||[]).map(w=>[...w].map(x=>idx.get(x)));
- const flat=words.flat();check(words.length===2896&&flat.length===12956&&flat.every((x,i)=>x===gp.pages.filter(p=>p.page<=55).flatMap(p=>p.indices)[i]),"canonical words");
+ const flat=words.flat(),canonical=gp.pages.filter(p=>p.page<=55).flatMap(p=>p.indices);check(words.length===2896&&flat.length===12956&&flat.every((x,i)=>x===canonical[i]),"canonical words");
  const hold=mode==="F",weights=gp.prime.map((q,i)=>hold&&i===0?0:q);
  function encode(s){s=s.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S");const a=[];for(let i=0;i<s.length;){if(s.startsWith("ING",i)){a.push(21);i+=3;}else if(s.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>s.startsWith(x.s,i));check(z,"token");a.push(z.i);i+=z.s.length;}}return a;}
  const byLen=new Map();
