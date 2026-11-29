@@ -1,0 +1,396 @@
+[
+  {
+    "mode": "original",
+    "omittedAnchor": 30,
+    "weights": [
+      16,
+      20,
+      26,
+      26
+    ],
+    "bins": [
+      41,
+      37,
+      38,
+      36,
+      53
+    ],
+    "fourTupleCount": 2682648,
+    "checksumCompatible": 4503,
+    "invertible": 4372,
+    "dictionaryShapes": 1070,
+    "max": 27,
+    "leaders": [
+      {
+        "i": 4146,
+        "A": [
+          [
+            21,
+            6,
+            16
+          ],
+          [
+            27,
+            20,
+            10
+          ],
+          [
+            24,
+            22,
+            26
+          ]
+        ],
+        "B": [
+          17,
+          28,
+          27
+        ],
+        "anchorWords": [
+          "WETS",
+          "CHEAT",
+          "HAND",
+          "FLAT",
+          "LOTS"
+        ],
+        "discovery": {
+          "hits": 27,
+          "unique": 27,
+          "exact": 0,
+          "shapeExact": 0,
+          "examples": [
+            [
+              "DRAG"
+            ],
+            [
+              "MAIN"
+            ],
+            [
+              "GAUL"
+            ],
+            [
+              "MINE"
+            ],
+            [
+              "THOSE"
+            ],
+            [
+              "ELSE"
+            ],
+            [
+              "RATS"
+            ],
+            [
+              "MAST"
+            ],
+            [
+              "DRAG"
+            ],
+            [
+              "TEND"
+            ]
+          ]
+        },
+        "held": {
+          "hits": 5,
+          "unique": 5,
+          "exact": 0,
+          "shapeExact": 0,
+          "examples": [
+            [
+              "HEEL"
+            ],
+            [
+              "THEFT"
+            ],
+            [
+              "MUCC"
+            ],
+            [
+              "DIET"
+            ],
+            [
+              "RUDE"
+            ]
+          ]
+        }
+      }
+    ],
+    "leaderCount": 1,
+    "fullMax": 40,
+    "fullTies": 3,
+    "fullExample": {
+      "id": 828,
+      "words": [
+        "DARC",
+        "LEADS",
+        "LADY",
+        "CAST",
+        "SWEAR"
+      ],
+      "result": {
+        "hits": 40,
+        "unique": 39,
+        "exact": 0,
+        "shapeExact": 0,
+        "examples": [
+          [
+            "SENT"
+          ],
+          [
+            "HARP"
+          ],
+          [
+            "AREAS"
+          ],
+          [
+            "BRNGS"
+          ],
+          [
+            "BOIL"
+          ],
+          [
+            "DARE"
+          ],
+          [
+            "AMEN"
+          ],
+          [
+            "SOTS"
+          ],
+          [
+            "LOAF"
+          ],
+          [
+            "ARMS"
+          ]
+        ]
+      }
+    },
+    "plant": null
+  },
+  {
+    "mode": "plant",
+    "omittedAnchor": 30,
+    "weights": [
+      16,
+      20,
+      26,
+      26
+    ],
+    "bins": [
+      41,
+      37,
+      38,
+      36,
+      53
+    ],
+    "fourTupleCount": 2682648,
+    "checksumCompatible": 4503,
+    "invertible": 4372,
+    "dictionaryShapes": 1070,
+    "max": 285,
+    "leaders": [
+      {
+        "i": 3468,
+        "A": [
+          [
+            27,
+            14,
+            13
+          ],
+          [
+            21,
+            21,
+            3
+          ],
+          [
+            6,
+            14,
+            23
+          ]
+        ],
+        "B": [
+          1,
+          28,
+          0
+        ],
+        "anchorWords": [
+          "TREE",
+          "PIPNG",
+          "PRYNG",
+          "SEEN",
+          "LOTS"
+        ],
+        "discovery": {
+          "hits": 285,
+          "unique": 265,
+          "exact": 265,
+          "shapeExact": 293,
+          "examples": [
+            [
+              "WELL"
+            ],
+            [
+              "WELL"
+            ],
+            [
+              "YOUR"
+            ],
+            [
+              "PEACE"
+            ],
+            [
+              "MADE"
+            ],
+            [
+              "LADY"
+            ],
+            [
+              "ANNE"
+            ],
+            [
+              "CNOW"
+            ],
+            [
+              "LIUE"
+            ],
+            [
+              "HOPE"
+            ]
+          ]
+        },
+        "held": {
+          "hits": 210,
+          "unique": 198,
+          "exact": 198,
+          "shapeExact": 216,
+          "examples": [
+            [
+              "POOR"
+            ],
+            [
+              "WERE"
+            ],
+            [
+              "YOUR"
+            ],
+            [
+              "PACC"
+            ],
+            [
+              "GREAT"
+            ],
+            [
+              "MINE"
+            ],
+            [
+              "MUCH"
+            ],
+            [
+              "THINE"
+            ],
+            [
+              "TIME"
+            ],
+            [
+              "YOUR"
+            ]
+          ]
+        }
+      }
+    ],
+    "leaderCount": 1,
+    "fullMax": 495,
+    "fullTies": 1,
+    "fullExample": {
+      "id": 3468,
+      "words": [
+        "TREE",
+        "PIPNG",
+        "PRYNG",
+        "SEEN",
+        "LOTS"
+      ],
+      "result": {
+        "hits": 495,
+        "unique": 463,
+        "exact": 463,
+        "shapeExact": 509,
+        "examples": [
+          [
+            "WELL"
+          ],
+          [
+            "WELL"
+          ],
+          [
+            "YOUR"
+          ],
+          [
+            "PEACE"
+          ],
+          [
+            "MADE"
+          ],
+          [
+            "LADY"
+          ],
+          [
+            "ANNE"
+          ],
+          [
+            "CNOW"
+          ],
+          [
+            "LIUE"
+          ],
+          [
+            "HOPE"
+          ]
+        ]
+      }
+    },
+    "plant": {
+      "id": 3468,
+      "leader": true,
+      "result": {
+        "hits": 495,
+        "unique": 463,
+        "exact": 463,
+        "shapeExact": 509,
+        "examples": [
+          [
+            "WELL"
+          ],
+          [
+            "WELL"
+          ],
+          [
+            "YOUR"
+          ],
+          [
+            "PEACE"
+          ],
+          [
+            "MADE"
+          ],
+          [
+            "LADY"
+          ],
+          [
+            "ANNE"
+          ],
+          [
+            "CNOW"
+          ],
+          [
+            "LIUE"
+          ],
+          [
+            "HOPE"
+          ]
+        ]
+      }
+    }
+  }
+]
