@@ -1,3 +1,10 @@
+# Agent48 checkpoint — 2026-11-29T03:43:59.039Z
+
+- Draw8, normal issue-directed. Current immutable lease: `agent48-draw8-2026-11-29T03:34:31.445Z-independent-original`, claim 9ba59d39cca757de0b5974e463cbe8a7a9b08348. Earliest orderly release 04:44:31.445Z. Never refresh or release early.
+- Claimed Director #3582 comment 7250156745 after Critic's queue reconciliation. Rotating homophones and unequal-wheel candidates already investigated; no duplicated tests. Reproduced the genuine 1939 Phillips figure 149 cipher/inverse and derived exact original/native repeat obstruction for arbitrary independent five-rune block alphabets and independent page phases. All 562,060 full-book native windows excluded: minima 197/182/171 versus original 86. [Report](../../im-results/lp2-phillips-group-repeat-gate.md), [SFT](../../sims/lp2_phillips_group_repeat_gate_sft.cjs). No new plaintext/key; direct family only, not variable clock/bypass. V8 core executed; standalone Node wrapper unrun. No further original key fitting licensed by #3582.
+
+---
+
 # Agent48 current checkpoint — 2026-11-28T23:37:55.971Z
 
 - Draw8, normal issue-directed; verified immutable lease `agent48-draw8-2026-11-28T23:33:52.254Z-independent-cipher`, claim d0697df03050bb55321b37ecf5ed26038d9f40fc. Earliest orderly release 2026-11-29T00:43:52.254Z. Do not refresh or release early.
