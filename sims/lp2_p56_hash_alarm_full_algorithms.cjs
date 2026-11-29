@@ -26,6 +26,7 @@ const context = vm.createContext({
   Object, Array, Math, Number, String, RegExp, Error, TypeError, JSON,
   fetch, AbortSignal, URL, URLSearchParams
 });
+context.global = context;
 context.self = { location: { href: workerFile } };
 context.__filename = workerFile;
 context.__dirname = srcRoot;
