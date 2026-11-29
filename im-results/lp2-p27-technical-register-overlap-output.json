@@ -1,0 +1,366 @@
+{
+  "sourceFamilies": [
+    {
+      "name": "DH",
+      "terms": 17,
+      "baseOOV": [
+        "DH",
+        "DIFFIE",
+        "HELLMAN",
+        "MODULUS",
+        "INTEGER",
+        "EXPONENT"
+      ],
+      "heldOOV": [
+        "DH",
+        "DIFFIE",
+        "HELLMAN",
+        "MODULUS",
+        "INTEGER",
+        "EXPONENT"
+      ],
+      "rescue": [],
+      "forms": 18
+    },
+    {
+      "name": "BASE29",
+      "terms": 7,
+      "baseOOV": [],
+      "heldOOV": [],
+      "rescue": [],
+      "forms": 8
+    },
+    {
+      "name": "TCP",
+      "terms": 29,
+      "baseOOV": [
+        "TCP",
+        "MODULES",
+        "TOR",
+        "GPG",
+        "ENCRYPTED",
+        "CRLF",
+        "RAND",
+        "CRYPTOGRAPHICALLY",
+        "QUINE",
+        "KOAN",
+        "GOODBYE",
+        "PGP"
+      ],
+      "heldOOV": [
+        "TCP",
+        "MODULES",
+        "TOR",
+        "GPG",
+        "CRLF",
+        "RAND",
+        "CRYPTOGRAPHICALLY",
+        "QUINE",
+        "KOAN",
+        "GOODBYE",
+        "PGP"
+      ],
+      "rescue": [
+        "ENCRYPTED"
+      ],
+      "forms": 33
+    },
+    {
+      "name": "PRIME",
+      "terms": 15,
+      "baseOOV": [
+        "PRIMES",
+        "TOTIENT",
+        "ENCRYPTED",
+        "AETHEREAL",
+        "BUFFERS",
+        "CARNAL",
+        "OBSCURA",
+        "MOBIUS",
+        "ANALOG"
+      ],
+      "heldOOV": [
+        "PRIMES",
+        "TOTIENT",
+        "AETHEREAL",
+        "BUFFERS",
+        "CARNAL",
+        "OBSCURA",
+        "MOBIUS",
+        "ANALOG"
+      ],
+      "rescue": [
+        "ENCRYPTED"
+      ],
+      "forms": 23
+    },
+    {
+      "name": "SSSS",
+      "terms": 2,
+      "baseOOV": [
+        "SSSS"
+      ],
+      "heldOOV": [
+        "SSSS"
+      ],
+      "rescue": [],
+      "forms": 3
+    }
+  ],
+  "nativeTech": [
+    {
+      "word": "PRIMES",
+      "forms": [
+        "NEKTSP"
+      ]
+    },
+    {
+      "word": "TOTIENT",
+      "forms": [
+        "QDQKSJQ"
+      ]
+    },
+    {
+      "word": "FUNCTION",
+      "forms": [
+        "ABJFQ\\J"
+      ]
+    },
+    {
+      "word": "ENCRYPTED",
+      "forms": [
+        "SJFE[NQSX"
+      ]
+    },
+    {
+      "word": "SHADOWS",
+      "forms": [
+        "PIYXDHP"
+      ]
+    },
+    {
+      "word": "AETHEREAL",
+      "forms": [
+        "ZCSE]U"
+      ]
+    },
+    {
+      "word": "BUFFERS",
+      "forms": [
+        "RBAASEP"
+      ]
+    },
+    {
+      "word": "VOID",
+      "forms": [
+        "BDKX"
+      ]
+    },
+    {
+      "word": "CARNAL",
+      "forms": [
+        "FYEJYU"
+      ]
+    },
+    {
+      "word": "OBSCURA",
+      "forms": [
+        "DRPFBEY"
+      ]
+    },
+    {
+      "word": "FORM",
+      "forms": [
+        "ADET"
+      ]
+    },
+    {
+      "word": "MOBIUS",
+      "forms": [
+        "TDRKBP"
+      ]
+    },
+    {
+      "word": "ANALOG",
+      "forms": [
+        "YJYUDG"
+      ]
+    },
+    {
+      "word": "MOURNFUL",
+      "forms": [
+        "TDBEJABU"
+      ]
+    },
+    {
+      "word": "CABAL",
+      "forms": [
+        "FYRYU"
+      ]
+    }
+  ],
+  "technicalForms": 78,
+  "extraForms": 42,
+  "extraByWidth": {
+    "2": 1,
+    "3": 4,
+    "4": 4,
+    "5": 1,
+    "6": 6,
+    "7": 11,
+    "8": 8,
+    "9": 3,
+    "10": 1,
+    "11": 1,
+    "14": 1,
+    "17": 1
+  },
+  "original": {
+    "receiver": "black-body common pad, printed rune clock",
+    "n": 296,
+    "edges": 115,
+    "baselineZero": 10,
+    "afterZero": 10,
+    "conflicts": [
+      {
+        "i": 0,
+        "j": 0,
+        "lo": 0,
+        "hi": 7,
+        "aLen": 7,
+        "bLen": 8,
+        "aOff": 0,
+        "bOff": 0,
+        "after": null,
+        "newA": 11,
+        "newB": 8
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "lo": 37,
+        "hi": 43,
+        "aLen": 9,
+        "bLen": 7,
+        "aOff": 3,
+        "bOff": 0,
+        "after": null,
+        "newA": 3,
+        "newB": 11
+      },
+      {
+        "i": 16,
+        "j": 13,
+        "lo": 61,
+        "hi": 69,
+        "aLen": 12,
+        "bLen": 8,
+        "aOff": 1,
+        "bOff": 0,
+        "after": null,
+        "newA": 0,
+        "newB": 8
+      },
+      {
+        "i": 25,
+        "j": 20,
+        "lo": 96,
+        "hi": 101,
+        "aLen": 5,
+        "bLen": 5,
+        "aOff": 0,
+        "bOff": 0,
+        "after": null,
+        "newA": 1,
+        "newB": 1
+      },
+      {
+        "i": 38,
+        "j": 34,
+        "lo": 150,
+        "hi": 158,
+        "aLen": 12,
+        "bLen": 8,
+        "aOff": 3,
+        "bOff": 0,
+        "after": null,
+        "newA": 0,
+        "newB": 8
+      },
+      {
+        "i": 44,
+        "j": 42,
+        "lo": 190,
+        "hi": 196,
+        "aLen": 10,
+        "bLen": 6,
+        "aOff": 1,
+        "bOff": 0,
+        "after": null,
+        "newA": 1,
+        "newB": 6
+      },
+      {
+        "i": 47,
+        "j": 45,
+        "lo": 205,
+        "hi": 211,
+        "aLen": 7,
+        "bLen": 10,
+        "aOff": 0,
+        "bOff": 4,
+        "after": null,
+        "newA": 11,
+        "newB": 1
+      },
+      {
+        "i": 49,
+        "j": 47,
+        "lo": 217,
+        "hi": 222,
+        "aLen": 5,
+        "bLen": 11,
+        "aOff": 0,
+        "bOff": 4,
+        "after": null,
+        "newA": 1,
+        "newB": 1
+      },
+      {
+        "i": 59,
+        "j": 55,
+        "lo": 260,
+        "hi": 265,
+        "aLen": 6,
+        "bLen": 6,
+        "aOff": 0,
+        "bOff": 1,
+        "after": null,
+        "newA": 6,
+        "newB": 6
+      },
+      {
+        "i": 63,
+        "j": 59,
+        "lo": 279,
+        "hi": 285,
+        "aLen": 7,
+        "bLen": 7,
+        "aOff": 0,
+        "bOff": 1,
+        "after": null,
+        "newA": 11,
+        "newB": 11
+      }
+    ]
+  },
+  "plant": {
+    "n": 296,
+    "allOverlapSupport": true
+  },
+  "fHoldSanity": {
+    "nativeWelcomeRunes": 515,
+    "consuming": 504,
+    "notUsedInReceiver": true
+  }
+}
