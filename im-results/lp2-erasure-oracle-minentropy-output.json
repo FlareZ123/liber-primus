@@ -93,7 +93,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 1315.4011118634608,
+            "logPower": -13.15401111863462
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 1312.4352613841643,
+            "logPower": -26.24870522768331
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 1303.7111697595797,
+            "logPower": -65.18555848797904
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 1289.7260227112768,
+            "logPower": -128.97260227112778
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 1263.675823343108,
+            "logPower": -252.73516466862154
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 1239.9188840470727,
+            "logPower": -371.9756652141219
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 1198.2129088713275,
+            "logPower": -599.1064544356637
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 1118.9218362870015,
+            "logPower": -1118.9218362870015
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 1022.2994904714594,
+            "logPower": -2044.5989809429188
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 966.8597817828959,
+            "logPower": -2900.5793453486876
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 875.6380409226504,
+            "logPower": -6129.4662864585525
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 827.2400620368371,
+            "logPower": -12408.600930552557
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "delete",
@@ -169,7 +247,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 1267.4392213429737,
+            "logPower": -12.67439221342975
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 1264.6391710360938,
+            "logPower": -25.292783420721896
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 1256.3964296006823,
+            "logPower": -62.81982148003417
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 1243.1630440636877,
+            "logPower": -124.31630440636887
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 1218.4483476443834,
+            "logPower": -243.6896695288766
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 1195.8381153571381,
+            "logPower": -358.7514346071415
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 1155.9930093269106,
+            "logPower": -577.9965046634553
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 1079.757077095999,
+            "logPower": -1079.757077095999
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 985.9956831109492,
+            "logPower": -1971.9913662218985
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 931.8107670148976,
+            "logPower": -2795.432301044693
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 842.7048555806916,
+            "logPower": -5898.933989064842
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 795.9596863029288,
+            "logPower": -11939.395294543932
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "delete",
@@ -218,7 +374,85 @@
           "conditionalSuccessLog2Upper": -2268.1686388329645,
           "conditionalSuccessLog10Upper": -682.7867955130654
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 8964.714119834733,
+            "logPower": -89.64714119834741
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 8944.574356711844,
+            "logPower": -178.89148713423705
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 8885.323101458614,
+            "logPower": -444.2661550729311
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 8790.30522453199,
+            "logPower": -879.0305224531999
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 8613.174817531748,
+            "logPower": -1722.6349635063493
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 8451.450854304068,
+            "logPower": -2535.435256291221
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 8167.060808330026,
+            "logPower": -4083.530404165013
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 7624.737397727108,
+            "logPower": -7624.737397727108
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 6961.729270187758,
+            "logPower": -13923.458540375515
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 6581.086201472198,
+            "logPower": -19743.258604416595
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 5956.875840004116,
+            "logPower": -41698.13088002881
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 5627.230639813838,
+            "logPower": -84408.45959720758
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": 8,
+            "log2Upper": -3420.2663600036017,
+            "log10Upper": -1029.602767521545
+          },
+          {
+            "bits": 3025,
+            "alpha": 4,
+            "log2Upper": -2667.0646511041487,
+            "log10Upper": -802.8664603574395
+          }
+        ]
+      }
     },
     {
       "mode": "delete",
@@ -267,7 +501,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 1372.5633231886563,
+            "logPower": -13.725633231886576
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 1369.5343978575584,
+            "logPower": -27.39068795715119
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 1360.6207309898643,
+            "logPower": -68.03103654949328
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 1346.3198752556539,
+            "logPower": -134.6319875255655
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 1319.6481017246376,
+            "logPower": -263.92962034492746
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 1295.2947677776854,
+            "logPower": -388.58843033330567
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 1252.501136195962,
+            "logPower": -626.250568097981
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 1171.087981417674,
+            "logPower": -1171.087981417674
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 1071.6039094614875,
+            "logPower": -2143.207818922975
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 1014.1515925869799,
+            "logPower": -3042.4547777609396
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 919.0614062078131,
+            "logPower": -6433.429843454692
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 868.4240197837088,
+            "logPower": -13026.360296755633
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "delete",
@@ -316,7 +628,85 @@
           "conditionalSuccessLog2Upper": -2301.242661764173,
           "conditionalSuccessLog10Upper": -692.7430684926376
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 9000.871302628624,
+            "logPower": -90.00871302628633
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 8980.772938473712,
+            "logPower": -179.6154587694744
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 8921.630345145903,
+            "logPower": -446.08151725729556
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 8826.747828711266,
+            "logPower": -882.6747828711275
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 8649.755839950467,
+            "logPower": -1729.9511679900932
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 8488.0517600974,
+            "logPower": -2546.4155280292202
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 8203.533291042115,
+            "logPower": -4101.766645521057
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 7660.85216968934,
+            "logPower": -7660.85216968934
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 6997.98716775764,
+            "logPower": -13995.97433551528
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 6617.482398258318,
+            "logPower": -19852.447194774955
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 5992.352231828993,
+            "logPower": -41946.465622802956
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 5661.597752442481,
+            "logPower": -84923.96628663721
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": 8,
+            "log2Upper": -3451.308202850369,
+            "log10Upper": -1038.9472933391094
+          },
+          {
+            "bits": 3025,
+            "alpha": 4,
+            "log2Upper": -2694.361798693739,
+            "log10Upper": -811.0837205779728
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -365,7 +755,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 417.3572592365648,
+            "logPower": -4.173572592365652
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 416.0530129746169,
+            "logPower": -8.321060259492345
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 412.2549190569194,
+            "logPower": -20.612745952845987
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 406.28170556245436,
+            "logPower": -40.62817055624547
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 395.5104486358915,
+            "logPower": -79.10208972717828
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 386.05952481859595,
+            "logPower": -115.81785744557881
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 370.2416703218914,
+            "logPower": -185.1208351609457
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 342.503684766997,
+            "logPower": -342.503684766997
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 311.90761629372173,
+            "logPower": -623.8152325874435
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 295.4246760996295,
+            "logPower": -886.2740282988884
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 269.0354906610187,
+            "logPower": -1883.2484346271308
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 255.10354847919012,
+            "logPower": -3826.553227187852
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -414,7 +882,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 3039.551056984609,
+            "logPower": -30.395510569846117
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 3030.0577483434718,
+            "logPower": -60.60115496686949
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 3002.399015605538,
+            "logPower": -150.11995078027704
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 2958.858579412092,
+            "logPower": -295.88585794120945
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 2880.203114496887,
+            "logPower": -576.0406228993772
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 2811.0250999095797,
+            "logPower": -843.307529972874
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 2694.864400917796,
+            "logPower": -1347.432200458898
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 2489.995510488868,
+            "logPower": -2489.995510488868
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 2262.7826457548003,
+            "logPower": -4525.565291509601
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 2140.237662592863,
+            "logPower": -6420.712987778589
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 1944.397015671647,
+            "logPower": -13610.779109701529
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 1841.215409809115,
+            "logPower": -27618.231147136725
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": 2,
+            "log2Upper": -220.99775524443407,
+            "log10Upper": -66.52695330298157
+          },
+          {
+            "bits": 3025,
+            "alpha": 1.01,
+            "log2Upper": -0.14406987113474473,
+            "log10Upper": -0.043369352683002536
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -463,7 +1009,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 454.60808504619234,
+            "logPower": -4.5460808504619274
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 453.17223714348364,
+            "logPower": -9.063444742869681
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 448.98569461304186,
+            "logPower": -22.449284730652113
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 442.385182319296,
+            "logPower": -44.23851823192964
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 430.428163794952,
+            "logPower": -86.08563275899039
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 419.87402039564665,
+            "logPower": -125.96220611869401
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 402.0672265909471,
+            "logPower": -201.03361329547354
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 370.4052831947165,
+            "logPower": -370.4052831947165
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 335.0114491486335,
+            "logPower": -670.022898297267
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 315.8896829491762,
+            "logPower": -947.6690488475285
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 285.38202632229184,
+            "logPower": -1997.6741842560427
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 269.45745944404393,
+            "logPower": -4041.861891660659
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -512,7 +1136,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 3213.15954137193,
+            "logPower": -32.13159541371933
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 3203.1327527151993,
+            "logPower": -64.06265505430405
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 3173.9206998580926,
+            "logPower": -158.69603499290477
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 3127.9366039895094,
+            "logPower": -312.7936603989512
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 3044.8626288250402,
+            "logPower": -608.972525765008
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 2971.779877059308,
+            "logPower": -891.5339631177926
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 2848.9741540006157,
+            "logPower": -1424.4870770003079
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 2631.8717314996543,
+            "logPower": -2631.8717314996543
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 2389.9497848287733,
+            "logPower": -4779.899569657547
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 2258.9891314364345,
+            "logPower": -6776.967394309303
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 2049.3522670683897,
+            "logPower": -14345.465869478729
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 1939.3432413110127,
+            "logPower": -29090.14861966519
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": 2,
+            "log2Upper": -291.93586574982714,
+            "log10Upper": -87.88145240083107
+          },
+          {
+            "bits": 3025,
+            "alpha": 1.1,
+            "log2Upper": -9.357873089955405,
+            "log10Upper": -2.8170004956933616
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -561,7 +1263,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 424.1969310062022,
+            "logPower": -4.241969310062026
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 422.9278193780085,
+            "logPower": -8.458556387560177
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 419.2294888465262,
+            "logPower": -20.961474442326328
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 413.4052704643184,
+            "logPower": -41.34052704643187
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 402.8770141921667,
+            "logPower": -80.57540283843332
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 393.6104085358749,
+            "logPower": -118.08312256076249
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 378.03629998541436,
+            "logPower": -189.01814999270718
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 350.5204848777942,
+            "logPower": -350.5204848777942
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 319.8853569640159,
+            "logPower": -639.7707139280318
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 303.2734680551803,
+            "logPower": -909.8204041655408
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 276.47549371015583,
+            "logPower": -1935.3284559710908
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 262.1329634455506,
+            "logPower": -3931.994451683259
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     },
     {
       "mode": "silent",
@@ -610,7 +1390,85 @@
           "conditionalSuccessLog2Upper": 0,
           "conditionalSuccessLog10Upper": 0
         }
-      ]
+      ],
+      "renyi": {
+        "rows": [
+          {
+            "alpha": 1.01,
+            "entropyBits": 3007.4881226086122,
+            "logPower": -30.07488122608615
+          },
+          {
+            "alpha": 1.02,
+            "entropyBits": 2998.490156718447,
+            "logPower": -59.969803134368995
+          },
+          {
+            "alpha": 1.05,
+            "entropyBits": 2972.262555961835,
+            "logPower": -148.61312779809188
+          },
+          {
+            "alpha": 1.1,
+            "entropyBits": 2930.937844561133,
+            "logPower": -293.09378445611355
+          },
+          {
+            "alpha": 1.2,
+            "entropyBits": 2856.164451245543,
+            "logPower": -571.2328902491086
+          },
+          {
+            "alpha": 1.3,
+            "entropyBits": 2790.263995640538,
+            "logPower": -837.0791986921614
+          },
+          {
+            "alpha": 1.5,
+            "entropyBits": 2679.292126945839,
+            "logPower": -1339.6460634729194
+          },
+          {
+            "alpha": 2,
+            "entropyBits": 2482.5149905759167,
+            "logPower": -2482.5149905759167
+          },
+          {
+            "alpha": 3,
+            "entropyBits": 2262.7640864128534,
+            "logPower": -4525.528172825707
+          },
+          {
+            "alpha": 4,
+            "entropyBits": 2143.8262732954277,
+            "logPower": -6431.478819886283
+          },
+          {
+            "alpha": 8,
+            "entropyBits": 1953.4535068721725,
+            "logPower": -13674.174548105208
+          },
+          {
+            "alpha": 16,
+            "entropyBits": 1852.8218148443796,
+            "logPower": -27792.32722266569
+          }
+        ],
+        "budgets": [
+          {
+            "bits": 2048,
+            "alpha": 2,
+            "log2Upper": -217.25749528795836,
+            "log10Upper": -65.40102286450153
+          },
+          {
+            "bits": 3025,
+            "alpha": "infinity",
+            "log2Upper": 0,
+            "log10Upper": 0
+          }
+        ]
+      }
     }
   ]
 }
