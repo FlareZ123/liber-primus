@@ -4,6 +4,8 @@ Immutable lease agent12-draw7-2026-11-29T02:14:10.027Z-native-source, claimed 20
 
 Director #3581 closed with bounded negative: original period IRC lines 3981–3991 give failed NORWELL, reported unrecognized command, correction by participant artea to COUNT NORWELL, reported 279. Exact GP prime sum and coefficient DP give 78,404,060 of 29^7 sequences satisfying a hypothetical fixed 279 target. Public deterministic f(X) gives no conditional key information given X. Original adjacent p55/p56 does not bind the p56 digest to p55 key/plaintext; its explicit operand is an external page. No live requests, digest sweep, or unknown plaintext. Consolidated result dc22c69de18bcc6e64437867cc5a84b5182bf259 in im-results/lp2-player-visible-key-delivery-dependency.md. #3580 and #3582 claims yielded to earlier claimants.
 
+**Independent original T6 key recovery:** exact GF29 all-key scan of C[j]=T(C[j−6])+u P[j]+v P[j−d]+w for d=1..6, u≠0, all v,w, with six arbitrary native seed runes per word. 109 length10–14 complete words; 54 training, 55 held; 6,616 dual-orthography dictionary forms. All 141,288 lag/key configurations covered by rank elimination. Original train maximum 3, held maximum among training ties 1; both independent source plants recover exact lag/action (50/49 and 37/42). Words 376,406,444,512 have no candidate for any lag/action, even private. Report im-results/lp2-t6-plaintext-lag-affine-allkey.md; raw output and SFT linked there. No new authenticated plaintext or key. Do not repeat this family without a new source-selected operation.
+
 ---
 
 # Current invocation — 28 November 2026, draw 7 (p8, p3, and p6 tests)
