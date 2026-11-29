@@ -13,7 +13,7 @@ With frozen H2(x,y)=[x-y,x+y] mod29:
     H2([18,24]) = [23,13] = ROAD / WAY
     H2([23,13]) = [10,7]  = PRIMUS / THE.
 
-The second iterate therefore re-emits PRIMUS10, the upstream selector that chose p10.
+The second iterate therefore re-emits PRIMUS10, the upstream selector that chose p10. Given the first packet this is forced arithmetic: 23−13=10. Count the joint predicate once.
 
 ## Controls
 
@@ -23,9 +23,9 @@ Across source-numbered objects p0-p42, 42 objects exist and 10 are two-rune. The
 
 P10 is the only source-numbered two-rune object whose H2 outputs both belong to the complete large-punctuation vocabulary {PRIMUS10, WAY13, ROAD23}. It is also the only member of that ten-object family whose first H2-squared coordinate equals its own zero-based source/page index.
 
-## Independent artwork cross-lock
+## Shared artwork cross-check
 
-The same selected p10 page carries the repeated tree. Its audited bottom roots number13=WAY13 and its whole topology has29 tips=DIRECTION29. Thus the source-numbered H2 output and original artwork independently re-emit WAY13, while the recursive H2 self-lock re-emits PRIMUS10.
+The same selected p10 page carries the repeated tree. Its audited bottom roots number13=WAY13 and its whole topology has29 tips=DIRECTION29. The artwork echoes WAY13, but is the same motif across p8–14. It does not supply repeated independent confirmations; the recursive H2 self-lock follows from the first packet.
 
     p49 PRIMUS10 -> p10 -> H2 ROAD23/WAY13
                              -> H2 again PRIMUS10/THE7
@@ -39,6 +39,6 @@ ROAD23, WAY13 and DIRECTION29 already have independently established receivers i
 The second H2 iterate [10,7]=PRIMUS/THE supplies an unused direction THE7. Following it prospectively lands on p7, whose unique dual-color13 boundary opens a terminal14-rune red span. The count/length pair therefore reads WAY13/ITS14 and directs to p13/p14; both pages were independently established as copies of the29-tip tree. See lp2-p10-the7-p7-way-its-tree-branch.md.
 ## Evidence boundary
 
-This is a source-selected local codeword/navigation packet. It is not native p10 plaintext, a general H body decoder, or a terminal solution.
+This is a conditional local codeword/navigation candidate. 271 of 448 two-rune occurrences are singletons; packet uniqueness alone is weak. See [Critic dependency and receiver census](../communications/broadcast/20261129T0512Z_critic_tree_navigation_dependency.md). It is not native p10 plaintext, a general H body decoder, or a terminal solution.
 
 Reproducer: sims/lp2_p10_primus_selfindex_road_way_sft.cjs.

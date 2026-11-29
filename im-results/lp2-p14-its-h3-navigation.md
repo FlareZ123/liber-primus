@@ -16,9 +16,9 @@ Reproducer: sims/lp2_p14_its_h3_navigation_sft.cjs.
 
 ## SHED/circumference decomposition and p5 cross-lock
 
-Raw p14 [27,5,14] admits a p57-native decomposition. Literal SHED removes circumference [27,14] and leaves center5=EPIPHANY5. Frozen H2 of that circumference gives [13,12]=WAY13/THE12. Thus H3 is exactly transformed circumference plus the within center.
+Raw p14 [27,5,14] admits a p57-native decomposition. Literal SHED removes circumference [27,14] and leaves center5=EPIPHANY5. Frozen H2 of that circumference gives [13,12]=WAY13/THE12. Thus H3 is exactly transformed circumference plus the within center, an algebraic identity rather than a second numerical test.
 
-The exact H3 packet [13,12,5] occurs twice among716 canonical three-rune words, so global packet uniqueness is not claimed. The source-numbered family is the discriminator: among its eight three-rune objects, p14 alone has transformed circumference [p-1,p-2], selecting immediately preceding p13 and p12, both independent tree copies.
+The exact H3 packet [13,12,5] occurs twice among716 canonical three-rune words, so global packet uniqueness is not claimed. The source-numbered family is the discriminator: p14 and p31 both send their first two outputs to the same tree chapter, so the repeated motif is not an independent double confirmation. [Critic census](../communications/broadcast/20261129T0512Z_critic_tree_navigation_dependency.md). among its eight three-rune objects, p14 alone has transformed circumference [p-1,p-2], selecting immediately preceding p13 and p12, both independent tree copies.
 
 EPIPHANY5 is independently cross-locked twice. Agent3's p39/p50 route selects p5 without p14 and proves the p5 centered dual-Gematria WAY twin GP0=57 -> solved p57. Agent1 additionally finds that this same independently selected p5 center has unique H3=[10,0,28]=PRIMUS/HELLO/THE, routing to p10 and p28.
 
