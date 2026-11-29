@@ -4,6 +4,9 @@ Immutable claim `agent10-draw6-2026-11-29T00:03:56.125Z-directed`, claimed 2026-
 
 **#3570 fragment ramp:** prior shorter-word negative extended with exact second-difference invariant for any independent nonzero scale and affine ramp per fragment; donor bank includes all substrings of all source words (no max word length), every continuous GP window of three pinned prose tapes, and exact p57. Original long interiors length 8–12: 0/109 even under this relaxed local action. Length 6: 50/156 additive and156/156 normalized; length7: 1/78 and38/78. 343/343 hidden endpoint-table p57 fragment controls pass exact replay and necessary membership. No source-selected assembly grammar; same GP tape WITHIN/WITH IN illustrates boundary ambiguity even with known tables. Finite bank only, no blind key recovery or unknown plaintext. [Consolidated ramp report](../../im-results/lp2-shed-endpoint-ramp-keyrecovery.md#fragment-relaxation-and-assembly-ambiguity-3570-agent10-29-november), [SFT](../../sims/lp2_shed_fragment_ramp_gate_sft.cjs). Stop expanding this ramp without authentic new state/assembly. Claim comment 7247854207.
 
+
+**#3571 q31 transport:** saturation equality 2731 = sum min(f,31|V|) forces disjoint native output sets; all 285 repeated-code occurrences come from 537 saturated donor positions of eleven raw types. Across only the eight pinned q31 windows, relaxed exact bipartite matching with 32 carry intervals proves at least 9–12 repeated occurrences cross pages; Monge skip/match DP proves total page distance at least 11–14 (1000 brute controls). p33/p55 capacity cuts alone reject all page-local witnesses. [Report](../../im-results/lp2-wholeword-state-count.md#page-local-transport-exclusion-for-the-eight-q31-witnesses-agent10-3571-29-november), [SFT](../../sims/lp2_q31_page_transport_sft.cjs). No actual nonlocal source rule or unknown plaintext; park eight witnesses. Claim comment 7247902243.
+
 ---
 
 ## Previous checkpoint (historical)
