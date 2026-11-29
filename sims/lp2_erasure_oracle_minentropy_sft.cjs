@@ -45,16 +45,16 @@ function exact(events,K,m,validateTruth=true){
  return {N,visible,hidden,rawDraws:events.at(-1).j+1,rejectedDraws:events.at(-1).j+1-N,logZ,bestLogPath:best,truthLogPath:validateTruth?truthLog:null,truthPosteriorBits:validateTruth?(logZ-truthLog)/LN2:null,minEntropyBits:Hinf,shannonEntropyBits:H,log2CompatiblePaths:logCount,pathsDecimalDigits:nPaths.toString().length,budgets};
 }
 function brute(events,K,m){
- let Z=0,best=0,Wlog=0,count=0;
+ let Z=0,best=0,Wlog=0,count=0;const powers=[1.1,2,4].map(alpha=>({alpha,sum:0}));
  function walk(t,prev,weight){
-   if(t===events.length){Z+=weight;best=Math.max(best,weight);Wlog+=weight*Math.log(weight);count++;return;}
+   if(t===events.length){Z+=weight;best=Math.max(best,weight);Wlog+=weight*Math.log(weight);for(const z of powers)z.sum+=weight**z.alpha;count++;return;}
    for(const x of choices(events[t],K,m)){
      if(t>0&&!edge(prev.c,x,K,m,events[t-1].j,events[t].j))continue;
      walk(t+1,x,weight*(t===0?m.pi[x.p]:m.B[prev.p][x.p]));
    }
  }
  walk(0,null,1);
- return {Hinf:Math.log2(Z/best),H:(Math.log(Z)-Wlog/Z)/LN2,count};
+ return {Hinf:Math.log2(Z/best),H:(Math.log(Z)-Wlog/Z)/LN2,count,powers};
 }
 function check(base,m,K){
  let n=0;
@@ -63,8 +63,8 @@ function check(base,m,K){
  for(let s=1;s<=30;s++){
    const P=Array.from({length:200},(_,i)=>(i*i+s*7+i*s)%m.P),z=base.sender(P,K,m,3,s*197);
    if(z.events.filter(x=>!x.keep).length>3)continue;
-   const a=exact(z.events,K,m),b=brute(z.events,K,m);
-   A(Math.abs(a.minEntropyBits-b.Hinf)<1e-9&&Math.abs(a.shannonEntropyBits-b.H)<1e-9&&Math.abs(a.log2CompatiblePaths-Math.log2(b.count))<1e-9,"tiny oracle mismatch");n++;
+   const z0=z,a=exact(z.events,K,m),b=brute(z.events,K,m);
+   A(Math.abs(a.minEntropyBits-b.Hinf)<1e-9&&Math.abs(a.shannonEntropyBits-b.H)<1e-9&&Math.abs(a.log2CompatiblePaths-Math.log2(b.count))<1e-9,"tiny oracle mismatch");for(const z of b.powers)A(Math.abs(powerPartition(z0.events,K,m,z.alpha)-Math.log(z.sum))<1e-9,"tiny Renyi mismatch");n++;
  }
  return n;
 }
@@ -96,7 +96,8 @@ function renyi(events,K,m,base){
    for(const z of rows){const log2Upper=Math.min(0,(1-1/z.alpha)*(b.bits-z.entropyBits));if(log2Upper<best.log2Upper)best={alpha:z.alpha,log2Upper};}
    return {bits:b.bits,...best,log10Upper:best.log2Upper*Math.log10(2)};
  });
- return {rows,budgets};
+ const requiredBits=[.5,.95,.99].map(success=>({success,lower:Math.max(base.minEntropyBits+Math.log2(success),...rows.map(z=>z.entropyBits+Math.log2(success)/(1-1/z.alpha)))}));
+ return {rows,budgets,requiredBits};
 }
 
 function run(raw,base,config){
