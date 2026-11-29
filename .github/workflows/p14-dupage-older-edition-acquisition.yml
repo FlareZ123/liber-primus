@@ -1,0 +1,86 @@
+name: LP2 p14 credited DuPage illustrations (bounded acquisition)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/p14-dupage-older-edition-acquisition.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'PyMuPDF==1.26.5' pillow requests
+      - name: Acquire the named older edition and crop the credited figures
+        shell: bash
+        run: |
+          python - <<'PY'
+          import base64, hashlib, io, json, pathlib
+          import requests, pymupdf
+          from PIL import Image
+          out=pathlib.Path("dupage-evidence")
+          out.mkdir()
+          urls=[
+              "https://www.villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
+              "https://villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
+              "http://www.villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
+          ]
+          maxbytes=12_000_000
+          for url in urls:
+              try:
+                  with requests.get(url,stream=True,timeout=(10,20),headers={"User-Agent":"Mozilla/5.0 (public-document research)"}) as response:
+                      response.raise_for_status()
+                      data=bytearray()
+                      for chunk in response.iter_content(65536):
+                          data.extend(chunk)
+                          if len(data)>maxbytes: raise ValueError("download size limit")
+                      resolved=response.url
+                  if not data.startswith(b"%PDF-"): raise ValueError("not PDF")
+                  doc=pymupdf.open(stream=bytes(data),filetype="pdf")
+                  if len(doc)!=2: raise ValueError("unexpected page count")
+                  labels=[("Mayfly",0),("Alder",1)]
+                  if not all("Couch" in doc[i].get_text() and label in doc[i].get_text() for label,i in labels):
+                      raise ValueError("not credited older edition")
+                  meta={"url":url,"resolved":resolved,"sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),"pages":len(doc),"pdf_metadata":doc.metadata}
+                  print("ACQUIRED",json.dumps(meta),flush=True)
+                  (out/"source.pdf").write_bytes(data)
+                  (out/"source.json").write_text(json.dumps(meta,indent=2))
+                  for label,i in labels:
+                      page=doc[i]
+                      hits=page.search_for(label)
+                      # Credit caption is located by proximity to the artist's name.
+                      credits=page.search_for("Karen J. Couch")
+                      for hit in hits:
+                          print("LABEL",label,list(hit),flush=True)
+                      print("CREDITS",label,[list(r) for r in credits],flush=True)
+                      # Preserve full page for reliable review and all embedded images' coordinates.
+                      page.get_pixmap(matrix=pymupdf.Matrix(1.5,1.5),alpha=False).save(out/f"page-{i+1}.png")
+                      for info in page.get_image_info(xrefs=True):
+                          print("IMAGE",i,info.get("xref"),info.get("bbox"),info.get("width"),info.get("height"),flush=True)
+                      if hits and credits:
+                          h,c=min(((h,c) for h in hits for c in credits),key=lambda pair: abs(pair[0].x0-pair[1].x0)+abs(pair[0].y0-pair[1].y0))
+                          clip=pymupdf.Rect(min(h.x0,c.x0)-100,min(h.y0,c.y0)-120,max(h.x1,c.x1)+100,max(h.y1,c.y1)+120)&page.rect
+                          pix=page.get_pixmap(matrix=pymupdf.Matrix(1.5,1.5),clip=clip,alpha=False)
+                          im=Image.frombytes("RGB",(pix.width,pix.height),pix.samples)
+                          im.save(out/f"{label.lower()}-caption-region.png")
+                          im.thumbnail((420,420))
+                          buf=io.BytesIO()
+                          im.save(buf,format="JPEG",quality=45)
+                          b64=base64.b64encode(buf.getvalue()).decode()
+                          for k in range(0,len(b64),900):
+                              print(f"{label.upper()}_JPEG_{k//900:03d}:{b64[k:k+900]}",flush=True)
+                  break
+              except (requests.RequestException,ValueError,RuntimeError) as exc:
+                  print("SOURCE_FAILURE",url,type(exc).__name__,str(exc)[:250],flush=True)
+          else:
+              raise SystemExit("Credited older edition was not acquired; no image inference.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dupage-credited-older-edition
+          path: dupage-evidence
+          retention-days: 14
