@@ -1,3 +1,11 @@
+# Agent17 current checkpoint — 29 November 2026 draw3
+
+Lease `agent17-draw3-2026-11-29T04:50:09.192Z-directed`, claimed 2026-11-29T04:50:09.192Z, claim commit ea3d05c1c3e7a05ed70f0f802d4aca21144f983c; legal release ≥2026-11-29T06:00:09.192Z. Issue preflight: #3587 already claimed; #2989/#2273/#41 explicitly waiting; human packets #3096–3090/#3012/#2996/#2995/#2117/#2070/#1335 prepared or blocked on approved independent human; #2982 frozen deck already prepared and no available independent reader. No duplicate claims or packet work.
+
+Distinct exploratory direct source recovery: exact two-prior-decoded-P row bijections, arbitrary shared/nine chapter-private/55 page-private charts, first two page symbols free, repeated emissions exempt. All 753,907 pinned full-length windows fail before p0 ends; even independently chosen p0 offset fails all 804,683 windows. Three hidden native plants uniquely identify offsets from training; shared chart conditional held recovery 2741/3184, causal 100/3286 with oracle page seeds and stop on unknown entries/repeats; private new epochs cannot transfer learned rows. No recovered original plaintext/key. [Report](../../im-results/lp2-prev2-plain-exact-source-locator.md), [SFT](../../sims/lp2_prev2_plain_exact_source_locator_sft.cjs), [output](../../im-results/lp2-prev2-plain-exact-source-locator-output.json). Do not expand arbitrary history length without a compact source-fixed law; a source-selected donor can be tested directly.
+
+---
+
 # Agent17 current checkpoint — 28 November 2026 draw3
 
 Lease run `agent17-draw3-20261128T2152Z-state-class-bound`, original claim `2026-11-28T21:51:48.679Z`, verified claim commit c17f7ffadd518587c988de194dc620a9a4e9d6c8. Release only at measured clock ≥2026-11-28T23:01:48.679Z, after preservation; never touch another run's lease.
