@@ -1,0 +1,565 @@
+{
+  "inputBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/derived/dukotah-r37-lp1-map-runes.json": "0fb8fcaaf793628e0e76c6b17e9643170bbb9508"
+  },
+  "schema": 1,
+  "directions": 870,
+  "independentUnorderedFormPairs": 365835,
+  "scopes": [
+    {
+      "omit": false,
+      "nPairs": 448,
+      "centerMax": 5,
+      "windows": 1989,
+      "minModal": 104,
+      "fixedCap": 71,
+      "freeCap": 104,
+      "fixedWitness": {
+        "forms": [
+          [
+            1,
+            2,
+            15
+          ],
+          [
+            1,
+            10,
+            18
+          ]
+        ],
+        "targets": [
+          28,
+          24
+        ]
+      },
+      "freeWitness": {
+        "forms": [
+          [
+            1,
+            9,
+            20
+          ],
+          [
+            1,
+            13,
+            25
+          ]
+        ],
+        "targets": [
+          20,
+          19
+        ]
+      },
+      "primaryCandidates": 14,
+      "examinedPairs": 103,
+      "oneMode": 1,
+      "twoMode": 0,
+      "second": {
+        "cap": {
+          "104": 84
+        },
+        "counts": {
+          "104": 14
+        },
+        "witness": {
+          "104": {
+            "forms": [
+              [
+                1,
+                9,
+                20
+              ],
+              [
+                1,
+                22,
+                28
+              ]
+            ],
+            "first": [
+              20,
+              23
+            ],
+            "second": [
+              15,
+              2
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 0,
+            "exact": true
+          }
+        }
+      },
+      "threeMode": 0,
+      "fourMode": 0,
+      "fiveMode": 0,
+      "deeper": [],
+      "alignedCenterCompatible": 0
+    },
+    {
+      "omit": true,
+      "nPairs": 423,
+      "centerMax": 5,
+      "windows": 1989,
+      "minModal": 96,
+      "fixedCap": 70,
+      "freeCap": 100,
+      "fixedWitness": {
+        "forms": [
+          [
+            1,
+            2,
+            15
+          ],
+          [
+            1,
+            10,
+            18
+          ]
+        ],
+        "targets": [
+          28,
+          24
+        ]
+      },
+      "freeWitness": {
+        "forms": [
+          [
+            1,
+            4,
+            25
+          ],
+          [
+            1,
+            16,
+            10
+          ]
+        ],
+        "targets": [
+          5,
+          2
+        ]
+      },
+      "primaryCandidates": 516,
+      "examinedPairs": 1659,
+      "oneMode": 142,
+      "twoMode": 7,
+      "second": {
+        "cap": {
+          "96": 82,
+          "97": 81,
+          "98": 79,
+          "99": 77,
+          "100": 72
+        },
+        "counts": {
+          "96": 616,
+          "97": 254,
+          "98": 78,
+          "99": 22,
+          "100": 2
+        },
+        "witness": {
+          "96": {
+            "forms": [
+              [
+                1,
+                4,
+                25
+              ],
+              [
+                1,
+                9,
+                20
+              ]
+            ],
+            "first": [
+              5,
+              15
+            ],
+            "second": [
+              8,
+              20
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 0,
+            "exact": true
+          },
+          "97": {
+            "forms": [
+              [
+                1,
+                4,
+                25
+              ],
+              [
+                1,
+                9,
+                20
+              ]
+            ],
+            "first": [
+              5,
+              20
+            ],
+            "second": [
+              8,
+              15
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 2,
+            "exact": true
+          },
+          "98": {
+            "forms": [
+              [
+                1,
+                4,
+                25
+              ],
+              [
+                1,
+                9,
+                20
+              ]
+            ],
+            "first": [
+              5,
+              20
+            ],
+            "second": [
+              8,
+              15
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 1,
+            "exact": true
+          },
+          "99": {
+            "forms": [
+              [
+                1,
+                4,
+                25
+              ],
+              [
+                1,
+                9,
+                20
+              ]
+            ],
+            "first": [
+              5,
+              20
+            ],
+            "second": [
+              8,
+              15
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 0,
+            "exact": true
+          },
+          "100": {
+            "forms": [
+              [
+                1,
+                4,
+                25
+              ],
+              [
+                1,
+                16,
+                10
+              ]
+            ],
+            "first": [
+              5,
+              2
+            ],
+            "second": [
+              8,
+              7
+            ],
+            "centerCounts": [
+              5,
+              3
+            ],
+            "slack": 0,
+            "exact": true
+          }
+        }
+      },
+      "threeMode": 2,
+      "fourMode": 0,
+      "fiveMode": 0,
+      "deeper": [
+        {
+          "offset": 162,
+          "counts": [
+            97,
+            81,
+            67,
+            62,
+            59
+          ],
+          "goal": [
+            97,
+            81,
+            67,
+            62,
+            59
+          ],
+          "visits": [
+            2580,
+            199136,
+            1458,
+            0,
+            0
+          ],
+          "survivors": [
+            254,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 229,
+          "counts": [
+            97,
+            81,
+            69,
+            63,
+            61
+          ],
+          "goal": [
+            97,
+            81,
+            69,
+            63,
+            61
+          ],
+          "visits": [
+            2580,
+            199136,
+            1458,
+            0,
+            0
+          ],
+          "survivors": [
+            254,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 231,
+          "counts": [
+            97,
+            80,
+            68,
+            63,
+            62
+          ],
+          "goal": [
+            97,
+            80,
+            68,
+            63,
+            62
+          ],
+          "visits": [
+            2580,
+            199136,
+            4374,
+            0,
+            0
+          ],
+          "survivors": [
+            254,
+            6,
+            0,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 232,
+          "counts": [
+            97,
+            79,
+            69,
+            63,
+            62
+          ],
+          "goal": [
+            97,
+            79,
+            69,
+            63,
+            62
+          ],
+          "visits": [
+            2580,
+            199136,
+            11664,
+            0,
+            0
+          ],
+          "survivors": [
+            254,
+            16,
+            0,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 233,
+          "counts": [
+            96,
+            79,
+            69,
+            64,
+            62
+          ],
+          "goal": [
+            96,
+            79,
+            69,
+            64,
+            62
+          ],
+          "visits": [
+            2580,
+            482944,
+            78732,
+            16224,
+            0
+          ],
+          "survivors": [
+            616,
+            108,
+            24,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 234,
+          "counts": [
+            97,
+            81,
+            69,
+            64,
+            62
+          ],
+          "goal": [
+            97,
+            81,
+            69,
+            64,
+            62
+          ],
+          "visits": [
+            2580,
+            199136,
+            1458,
+            0,
+            0
+          ],
+          "survivors": [
+            254,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sample": null
+        },
+        {
+          "offset": 235,
+          "counts": [
+            96,
+            80,
+            69,
+            65,
+            62
+          ],
+          "goal": [
+            96,
+            80,
+            69,
+            65,
+            62
+          ],
+          "visits": [
+            2580,
+            482944,
+            34992,
+            5408,
+            0
+          ],
+          "survivors": [
+            616,
+            48,
+            8,
+            0,
+            0
+          ],
+          "sample": null
+        }
+      ],
+      "alignedCenterCompatible": 0
+    }
+  ],
+  "positiveControl": {
+    "replayed": 928,
+    "forms": [
+      [
+        1,
+        4,
+        25
+      ],
+      [
+        1,
+        9,
+        20
+      ]
+    ],
+    "topCounts": [
+      110,
+      88,
+      79,
+      69
+    ],
+    "weightedChecks": 18
+  },
+  "tinyExhaustive": {
+    "cases": 2523
+  }
+}

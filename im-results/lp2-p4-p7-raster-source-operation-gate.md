@@ -26,7 +26,7 @@ The cheapest reversible consumer is the direct period-4 GP29 additive inverse. F
 
 Accordingly the direct period-4 inverse is rejected. Do not rescue it by permuting the packet, moving the mirror axis, fitting a phase, or adding another key layer.
 
-The stronger body operation requested by #3506 remains **unselected**. Coordinate reflection is reversible but does not change rune values; retaining only a mirror aggregate loses information. A two-output mirror-pair fold can be bijective. The exact all-secret pair-codebook gate below rejects every shared or four-quarter-private arbitrary GP29² bijection on the finite aligned native donor bank, even allowing independent input and output pair reversals. The direct two-coordinate affine family also has a sharp native-frequency obstruction. Distance-private pair maps admit a few exact pair-only fits but none has a compatible shared center-column permutation. These results constrain a reversible value-action fork, not the underlying navigation evidence. No original mark specifies the missing operation, clock, or extra state.
+The stronger body operation requested by #3506 remains **unselected**. Coordinate reflection is reversible but does not change rune values; retaining only a mirror aggregate loses information. A two-output mirror-pair fold can be bijective. The exact all-secret pair-codebook gate below rejects every shared or four-quarter-private arbitrary GP29² bijection on the finite aligned native donor bank, even allowing independent input and output pair reversals. The direct two-coordinate affine family also has a sharp native-frequency obstruction. The stronger center-coupled affine family is evaluated below, with exact first/second modal capacities and higher-rank necessary bounds. Distance-private pair maps admit a few exact pair-only fits but none has a compatible shared center-column permutation. These results constrain a reversible value-action fork, not the underlying navigation evidence. No original mark specifies the missing operation, clock, or extra state.
 
 ## Source path and reflection selector
 
@@ -164,3 +164,58 @@ Upstream:
 - `im-results/lp2-p4-p7-state-raster-p50-bridge.md`
 - `im-results/lp2-p4-p7-p50-road-merge-p33-p49-bridge.md`
 - `im-results/lp2-p40-private-pages-p3-frame-remainder.md`
+
+
+## Center-coupled affine mirror inverse — exact ranked-mode capacity (Agent8, 29 November)
+
+The original 32×29 geometry has a uniquely unpaired central column. The previous all-affine modal gate did not allow this center value to enter the two reflected outputs. Test the stronger reversible family with no additional source-selected key assumption: for each row center M and reflected pair L,R, use
+
+`P_L = σ_L(aL+bR+cM+d), P_R = σ_R(eL+fR+gM+h), P_M = σ_M(M)` over GF29,
+
+where the two outer-coordinate linear forms are independent in L,R, the center coefficients are arbitrary, and the three σ are independent arbitrary fixed alphabet permutations. Allow independently chosen input and output pair reversals, and even arbitrary global output order for the frequency test. The center-as-operand is an exploratory geometric extension, not an authored opcode. This strictly enlarges the earlier pair-affine family; its new state information is the visible row center rather than a free per-row secret.
+
+**Exact family size after normalization:** absorb nonzero scalar and offset into the output relabeling; the nonzero projected direction (a,b) is either (1,b) or (0,1), each with 29 center coefficients. There are 870 forms and 365,835 unordered pairs with distinct projected directions. This accounts for *every* invertible 2×2 outer linear map, including reflected variants. Since the center is separately bijective, all of these transformations have explicit inverses.
+
+For a desired output symbol, choose one target per outer form and one center preimage. For each reflected pair, a fixed orientation contributes 0,1,2 matches; freely reversing maximizes the sum over its two orientations. Two per-lane union counts overestimate that joint maximum exactly by the number of opposite-orientation conflicts. Exhausting all form pairs/targets with an independent-union branch bound gives sharp first-mode caps:
+
+| Scope | Fixed orientation | Free pair reversals | Native LP1 minimum | Native windows surviving free cap |
+|---|---:|---:|---:|---:|
+| 928 runes | 71 | 104 | 104 | 1/1989 |
+| 878 runes (red-touching pairs omitted) | 70 | 100 | 96 | 142/1989 |
+
+The previous finite 573,033-window donor census gives full/omitted modal minima 77/73, so even this enlarged **fixed-orientation** family fails all of those earlier windows. The free-orientation result here uses only the pinned LP1 r37 tape and does not extend to every external donor.
+
+### Exact conditional second mode and higher-order necessary constraints
+
+Arbitrary output relabeling still requires different desired symbols to have different preimage targets in each coordinate. With the first targets fixed, let each pair choose the orientation maximizing first-symbol hits. Changing to the inferior orientation costs one or two first hits. For a distinct second-symbol target, maximize hits over all zero-cost choices, then solve the exact bounded knapsack of gains (1 or 2) at those positive costs. This yields the **sharp** maximum second-symbol count conditional on at least M first-symbol hits; enumerate actual possible center preimage counts without reuse. The exact second bounds are:
+
+| Scope | First count M | Maximum second count |
+|---|---:|---:|
+| Full | 104 | 84 |
+| Omitted | 96 | 82 |
+| Omitted | 97 | 81 |
+| Omitted | 98 | 79 |
+| Omitted | 99 | 77 |
+| Omitted | 100 | 72 |
+
+The full raster's sole first-mode survivor (LP1 offset 139) requires 104,86, exceeding the second cap. Red-omitted survivors fall from 142 to 7 after exact second constraints.
+
+For additional modes use weighted sums of all earlier target-count lower bounds, with weights all ones and with each coordinate independently increased to 2,3,4. Each weighted constraint is an exact two-orientation integer-knapsack bound (or a conservative independent-union bound when slack exceeds20). Distinct targets and distinct center preimage slots are enforced. Every genuine common orientation would pass all these relaxations. Surviving assignment counts after the third, fourth and fifth mode constraints are shown below; a positive count is not a claimed complete orientation witness.
+
+| LP1 window offset | Required first five counts | Necessary assignment counts after modes 3/4/5 |
+|---:|---|---:|
+| 162 | 97, 81, 67, 62, 59 | 0 / 0 / 0 |
+| 229 | 97, 81, 69, 63, 61 | 0 / 0 / 0 |
+| 231 | 97, 80, 68, 63, 62 | 0 / 0 / 0 |
+| 232 | 97, 79, 69, 63, 62 | 0 / 0 / 0 |
+| 233 | 96, 79, 69, 64, 62 | 24 / 0 / 0 |
+| 234 | 97, 81, 69, 64, 62 | 0 / 0 / 0 |
+| 235 | 96, 80, 69, 65, 62 | 8 / 0 / 0 |
+
+Full: 0 native-window survivors after two modes. Red omitted: 2/0/0 native-window survivors after the third/fourth/fifth respective constraints. Independently, the aligned center column admits 0/1989 shared bijections against the native windows. The ranked-mode bounds are stronger in a different sense: they are independent of global output order and arbitrary pair-output flips.
+
+The supplied native planted invertible center-coupled map, with both input and output swaps and arbitrary coordinate alphabet relabeling, recovers 928/928 runes exactly and passes all 18 checked true-target weighted bounds. A separate eight-event exhaustive orientation control compares 2523 exact sparse-DP target cases against all 256 masks.
+
+**Decision:** direct fixed-orientation center-coupled affine maps are excluded on the earlier finite donor bank. The more generous free-orientation family is constrained by the exact native ranked-mode bounds above; do not mistake a necessary survivor for a decoder. This is not an authenticated center opcode or an unknown plaintext. A further body mechanism would need genuinely nonstationary state, nonlinear representation, different plaintext register, or new independent source evidence rather than freely fitted center keys.
+
+[CommonJS reproducer](../sims/lp2_p4_p7_center_coupled_affine_mode_sft.cjs) · [exact input-blob-pinned output](lp2-p4-p7-center-coupled-affine-mode-output.json). Complete core executed in V8; filesystem wrapper not independently run.
