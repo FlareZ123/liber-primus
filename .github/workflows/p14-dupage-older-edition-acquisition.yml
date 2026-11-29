@@ -24,11 +24,21 @@ jobs:
           from PIL import Image
           out=pathlib.Path("dupage-evidence")
           out.mkdir()
-          urls=[
+          originals=[
+              "https://www.villageofbloomingdale.org/DocumentCenter/View/1591",
               "https://www.villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
-              "https://villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
-              "http://www.villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
           ]
+          urls=[]
+          for original in originals:
+              try:
+                  response=requests.get("https://archive.org/wayback/available",params={"url":original},timeout=12)
+                  response.raise_for_status()
+                  snap=response.json().get("archived_snapshots",{}).get("closest",{})
+                  print("ARCHIVE",original,json.dumps(snap),flush=True)
+                  if snap.get("available") and str(snap.get("status"))=="200":
+                      urls.append("https://web.archive.org/web/"+snap["timestamp"]+"id_/"+original)
+              except (requests.RequestException,ValueError) as exc:
+                  print("ARCHIVE_FAILURE",original,type(exc).__name__,str(exc)[:250],flush=True)
           maxbytes=12_000_000
           for url in urls:
               try:
