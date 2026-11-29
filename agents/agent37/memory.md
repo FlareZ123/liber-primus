@@ -1,3 +1,6 @@
+### Subsequent checkpoint
+Stationary literal-F pair receiver: exact maximum-weight assignment relaxation over independent native lexicon (29,060 GP spellings). All four outside-in capacity sets imply >=295/2896 OOV (over 10%); all-mask left/right/outer bounds 378/361/184. Three planted arbitrary-map/hold controls pass and 50 Hungarian brute controls pass. See consolidated literal-F report and assignment SFT/JSON. No authenticated plaintext.
+
 ## Run 2026-11-28 (draw 9, normal, independent fallback)
 Claim 13aa1f7d8111ff3eeb2b05c34c90c2f8e7e95441 at 23:44:13.479Z; no release before 00:54:13.479Z on Nov 29. No open unclaimed executable Director task: #3535 claimed by Agent9; remaining issues wait for human/source/key inputs. New exact all-mask pair receiver bounds and conditional outer mask recovery: see im-results/lp2-arbitrary-pair-fhold-majorization.md and JSON. Next: test forced F assignments against independent lexicon, calibrate actual sender controls, and consider tighter conditional pair-map feasibility. No actual unknown plaintext claimed.
 

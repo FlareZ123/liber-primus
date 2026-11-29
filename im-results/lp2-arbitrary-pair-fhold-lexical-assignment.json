@@ -1,0 +1,296 @@
+{
+  "words": 2896,
+  "lexicalInput": 29157,
+  "distinctGPWords": 29060,
+  "controls": {
+    "assignmentBruteTrials": 50,
+    "senders": [
+      {
+        "g": "left",
+        "words": 400,
+        "held": 41,
+        "consumedZeros": 42,
+        "gate": {
+          "g": "left",
+          "S": null,
+          "mandatory": 242,
+          "total": 1163,
+          "empty": 0,
+          "patternEmpty": 0,
+          "failed": [],
+          "assignmentMax": 1163,
+          "deficit": 0,
+          "extra": 0,
+          "totalOOVLower": 0
+        }
+      },
+      {
+        "g": "right",
+        "words": 400,
+        "held": 41,
+        "consumedZeros": 47,
+        "gate": {
+          "g": "right",
+          "S": null,
+          "mandatory": 257,
+          "total": 1198,
+          "empty": 0,
+          "patternEmpty": 0,
+          "failed": [],
+          "assignmentMax": 1198,
+          "deficit": 0,
+          "extra": 0,
+          "totalOOVLower": 0
+        }
+      },
+      {
+        "g": "outer",
+        "words": 400,
+        "held": 41,
+        "consumedZeros": 52,
+        "gate": {
+          "g": "outer",
+          "S": null,
+          "mandatory": 321,
+          "total": 1175,
+          "empty": 0,
+          "patternEmpty": 0,
+          "failed": [],
+          "assignmentMax": 1175,
+          "deficit": 0,
+          "extra": 0,
+          "totalOOVLower": 0
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "g": "left",
+      "S": null,
+      "mandatory": 770,
+      "total": 5016,
+      "empty": 0,
+      "patternEmpty": 0,
+      "failed": [],
+      "assignmentMax": 3530,
+      "deficit": 1486,
+      "extra": 378,
+      "totalOOVLower": 378
+    },
+    {
+      "g": "right",
+      "S": null,
+      "mandatory": 776,
+      "total": 5111,
+      "empty": 0,
+      "patternEmpty": 0,
+      "failed": [],
+      "assignmentMax": 3664,
+      "deficit": 1447,
+      "extra": 361,
+      "totalOOVLower": 361
+    },
+    {
+      "g": "outer",
+      "S": null,
+      "mandatory": 782,
+      "total": 5087,
+      "empty": 0,
+      "patternEmpty": 0,
+      "failed": [],
+      "assignmentMax": 4254,
+      "deficit": 833,
+      "extra": 184,
+      "totalOOVLower": 184
+    },
+    {
+      "g": "outer",
+      "S": [
+        3,
+        10
+      ],
+      "mandatory": 782,
+      "total": 5456,
+      "empty": 25,
+      "patternEmpty": 25,
+      "failed": [
+        55,
+        116,
+        140,
+        277,
+        607,
+        676,
+        699,
+        886,
+        907,
+        951,
+        1077,
+        1128,
+        1167,
+        1204,
+        1470,
+        1533,
+        1589,
+        1768,
+        2030,
+        2341,
+        2351,
+        2366,
+        2593,
+        2637,
+        2687
+      ],
+      "assignmentMax": 4265,
+      "deficit": 1191,
+      "extra": 270,
+      "totalOOVLower": 295
+    },
+    {
+      "g": "outer",
+      "S": [
+        3,
+        809
+      ],
+      "mandatory": 782,
+      "total": 5460,
+      "empty": 26,
+      "patternEmpty": 26,
+      "failed": [
+        55,
+        116,
+        140,
+        277,
+        452,
+        607,
+        676,
+        699,
+        886,
+        907,
+        951,
+        1077,
+        1128,
+        1167,
+        1204,
+        1470,
+        1533,
+        1589,
+        1768,
+        2030,
+        2341,
+        2351,
+        2366,
+        2593,
+        2637,
+        2687
+      ],
+      "assignmentMax": 4262,
+      "deficit": 1198,
+      "extra": 272,
+      "totalOOVLower": 298
+    },
+    {
+      "g": "outer",
+      "S": [
+        10,
+        750
+      ],
+      "mandatory": 782,
+      "total": 5466,
+      "empty": 25,
+      "patternEmpty": 25,
+      "failed": [
+        55,
+        116,
+        140,
+        277,
+        607,
+        676,
+        699,
+        886,
+        907,
+        951,
+        1077,
+        1128,
+        1167,
+        1204,
+        1470,
+        1533,
+        1589,
+        1768,
+        2030,
+        2341,
+        2351,
+        2366,
+        2593,
+        2637,
+        2687
+      ],
+      "assignmentMax": 4266,
+      "deficit": 1200,
+      "extra": 272,
+      "totalOOVLower": 297
+    },
+    {
+      "g": "outer",
+      "S": [
+        750,
+        809
+      ],
+      "mandatory": 782,
+      "total": 5470,
+      "empty": 26,
+      "patternEmpty": 26,
+      "failed": [
+        55,
+        116,
+        140,
+        277,
+        452,
+        607,
+        676,
+        699,
+        886,
+        907,
+        951,
+        1077,
+        1128,
+        1167,
+        1204,
+        1470,
+        1533,
+        1589,
+        1768,
+        2030,
+        2341,
+        2351,
+        2366,
+        2593,
+        2637,
+        2687
+      ],
+      "assignmentMax": 4263,
+      "deficit": 1207,
+      "extra": 274,
+      "totalOOVLower": 300
+    }
+  ],
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/transcriptions/lp2-image-corrected.txt",
+      "sha": "f7b534a33edeb212d427329798438325307463d7"
+    },
+    {
+      "path": "resources/control/english_wordfreq_textblob.txt",
+      "sha": "140e1d22b5f8c45deddd2e8b25549d9d6307d938"
+    },
+    {
+      "path": "im-results/lp2-arbitrary-pair-fhold-majorization.json",
+      "sha": "0f565ddbf16a1680cd5482d32af971248f3d2514"
+    }
+  ]
+}
