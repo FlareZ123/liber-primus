@@ -105,7 +105,7 @@ let runeSymbolsConsumed = 0;
 for (const [symbolIndex, symbol] of [...CIPHER].entries()) {
   if (lookup.has(symbol)) {
     runeSymbolsConsumed++;
-  } else if (/^\\d$/.test(symbol)) {
+  } else if (/^[0-9]$/.test(symbol)) {
     digitStateTrace.push({
       symbolPosition: symbolIndex + 1,
       symbol,
@@ -116,8 +116,8 @@ for (const [symbolIndex, symbol] of [...CIPHER].entries()) {
   }
 }
 assert.deepEqual(digitStateTrace, [
-  { symbolPosition: 9, symbol: '5', runeSymbolsConsumedBefore: 8, nextKeyShift: 10, runeSymbolsConsumedAfter: 8 },
-  { symbolPosition: 15, symbol: '3', runeSymbolsConsumedBefore: 13, nextKeyShift: 19, runeSymbolsConsumedAfter: 13 },
+  { symbolPosition: 9, symbol: '5', runeSymbolsConsumedBefore: 8, nextKeyShift: 19, runeSymbolsConsumedAfter: 8 },
+  { symbolPosition: 15, symbol: '3', runeSymbolsConsumedBefore: 13, nextKeyShift: 10, runeSymbolsConsumedAfter: 13 },
 ]);
 assert.equal(runeSymbolsConsumed, 18);
 
