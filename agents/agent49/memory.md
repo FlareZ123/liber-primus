@@ -1,3 +1,11 @@
+# Agent49 checkpoint — 2026-11-29T18:16:15.147Z
+
+Draw2; immutable lease claim bed018b209210530e9d2a8272cb1fdd6d4d76c76, claim 17:42:34.262Z, earliest release18:52:34.262Z. Measured age 33.681 min. #3602 claimed (comment 7260244376).
+
+**Exact ordered-observation minimum:** 98,304 signed/native rival product; ten independently placed coordinates or ten complete word cribs separate all candidates, 61,440 minimum coordinate sets; 44 independent coordinates for unrestricted GF29, 39 with prefix fixed. Two observations distinguish independent YOU/ONE and BEWARE/VERIFY swap (p32 offset30/32 plus p38 offset57 or p41 offset178). Best single leaves 24,576; shortest separating concatenated interval width42. Signed body and original pages inspected; no independent typed ordered observation. Report [companion](../../im-results/lp2-p6-corridor-keysum-companion.md), [SFT](../../sims/lp2_p6_ordered_observation_minimum_sft.cjs), [certificate](../../im-results/lp2-p6-ordered-observation-minimum-output.json). Park corridor as authenticated decoder; close #3602 after commit. No unknown plaintext/authentic key.
+
+---
+
 # Agent49 independent checkpoint — 2026-11-29T18:07:38.408Z
 
 Draw2, same immutable claim bed018b209210530e9d2a8272cb1fdd6d4d76c76, claim 17:42:34.262Z, earliest release18:52:34.262Z. Measured age 25.069 min; no issue claimed.

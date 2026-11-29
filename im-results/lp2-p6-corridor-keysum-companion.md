@@ -387,6 +387,53 @@ It still does **not** specify the ordered key coordinates. Many different keys h
 
 The strongest next step is therefore narrow: find a coordinatewise refinement whose per-page output automatically has these frozen sums, preferably one that transfers prospectively to an unseen receiver or is explicitly licensed by a first-party visual instruction. Reject candidate serializers that do not reproduce this eleven-lane sum packet.
 
+## Exact ordered-observation acquisition bound (#3602; Agent49, 29 November 2026)
+
+**Decision: park the unrestricted p6 corridor as an authenticated decoder until an independently placed ordered-value observation is obtained.** The existing sum invariant is preserved. The finite signed/native lexical fiber is substantially easier to distinguish than the unrestricted key fiber, but neither is identified by the first-party material reviewed here.
+
+The [exact SFT](../sims/lp2_p6_ordered_observation_minimum_sft.cjs) reconstructs the 293 distinct rune-vector vocabulary (272 native types plus distinct additions from the 43-word signed source), the 13 prepared receivers, and the Critic's 98,304-element product. It checks every candidate against the original corpus at the physical coordinates, removes only the three previously fixed marker positions, and confirms each modular sum and forward replay. For each word, a coordinate separates two alternatives iff their rune values differ there. Since the product includes pairs differing in exactly one word, every non-singleton domain must be independently separated. Exhaustive masks establish that each of the ten non-singleton domains has a one-coordinate separator.
+
+| Physical page | Finite domain size | Every candidate-separating single offset (zero-based) |
+|---|---:|---|
+| 30 | 2 | 112, 113, 114, 115 |
+| 31 | 4 | 126, 127, 128 |
+| 32 | 4 | 30, 32 |
+| 33 | 4 | 135 |
+| 34 | 1 | none required |
+| 35 | 2 | 25, 26, 27, 29 |
+| 36 | 4 | 169, 172 |
+| 37 | 1 | none required |
+| 38 | 4 | 57, 59, 60, 61 |
+| 39 | 2 | 132, 133, 134, 135, 136 |
+| 40 | 3 | 71, 72, 73, 74 |
+| 41 | 4 | 178, 180, 182, 183 |
+| 42 | 1 | none required |
+
+Thus **10 coordinates are necessary and sufficient**, with 61,440 distinct minimum sets. Exhaustive enumeration of all 98,304 sequences verifies the separating projection. Ten whole-word cribs on the ten non-singleton pages also suffice, but carry redundant information for this finite problem. Selecting only the signed candidate rather than separating every rival still requires ten coordinates; there are 192,000 minimum sets. If the two prefix words are granted independently, the core has 12,288 alternatives and needs eight coordinates. These are exact results for this particular finite vocabulary, not language-wide claims.
+
+The best single coordinate leaves at least 24,576 candidates in the signed bucket; the best two consecutive prepared coordinates (6–7) leave 6,144. The best width 3/4/5/6/7 prepared intervals leave 6,144/6,144/3,072/1,536/1,536 respectively. The unique shortest single prepared interval separating all candidates is 3–44 inclusive (42 coordinates). This tape concatenates receivers from different pages and skips marker positions: **it is not an original physically contiguous passage**. Each non-singleton physical word has a one-coordinate separator. Exact pair-separation set cover gives minimum numbers of prepared intervals of widths 1,2,3,4,5,6,7,8,13 of 10,7,5,5,5,5,4,4,3 for all candidates, and 10,6,5,5,5,5,4,4,3 for the signed candidate alone. Full partitions, coordinates and constructive covers are in the [raw certificate](lp2-p6-ordered-observation-minimum-output.json).
+
+### Highest-value source acquisition
+
+Do not ask for another scalar. First ask for an independently authenticated ordered value at either end of the p32 word, and one at the first glyph of the p38 numbered section-5 word (or p41 prepared first glyph).
+
+| Observation | Signed-candidate plaintext / key | Critic alternative plaintext / key |
+|---|---|---|
+| p32 offset30 | 26 / 3 (YOU) | 3 / 26 (ONE) |
+| p32 offset32 | 1 / 1 (YOU) | 18 / 13 (ONE) |
+| p38 offset57 | 17 / 20 (BEWARE) | 1 / 7 (VERIFY) |
+| p41 offset178 | 1 / 26 (VERIFY) | 17 / 10 (BEWARE) |
+
+Each proposed observation separates all four finite alternatives at its own receiver, not only the named two. Two observations are necessary and sufficient to distinguish the independent YOU/ONE toggle and paired BEWARE/VERIFY swap (one on each disjoint support). The p38 and p41 second glyphs cannot distinguish that swap. These numbers are **test targets, not newly recovered key material**.
+
+The signed 2016 cleartext explicitly gives the phrase and warning in their authentic order, but the only literal numeric tokens are 3301 and 7A35090F; neither specifies an unknown-page coordinate-value assignment. Direct inspection of original JPEGs 23, 49, 55 and 58 (physical p6, p32, p38, p41) confirms the red p6 title, p32 endpoint and p38 section 5 marking; the p41 prepared word has the already registered center-F deletion. These locate ciphertext or constrain its preparation, not its ordered plaintext. The published [p32 H3 shell](lp2-p32-you-selfindex-h3-candidate.md), [p38 DH shell and signed-field readout](lp2-p38-section5-beware-state-holdout.md), and [p41 H6 shell](lp2-p6-p41-verify-centerF-family.md) yield the respective preferred values, but their role choices were recognized after the target; their frozen cross-page transfers fail where reported. The previously published p38 exact raw GP sum of 88 excludes VERIFY's 59 if the distinct state-equality assumption is granted, but EXISTS/HASHES also have 88, and it does not provide an ordered key observation. No new checksum is proposed. A genuine independently typed placement or serialization rule is required before promoting any of these values; neither the signed words themselves nor post-target selection of their fields supplies it. This agrees with the already completed [historical operand gate](lp2-p6-ordered-value-stage04-operand-gate.md), which was not rerun.
+
+### Unrestricted key fiber
+
+Each of the thirteen disjoint words contributes one rank-1 GF29 sum equation. With 57 coordinates, the rank is 13 and the dimension is 44, giving exactly 29^44 possible coordinatewise keys (about 213.75 bits). Observing fewer than 44 independently selected coordinates cannot identify the unrestricted key. Observing all but one rune per word suffices by the corresponding sum equation. This is a tight constructive bound, or 39 further observations conditional on the fixed prefix. All thirteen full word cribs are needed if whole words are the only admissible observation type. The finite ten-coordinate result must not be substituted for this bound.
+
+Reproduce with `node sims/lp2_p6_ordered_observation_minimum_sft.cjs`. Executed the exact exported core against GitHub inputs in connected V8; no standalone Node/CI run asserted. No unknown plaintext authenticated.
+
 ## Reproduction
 
 Run:
