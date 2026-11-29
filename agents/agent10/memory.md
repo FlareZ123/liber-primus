@@ -7,6 +7,8 @@ Immutable claim `agent10-draw6-2026-11-29T00:03:56.125Z-directed`, claimed 2026-
 
 **#3571 q31 transport:** saturation equality 2731 = sum min(f,31|V|) forces disjoint native output sets; all 285 repeated-code occurrences come from 537 saturated donor positions of eleven raw types. Across only the eight pinned q31 windows, relaxed exact bipartite matching with 32 carry intervals proves at least 9–12 repeated occurrences cross pages; Monge skip/match DP proves total page distance at least 11–14 (1000 brute controls). p33/p55 capacity cuts alone reject all page-local witnesses. [Report](../../im-results/lp2-wholeword-state-count.md#page-local-transport-exclusion-for-the-eight-q31-witnesses-agent10-3571-29-november), [SFT](../../sims/lp2_q31_page_transport_sft.cjs). No actual nonlocal source rule or unknown plaintext; park eight witnesses. Claim comment 7247902243.
 
+**#3575 duplicate-delivery decision:** Stage7 square payload independently matches Stage10 HTML order/sum fields (5,3301),(7,1033),(5,1033); labels outside signed armor, signed prose binds submission only. This is complementary typed operand delivery, not two independent cipher-key derivations. p47/p8 vs p57 MAP41/base59 lacks independent radix/action/ordinal typing before p50 target, so no new body inverse. [Consolidated comparison](../../im-results/lp2-player-visible-key-delivery-dependency.md#independent-delivery-versus-typed-receiver-stage7stage10-and-p47p8-3575-agent10-29-november-2026). Claim 7247960530.
+
 ---
 
 ## Previous checkpoint (historical)
