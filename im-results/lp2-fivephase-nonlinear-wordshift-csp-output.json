@@ -1,0 +1,615 @@
+{
+  "sourceBlobs": [
+    [
+      "resources/liber-primus/lp2-corpus.json",
+      "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    ],
+    [
+      "resources/liber-primus/lp2-transcription.txt",
+      "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    ],
+    [
+      "resources/control/english_wordfreq_textblob.txt",
+      "140e1d22b5f8c45deddd2e8b25549d9d6307d938"
+    ],
+    [
+      "resources/control/shakespeare_first300k.txt",
+      "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    ],
+    [
+      "resources/control/gibran_prophet_58585.txt",
+      "df260a07d56bf5998d40a6360b6132c35c252d10"
+    ],
+    [
+      "resources/control/emerson_essays_2944.txt",
+      "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    ],
+    [
+      "resources/liber-primus/lp1-plaintext-reference.txt",
+      "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d"
+    ]
+  ],
+  "dict": 32120,
+  "sourceWords": 2896,
+  "sourceRunes": 12956,
+  "n": 109,
+  "original": [
+    {
+      "n": 2,
+      "indices": [
+        754,
+        1967
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 3,
+      "deep": 1
+    },
+    {
+      "n": 3,
+      "indices": [
+        754,
+        1967,
+        1353
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 5,
+      "deep": 1
+    },
+    {
+      "n": 4,
+      "indices": [
+        754,
+        1967,
+        1353,
+        1220
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 9,
+      "deep": 1
+    },
+    {
+      "n": 8,
+      "indices": [
+        754,
+        1967,
+        1353,
+        1220,
+        519,
+        2148,
+        631,
+        833
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 45,
+      "deep": 1
+    },
+    {
+      "n": 12,
+      "indices": [
+        754,
+        1967,
+        1353,
+        1220,
+        519,
+        2148,
+        631,
+        833,
+        2752,
+        1500,
+        444,
+        1498
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 125,
+      "deep": 1
+    }
+  ],
+  "chapters": [
+    {
+      "lo": 0,
+      "hi": 2,
+      "n": 6,
+      "indices": [
+        90,
+        5,
+        13,
+        131,
+        147,
+        155
+      ],
+      "status": "SAT",
+      "nodes": 8,
+      "checks": 20766,
+      "deep": 6
+    },
+    {
+      "lo": 3,
+      "hi": 7,
+      "n": 10,
+      "indices": [
+        307,
+        325,
+        167,
+        376,
+        406,
+        159,
+        189,
+        241,
+        257,
+        295
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 631852,
+      "deep": 5
+    },
+    {
+      "lo": 8,
+      "hi": 14,
+      "n": 16,
+      "indices": [
+        754,
+        519,
+        631,
+        444,
+        512,
+        473,
+        605,
+        637,
+        506,
+        578,
+        626,
+        630,
+        442,
+        450,
+        650,
+        700
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 12660,
+      "deep": 1
+    },
+    {
+      "lo": 15,
+      "hi": 22,
+      "n": 15,
+      "indices": [
+        1220,
+        833,
+        874,
+        1205,
+        871,
+        1215,
+        1157,
+        1166,
+        1167,
+        1217,
+        994,
+        1161,
+        1168,
+        1181,
+        1203
+      ],
+      "status": "UNSAT",
+      "nodes": 248,
+      "checks": 235807,
+      "deep": 3
+    },
+    {
+      "lo": 23,
+      "hi": 26,
+      "n": 7,
+      "indices": [
+        1353,
+        1356,
+        1254,
+        1296,
+        1337,
+        1341,
+        1409
+      ],
+      "status": "SAT",
+      "nodes": 698,
+      "checks": 41206,
+      "deep": 7
+    },
+    {
+      "lo": 27,
+      "hi": 32,
+      "n": 14,
+      "indices": [
+        1500,
+        1498,
+        1458,
+        1580,
+        1545,
+        1476,
+        1554,
+        1689,
+        1764,
+        1768,
+        1501,
+        1504,
+        1527,
+        1758
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 1794930,
+      "deep": 5
+    },
+    {
+      "lo": 33,
+      "hi": 39,
+      "n": 13,
+      "indices": [
+        1967,
+        2148,
+        2089,
+        1916,
+        2067,
+        2010,
+        1891,
+        1997,
+        1898,
+        1934,
+        1970,
+        2063,
+        2102
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 1414792,
+      "deep": 5
+    },
+    {
+      "lo": 40,
+      "hi": 53,
+      "n": 24,
+      "indices": [
+        2752,
+        2580,
+        2341,
+        2235,
+        2297,
+        2344,
+        2354,
+        2807,
+        2572,
+        2169,
+        2534,
+        2781,
+        2333,
+        2357,
+        2388,
+        2394,
+        2570,
+        2626,
+        2821,
+        2193,
+        2285,
+        2475,
+        2623,
+        2790
+      ],
+      "status": "CAP",
+      "nodes": 1606,
+      "checks": 2000001,
+      "deep": 4
+    },
+    {
+      "lo": 54,
+      "hi": 55,
+      "n": 4,
+      "indices": [
+        2886,
+        2879,
+        2844,
+        2877
+      ],
+      "status": "SAT",
+      "nodes": 5,
+      "checks": 11682,
+      "deep": 4
+    }
+  ],
+  "disjoint": [
+    {
+      "n": 8,
+      "indices": [
+        754,
+        1967,
+        1353,
+        1220,
+        519,
+        2148,
+        631,
+        833
+      ],
+      "status": "UNSAT",
+      "nodes": 2,
+      "checks": 45,
+      "deep": 1
+    },
+    {
+      "n": 8,
+      "indices": [
+        2752,
+        1500,
+        444,
+        1498,
+        512,
+        874,
+        2089,
+        1458
+      ],
+      "status": "UNSAT",
+      "nodes": 950,
+      "checks": 18980,
+      "deep": 4
+    },
+    {
+      "n": 8,
+      "indices": [
+        473,
+        605,
+        1916,
+        1580,
+        2580,
+        2067,
+        2341,
+        90
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 153207,
+      "deep": 4
+    },
+    {
+      "n": 8,
+      "indices": [
+        1356,
+        2235,
+        2297,
+        2344,
+        307,
+        2010,
+        2354,
+        2807
+      ],
+      "status": "SAT",
+      "nodes": 2777,
+      "checks": 56481,
+      "deep": 8
+    },
+    {
+      "n": 8,
+      "indices": [
+        325,
+        1205,
+        1545,
+        2572,
+        2886,
+        167,
+        376,
+        406
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 160186,
+      "deep": 5
+    },
+    {
+      "n": 8,
+      "indices": [
+        637,
+        871,
+        1215,
+        1476,
+        1891,
+        2169,
+        2534,
+        2781
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 238189,
+      "deep": 4
+    },
+    {
+      "n": 8,
+      "indices": [
+        5,
+        13,
+        159,
+        189,
+        506,
+        578,
+        626,
+        630
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 235505,
+      "deep": 5
+    },
+    {
+      "n": 8,
+      "indices": [
+        1157,
+        1166,
+        1167,
+        1217,
+        1554,
+        1689,
+        1764,
+        1768
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 242873,
+      "deep": 5
+    },
+    {
+      "n": 8,
+      "indices": [
+        1997,
+        2333,
+        2357,
+        2388,
+        2394,
+        2570,
+        2626,
+        2821
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 267339,
+      "deep": 5
+    },
+    {
+      "n": 8,
+      "indices": [
+        2879,
+        131,
+        147,
+        155,
+        241,
+        257,
+        295,
+        442
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 185661,
+      "deep": 6
+    },
+    {
+      "n": 8,
+      "indices": [
+        450,
+        650,
+        700,
+        994,
+        1161,
+        1168,
+        1181,
+        1203
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 166807,
+      "deep": 7
+    },
+    {
+      "n": 8,
+      "indices": [
+        1254,
+        1296,
+        1337,
+        1341,
+        1409,
+        1501,
+        1504,
+        1527
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 176222,
+      "deep": 7
+    },
+    {
+      "n": 8,
+      "indices": [
+        1758,
+        1898,
+        1934,
+        1970,
+        2063,
+        2102,
+        2193,
+        2285
+      ],
+      "status": "CAP",
+      "nodes": 3001,
+      "checks": 179809,
+      "deep": 7
+    },
+    {
+      "n": 5,
+      "indices": [
+        2475,
+        2623,
+        2790,
+        2844,
+        2877
+      ],
+      "status": "SAT",
+      "nodes": 6,
+      "checks": 20461,
+      "deep": 5
+    }
+  ],
+  "plants": [
+    {
+      "source": 1,
+      "fit": 54,
+      "hold": 55,
+      "status": "SAT",
+      "nodes": 56,
+      "checks": 104176,
+      "deep": 54,
+      "known": 90,
+      "correct": 90,
+      "gauge": 7,
+      "heldTrue": 55,
+      "heldUnique": 55,
+      "heldUniqueCorrect": 55,
+      "heldRunes": 593,
+      "heldExactRunes": 593,
+      "heldTotalCandidates": 55
+    },
+    {
+      "source": 2,
+      "fit": 54,
+      "hold": 55,
+      "status": "SAT",
+      "nodes": 69,
+      "checks": 128787,
+      "deep": 54,
+      "known": 96,
+      "correct": 96,
+      "gauge": 10,
+      "heldTrue": 55,
+      "heldUnique": 55,
+      "heldUniqueCorrect": 55,
+      "heldRunes": 593,
+      "heldExactRunes": 593,
+      "heldTotalCandidates": 55
+    },
+    {
+      "source": 3,
+      "fit": 54,
+      "hold": 55,
+      "status": "SAT",
+      "nodes": 55,
+      "checks": 132698,
+      "deep": 54,
+      "known": 94,
+      "correct": 94,
+      "gauge": 2,
+      "heldTrue": 55,
+      "heldUnique": 55,
+      "heldUniqueCorrect": 55,
+      "heldRunes": 593,
+      "heldExactRunes": 593,
+      "heldTotalCandidates": 55
+    }
+  ]
+}
