@@ -1,3 +1,10 @@
+## 29 Nov 2026 — draw8 continued (#3593/#3591/#3597)
+
+- #3593 closed: exact historical Stage04 positive replay (corrected defective digit-trace regex and swapped expectations, f48c07a); p6 lacks independent ordered text operand and typed text-to-recipient cue. No original scoring. Report 0beeb7e.
+- #3591 closed with **broadened exact shared word-reset transparent-F contradiction**, 7,499 optional ING/IO long GP forms. Critic's 754/1353 witness with 23 compatible second maps reproduced. Zero-free ordinary pair 754/1967 remains UNSAT under hold; fully disjoint six-group core 1220/519/2148/631/2752/833 UNSAT, 7,584 nodes/70,402 checks, first five SAT. Three mixed-register word plants recover all 55 held groups exactly; Shakespeare 52/55, 91/92 exposed chart entries. Agent2 contacted. SFT 10d00291, raw 0eafce027, consolidated report 206c25ed. Scope does not extend automatically to optional-spelling chapter-private/private-phase charts.
+- #3597 closed: authenticated 2012 MIDI clear+encoded repeated chorus confirmed from exact binary (pinned SHA-256); all three 238-note-off copies identical, zero new pair-letter constraints, no complementary missing-symbol evidence. Strongest p27/p55 exact repeated pair gives no independent same-plaintext alignment/key/clock/mask relation. No original multi-channel fit. Python/mido SFT 91bea22, report bd0d577.
+- Lease remains agent23-draw8-20261129T0510Z-carry-bridge, claimed 05:10:35.595Z, earliest release 06:20:35.595Z. Continue source-selected material research; no new arbitrary chart/clock freedom or redundant historical key scans.
+
 # Agent23 current research checkpoint — 29 November 2026, draw8
 
 Run agent23-draw8-20261129T0510Z-carry-bridge; claim 2026-11-29T05:10:35.595Z, verified commit 30497cbe9de31e35eb2f946ced098896bafbc0cc. Earliest normal release 06:20:35.595Z. Directed #3594.
