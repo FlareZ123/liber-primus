@@ -1,0 +1,450 @@
+{
+  "lexicon": 15637,
+  "signatureClasses": 15599,
+  "original": {
+    "eligible": 343,
+    "match": 1,
+    "train": 167,
+    "test": 176,
+    "trainMatch": 1,
+    "testMatch": 0,
+    "constant": 0,
+    "max": 1,
+    "topCount": 1,
+    "top": [
+      {
+        "a": 279,
+        "b": 286,
+        "train": 1,
+        "hold": 0
+      }
+    ],
+    "maxHoldAmongTrainTies": 0,
+    "details": [
+      {
+        "i": 727,
+        "length": 8,
+        "keys": 1,
+        "example": "amazingly"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "key": [
+        713,
+        168
+      ],
+      "exactTrain": 145,
+      "exactHold": 145,
+      "eligible": 343,
+      "match": 290,
+      "train": 167,
+      "test": 176,
+      "trainMatch": 145,
+      "testMatch": 145,
+      "constant": 0,
+      "max": 145,
+      "topCount": 1,
+      "top": [
+        {
+          "a": 713,
+          "b": 168,
+          "train": 145,
+          "hold": 145
+        }
+      ],
+      "maxHoldAmongTrainTies": 145,
+      "details": [
+        {
+          "i": 5,
+          "length": 11,
+          "keys": 1,
+          "example": "prominently"
+        },
+        {
+          "i": 20,
+          "length": 8,
+          "keys": 1,
+          "example": "provision"
+        },
+        {
+          "i": 36,
+          "length": 8,
+          "keys": 1,
+          "example": "literary"
+        },
+        {
+          "i": 46,
+          "length": 8,
+          "keys": 1,
+          "example": "literary"
+        },
+        {
+          "i": 55,
+          "length": 9,
+          "keys": 1,
+          "example": "associated"
+        },
+        {
+          "i": 59,
+          "length": 8,
+          "keys": 1,
+          "example": "warranty"
+        },
+        {
+          "i": 60,
+          "length": 8,
+          "keys": 1,
+          "example": "remedies"
+        },
+        {
+          "i": 67,
+          "length": 9,
+          "keys": 1,
+          "example": "foundation"
+        },
+        {
+          "i": 90,
+          "length": 10,
+          "keys": 1,
+          "example": "assistance"
+        },
+        {
+          "i": 95,
+          "length": 9,
+          "keys": 1,
+          "example": "associated"
+        },
+        {
+          "i": 131,
+          "length": 10,
+          "keys": 1,
+          "example": "registered"
+        },
+        {
+          "i": 140,
+          "length": 9,
+          "keys": 1,
+          "example": "refreshed"
+        },
+        {
+          "i": 144,
+          "length": 8,
+          "keys": 1,
+          "example": "fashioned"
+        },
+        {
+          "i": 150,
+          "length": 8,
+          "keys": 1,
+          "example": "serenity"
+        },
+        {
+          "i": 151,
+          "length": 8,
+          "keys": 1,
+          "example": "received"
+        },
+        {
+          "i": 155,
+          "length": 10,
+          "keys": 1,
+          "example": "bewildered"
+        },
+        {
+          "i": 157,
+          "length": 9,
+          "keys": 1,
+          "example": "gutenberg"
+        },
+        {
+          "i": 159,
+          "length": 11,
+          "keys": 1,
+          "example": "illustration"
+        },
+        {
+          "i": 167,
+          "length": 12,
+          "keys": 1,
+          "example": "achievements"
+        },
+        {
+          "i": 169,
+          "length": 9,
+          "keys": 1,
+          "example": "distinguish"
+        },
+        {
+          "i": 173,
+          "length": 8,
+          "keys": 1,
+          "example": "infinite"
+        },
+        {
+          "i": 189,
+          "length": 11,
+          "keys": 1,
+          "example": "distribution"
+        },
+        {
+          "i": 198,
+          "length": 8,
+          "keys": 1,
+          "example": "judgment"
+        },
+        {
+          "i": 202,
+          "length": 8,
+          "keys": 1,
+          "example": "appetite"
+        },
+        {
+          "i": 235,
+          "length": 9,
+          "keys": 1,
+          "example": "gutenberg"
+        },
+        {
+          "i": 241,
+          "length": 10,
+          "keys": 1,
+          "example": "particular"
+        },
+        {
+          "i": 243,
+          "length": 9,
+          "keys": 1,
+          "example": "gutenberg"
+        },
+        {
+          "i": 245,
+          "length": 8,
+          "keys": 1,
+          "example": "confusion"
+        },
+        {
+          "i": 247,
+          "length": 9,
+          "keys": 1,
+          "example": "copyright"
+        },
+        {
+          "i": 251,
+          "length": 8,
+          "keys": 1,
+          "example": "processing"
+        }
+      ]
+    },
+    {
+      "key": [
+        179,
+        77
+      ],
+      "exactTrain": 108,
+      "exactHold": 106,
+      "eligible": 343,
+      "match": 215,
+      "train": 167,
+      "test": 176,
+      "trainMatch": 108,
+      "testMatch": 107,
+      "constant": 0,
+      "max": 108,
+      "topCount": 1,
+      "top": [
+        {
+          "a": 179,
+          "b": 77,
+          "train": 108,
+          "hold": 106
+        }
+      ],
+      "maxHoldAmongTrainTies": 106,
+      "details": [
+        {
+          "i": 0,
+          "length": 8,
+          "keys": 1,
+          "example": "yourself"
+        },
+        {
+          "i": 5,
+          "length": 11,
+          "keys": 1,
+          "example": "christopher"
+        },
+        {
+          "i": 13,
+          "length": 11,
+          "keys": 1,
+          "example": "conversation"
+        },
+        {
+          "i": 36,
+          "length": 8,
+          "keys": 1,
+          "example": "banished"
+        },
+        {
+          "i": 46,
+          "length": 8,
+          "keys": 1,
+          "example": "possible"
+        },
+        {
+          "i": 59,
+          "length": 8,
+          "keys": 1,
+          "example": "therefore"
+        },
+        {
+          "i": 60,
+          "length": 8,
+          "keys": 1,
+          "example": "commenting"
+        },
+        {
+          "i": 90,
+          "length": 10,
+          "keys": 1,
+          "example": "indictment"
+        },
+        {
+          "i": 95,
+          "length": 9,
+          "keys": 1,
+          "example": "mistrusting"
+        },
+        {
+          "i": 131,
+          "length": 10,
+          "keys": 1,
+          "example": "lamentation"
+        },
+        {
+          "i": 144,
+          "length": 8,
+          "keys": 1,
+          "example": "kindness"
+        },
+        {
+          "i": 147,
+          "length": 10,
+          "keys": 1,
+          "example": "distinction"
+        },
+        {
+          "i": 151,
+          "length": 8,
+          "keys": 1,
+          "example": "perceive"
+        },
+        {
+          "i": 155,
+          "length": 10,
+          "keys": 1,
+          "example": "gloucester"
+        },
+        {
+          "i": 157,
+          "length": 9,
+          "keys": 1,
+          "example": "fragments"
+        },
+        {
+          "i": 167,
+          "length": 12,
+          "keys": 1,
+          "example": "confederates"
+        },
+        {
+          "i": 169,
+          "length": 9,
+          "keys": 1,
+          "example": "repetition"
+        },
+        {
+          "i": 173,
+          "length": 8,
+          "keys": 1,
+          "example": "citizens"
+        },
+        {
+          "i": 189,
+          "length": 11,
+          "keys": 1,
+          "example": "incorporate"
+        },
+        {
+          "i": 202,
+          "length": 8,
+          "keys": 1,
+          "example": "citizens"
+        },
+        {
+          "i": 235,
+          "length": 9,
+          "keys": 1,
+          "example": "associated"
+        },
+        {
+          "i": 241,
+          "length": 10,
+          "keys": 1,
+          "example": "conference"
+        },
+        {
+          "i": 243,
+          "length": 9,
+          "keys": 1,
+          "example": "whatsoever"
+        },
+        {
+          "i": 245,
+          "length": 8,
+          "keys": 1,
+          "example": "elisabeth"
+        },
+        {
+          "i": 251,
+          "length": 8,
+          "keys": 1,
+          "example": "dispatch"
+        },
+        {
+          "i": 285,
+          "length": 8,
+          "keys": 1,
+          "example": "contempt"
+        },
+        {
+          "i": 291,
+          "length": 8,
+          "keys": 1,
+          "example": "distress"
+        },
+        {
+          "i": 295,
+          "length": 10,
+          "keys": 1,
+          "example": "gloucester"
+        },
+        {
+          "i": 306,
+          "length": 9,
+          "keys": 1,
+          "example": "poisonous"
+        },
+        {
+          "i": 307,
+          "length": 10,
+          "keys": 1,
+          "example": "immaculate"
+        }
+      ]
+    }
+  ]
+}
