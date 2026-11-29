@@ -1,0 +1,616 @@
+{
+  "checks": [
+    {
+      "mode": "delete",
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "count": 29
+    },
+    {
+      "mode": "silent",
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "count": 30
+    }
+  ],
+  "rows": [
+    {
+      "mode": "delete",
+      "source": "gibran",
+      "offset": 14500,
+      "seed": 19661001,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "N": 2312,
+      "visible": 1883,
+      "hidden": 429,
+      "rawDraws": 2385,
+      "rejectedDraws": 73,
+      "logZ": -5348.138358977311,
+      "bestLogPath": -5887.466813110773,
+      "truthLogPath": -6327.287256044574,
+      "truthPosteriorBits": 1412.613258090838,
+      "minEntropyBits": 778.0864861886557,
+      "shannonEntropyBits": 1318.3965433819576,
+      "log2CompatiblePaths": 1944.2470491419087,
+      "pathsDecimalDigits": 586,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "delete",
+      "source": "gibran",
+      "offset": 14500,
+      "seed": 19661001,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "visible": 12956,
+      "availablePlaintext": 13890,
+      "unavailable": "plant too short"
+    },
+    {
+      "mode": "delete",
+      "source": "emerson",
+      "offset": 50000,
+      "seed": 19661002,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "N": 2300,
+      "visible": 1883,
+      "hidden": 417,
+      "rawDraws": 2376,
+      "rejectedDraws": 76,
+      "logZ": -5083.699895132494,
+      "bestLogPath": -5602.7073988749235,
+      "truthLogPath": -5949.876941562288,
+      "truthPosteriorBits": 1249.6293294161137,
+      "minEntropyBits": 748.769551833363,
+      "shannonEntropyBits": 1270.2660920311791,
+      "log2CompatiblePaths": 1853.840347283409,
+      "pathsDecimalDigits": 559,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "delete",
+      "source": "emerson",
+      "offset": 50000,
+      "seed": 19661002,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "N": 15921,
+      "visible": 12956,
+      "hidden": 2965,
+      "rawDraws": 16477,
+      "rejectedDraws": 556,
+      "logZ": -34852.02074628533,
+      "bestLogPath": -38520.96566452072,
+      "truthLogPath": -40982.538750571155,
+      "truthPosteriorBits": 8844.467922863667,
+      "minEntropyBits": 5293.1686388329645,
+      "shannonEntropyBits": 8985.053183294882,
+      "log2CompatiblePaths": 13248.745098649337,
+      "pathsDecimalDigits": 3989,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": -3245.1686388329645,
+          "conditionalSuccessLog10Upper": -976.893101276775
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": -2268.1686388329645,
+          "conditionalSuccessLog10Upper": -682.7867955130654
+        }
+      ]
+    },
+    {
+      "mode": "delete",
+      "source": "shakespeare",
+      "offset": 65000,
+      "seed": 19661003,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "N": 2332,
+      "visible": 1883,
+      "hidden": 449,
+      "rawDraws": 2402,
+      "rejectedDraws": 70,
+      "logZ": -5258.55495771104,
+      "bestLogPath": -5824.791375971717,
+      "truthLogPath": -6260.976243802946,
+      "truthPosteriorBits": 1446.1882183263297,
+      "minEntropyBits": 816.9064725954076,
+      "shannonEntropyBits": 1375.6217282199507,
+      "log2CompatiblePaths": 2001.7368201484728,
+      "pathsDecimalDigits": 603,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "delete",
+      "source": "shakespeare",
+      "offset": 65000,
+      "seed": 19661003,
+      "K": [
+        22,
+        21,
+        19,
+        17,
+        11,
+        1,
+        10,
+        3,
+        20,
+        22,
+        25,
+        7,
+        22,
+        12,
+        17,
+        21
+      ],
+      "N": 15913,
+      "visible": 12956,
+      "hidden": 2957,
+      "rawDraws": 16418,
+      "rejectedDraws": 505,
+      "logZ": -36664.709230576074,
+      "bestLogPath": -40356.57931455601,
+      "truthLogPath": -43623.70696697364,
+      "truthPosteriorBits": 10039.711523858286,
+      "minEntropyBits": 5326.242661764173,
+      "shannonEntropyBits": 9021.166197541801,
+      "log2CompatiblePaths": 13245.570705294536,
+      "pathsDecimalDigits": 3988,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": -3278.242661764173,
+          "conditionalSuccessLog10Upper": -986.8493742563472
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": -2301.242661764173,
+          "conditionalSuccessLog10Upper": -692.7430684926376
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "gibran",
+      "offset": 14500,
+      "seed": 19661001,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 2277,
+      "visible": 1883,
+      "hidden": 394,
+      "rawDraws": 2336,
+      "rejectedDraws": 59,
+      "logZ": -4884.658724862232,
+      "bestLogPath": -5051.46760747425,
+      "truthLogPath": -5183.077848239589,
+      "truthPosteriorBits": 430.52778940294496,
+      "minEntropyBits": 240.65434772058813,
+      "shannonEntropyBits": 418.68137203951585,
+      "log2CompatiblePaths": 1013.5972010270356,
+      "pathsDecimalDigits": 306,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "gibran",
+      "offset": 14500,
+      "seed": 19661001,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 15839,
+      "visible": 12956,
+      "hidden": 2883,
+      "rawDraws": 16332,
+      "rejectedDraws": 493,
+      "logZ": -36728.406165808185,
+      "bestLogPath": -37930.98244791093,
+      "truthLogPath": -39383.37540824023,
+      "truthPosteriorBits": 3830.31095976944,
+      "minEntropyBits": 1734.9508384803182,
+      "shannonEntropyBits": 3049.186648888324,
+      "log2CompatiblePaths": 7279.573307614542,
+      "pathsDecimalDigits": 2192,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "emerson",
+      "offset": 50000,
+      "seed": 19661002,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 2322,
+      "visible": 1883,
+      "hidden": 439,
+      "rawDraws": 2390,
+      "rejectedDraws": 68,
+      "logZ": -4975.830475713423,
+      "bestLogPath": -5151.619329321207,
+      "truthLogPath": -5305.828908383959,
+      "truthPosteriorBits": 476.08710231491307,
+      "minEntropyBits": 253.60970734350653,
+      "shannonEntropyBits": 456.06489205252683,
+      "log2CompatiblePaths": 1105.6753047530226,
+      "pathsDecimalDigits": 333,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "emerson",
+      "offset": 50000,
+      "seed": 19661002,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 16018,
+      "visible": 12956,
+      "hidden": 3062,
+      "rawDraws": 16481,
+      "rejectedDraws": 463,
+      "logZ": -34696.256451432004,
+      "bestLogPath": -35963.23211401668,
+      "truthLogPath": -37012.29844310173,
+      "truthPosteriorBits": 3341.342295872515,
+      "minEntropyBits": 1827.8595053379242,
+      "shannonEntropyBits": 3223.3368264223477,
+      "log2CompatiblePaths": 7787.439302727454,
+      "pathsDecimalDigits": 2345,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "shakespeare",
+      "offset": 65000,
+      "seed": 19661003,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 2274,
+      "visible": 1883,
+      "hidden": 391,
+      "rawDraws": 2354,
+      "rejectedDraws": 80,
+      "logZ": -5176.098734165001,
+      "bestLogPath": -5347.481094941898,
+      "truthLogPath": -5503.647185244712,
+      "truthPosteriorBits": 472.5525260235609,
+      "minEntropyBits": 247.25248198867288,
+      "shannonEntropyBits": 425.48492294810956,
+      "log2CompatiblePaths": 985.4547635750846,
+      "pathsDecimalDigits": 297,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    },
+    {
+      "mode": "silent",
+      "source": "shakespeare",
+      "offset": 65000,
+      "seed": 19661003,
+      "K": [
+        23,
+        22,
+        20,
+        18,
+        12,
+        2,
+        18,
+        18,
+        20,
+        14,
+        30,
+        24,
+        20,
+        24,
+        18,
+        16
+      ],
+      "N": 15741,
+      "visible": 12956,
+      "hidden": 2785,
+      "rawDraws": 16262,
+      "rejectedDraws": 521,
+      "logZ": -35297.18723660713,
+      "bestLogPath": -36509.08170950877,
+      "truthLogPath": -37530.36895393108,
+      "truthPosteriorBits": 3221.800188987157,
+      "minEntropyBits": 1748.3941461359354,
+      "shannonEntropyBits": 3016.6188127799073,
+      "log2CompatiblePaths": 6962.400290392284,
+      "pathsDecimalDigits": 2096,
+      "budgets": [
+        {
+          "bits": 2048,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        },
+        {
+          "bits": 3025,
+          "conditionalSuccessLog2Upper": 0,
+          "conditionalSuccessLog10Upper": 0
+        }
+      ]
+    }
+  ]
+}
