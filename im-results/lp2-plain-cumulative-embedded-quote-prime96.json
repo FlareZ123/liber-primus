@@ -1,0 +1,1013 @@
+{
+  "L": 96,
+  "mode": "prime",
+  "sourceSpec": "all",
+  "weights": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109
+  ],
+  "regressions": 0,
+  "plants": [],
+  "original": [
+    {
+      "source": "Gibran",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 62397,
+      "alignments": 802487817,
+      "anchorCandidates": 24637977,
+      "equalityPasses": 198969,
+      "seedHits": 1400,
+      "maxLength": 108,
+      "unanchoredWindows": 14,
+      "exactEvents": 7793591,
+      "minConstraints": 0,
+      "maxConstraints": 24,
+      "meanConstraints": 8.767584980047118,
+      "top": [
+        {
+          "cipherStart": 1020,
+          "donorStart": 61184,
+          "length": 108,
+          "plainPreview": "D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A I"
+        },
+        {
+          "cipherStart": 974,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 1021,
+          "donorStart": 61185,
+          "length": 107,
+          "plainPreview": "O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A I N"
+        },
+        {
+          "cipherStart": 1610,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 2613,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 3973,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 4190,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 4527,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 5478,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 5916,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 6379,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 7593,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 8216,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 9034,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 9766,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 10040,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 10330,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 10419,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 10858,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        },
+        {
+          "cipherStart": 11278,
+          "donorStart": 61183,
+          "length": 107,
+          "plainPreview": "D D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Shakespeare",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 217011,
+      "alignments": 2790978471,
+      "anchorCandidates": 84017315,
+      "equalityPasses": 343641,
+      "seedHits": 2629,
+      "maxLength": 118,
+      "unanchoredWindows": 20,
+      "exactEvents": 14276182,
+      "minConstraints": 0,
+      "maxConstraints": 24,
+      "meanConstraints": 8.741354124906112,
+      "top": [
+        {
+          "cipherStart": 7044,
+          "donorStart": 154967,
+          "length": 118,
+          "plainPreview": "L D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W"
+        },
+        {
+          "cipherStart": 7045,
+          "donorStart": 154968,
+          "length": 117,
+          "plainPreview": "D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I"
+        },
+        {
+          "cipherStart": 7046,
+          "donorStart": 154969,
+          "length": 116,
+          "plainPreview": "U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH"
+        },
+        {
+          "cipherStart": 7047,
+          "donorStart": 154970,
+          "length": 115,
+          "plainPreview": "NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H"
+        },
+        {
+          "cipherStart": 7048,
+          "donorStart": 154971,
+          "length": 114,
+          "plainPreview": "R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA"
+        },
+        {
+          "cipherStart": 7049,
+          "donorStart": 154972,
+          "length": 113,
+          "plainPreview": "A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA U"
+        },
+        {
+          "cipherStart": 7050,
+          "donorStart": 154973,
+          "length": 112,
+          "plainPreview": "T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA U E"
+        },
+        {
+          "cipherStart": 7051,
+          "donorStart": 154974,
+          "length": 111,
+          "plainPreview": "E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA U E N"
+        },
+        {
+          "cipherStart": 12531,
+          "donorStart": 154967,
+          "length": 111,
+          "plainPreview": "L D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W"
+        },
+        {
+          "cipherStart": 830,
+          "donorStart": 154967,
+          "length": 110,
+          "plainPreview": "L D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W"
+        },
+        {
+          "cipherStart": 1695,
+          "donorStart": 209965,
+          "length": 110,
+          "plainPreview": "C NG R I C H A R D I I I S W E E T L Y I N F O R C E U N T O H E R F A I R L I F E S E N D C W E E N E L I S A B E TH B U T H O W L O NG F A I R L Y S H A L L H E R S W E E T L I E L A S T C NG R I C H A"
+        },
+        {
+          "cipherStart": 7052,
+          "donorStart": 154975,
+          "length": 110,
+          "plainPreview": "F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA U E N F"
+        },
+        {
+          "cipherStart": 9112,
+          "donorStart": 194760,
+          "length": 110,
+          "plainPreview": "B Y P R O M I S E F O R W H I C H Y O U R H O N O U R A N D Y O U R F A I TH I S P A W N D TH E EA R L D O M O F H E R E F O R D A N D TH E M O U EA B L E S TH E W H I C H Y O U P R O M I S E D I S H O U L"
+        },
+        {
+          "cipherStart": 12532,
+          "donorStart": 154968,
+          "length": 110,
+          "plainPreview": "D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I"
+        },
+        {
+          "cipherStart": 831,
+          "donorStart": 154968,
+          "length": 109,
+          "plainPreview": "D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I"
+        },
+        {
+          "cipherStart": 1696,
+          "donorStart": 209966,
+          "length": 109,
+          "plainPreview": "NG R I C H A R D I I I S W E E T L Y I N F O R C E U N T O H E R F A I R L I F E S E N D C W E E N E L I S A B E TH B U T H O W L O NG F A I R L Y S H A L L H E R S W E E T L I E L A S T C NG R I C H A R"
+        },
+        {
+          "cipherStart": 2499,
+          "donorStart": 209964,
+          "length": 109,
+          "plainPreview": "T C NG R I C H A R D I I I S W E E T L Y I N F O R C E U N T O H E R F A I R L I F E S E N D C W E E N E L I S A B E TH B U T H O W L O NG F A I R L Y S H A L L H E R S W E E T L I E L A S T C NG R I C H"
+        },
+        {
+          "cipherStart": 4078,
+          "donorStart": 154967,
+          "length": 109,
+          "plainPreview": "L D U NG R A T E F U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W"
+        },
+        {
+          "cipherStart": 7053,
+          "donorStart": 154976,
+          "length": 109,
+          "plainPreview": "U L W I TH D U L L U N W I L L I G N E S S T O R E P A Y A D E B T W H I C H W I TH A B O U N T EO U S H A N D W A S C I N D L Y L E N T M U C H M O R E T O B E TH U S O P P O S I T E W I TH H EA U E N F O"
+        },
+        {
+          "cipherStart": 9113,
+          "donorStart": 194761,
+          "length": 109,
+          "plainPreview": "Y P R O M I S E F O R W H I C H Y O U R H O N O U R A N D Y O U R F A I TH I S P A W N D TH E EA R L D O M O F H E R E F O R D A N D TH E M O U EA B L E S TH E W H I C H Y O U P R O M I S E D I S H O U L D"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Emerson",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 321232,
+      "alignments": 4131364752,
+      "anchorCandidates": 123192279,
+      "equalityPasses": 663178,
+      "seedHits": 4470,
+      "maxLength": 114,
+      "unanchoredWindows": 39,
+      "exactEvents": 26884192,
+      "minConstraints": 0,
+      "maxConstraints": 25,
+      "meanConstraints": 8.774620834786074,
+      "top": [
+        {
+          "cipherStart": 678,
+          "donorStart": 51099,
+          "length": 114,
+          "plainPreview": "R S C U L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E"
+        },
+        {
+          "cipherStart": 679,
+          "donorStart": 51100,
+          "length": 113,
+          "plainPreview": "S C U L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E"
+        },
+        {
+          "cipherStart": 680,
+          "donorStart": 51101,
+          "length": 112,
+          "plainPreview": "C U L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T"
+        },
+        {
+          "cipherStart": 681,
+          "donorStart": 51102,
+          "length": 111,
+          "plainPreview": "U L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F"
+        },
+        {
+          "cipherStart": 9504,
+          "donorStart": 319070,
+          "length": 111,
+          "plainPreview": "M A T IA N C A N B E F O U N D A T TH E F O U N D A T IA N S W E B S I T E A N D O F F I C IA L P A G E A T H T T P P G L A F O R G F O R A D D I T IA N A L C O N T A C T I N F O R M A T IA N D R G R E G O"
+        },
+        {
+          "cipherStart": 10344,
+          "donorStart": 50674,
+          "length": 111,
+          "plainPreview": "S A F T E R W E H A U E A R O M A N E M P I R E C H R I S T I S B O R N A N D M I L L IA N S O F M I N D S S O G R O W A N D C L EA U E T O H I S G E N I U S TH A T H E I S C O N F O U N D E D W I TH U I"
+        },
+        {
+          "cipherStart": 682,
+          "donorStart": 51103,
+          "length": 110,
+          "plainPreview": "L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I"
+        },
+        {
+          "cipherStart": 1108,
+          "donorStart": 51103,
+          "length": 110,
+          "plainPreview": "L C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I"
+        },
+        {
+          "cipherStart": 9505,
+          "donorStart": 319071,
+          "length": 110,
+          "plainPreview": "A T IA N C A N B E F O U N D A T TH E F O U N D A T IA N S W E B S I T E A N D O F F I C IA L P A G E A T H T T P P G L A F O R G F O R A D D I T IA N A L C O N T A C T I N F O R M A T IA N D R G R E G O R"
+        },
+        {
+          "cipherStart": 10345,
+          "donorStart": 50675,
+          "length": 110,
+          "plainPreview": "A F T E R W E H A U E A R O M A N E M P I R E C H R I S T I S B O R N A N D M I L L IA N S O F M I N D S S O G R O W A N D C L EA U E T O H I S G E N I U S TH A T H E I S C O N F O U N D E D W I TH U I R"
+        },
+        {
+          "cipherStart": 683,
+          "donorStart": 51104,
+          "length": 109,
+          "plainPreview": "C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I N"
+        },
+        {
+          "cipherStart": 1109,
+          "donorStart": 51104,
+          "length": 109,
+          "plainPreview": "C U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I N"
+        },
+        {
+          "cipherStart": 5224,
+          "donorStart": 234943,
+          "length": 109,
+          "plainPreview": "C O N U U L S IA N S O F G EO R G E F O X A N D H I S C W A C E R S TH E I L L U M I N A T IA N O F S W E D E N B O R G A R E O F TH I S C I N D W H A T W A S I N TH E C A S E O F TH E S E R E M A R C A B L"
+        },
+        {
+          "cipherStart": 9506,
+          "donorStart": 319072,
+          "length": 109,
+          "plainPreview": "T IA N C A N B E F O U N D A T TH E F O U N D A T IA N S W E B S I T E A N D O F F I C IA L P A G E A T H T T P P G L A F O R G F O R A D D I T IA N A L C O N T A C T I N F O R M A T IA N D R G R E G O R Y"
+        },
+        {
+          "cipherStart": 10346,
+          "donorStart": 50676,
+          "length": 109,
+          "plainPreview": "F T E R W E H A U E A R O M A N E M P I R E C H R I S T I S B O R N A N D M I L L IA N S O F M I N D S S O G R O W A N D C L EA U E T O H I S G E N I U S TH A T H E I S C O N F O U N D E D W I TH U I R T"
+        },
+        {
+          "cipherStart": 10350,
+          "donorStart": 50680,
+          "length": 109,
+          "plainPreview": "W E H A U E A R O M A N E M P I R E C H R I S T I S B O R N A N D M I L L IA N S O F M I N D S S O G R O W A N D C L EA U E T O H I S G E N I U S TH A T H E I S C O N F O U N D E D W I TH U I R T U E A N"
+        },
+        {
+          "cipherStart": 684,
+          "donorStart": 51105,
+          "length": 108,
+          "plainPreview": "U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I N D"
+        },
+        {
+          "cipherStart": 1020,
+          "donorStart": 320030,
+          "length": 108,
+          "plainPreview": "D O N O T S O L I C I T C O N T R I B U T IA N S F R O M S T A T E S W H E R E W E H A U E N O T M E T TH E S O L I C I T A T IA N R E C W I R E M E N T S W E C N O W O F N O P R O H I B I T IA N A G A I"
+        },
+        {
+          "cipherStart": 1110,
+          "donorStart": 51105,
+          "length": 108,
+          "plainPreview": "U P A N D D O W N W I TH TH E A I R O F A C H A R I T Y B O Y A B A S T A R D O R A N I N T E R L O P E R I N TH E W O R L D W H I C H E X I S T S F O R H I M B U T TH E M A N I N TH E S T R E E T F I N D"
+        },
+        {
+          "cipherStart": 5225,
+          "donorStart": 234944,
+          "length": 108,
+          "plainPreview": "O N U U L S IA N S O F G EO R G E F O X A N D H I S C W A C E R S TH E I L L U M I N A T IA N O F S W E D E N B O R G A R E O F TH I S C I N D W H A T W A S I N TH E C A S E O F TH E S E R E M A R C A B L E"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Crowley I",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 6863,
+      "alignments": 88265043,
+      "anchorCandidates": 2805585,
+      "equalityPasses": 6121,
+      "seedHits": 73,
+      "maxLength": 107,
+      "unanchoredWindows": 0,
+      "exactEvents": 261622,
+      "minConstraints": 1,
+      "maxConstraints": 18,
+      "meanConstraints": 9.26533585895381,
+      "top": [
+        {
+          "cipherStart": 1438,
+          "donorStart": 4206,
+          "length": 107,
+          "plainPreview": "A C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M"
+        },
+        {
+          "cipherStart": 6417,
+          "donorStart": 4206,
+          "length": 107,
+          "plainPreview": "A C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M"
+        },
+        {
+          "cipherStart": 9268,
+          "donorStart": 4206,
+          "length": 107,
+          "plainPreview": "A C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M"
+        },
+        {
+          "cipherStart": 1439,
+          "donorStart": 4207,
+          "length": 106,
+          "plainPreview": "C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S"
+        },
+        {
+          "cipherStart": 6418,
+          "donorStart": 4207,
+          "length": 106,
+          "plainPreview": "C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S"
+        },
+        {
+          "cipherStart": 9269,
+          "donorStart": 4207,
+          "length": 106,
+          "plainPreview": "C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S"
+        },
+        {
+          "cipherStart": 1440,
+          "donorStart": 4208,
+          "length": 105,
+          "plainPreview": "E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O"
+        },
+        {
+          "cipherStart": 6419,
+          "donorStart": 4208,
+          "length": 105,
+          "plainPreview": "E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O"
+        },
+        {
+          "cipherStart": 9270,
+          "donorStart": 4208,
+          "length": 105,
+          "plainPreview": "E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O"
+        },
+        {
+          "cipherStart": 1441,
+          "donorStart": 4209,
+          "length": 104,
+          "plainPreview": "TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F"
+        },
+        {
+          "cipherStart": 6420,
+          "donorStart": 4209,
+          "length": 104,
+          "plainPreview": "TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F"
+        },
+        {
+          "cipherStart": 9271,
+          "donorStart": 4209,
+          "length": 104,
+          "plainPreview": "TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F"
+        },
+        {
+          "cipherStart": 1442,
+          "donorStart": 4210,
+          "length": 103,
+          "plainPreview": "E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D"
+        },
+        {
+          "cipherStart": 6421,
+          "donorStart": 4210,
+          "length": 103,
+          "plainPreview": "E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D"
+        },
+        {
+          "cipherStart": 9272,
+          "donorStart": 4210,
+          "length": 103,
+          "plainPreview": "E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D"
+        },
+        {
+          "cipherStart": 1443,
+          "donorStart": 4211,
+          "length": 102,
+          "plainPreview": "F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D EA"
+        },
+        {
+          "cipherStart": 6422,
+          "donorStart": 4211,
+          "length": 102,
+          "plainPreview": "F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D EA"
+        },
+        {
+          "cipherStart": 7037,
+          "donorStart": 4211,
+          "length": 102,
+          "plainPreview": "F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D EA"
+        },
+        {
+          "cipherStart": 9273,
+          "donorStart": 4211,
+          "length": 102,
+          "plainPreview": "F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M S O F D EA"
+        },
+        {
+          "cipherStart": 11795,
+          "donorStart": 4206,
+          "length": 102,
+          "plainPreview": "A C E TH E F L O O R O F TH A T P A L A C E I S O F S I L U E R A N D G O L D L A P I S L A S U L I J A S P E R A R E TH E R E A N D A L L R A R E S C E N T S J A S M I N E R O S E A N D TH E E M B L E M"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Crowley II",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 6964,
+      "alignments": 89564004,
+      "anchorCandidates": 2891585,
+      "equalityPasses": 128878,
+      "seedHits": 384,
+      "maxLength": 114,
+      "unanchoredWindows": 9,
+      "exactEvents": 4801567,
+      "minConstraints": 0,
+      "maxConstraints": 18,
+      "meanConstraints": 9.079695577254451,
+      "top": [
+        {
+          "cipherStart": 11262,
+          "donorStart": 1280,
+          "length": 114,
+          "plainPreview": "TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W"
+        },
+        {
+          "cipherStart": 11263,
+          "donorStart": 1281,
+          "length": 113,
+          "plainPreview": "E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E"
+        },
+        {
+          "cipherStart": 11264,
+          "donorStart": 1282,
+          "length": 112,
+          "plainPreview": "L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH"
+        },
+        {
+          "cipherStart": 11265,
+          "donorStart": 1283,
+          "length": 111,
+          "plainPreview": "O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I"
+        },
+        {
+          "cipherStart": 11266,
+          "donorStart": 1284,
+          "length": 110,
+          "plainPreview": "R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S"
+        },
+        {
+          "cipherStart": 11267,
+          "donorStart": 1285,
+          "length": 109,
+          "plainPreview": "D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S N"
+        },
+        {
+          "cipherStart": 11268,
+          "donorStart": 1286,
+          "length": 108,
+          "plainPreview": "S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S N O"
+        },
+        {
+          "cipherStart": 11269,
+          "donorStart": 1287,
+          "length": 107,
+          "plainPreview": "O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S N O T"
+        },
+        {
+          "cipherStart": 11270,
+          "donorStart": 1288,
+          "length": 106,
+          "plainPreview": "F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S N O T O"
+        },
+        {
+          "cipherStart": 2806,
+          "donorStart": 1273,
+          "length": 105,
+          "plainPreview": "R A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H"
+        },
+        {
+          "cipherStart": 11271,
+          "donorStart": 1289,
+          "length": 105,
+          "plainPreview": "TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O S O R R O W E TH I S N O T O F"
+        },
+        {
+          "cipherStart": 540,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 551,
+          "donorStart": 2627,
+          "length": 104,
+          "plainPreview": "C H O S E N I A M TH E S E C R E T S E R P E N T C O I L E D A B O U T T O S P R NG I N M Y C O I L NG TH E R E I S J O Y I F I L I F T U P M Y H EA D I A N D M Y N U I T A R E O N E I F I D R O O P D O W"
+        },
+        {
+          "cipherStart": 906,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 1326,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 2201,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 2807,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 4581,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 5054,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        },
+        {
+          "cipherStart": 5192,
+          "donorStart": 1274,
+          "length": 104,
+          "plainPreview": "A N D S A D TH E L O R D S O F TH E EA R TH A R E O U R C I N S F O L C I S A G O D T O L I U E I N A D O G N O B U T TH E H I G H E S T A R E O F U S TH E Y S H A L L R E J O I C E O U R C H O S E N W H O"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Crowley III",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 7389,
+      "alignments": 95029929,
+      "anchorCandidates": 2979153,
+      "equalityPasses": 12835,
+      "seedHits": 129,
+      "maxLength": 107,
+      "unanchoredWindows": 0,
+      "exactEvents": 520725,
+      "minConstraints": 1,
+      "maxConstraints": 22,
+      "meanConstraints": 9.074028961970496,
+      "top": [
+        {
+          "cipherStart": 12400,
+          "donorStart": 2057,
+          "length": 107,
+          "plainPreview": "F A C H I L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T"
+        },
+        {
+          "cipherStart": 12401,
+          "donorStart": 2058,
+          "length": 106,
+          "plainPreview": "A C H I L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH"
+        },
+        {
+          "cipherStart": 12402,
+          "donorStart": 2059,
+          "length": 105,
+          "plainPreview": "C H I L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH I"
+        },
+        {
+          "cipherStart": 12403,
+          "donorStart": 2060,
+          "length": 104,
+          "plainPreview": "H I L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH I S"
+        },
+        {
+          "cipherStart": 12404,
+          "donorStart": 2061,
+          "length": 103,
+          "plainPreview": "I L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH I S B"
+        },
+        {
+          "cipherStart": 12405,
+          "donorStart": 2062,
+          "length": 102,
+          "plainPreview": "L D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH I S B U"
+        },
+        {
+          "cipherStart": 246,
+          "donorStart": 6085,
+          "length": 101,
+          "plainPreview": "M I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A"
+        },
+        {
+          "cipherStart": 1100,
+          "donorStart": 6085,
+          "length": 101,
+          "plainPreview": "M I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A"
+        },
+        {
+          "cipherStart": 3033,
+          "donorStart": 6085,
+          "length": 101,
+          "plainPreview": "M I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A"
+        },
+        {
+          "cipherStart": 6108,
+          "donorStart": 6085,
+          "length": 101,
+          "plainPreview": "M I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A"
+        },
+        {
+          "cipherStart": 6673,
+          "donorStart": 6085,
+          "length": 101,
+          "plainPreview": "M I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A"
+        },
+        {
+          "cipherStart": 12060,
+          "donorStart": 6858,
+          "length": 101,
+          "plainPreview": "U N D E R S T A N D E TH I T N O T L E T H I M C O M E TH R O U G H TH E F I R S T O R D EA L I T W I L L B E T O H I M A S S I L U E R TH R O U G H TH E S E C O N D G O L D TH R O U G H TH E TH I R D S T O N"
+        },
+        {
+          "cipherStart": 12406,
+          "donorStart": 2063,
+          "length": 101,
+          "plainPreview": "D O R D R O P P NG F R O M TH E H O S T O F H EA U E N TH E N O F E N E M I E S TH E N O F TH E P R I E S T O R O F TH E W O R S H I P P E R S L A S T O F S O M E B EA S T N O M A T T E R W H A T TH I S B U R"
+        },
+        {
+          "cipherStart": 12826,
+          "donorStart": 6858,
+          "length": 101,
+          "plainPreview": "U N D E R S T A N D E TH I T N O T L E T H I M C O M E TH R O U G H TH E F I R S T O R D EA L I T W I L L B E T O H I M A S S I L U E R TH R O U G H TH E S E C O N D G O L D TH R O U G H TH E TH I R D S T O N"
+        },
+        {
+          "cipherStart": 247,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        },
+        {
+          "cipherStart": 1101,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        },
+        {
+          "cipherStart": 3034,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        },
+        {
+          "cipherStart": 5268,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        },
+        {
+          "cipherStart": 6109,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        },
+        {
+          "cipherStart": 6674,
+          "donorStart": 6086,
+          "length": 100,
+          "plainPreview": "I T N O W TH I S M Y S T E R Y O F TH E L E T T E R S I S D O N E A N D I W A N T T O G O O N T O TH E H O L I E R P L A C E I A M I N A S E C R E T F O U R F O L D W O R D TH E B L A S P H E M Y A G A I"
+        }
+      ],
+      "targetFound": null
+    },
+    {
+      "source": "Blake",
+      "L": 96,
+      "cipherWindows": 12861,
+      "donorWindows": 18260,
+      "alignments": 234841860,
+      "anchorCandidates": 7302465,
+      "equalityPasses": 210609,
+      "seedHits": 2200,
+      "maxLength": 111,
+      "unanchoredWindows": 16,
+      "exactEvents": 9114131,
+      "minConstraints": 0,
+      "maxConstraints": 23,
+      "meanConstraints": 8.553504928806134,
+      "top": [
+        {
+          "cipherStart": 3052,
+          "donorStart": 599,
+          "length": 111,
+          "plainPreview": "E D E N B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I"
+        },
+        {
+          "cipherStart": 3053,
+          "donorStart": 600,
+          "length": 110,
+          "plainPreview": "D E N B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N"
+        },
+        {
+          "cipherStart": 726,
+          "donorStart": 603,
+          "length": 109,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 3054,
+          "donorStart": 601,
+          "length": 109,
+          "plainPreview": "E N B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T"
+        },
+        {
+          "cipherStart": 727,
+          "donorStart": 604,
+          "length": 108,
+          "plainPreview": "O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P A"
+        },
+        {
+          "cipherStart": 3055,
+          "donorStart": 602,
+          "length": 108,
+          "plainPreview": "N B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O"
+        },
+        {
+          "cipherStart": 4224,
+          "donorStart": 602,
+          "length": 108,
+          "plainPreview": "N B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O"
+        },
+        {
+          "cipherStart": 599,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 728,
+          "donorStart": 605,
+          "length": 107,
+          "plainPreview": "R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P A R"
+        },
+        {
+          "cipherStart": 1548,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 1586,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 2198,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 2440,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 2467,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 2930,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 3056,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 4058,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 4225,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 4268,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        },
+        {
+          "cipherStart": 4384,
+          "donorStart": 603,
+          "length": 107,
+          "plainPreview": "B O R G I S TH E A NG E L S I T T NG A T TH E T O M B H I S W R I T NG S A R E TH E L I N E N C L O TH E S F O L D E D U P N O W I S TH E D O M I N IA N O F E D O M A N D TH E R E T U R N O F A D A M I N T O P"
+        }
+      ],
+      "targetFound": null
+    }
+  ]
+}
