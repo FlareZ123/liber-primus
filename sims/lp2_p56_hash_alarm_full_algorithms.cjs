@@ -19,46 +19,38 @@ if (!/^[0-9a-f]{128}$/.test(target)) throw new Error('Expected 512-bit lowercase
 
 const srcRoot = path.join(hashAlarmRoot, 'src');
 const workerFile = path.join(srcRoot, 'hashing_worker.js');
-const context = vm.createContext({
-  console, require, process, Buffer, WebAssembly, TextEncoder, TextDecoder,
-  Uint8Array, Uint8ClampedArray, ArrayBuffer, DataView, BigInt,
-  setTimeout, clearTimeout, setInterval, clearInterval, Promise, Map, Set,
-  Object, Array, Math, Number, String, RegExp, Error, TypeError, JSON,
-  fetch, AbortSignal, URL, URLSearchParams
-});
-context.global = context;
-context.self = { location: { href: workerFile } };
-context.__filename = workerFile;
-context.__dirname = srcRoot;
-context.postMessage = () => {};
-context.importScripts = (...urls) => {
+global.self = { location: { href: workerFile } };
+global.__filename = workerFile;
+global.__dirname = srcRoot;
+global.postMessage = () => {};
+global.importScripts = (...urls) => {
   for (const url of urls) {
     const filename = path.resolve(srcRoot, url);
     let source = fs.readFileSync(filename, 'utf8');
     if (path.basename(filename) === 'hashbox.js') {
       source += '\n;globalThis.__hashes = hashes; globalThis.__modes = modes; globalThis.__lp_hash = LP_hash;\n';
     }
-    context.__filename = workerFile;
-    context.__dirname = srcRoot;
-    vm.runInContext(source, context, { filename });
+    global.__filename = workerFile;
+    global.__dirname = srcRoot;
+    vm.runInThisContext(source, { filename });
   }
 };
-vm.runInContext(fs.readFileSync(workerFile, 'utf8'), context, { filename: workerFile });
+vm.runInThisContext(fs.readFileSync(workerFile, 'utf8'), { filename: workerFile });
 
 async function initialiseHashers() {
   const modules = ['blake', 'md6', 'fnv512', 'sha3', 'streebog', 'grostl',
                    'jh', 'lsh', 'skein', 'cubehash', 'whirlpool'];
-  const pending = modules.map(name => context[name] && context[name].ready)
+  const pending = modules.map(name => global[name] && global[name].ready)
     .filter(p => p && typeof p.then === 'function');
   await Promise.all(pending);
-  const names = Array.from(vm.runInContext('__modes.all', context));
+  const names = Array.from(global.__modes.all);
   if (names.length !== 18) throw new Error('Hash-alarm all-mode drift: expected 18 algorithms, got ' + names.length);
-  if (vm.runInContext('__lp_hash', context) !== target) throw new Error('Hash-alarm target mismatch');
+  if (global.__lp_hash !== target) throw new Error('Hash-alarm target mismatch');
   return names;
 }
 
 function digestAll(bytes, names) {
-  context.__candidate = Buffer.from(bytes);
+  global.__candidate = Buffer.from(bytes);
   const code = [
     '(() => {',
     '  const data = new Uint8Array(__candidate);',
@@ -78,7 +70,7 @@ function digestAll(bytes, names) {
     '  return matches;',
     '})()'
   ].join('\n');
-  return vm.runInContext(code, context);
+  return vm.runInThisContext(code, { filename: 'hash-alarm-digest' });
 }
 
 function decodeV2OnionId(host) {
@@ -141,7 +133,7 @@ async function main() {
   const controls = digestAll(abc, algorithms);
   const controlDigests = {};
   for (const name of ['sha512', 'sha3-512', 'blake2b']) {
-    const h = context.__hashes[name];
+    const h = global.__hashes[name];
     const state = h.init();
     h.update(state, new Uint8Array(abc));
     const digest = h.final(state);
