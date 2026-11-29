@@ -1,0 +1,5998 @@
+{
+  "N": 57,
+  "product": 98304,
+  "totalAll": 10,
+  "totalTarget": 10,
+  "wordsAll": 10,
+  "prefixFixed": {
+    "product": 12288,
+    "all": 8,
+    "target": 8,
+    "wholeWords": 8,
+    "unrestrictedRank": 39
+  },
+  "unrestricted": {
+    "rank": 13,
+    "dimension": 44,
+    "minimumCoordinateObservations": 44,
+    "ways": "22157048460222391505313258277903605213230926984354560377055172081",
+    "bits": 213.75116378561316,
+    "completeWords": 13,
+    "eachWordFree": [
+      3,
+      2,
+      2,
+      3,
+      1,
+      4,
+      3,
+      3,
+      5,
+      4,
+      3,
+      5,
+      6
+    ]
+  },
+  "critic": [
+    {
+      "page": 32,
+      "a": [
+        26,
+        3,
+        1
+      ],
+      "b": [
+        3,
+        9,
+        18
+      ],
+      "distinguishingPrepared": [
+        0,
+        1,
+        2
+      ],
+      "distinguishingPhysical": [
+        30,
+        31,
+        32
+      ],
+      "keyA": [
+        3,
+        0,
+        1
+      ],
+      "keyB": [
+        26,
+        23,
+        13
+      ]
+    },
+    {
+      "page": 38,
+      "a": [
+        17,
+        18,
+        7,
+        24,
+        4,
+        18
+      ],
+      "b": [
+        1,
+        18,
+        4,
+        10,
+        0,
+        26
+      ],
+      "distinguishingPrepared": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "distinguishingPhysical": [
+        57,
+        59,
+        60,
+        61,
+        62
+      ],
+      "keyA": [
+        20,
+        7,
+        7,
+        7,
+        13,
+        4
+      ],
+      "keyB": [
+        7,
+        7,
+        10,
+        21,
+        17,
+        25
+      ]
+    },
+    {
+      "page": 41,
+      "a": [
+        1,
+        18,
+        4,
+        10,
+        0,
+        26
+      ],
+      "b": [
+        17,
+        18,
+        7,
+        24,
+        4,
+        18
+      ],
+      "distinguishingPrepared": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "distinguishingPhysical": [
+        178,
+        180,
+        182,
+        183,
+        184
+      ],
+      "keyA": [
+        26,
+        23,
+        1,
+        7,
+        13,
+        22
+      ],
+      "keyB": [
+        10,
+        23,
+        27,
+        22,
+        9,
+        1
+      ]
+    }
+  ],
+  "shortestAll": {
+    "length": 42,
+    "intervals": [
+      {
+        "a": 3,
+        "b": 44,
+        "length": 42,
+        "classes": 98304,
+        "max": 1,
+        "target": 1
+      }
+    ]
+  },
+  "shortestTarget": {
+    "length": 42,
+    "intervals": [
+      {
+        "a": 3,
+        "b": 44,
+        "length": 42,
+        "classes": 98304,
+        "max": 1,
+        "target": 1
+      }
+    ]
+  },
+  "summaryLengths": [
+    {
+      "length": 1,
+      "maxClasses": 4,
+      "minTarget": 24576,
+      "minMax": 24576,
+      "bestClasses": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "bestTarget": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          49,
+          49
+        ]
+      ]
+    },
+    {
+      "length": 2,
+      "maxClasses": 16,
+      "minTarget": 6144,
+      "minMax": 6144,
+      "bestClasses": [
+        [
+          6,
+          7
+        ]
+      ],
+      "bestTarget": [
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "length": 3,
+      "maxClasses": 16,
+      "minTarget": 6144,
+      "minMax": 6144,
+      "bestClasses": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "bestTarget": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "length": 4,
+      "maxClasses": 16,
+      "minTarget": 6144,
+      "minMax": 6144,
+      "bestClasses": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "bestTarget": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "length": 5,
+      "maxClasses": 48,
+      "minTarget": 3072,
+      "minMax": 3072,
+      "bestClasses": [
+        [
+          6,
+          10
+        ]
+      ],
+      "bestTarget": [
+        [
+          3,
+          7
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "length": 6,
+      "maxClasses": 64,
+      "minTarget": 1536,
+      "minMax": 1536,
+      "bestClasses": [
+        [
+          6,
+          11
+        ]
+      ],
+      "bestTarget": [
+        [
+          6,
+          11
+        ]
+      ]
+    },
+    {
+      "length": 7,
+      "maxClasses": 64,
+      "minTarget": 1536,
+      "minMax": 1536,
+      "bestClasses": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "bestTarget": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          12
+        ]
+      ]
+    }
+  ],
+  "covers": [
+    {
+      "width": 1,
+      "targetOnly": false,
+      "minIntervals": 10,
+      "intervals": [
+        [
+          7,
+          7
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          44,
+          44
+        ]
+      ],
+      "states": 15
+    },
+    {
+      "width": 1,
+      "targetOnly": true,
+      "minIntervals": 10,
+      "intervals": [
+        [
+          7,
+          7
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          44,
+          44
+        ]
+      ],
+      "states": 11
+    },
+    {
+      "width": 2,
+      "targetOnly": false,
+      "minIntervals": 7,
+      "intervals": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          43,
+          44
+        ]
+      ],
+      "states": 17
+    },
+    {
+      "width": 2,
+      "targetOnly": true,
+      "minIntervals": 6,
+      "intervals": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "states": 16
+    },
+    {
+      "width": 3,
+      "targetOnly": false,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          42,
+          44
+        ],
+        [
+          33,
+          35
+        ]
+      ],
+      "states": 17
+    },
+    {
+      "width": 3,
+      "targetOnly": true,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          42,
+          44
+        ],
+        [
+          33,
+          35
+        ]
+      ],
+      "states": 16
+    },
+    {
+      "width": 4,
+      "targetOnly": false,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          1,
+          4
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          41,
+          44
+        ],
+        [
+          32,
+          35
+        ]
+      ],
+      "states": 18
+    },
+    {
+      "width": 4,
+      "targetOnly": true,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          1,
+          4
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          41,
+          44
+        ],
+        [
+          32,
+          35
+        ]
+      ],
+      "states": 17
+    },
+    {
+      "width": 5,
+      "targetOnly": false,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          0,
+          4
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          31,
+          35
+        ]
+      ],
+      "states": 14
+    },
+    {
+      "width": 5,
+      "targetOnly": true,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          0,
+          4
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          31,
+          35
+        ]
+      ],
+      "states": 14
+    },
+    {
+      "width": 6,
+      "targetOnly": false,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          0,
+          5
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          39,
+          44
+        ],
+        [
+          24,
+          29
+        ]
+      ],
+      "states": 16
+    },
+    {
+      "width": 6,
+      "targetOnly": true,
+      "minIntervals": 5,
+      "intervals": [
+        [
+          0,
+          5
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          39,
+          44
+        ],
+        [
+          24,
+          29
+        ]
+      ],
+      "states": 15
+    },
+    {
+      "width": 7,
+      "targetOnly": false,
+      "minIntervals": 4,
+      "intervals": [
+        [
+          1,
+          7
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          23,
+          29
+        ],
+        [
+          38,
+          44
+        ]
+      ],
+      "states": 23
+    },
+    {
+      "width": 7,
+      "targetOnly": true,
+      "minIntervals": 4,
+      "intervals": [
+        [
+          1,
+          7
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          23,
+          29
+        ],
+        [
+          38,
+          44
+        ]
+      ],
+      "states": 21
+    },
+    {
+      "width": 8,
+      "targetOnly": false,
+      "minIntervals": 4,
+      "intervals": [
+        [
+          0,
+          7
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          37,
+          44
+        ]
+      ],
+      "states": 22
+    },
+    {
+      "width": 8,
+      "targetOnly": true,
+      "minIntervals": 4,
+      "intervals": [
+        [
+          0,
+          7
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          37,
+          44
+        ]
+      ],
+      "states": 20
+    },
+    {
+      "width": 13,
+      "targetOnly": false,
+      "minIntervals": 3,
+      "intervals": [
+        [
+          0,
+          12
+        ],
+        [
+          32,
+          44
+        ],
+        [
+          9,
+          21
+        ]
+      ],
+      "states": 17
+    },
+    {
+      "width": 13,
+      "targetOnly": true,
+      "minIntervals": 3,
+      "intervals": [
+        [
+          0,
+          12
+        ],
+        [
+          32,
+          44
+        ],
+        [
+          9,
+          21
+        ]
+      ],
+      "states": 15
+    }
+  ],
+  "domains": [
+    {
+      "page": 30,
+      "word": "SEEK",
+      "n": 4,
+      "offset": 0,
+      "positions": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "C": [
+        21,
+        3,
+        12,
+        11
+      ],
+      "sigma": 20,
+      "domain": [
+        {
+          "v": [
+            20,
+            3,
+            15,
+            18
+          ],
+          "labels": [
+            "LOSE"
+          ],
+          "key": [
+            1,
+            0,
+            26,
+            22
+          ]
+        },
+        {
+          "v": [
+            15,
+            18,
+            18,
+            5
+          ],
+          "labels": [
+            "SEEC",
+            "SEEK"
+          ],
+          "key": [
+            6,
+            14,
+            23,
+            6
+          ]
+        }
+      ],
+      "target": 1,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            112
+          ],
+          [
+            113
+          ],
+          [
+            114
+          ],
+          [
+            115
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            112
+          ],
+          [
+            113
+          ],
+          [
+            114
+          ],
+          [
+            115
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 30,
+          "prepared": 0,
+          "physical": 112,
+          "globalPrepared": 0,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 20,
+              "key": 1,
+              "words": [
+                [
+                  "LOSE"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 15,
+              "key": 6,
+              "words": [
+                [
+                  "SEEC",
+                  "SEEK"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 30,
+          "prepared": 1,
+          "physical": 113,
+          "globalPrepared": 1,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 0,
+              "words": [
+                [
+                  "LOSE"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 18,
+              "key": 14,
+              "words": [
+                [
+                  "SEEC",
+                  "SEEK"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 30,
+          "prepared": 2,
+          "physical": 114,
+          "globalPrepared": 2,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 26,
+              "words": [
+                [
+                  "LOSE"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 18,
+              "key": 23,
+              "words": [
+                [
+                  "SEEC",
+                  "SEEK"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 30,
+          "prepared": 3,
+          "physical": 115,
+          "globalPrepared": 3,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 22,
+              "words": [
+                [
+                  "LOSE"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 5,
+              "key": 6,
+              "words": [
+                [
+                  "SEEC",
+                  "SEEK"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 2,
+        "globalBucket": 49152
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              112,
+              112
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              113,
+              113
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              114,
+              114
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              115,
+              115
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              112,
+              112
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              113,
+              113
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              114,
+              114
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              115,
+              115
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 31,
+      "word": "AND",
+      "n": 3,
+      "offset": 4,
+      "positions": [
+        126,
+        127,
+        128
+      ],
+      "C": [
+        12,
+        23,
+        1
+      ],
+      "sigma": 9,
+      "domain": [
+        {
+          "v": [
+            2,
+            10,
+            15
+          ],
+          "labels": [
+            "THIS"
+          ],
+          "key": [
+            10,
+            13,
+            15
+          ]
+        },
+        {
+          "v": [
+            24,
+            9,
+            23
+          ],
+          "labels": [
+            "AND"
+          ],
+          "key": [
+            17,
+            14,
+            7
+          ]
+        },
+        {
+          "v": [
+            17,
+            18,
+            21
+          ],
+          "labels": [
+            "BENG"
+          ],
+          "key": [
+            24,
+            5,
+            9
+          ]
+        },
+        {
+          "v": [
+            19,
+            24,
+            13
+          ],
+          "labels": [
+            "MAP"
+          ],
+          "key": [
+            22,
+            28,
+            17
+          ]
+        }
+      ],
+      "target": 1,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            126
+          ],
+          [
+            127
+          ],
+          [
+            128
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            126
+          ],
+          [
+            127
+          ],
+          [
+            128
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 31,
+          "prepared": 0,
+          "physical": 126,
+          "globalPrepared": 4,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 2,
+              "key": 10,
+              "words": [
+                [
+                  "THIS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 17,
+              "words": [
+                [
+                  "AND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 17,
+              "key": 24,
+              "words": [
+                [
+                  "BENG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 19,
+              "key": 22,
+              "words": [
+                [
+                  "MAP"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 31,
+          "prepared": 1,
+          "physical": 127,
+          "globalPrepared": 5,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 10,
+              "key": 13,
+              "words": [
+                [
+                  "THIS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 9,
+              "key": 14,
+              "words": [
+                [
+                  "AND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 5,
+              "words": [
+                [
+                  "BENG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 28,
+              "words": [
+                [
+                  "MAP"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 31,
+          "prepared": 2,
+          "physical": 128,
+          "globalPrepared": 6,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 15,
+              "words": [
+                [
+                  "THIS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 23,
+              "key": 7,
+              "words": [
+                [
+                  "AND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 21,
+              "key": 9,
+              "words": [
+                [
+                  "BENG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 13,
+              "key": 17,
+              "words": [
+                [
+                  "MAP"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              126,
+              126
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              127,
+              127
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              128,
+              128
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              126,
+              126
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              127,
+              127
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              128,
+              128
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 32,
+      "word": "YOU",
+      "n": 3,
+      "offset": 7,
+      "positions": [
+        30,
+        31,
+        32
+      ],
+      "C": [
+        0,
+        3,
+        2
+      ],
+      "sigma": 4,
+      "domain": [
+        {
+          "v": [
+            26,
+            3,
+            1
+          ],
+          "labels": [
+            "YOU"
+          ],
+          "key": [
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "v": [
+            3,
+            9,
+            18
+          ],
+          "labels": [
+            "ONE"
+          ],
+          "key": [
+            26,
+            23,
+            13
+          ]
+        },
+        {
+          "v": [
+            6,
+            3,
+            21
+          ],
+          "labels": [
+            "GONG"
+          ],
+          "key": [
+            23,
+            0,
+            10
+          ]
+        },
+        {
+          "v": [
+            8,
+            28,
+            23
+          ],
+          "labels": [
+            "HEAD"
+          ],
+          "key": [
+            21,
+            4,
+            8
+          ]
+        }
+      ],
+      "target": 0,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            30
+          ],
+          [
+            32
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            30
+          ],
+          [
+            32
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 32,
+          "prepared": 0,
+          "physical": 30,
+          "globalPrepared": 7,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 26,
+              "key": 3,
+              "words": [
+                [
+                  "YOU"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 3,
+              "key": 26,
+              "words": [
+                [
+                  "ONE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 6,
+              "key": 23,
+              "words": [
+                [
+                  "GONG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 21,
+              "words": [
+                [
+                  "HEAD"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 32,
+          "prepared": 1,
+          "physical": 31,
+          "globalPrepared": 8,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 0,
+              "words": [
+                [
+                  "YOU"
+                ],
+                [
+                  "GONG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 9,
+              "key": 23,
+              "words": [
+                [
+                  "ONE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 28,
+              "key": 4,
+              "words": [
+                [
+                  "HEAD"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 32,
+          "prepared": 2,
+          "physical": 32,
+          "globalPrepared": 9,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 1,
+              "key": 1,
+              "words": [
+                [
+                  "YOU"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 13,
+              "words": [
+                [
+                  "ONE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 21,
+              "key": 10,
+              "words": [
+                [
+                  "GONG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 23,
+              "key": 8,
+              "words": [
+                [
+                  "HEAD"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              30,
+              30
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              32,
+              32
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              30,
+              30
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              32,
+              32
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 33,
+      "word": "WILL",
+      "n": 4,
+      "offset": 10,
+      "positions": [
+        132,
+        133,
+        134,
+        135
+      ],
+      "C": [
+        3,
+        15,
+        17,
+        22
+      ],
+      "sigma": 0,
+      "domain": [
+        {
+          "v": [
+            17,
+            3,
+            3,
+            5
+          ],
+          "labels": [
+            "BOOC"
+          ],
+          "key": [
+            15,
+            12,
+            14,
+            17
+          ]
+        },
+        {
+          "v": [
+            7,
+            10,
+            20,
+            20
+          ],
+          "labels": [
+            "WILL"
+          ],
+          "key": [
+            25,
+            5,
+            26,
+            2
+          ]
+        },
+        {
+          "v": [
+            8,
+            3,
+            20,
+            26
+          ],
+          "labels": [
+            "HOLY"
+          ],
+          "key": [
+            24,
+            12,
+            26,
+            25
+          ]
+        },
+        {
+          "v": [
+            7,
+            28,
+            20,
+            2
+          ],
+          "labels": [
+            "WEALTH"
+          ],
+          "key": [
+            25,
+            16,
+            26,
+            20
+          ]
+        }
+      ],
+      "target": 1,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          8
+        ],
+        "local": [
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            135
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          2,
+          8
+        ],
+        "local": [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            133
+          ],
+          [
+            135
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 33,
+          "prepared": 0,
+          "physical": 132,
+          "globalPrepared": 10,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 17,
+              "key": 15,
+              "words": [
+                [
+                  "BOOC"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 7,
+              "key": 25,
+              "words": [
+                [
+                  "WILL"
+                ],
+                [
+                  "WEALTH"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 8,
+              "key": 24,
+              "words": [
+                [
+                  "HOLY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 33,
+          "prepared": 1,
+          "physical": 133,
+          "globalPrepared": 11,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 12,
+              "words": [
+                [
+                  "BOOC"
+                ],
+                [
+                  "HOLY"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 10,
+              "key": 5,
+              "words": [
+                [
+                  "WILL"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 28,
+              "key": 16,
+              "words": [
+                [
+                  "WEALTH"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 33,
+          "prepared": 2,
+          "physical": 134,
+          "globalPrepared": 12,
+          "classes": 2,
+          "largestGlobal": 73728,
+          "targetRemaining": 73728,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 14,
+              "words": [
+                [
+                  "BOOC"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 20,
+              "key": 26,
+              "words": [
+                [
+                  "WILL"
+                ],
+                [
+                  "HOLY"
+                ],
+                [
+                  "WEALTH"
+                ]
+              ],
+              "globalCount": 73728
+            }
+          ]
+        },
+        {
+          "page": 33,
+          "prepared": 3,
+          "physical": 135,
+          "globalPrepared": 13,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 5,
+              "key": 17,
+              "words": [
+                [
+                  "BOOC"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 20,
+              "key": 2,
+              "words": [
+                [
+                  "WILL"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 26,
+              "key": 25,
+              "words": [
+                [
+                  "HOLY"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 2,
+              "key": 20,
+              "words": [
+                [
+                  "WEALTH"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              135,
+              135
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              133,
+              133
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 2
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              135,
+              135
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 34,
+      "word": "BE",
+      "n": 2,
+      "offset": 14,
+      "positions": [
+        4,
+        5
+      ],
+      "C": [
+        12,
+        23
+      ],
+      "sigma": 0,
+      "domain": [
+        {
+          "v": [
+            17,
+            18
+          ],
+          "labels": [
+            "BE"
+          ],
+          "key": [
+            24,
+            5
+          ]
+        }
+      ],
+      "target": 0,
+      "minimumAll": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "minimumTarget": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "single": [
+        {
+          "page": 34,
+          "prepared": 0,
+          "physical": 4,
+          "globalPrepared": 14,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 17,
+              "key": 24,
+              "words": [
+                [
+                  "BE"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 34,
+          "prepared": 1,
+          "physical": 5,
+          "globalPrepared": 15,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 5,
+              "words": [
+                [
+                  "BE"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 1,
+        "globalBucket": 98304
+      },
+      "minPhysicalIntervalAll": {
+        "span": 0,
+        "intervals": []
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 0,
+        "intervals": []
+      }
+    },
+    {
+      "page": 35,
+      "word": "FOUND",
+      "n": 5,
+      "offset": 16,
+      "positions": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "C": [
+        19,
+        17,
+        19,
+        24,
+        11
+      ],
+      "sigma": 25,
+      "domain": [
+        {
+          "v": [
+            7,
+            24,
+            4,
+            9,
+            21
+          ],
+          "labels": [
+            "WARNNG"
+          ],
+          "key": [
+            12,
+            22,
+            15,
+            15,
+            19
+          ]
+        },
+        {
+          "v": [
+            0,
+            3,
+            1,
+            9,
+            23
+          ],
+          "labels": [
+            "FOUND"
+          ],
+          "key": [
+            19,
+            14,
+            18,
+            15,
+            17
+          ]
+        }
+      ],
+      "target": 1,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            25
+          ],
+          [
+            26
+          ],
+          [
+            27
+          ],
+          [
+            29
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            25
+          ],
+          [
+            26
+          ],
+          [
+            27
+          ],
+          [
+            29
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 35,
+          "prepared": 0,
+          "physical": 25,
+          "globalPrepared": 16,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 7,
+              "key": 12,
+              "words": [
+                [
+                  "WARNNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 0,
+              "key": 19,
+              "words": [
+                [
+                  "FOUND"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 35,
+          "prepared": 1,
+          "physical": 26,
+          "globalPrepared": 17,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 24,
+              "key": 22,
+              "words": [
+                [
+                  "WARNNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 3,
+              "key": 14,
+              "words": [
+                [
+                  "FOUND"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 35,
+          "prepared": 2,
+          "physical": 27,
+          "globalPrepared": 18,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 4,
+              "key": 15,
+              "words": [
+                [
+                  "WARNNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 1,
+              "key": 18,
+              "words": [
+                [
+                  "FOUND"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 35,
+          "prepared": 3,
+          "physical": 28,
+          "globalPrepared": 19,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 9,
+              "key": 15,
+              "words": [
+                [
+                  "WARNNG"
+                ],
+                [
+                  "FOUND"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 35,
+          "prepared": 4,
+          "physical": 29,
+          "globalPrepared": 20,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 21,
+              "key": 19,
+              "words": [
+                [
+                  "WARNNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 23,
+              "key": 17,
+              "words": [
+                [
+                  "FOUND"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 2,
+        "globalBucket": 49152
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              25,
+              25
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              26,
+              26
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              27,
+              27
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              29,
+              29
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              25,
+              25
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              26,
+              26
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              27,
+              27
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              29,
+              29
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 36,
+      "word": "GOOD",
+      "n": 4,
+      "offset": 21,
+      "positions": [
+        169,
+        170,
+        172,
+        173
+      ],
+      "C": [
+        2,
+        22,
+        1,
+        20
+      ],
+      "sigma": 10,
+      "domain": [
+        {
+          "v": [
+            9,
+            3,
+            2,
+            21
+          ],
+          "labels": [
+            "NOTHNG"
+          ],
+          "key": [
+            22,
+            19,
+            28,
+            28
+          ]
+        },
+        {
+          "v": [
+            8,
+            24,
+            9,
+            23
+          ],
+          "labels": [
+            "HAND"
+          ],
+          "key": [
+            23,
+            27,
+            21,
+            26
+          ]
+        },
+        {
+          "v": [
+            15,
+            8,
+            18,
+            23
+          ],
+          "labels": [
+            "SHED"
+          ],
+          "key": [
+            16,
+            14,
+            12,
+            26
+          ]
+        },
+        {
+          "v": [
+            6,
+            3,
+            3,
+            23
+          ],
+          "labels": [
+            "GOOD"
+          ],
+          "key": [
+            25,
+            19,
+            27,
+            26
+          ]
+        }
+      ],
+      "target": 3,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            169
+          ],
+          [
+            172
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          4
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "physical": [
+          [
+            169
+          ],
+          [
+            172
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 36,
+          "prepared": 0,
+          "physical": 169,
+          "globalPrepared": 21,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 9,
+              "key": 22,
+              "words": [
+                [
+                  "NOTHNG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 23,
+              "words": [
+                [
+                  "HAND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 15,
+              "key": 16,
+              "words": [
+                [
+                  "SHED"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 6,
+              "key": 25,
+              "words": [
+                [
+                  "GOOD"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 36,
+          "prepared": 1,
+          "physical": 170,
+          "globalPrepared": 22,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 19,
+              "words": [
+                [
+                  "NOTHNG"
+                ],
+                [
+                  "GOOD"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 24,
+              "key": 27,
+              "words": [
+                [
+                  "HAND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 14,
+              "words": [
+                [
+                  "SHED"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 36,
+          "prepared": 2,
+          "physical": 172,
+          "globalPrepared": 23,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 2,
+              "key": 28,
+              "words": [
+                [
+                  "NOTHNG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 9,
+              "key": 21,
+              "words": [
+                [
+                  "HAND"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 12,
+              "words": [
+                [
+                  "SHED"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 3,
+              "key": 27,
+              "words": [
+                [
+                  "GOOD"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 36,
+          "prepared": 3,
+          "physical": 173,
+          "globalPrepared": 24,
+          "classes": 2,
+          "largestGlobal": 73728,
+          "targetRemaining": 73728,
+          "buckets": [
+            {
+              "plain": 21,
+              "key": 28,
+              "words": [
+                [
+                  "NOTHNG"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 23,
+              "key": 26,
+              "words": [
+                [
+                  "HAND"
+                ],
+                [
+                  "SHED"
+                ],
+                [
+                  "GOOD"
+                ]
+              ],
+              "globalCount": 73728
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              169,
+              169
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              172,
+              172
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              169,
+              169
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              172,
+              172
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 37,
+      "word": "LUCK",
+      "n": 4,
+      "offset": 25,
+      "positions": [
+        146,
+        147,
+        148,
+        149
+      ],
+      "C": [
+        3,
+        2,
+        6,
+        27
+      ],
+      "sigma": 7,
+      "domain": [
+        {
+          "v": [
+            20,
+            1,
+            5,
+            5
+          ],
+          "labels": [
+            "LUCC",
+            "LUCK"
+          ],
+          "key": [
+            12,
+            1,
+            1,
+            22
+          ]
+        }
+      ],
+      "target": 0,
+      "minimumAll": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "minimumTarget": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "single": [
+        {
+          "page": 37,
+          "prepared": 0,
+          "physical": 146,
+          "globalPrepared": 25,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 20,
+              "key": 12,
+              "words": [
+                [
+                  "LUCC",
+                  "LUCK"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 37,
+          "prepared": 1,
+          "physical": 147,
+          "globalPrepared": 26,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 1,
+              "key": 1,
+              "words": [
+                [
+                  "LUCC",
+                  "LUCK"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 37,
+          "prepared": 2,
+          "physical": 148,
+          "globalPrepared": 27,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 5,
+              "key": 1,
+              "words": [
+                [
+                  "LUCC",
+                  "LUCK"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 37,
+          "prepared": 3,
+          "physical": 149,
+          "globalPrepared": 28,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 5,
+              "key": 22,
+              "words": [
+                [
+                  "LUCC",
+                  "LUCK"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 1,
+        "globalBucket": 98304
+      },
+      "minPhysicalIntervalAll": {
+        "span": 0,
+        "intervals": []
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 0,
+        "intervals": []
+      }
+    },
+    {
+      "page": 38,
+      "word": "BEWARE",
+      "n": 6,
+      "offset": 29,
+      "positions": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "C": [
+        8,
+        25,
+        14,
+        2,
+        17,
+        22
+      ],
+      "sigma": 0,
+      "domain": [
+        {
+          "v": [
+            18,
+            14,
+            10,
+            15,
+            16,
+            15
+          ],
+          "labels": [
+            "EXISTS"
+          ],
+          "key": [
+            19,
+            11,
+            4,
+            16,
+            1,
+            7
+          ]
+        },
+        {
+          "v": [
+            8,
+            24,
+            15,
+            8,
+            18,
+            15
+          ],
+          "labels": [
+            "HASHES"
+          ],
+          "key": [
+            0,
+            1,
+            28,
+            23,
+            28,
+            7
+          ]
+        },
+        {
+          "v": [
+            17,
+            18,
+            7,
+            24,
+            4,
+            18
+          ],
+          "labels": [
+            "BEWARE"
+          ],
+          "key": [
+            20,
+            7,
+            7,
+            7,
+            13,
+            4
+          ]
+        },
+        {
+          "v": [
+            1,
+            18,
+            4,
+            10,
+            0,
+            26
+          ],
+          "labels": [
+            "VERIFY"
+          ],
+          "key": [
+            7,
+            7,
+            10,
+            21,
+            17,
+            25
+          ]
+        }
+      ],
+      "target": 2,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            57
+          ],
+          [
+            59
+          ],
+          [
+            60
+          ],
+          [
+            61
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          4,
+          8,
+          16,
+          32
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "physical": [
+          [
+            57
+          ],
+          [
+            59
+          ],
+          [
+            60
+          ],
+          [
+            61
+          ],
+          [
+            62
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 38,
+          "prepared": 0,
+          "physical": 57,
+          "globalPrepared": 29,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 19,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 0,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 17,
+              "key": 20,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 1,
+              "key": 7,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 38,
+          "prepared": 1,
+          "physical": 58,
+          "globalPrepared": 30,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 14,
+              "key": 11,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 1,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 7,
+              "words": [
+                [
+                  "BEWARE"
+                ],
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 38,
+          "prepared": 2,
+          "physical": 59,
+          "globalPrepared": 31,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 10,
+              "key": 4,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 15,
+              "key": 28,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 7,
+              "key": 7,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 4,
+              "key": 10,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 38,
+          "prepared": 3,
+          "physical": 60,
+          "globalPrepared": 32,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 16,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 23,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 7,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 10,
+              "key": 21,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 38,
+          "prepared": 4,
+          "physical": 61,
+          "globalPrepared": 33,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 16,
+              "key": 1,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 28,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 4,
+              "key": 13,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 0,
+              "key": 17,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 38,
+          "prepared": 5,
+          "physical": 62,
+          "globalPrepared": 34,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 7,
+              "words": [
+                [
+                  "EXISTS"
+                ],
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 18,
+              "key": 4,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 26,
+              "key": 25,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              57,
+              57
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              59,
+              59
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              60,
+              60
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              61,
+              61
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              57,
+              57
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              59,
+              59
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              60,
+              60
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              61,
+              61
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              5,
+              5
+            ],
+            "physical": [
+              62,
+              62
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 2
+          }
+        ]
+      }
+    },
+    {
+      "page": 39,
+      "word": "FALSE",
+      "n": 5,
+      "offset": 35,
+      "positions": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "C": [
+        19,
+        7,
+        10,
+        17,
+        23
+      ],
+      "sigma": 28,
+      "domain": [
+        {
+          "v": [
+            6,
+            18,
+            16,
+            16,
+            21
+          ],
+          "labels": [
+            "GETTNG"
+          ],
+          "key": [
+            13,
+            18,
+            23,
+            1,
+            2
+          ]
+        },
+        {
+          "v": [
+            0,
+            24,
+            20,
+            15,
+            18
+          ],
+          "labels": [
+            "FALSE"
+          ],
+          "key": [
+            19,
+            12,
+            19,
+            2,
+            5
+          ]
+        }
+      ],
+      "target": 1,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            132
+          ],
+          [
+            133
+          ],
+          [
+            134
+          ],
+          [
+            135
+          ],
+          [
+            136
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            132
+          ],
+          [
+            133
+          ],
+          [
+            134
+          ],
+          [
+            135
+          ],
+          [
+            136
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 39,
+          "prepared": 0,
+          "physical": 132,
+          "globalPrepared": 35,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 6,
+              "key": 13,
+              "words": [
+                [
+                  "GETTNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 0,
+              "key": 19,
+              "words": [
+                [
+                  "FALSE"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 39,
+          "prepared": 1,
+          "physical": 133,
+          "globalPrepared": 36,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 18,
+              "words": [
+                [
+                  "GETTNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 24,
+              "key": 12,
+              "words": [
+                [
+                  "FALSE"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 39,
+          "prepared": 2,
+          "physical": 134,
+          "globalPrepared": 37,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 16,
+              "key": 23,
+              "words": [
+                [
+                  "GETTNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 20,
+              "key": 19,
+              "words": [
+                [
+                  "FALSE"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 39,
+          "prepared": 3,
+          "physical": 135,
+          "globalPrepared": 38,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 16,
+              "key": 1,
+              "words": [
+                [
+                  "GETTNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 15,
+              "key": 2,
+              "words": [
+                [
+                  "FALSE"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 39,
+          "prepared": 4,
+          "physical": 136,
+          "globalPrepared": 39,
+          "classes": 2,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 21,
+              "key": 2,
+              "words": [
+                [
+                  "GETTNG"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 18,
+              "key": 5,
+              "words": [
+                [
+                  "FALSE"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 2,
+        "globalBucket": 49152
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              132,
+              132
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              133,
+              133
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              134,
+              134
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              135,
+              135
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              136,
+              136
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              132,
+              132
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              133,
+              133
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              134,
+              134
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              135,
+              135
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              136,
+              136
+            ],
+            "span": 1,
+            "classes": 2,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 40,
+      "word": "PATHS",
+      "n": 4,
+      "offset": 40,
+      "positions": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "C": [
+        4,
+        15,
+        14,
+        21
+      ],
+      "sigma": 0,
+      "domain": [
+        {
+          "v": [
+            6,
+            4,
+            28,
+            16
+          ],
+          "labels": [
+            "GREAT"
+          ],
+          "key": [
+            27,
+            11,
+            15,
+            5
+          ]
+        },
+        {
+          "v": [
+            4,
+            3,
+            24,
+            23
+          ],
+          "labels": [
+            "ROAD"
+          ],
+          "key": [
+            0,
+            12,
+            19,
+            27
+          ]
+        },
+        {
+          "v": [
+            13,
+            24,
+            2,
+            15
+          ],
+          "labels": [
+            "PATHS"
+          ],
+          "key": [
+            20,
+            20,
+            12,
+            6
+          ]
+        }
+      ],
+      "target": 2,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            71
+          ],
+          [
+            72
+          ],
+          [
+            73
+          ],
+          [
+            74
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "physical": [
+          [
+            71
+          ],
+          [
+            72
+          ],
+          [
+            73
+          ],
+          [
+            74
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 40,
+          "prepared": 0,
+          "physical": 71,
+          "globalPrepared": 40,
+          "classes": 3,
+          "largestGlobal": 32768,
+          "targetRemaining": 32768,
+          "buckets": [
+            {
+              "plain": 6,
+              "key": 27,
+              "words": [
+                [
+                  "GREAT"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 4,
+              "key": 0,
+              "words": [
+                [
+                  "ROAD"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 13,
+              "key": 20,
+              "words": [
+                [
+                  "PATHS"
+                ]
+              ],
+              "globalCount": 32768
+            }
+          ]
+        },
+        {
+          "page": 40,
+          "prepared": 1,
+          "physical": 72,
+          "globalPrepared": 41,
+          "classes": 3,
+          "largestGlobal": 32768,
+          "targetRemaining": 32768,
+          "buckets": [
+            {
+              "plain": 4,
+              "key": 11,
+              "words": [
+                [
+                  "GREAT"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 3,
+              "key": 12,
+              "words": [
+                [
+                  "ROAD"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 24,
+              "key": 20,
+              "words": [
+                [
+                  "PATHS"
+                ]
+              ],
+              "globalCount": 32768
+            }
+          ]
+        },
+        {
+          "page": 40,
+          "prepared": 2,
+          "physical": 73,
+          "globalPrepared": 42,
+          "classes": 3,
+          "largestGlobal": 32768,
+          "targetRemaining": 32768,
+          "buckets": [
+            {
+              "plain": 28,
+              "key": 15,
+              "words": [
+                [
+                  "GREAT"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 24,
+              "key": 19,
+              "words": [
+                [
+                  "ROAD"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 2,
+              "key": 12,
+              "words": [
+                [
+                  "PATHS"
+                ]
+              ],
+              "globalCount": 32768
+            }
+          ]
+        },
+        {
+          "page": 40,
+          "prepared": 3,
+          "physical": 74,
+          "globalPrepared": 43,
+          "classes": 3,
+          "largestGlobal": 32768,
+          "targetRemaining": 32768,
+          "buckets": [
+            {
+              "plain": 16,
+              "key": 5,
+              "words": [
+                [
+                  "GREAT"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 23,
+              "key": 27,
+              "words": [
+                [
+                  "ROAD"
+                ]
+              ],
+              "globalCount": 32768
+            },
+            {
+              "plain": 15,
+              "key": 6,
+              "words": [
+                [
+                  "PATHS"
+                ]
+              ],
+              "globalCount": 32768
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 3,
+        "globalBucket": 32768
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              71,
+              71
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              72,
+              72
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              73,
+              73
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              74,
+              74
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              71,
+              71
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              1,
+              1
+            ],
+            "physical": [
+              72,
+              72
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              73,
+              73
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              74,
+              74
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      }
+    },
+    {
+      "page": 41,
+      "word": "VERIFY",
+      "n": 6,
+      "offset": 44,
+      "positions": [
+        178,
+        179,
+        180,
+        182,
+        183,
+        184
+      ],
+      "C": [
+        27,
+        12,
+        5,
+        17,
+        13,
+        19
+      ],
+      "sigma": 5,
+      "domain": [
+        {
+          "v": [
+            18,
+            14,
+            10,
+            15,
+            16,
+            15
+          ],
+          "labels": [
+            "EXISTS"
+          ],
+          "key": [
+            9,
+            27,
+            24,
+            2,
+            26,
+            4
+          ]
+        },
+        {
+          "v": [
+            8,
+            24,
+            15,
+            8,
+            18,
+            15
+          ],
+          "labels": [
+            "HASHES"
+          ],
+          "key": [
+            19,
+            17,
+            19,
+            9,
+            24,
+            4
+          ]
+        },
+        {
+          "v": [
+            17,
+            18,
+            7,
+            24,
+            4,
+            18
+          ],
+          "labels": [
+            "BEWARE"
+          ],
+          "key": [
+            10,
+            23,
+            27,
+            22,
+            9,
+            1
+          ]
+        },
+        {
+          "v": [
+            1,
+            18,
+            4,
+            10,
+            0,
+            26
+          ],
+          "labels": [
+            "VERIFY"
+          ],
+          "key": [
+            26,
+            23,
+            1,
+            7,
+            13,
+            22
+          ]
+        }
+      ],
+      "target": 3,
+      "minimumAll": {
+        "count": 1,
+        "masks": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "physical": [
+          [
+            178
+          ],
+          [
+            180
+          ],
+          [
+            182
+          ],
+          [
+            183
+          ]
+        ]
+      },
+      "minimumTarget": {
+        "count": 1,
+        "masks": [
+          1,
+          4,
+          8,
+          16,
+          32
+        ],
+        "local": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "physical": [
+          [
+            178
+          ],
+          [
+            180
+          ],
+          [
+            182
+          ],
+          [
+            183
+          ],
+          [
+            184
+          ]
+        ]
+      },
+      "single": [
+        {
+          "page": 41,
+          "prepared": 0,
+          "physical": 178,
+          "globalPrepared": 44,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 9,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 19,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 17,
+              "key": 10,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 1,
+              "key": 26,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 41,
+          "prepared": 1,
+          "physical": 179,
+          "globalPrepared": 45,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 49152,
+          "buckets": [
+            {
+              "plain": 14,
+              "key": 27,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 17,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 23,
+              "words": [
+                [
+                  "BEWARE"
+                ],
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 49152
+            }
+          ]
+        },
+        {
+          "page": 41,
+          "prepared": 2,
+          "physical": 180,
+          "globalPrepared": 46,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 10,
+              "key": 24,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 15,
+              "key": 19,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 7,
+              "key": 27,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 4,
+              "key": 1,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 41,
+          "prepared": 3,
+          "physical": 182,
+          "globalPrepared": 47,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 2,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 8,
+              "key": 9,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 24,
+              "key": 22,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 10,
+              "key": 7,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 41,
+          "prepared": 4,
+          "physical": 183,
+          "globalPrepared": 48,
+          "classes": 4,
+          "largestGlobal": 24576,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 16,
+              "key": 26,
+              "words": [
+                [
+                  "EXISTS"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 18,
+              "key": 24,
+              "words": [
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 4,
+              "key": 9,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 0,
+              "key": 13,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        },
+        {
+          "page": 41,
+          "prepared": 5,
+          "physical": 184,
+          "globalPrepared": 49,
+          "classes": 3,
+          "largestGlobal": 49152,
+          "targetRemaining": 24576,
+          "buckets": [
+            {
+              "plain": 15,
+              "key": 4,
+              "words": [
+                [
+                  "EXISTS"
+                ],
+                [
+                  "HASHES"
+                ]
+              ],
+              "globalCount": 49152
+            },
+            {
+              "plain": 18,
+              "key": 1,
+              "words": [
+                [
+                  "BEWARE"
+                ]
+              ],
+              "globalCount": 24576
+            },
+            {
+              "plain": 26,
+              "key": 22,
+              "words": [
+                [
+                  "VERIFY"
+                ]
+              ],
+              "globalCount": 24576
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 4,
+        "globalBucket": 24576
+      },
+      "minPhysicalIntervalAll": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              178,
+              178
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              180,
+              180
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              182,
+              182
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              183,
+              183
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          }
+        ]
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 1,
+        "intervals": [
+          {
+            "prepared": [
+              0,
+              0
+            ],
+            "physical": [
+              178,
+              178
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              2,
+              2
+            ],
+            "physical": [
+              180,
+              180
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              3,
+              3
+            ],
+            "physical": [
+              182,
+              182
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              4,
+              4
+            ],
+            "physical": [
+              183,
+              183
+            ],
+            "span": 1,
+            "classes": 4,
+            "target": 1,
+            "max": 1
+          },
+          {
+            "prepared": [
+              5,
+              5
+            ],
+            "physical": [
+              184,
+              184
+            ],
+            "span": 1,
+            "classes": 3,
+            "target": 1,
+            "max": 2
+          }
+        ]
+      }
+    },
+    {
+      "page": 42,
+      "word": "OPENPGP",
+      "n": 7,
+      "offset": 50,
+      "positions": [
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218
+      ],
+      "C": [
+        10,
+        14,
+        1,
+        3,
+        26,
+        8,
+        2
+      ],
+      "sigma": 18,
+      "domain": [
+        {
+          "v": [
+            3,
+            13,
+            18,
+            9,
+            13,
+            6,
+            13
+          ],
+          "labels": [
+            "OPENPGP"
+          ],
+          "key": [
+            7,
+            1,
+            12,
+            23,
+            13,
+            2,
+            18
+          ]
+        }
+      ],
+      "target": 0,
+      "minimumAll": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "minimumTarget": {
+        "count": 0,
+        "masks": [
+          0
+        ],
+        "local": [
+          []
+        ],
+        "physical": [
+          []
+        ]
+      },
+      "single": [
+        {
+          "page": 42,
+          "prepared": 0,
+          "physical": 211,
+          "globalPrepared": 50,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 3,
+              "key": 7,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 1,
+          "physical": 213,
+          "globalPrepared": 51,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 13,
+              "key": 1,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 2,
+          "physical": 214,
+          "globalPrepared": 52,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 18,
+              "key": 12,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 3,
+          "physical": 215,
+          "globalPrepared": 53,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 9,
+              "key": 23,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 4,
+          "physical": 216,
+          "globalPrepared": 54,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 13,
+              "key": 13,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 5,
+          "physical": 217,
+          "globalPrepared": 55,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 6,
+              "key": 2,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        },
+        {
+          "page": 42,
+          "prepared": 6,
+          "physical": 218,
+          "globalPrepared": 56,
+          "classes": 1,
+          "largestGlobal": 98304,
+          "targetRemaining": 98304,
+          "buckets": [
+            {
+              "plain": 13,
+              "key": 18,
+              "words": [
+                [
+                  "OPENPGP"
+                ]
+              ],
+              "globalCount": 98304
+            }
+          ]
+        }
+      ],
+      "wholeWord": {
+        "classes": 1,
+        "globalBucket": 98304
+      },
+      "minPhysicalIntervalAll": {
+        "span": 0,
+        "intervals": []
+      },
+      "minPhysicalIntervalTarget": {
+        "span": 0,
+        "intervals": []
+      }
+    }
+  ],
+  "globalProjectionCount": 98304
+}
