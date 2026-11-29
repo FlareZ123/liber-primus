@@ -11,7 +11,7 @@ const join=function join(located,options={}){
   for(const [a,b] of o.witnesses){if(a+L+H>C.length||b+L+H>p.length)continue;if(options.requireIndividual&&!possible.has(a+","+b))continue;
    const entries=[],seen=new Uint8Array(841);
    for(let j=0;j<L;j++){const x=p[b+j],y=C[a+j],r=s[b+j];if(hold&&x===0){check(y===0,"F hold");continue;}const id=r*29+x;if(seen[id])continue;seen[id]=1;entries.push([r,x,y]);}
-   candidates.push({source:k,a,b,entries,possible:possible.has(a+","+b)});n++;}
+   candidates.push({source:k,a,b,entries,possible:possible.has(a+","+b),oldEligible:a+L+(options.onlyMissingFromHold??0)<=C.length&&b+L+(options.onlyMissingFromHold??0)<=p.length});n++;}
   countBySource.push({source:o.source,total:o.hits,selected:n,individual16:o.extensions.filter(x=>x.compatible>=H).length});
  }
  const N=candidates.length,STRIDE=899,masks=new Uint32Array(N*STRIDE),freqP=new Uint32Array(29),freqC=new Uint32Array(29);
@@ -42,7 +42,7 @@ const join=function join(located,options={}){
  const lo=options.lo??0,hi=Math.min(N,options.hi??N),limit=options.witnessLimit??30;
  let pairs=0,compatiblePairs=0,compatibleRotations=0,heldPairs=0,heldRotations=0,independentPairs=0,independentRotations=0,independentHeld=0,mostKnown=-1,mostCausal=-1,maxOverlap=-1,example=null,heldExamples=[],plantedExact=null,plantedMatches=0;
  function descriptor(q){return {source:located.output[q.source].source,target:q.a,donor:q.b,assignments:q.entries.length};}
- for(let i=lo;i<hi;i++){const a=candidates[i];for(let j=i+1;j<N;j++){const b=candidates[j];if(Math.abs(a.a-b.a)<L+H)continue;pairs++;
+ for(let i=lo;i<hi;i++){const a=candidates[i];for(let j=i+1;j<N;j++){const b=candidates[j];if(Math.abs(a.a-b.a)<L+H)continue;if(options.onlyMissingFromHold&&a.oldEligible&&b.oldEligible&&Math.abs(a.a-b.a)>=L+options.onlyMissingFromHold)continue;pairs++;
    const independent=a.source!==b.source||Math.abs(a.b-b.b)>=L+H;
    let bits=rotations(i,j);if(!bits)continue;compatiblePairs++;if(independent)independentPairs++;let anyHeld=false;
    while(bits){const bit=bits&-bits,r=31-Math.clz32(bit);bits^=bit;compatibleRotations++;if(independent)independentRotations++;
@@ -56,7 +56,7 @@ const join=function join(located,options={}){
    }
    if(anyHeld)heldPairs++;
   }}
- return {mode:located.mode,fit:L,hold:H,requireIndividual:Boolean(options.requireIndividual),candidateCount:N,countBySource,lo,hi,regressions,pairs,compatiblePairs,compatibleRotations,heldPairs,heldRotations,independentPairs,independentRotations,independentHeld,maxOverlap,mostKnown,mostCausal,example,heldExamples,plantedMatches,plantedExact};
+ return {mode:located.mode,fit:L,hold:H,requireIndividual:Boolean(options.requireIndividual),onlyMissingFromHold:options.onlyMissingFromHold??null,candidateCount:N,countBySource,lo,hi,regressions,pairs,compatiblePairs,compatibleRotations,heldPairs,heldRotations,independentPairs,independentRotations,independentHeld,maxOverlap,mostKnown,mostCausal,example,heldExamples,plantedMatches,plantedExact};
 };
 module.exports={join};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path');const mode=process.argv[2]||'ordinary',ids=(process.argv[3]||'0,1,2,3,4,5,6,7,8,9,10,11,12,13').split(',').map(Number);const raw=paths.map((p,i)=>i<2||i===9&&ids.some(k=>k>=7)||i<9&&ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null);console.log(JSON.stringify(join(locate(raw,ids,mode,96,Infinity,true),{requireIndividual:process.argv[4]==='held',lo:Number(process.argv[5]||0),hi:process.argv[6]?Number(process.argv[6]):undefined}),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path');const mode=process.argv[2]||'ordinary',ids=(process.argv[3]||'0,1,2,3,4,5,6,7,8,9,10,11,12,13').split(',').map(Number);const raw=paths.map((p,i)=>i<2||i===9&&ids.some(k=>k>=7)||i<9&&ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null);console.log(JSON.stringify(join(locate(raw,ids,mode,96,Infinity,true),{requireIndividual:process.argv[4]==='held',...(process.argv[4]==='complement'?{hold:0,onlyMissingFromHold:16}:{}),lo:Number(process.argv[5]||0),hi:process.argv[6]?Number(process.argv[6]):undefined}),null,2));}
