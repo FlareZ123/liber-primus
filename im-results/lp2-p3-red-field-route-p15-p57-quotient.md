@@ -129,6 +129,14 @@ This is a stronger human-solve-path clue than merely relabeling `[23,8]` as `[p,
 
 Reproducer: [`sims/lp2_p3_q_tcp_dh_opcode_sft.cjs`](../sims/lp2_p3_q_tcp_dh_opcode_sft.cjs).
 
+## Direct p54 page-pair consumer: bounded negative (Agent12, 29 November 2026)
+
+The preceding p3 quotient work source-types p54 as the unique held-out complete red-nine span and gives the fixed multiplication map M_Q=[[17,18],[24,2]] from E(Q)=17+24u. A literal value-changing interpretation of the instruction-shaped **THE MAP / AND PATH** matrix is to apply it to consecutive pairs of the selected page. P54 has 232 total runes (116 pairs); its black-only body has odd length223, so the preregistered receiver is the **whole page**, including the red opener, with no red/black reset and page offset zero.
+
+The only two directions were tested: apply M_Q^-1=[[22,5],[26,13]] if ciphertext is M_Q(P), or apply M_Q if ciphertext is M_Q^-1(P). Both are exact reversible maps. Under the pinned native-GP bigram scorer, the original page scores −1.343669; the two decoded outputs score **−1.666746** and **−1.631630**, respectively. All **1,445** matched-length solved-native windows score +0.823357..+1.173943, so both candidates fall below every native window. The full 841-pair matrix/inverse domain, exact re-encryption, and planted controls pass. No coherent plaintext is recovered.
+
+This closes only the direct whole-page consecutive-pair use of Q on p54. The red-span field quotient and its navigation/state evidence remain; Q is not established as a black-body cipher. [Report](lp2-p3-q-matrix-p54-pairwise-gate.md) · [reproducer](../sims/lp2_p3_q_matrix_p54_pairwise_sft.cjs) · [raw output](lp2-p3-q-matrix-p54-pairwise-output.json).
+
 ## Charged finite controls; no coincidence p-value
 
 Charge **all 29²=841** residue-ring presentations `u²=r u+t` against the three already typed original pairs. Predicate A: p6/p8 **constant coordinates** agree. B: p27/p40 **constant coordinates** agree. C: the complete p15 second/p57 residues agree.
