@@ -1,0 +1,2092 @@
+{
+  "inputs": [
+    [
+      "resources/liber-primus/lp2-corpus.json",
+      "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    ],
+    [
+      "resources/liber-primus/lp2-transcription.txt",
+      "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7"
+    ],
+    [
+      "resources/control/english_wordfreq_textblob.txt",
+      "140e1d22b5f8c45deddd2e8b25549d9d6307d938"
+    ],
+    [
+      "resources/control/shakespeare_first300k.txt",
+      "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    ],
+    [
+      "resources/control/gibran_prophet_58585.txt",
+      "df260a07d56bf5998d40a6360b6132c35c252d10"
+    ],
+    [
+      "resources/control/emerson_essays_2944.txt",
+      "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    ],
+    [
+      "resources/liber-primus/lp1-plaintext-reference.txt",
+      "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d"
+    ]
+  ],
+  "status": "Optional ING/IO contraction, transparent-F, original word-reset phase; finite register only",
+  "longTypes": 7499,
+  "zeroDomains": [],
+  "critic": {
+    "groups": [
+      {
+        "i": 754,
+        "page": 13,
+        "c": [
+          17,
+          6,
+          23,
+          14,
+          19,
+          17,
+          14,
+          5,
+          21,
+          2,
+          26,
+          23,
+          25,
+          28
+        ],
+        "options": 3,
+        "words": [
+          {
+            "s": "immobilisation",
+            "p": [
+              10,
+              19,
+              19,
+              3,
+              17,
+              10,
+              20,
+              10,
+              15,
+              24,
+              16,
+              10,
+              3,
+              9
+            ],
+            "mask": 0
+          },
+          {
+            "s": "sequestrectomy",
+            "p": [
+              15,
+              18,
+              5,
+              7,
+              18,
+              15,
+              16,
+              4,
+              18,
+              5,
+              16,
+              3,
+              19,
+              26
+            ],
+            "mask": 0
+          },
+          {
+            "s": "superscription",
+            "p": [
+              15,
+              1,
+              13,
+              18,
+              4,
+              15,
+              5,
+              4,
+              10,
+              13,
+              16,
+              10,
+              3,
+              9
+            ],
+            "mask": 0
+          }
+        ]
+      },
+      {
+        "i": 1353,
+        "page": 25,
+        "c": [
+          28,
+          10,
+          27,
+          2,
+          21,
+          9,
+          18,
+          9,
+          0,
+          3,
+          19,
+          18,
+          26,
+          24
+        ],
+        "options": 2,
+        "words": [
+          {
+            "s": "accommodations",
+            "p": [
+              24,
+              5,
+              5,
+              3,
+              19,
+              19,
+              3,
+              23,
+              24,
+              16,
+              10,
+              3,
+              9,
+              15
+            ],
+            "mask": 0
+          },
+          {
+            "s": "metempsychosis",
+            "p": [
+              19,
+              18,
+              16,
+              18,
+              19,
+              13,
+              15,
+              26,
+              5,
+              8,
+              3,
+              15,
+              10,
+              15
+            ],
+            "mask": 0
+          }
+        ]
+      }
+    ],
+    "pairCount": 23,
+    "witness": {
+      "first": [
+        15,
+        1,
+        13,
+        18,
+        4,
+        15,
+        5,
+        4,
+        10,
+        13,
+        16,
+        10,
+        3,
+        9
+      ],
+      "second": [
+        24,
+        5,
+        5,
+        3,
+        19,
+        19,
+        3,
+        23,
+        24,
+        16,
+        10,
+        3,
+        9,
+        15
+      ],
+      "t": 2,
+      "h": 23
+    }
+  },
+  "zeroFree": {
+    "groups": [
+      {
+        "i": 754,
+        "page": 13,
+        "c": [
+          17,
+          6,
+          23,
+          14,
+          19,
+          17,
+          14,
+          5,
+          21,
+          2,
+          26,
+          23,
+          25,
+          28
+        ],
+        "options": 3,
+        "words": [
+          {
+            "s": "immobilisation",
+            "p": [
+              10,
+              19,
+              19,
+              3,
+              17,
+              10,
+              20,
+              10,
+              15,
+              24,
+              16,
+              10,
+              3,
+              9
+            ],
+            "mask": 0
+          },
+          {
+            "s": "sequestrectomy",
+            "p": [
+              15,
+              18,
+              5,
+              7,
+              18,
+              15,
+              16,
+              4,
+              18,
+              5,
+              16,
+              3,
+              19,
+              26
+            ],
+            "mask": 0
+          },
+          {
+            "s": "superscription",
+            "p": [
+              15,
+              1,
+              13,
+              18,
+              4,
+              15,
+              5,
+              4,
+              10,
+              13,
+              16,
+              10,
+              3,
+              9
+            ],
+            "mask": 0
+          }
+        ]
+      },
+      {
+        "i": 1967,
+        "page": 36,
+        "c": [
+          13,
+          22,
+          11,
+          24,
+          21,
+          13,
+          2,
+          13,
+          24,
+          21
+        ],
+        "options": 1,
+        "words": [
+          {
+            "s": "tapestries",
+            "p": [
+              16,
+              24,
+              13,
+              18,
+              15,
+              16,
+              4,
+              10,
+              18,
+              15
+            ],
+            "mask": 0
+          }
+        ]
+      }
+    ],
+    "status": "UNSAT",
+    "nodes": 3,
+    "checks": 3,
+    "deep": 1
+  },
+  "disjointRare": [
+    {
+      "i": 1220,
+      "page": 22,
+      "options": 5
+    },
+    {
+      "i": 519,
+      "page": 9,
+      "options": 5
+    },
+    {
+      "i": 2148,
+      "page": 39,
+      "options": 10
+    },
+    {
+      "i": 631,
+      "page": 11,
+      "options": 12
+    },
+    {
+      "i": 2752,
+      "page": 52,
+      "options": 14
+    },
+    {
+      "i": 833,
+      "page": 16,
+      "options": 16
+    },
+    {
+      "i": 1500,
+      "page": 27,
+      "options": 16
+    },
+    {
+      "i": 444,
+      "page": 8,
+      "options": 27
+    },
+    {
+      "i": 1498,
+      "page": 27,
+      "options": 27
+    },
+    {
+      "i": 512,
+      "page": 9,
+      "options": 33
+    },
+    {
+      "i": 874,
+      "page": 16,
+      "options": 33
+    },
+    {
+      "i": 2089,
+      "page": 38,
+      "options": 33
+    },
+    {
+      "i": 1458,
+      "page": 27,
+      "options": 42
+    },
+    {
+      "i": 473,
+      "page": 9,
+      "options": 61
+    },
+    {
+      "i": 1580,
+      "page": 29,
+      "options": 65
+    },
+    {
+      "i": 605,
+      "page": 11,
+      "options": 80
+    },
+    {
+      "i": 1916,
+      "page": 35,
+      "options": 80
+    },
+    {
+      "i": 2067,
+      "page": 38,
+      "options": 84
+    },
+    {
+      "i": 2580,
+      "page": 47,
+      "options": 92
+    },
+    {
+      "i": 90,
+      "page": 1,
+      "options": 108
+    }
+  ],
+  "disjoint": [
+    {
+      "n": 2,
+      "indices": [
+        1220,
+        519
+      ],
+      "status": "SAT",
+      "nodes": 2,
+      "checks": 5,
+      "deep": 2
+    },
+    {
+      "n": 3,
+      "indices": [
+        1220,
+        519,
+        2148
+      ],
+      "status": "SAT",
+      "nodes": 3,
+      "checks": 24,
+      "deep": 3
+    },
+    {
+      "n": 4,
+      "indices": [
+        1220,
+        519,
+        2148,
+        631
+      ],
+      "status": "SAT",
+      "nodes": 4,
+      "checks": 52,
+      "deep": 4
+    },
+    {
+      "n": 5,
+      "indices": [
+        1220,
+        519,
+        2148,
+        631,
+        2752
+      ],
+      "status": "SAT",
+      "nodes": 23,
+      "checks": 372,
+      "deep": 5
+    },
+    {
+      "n": 6,
+      "indices": [
+        1220,
+        519,
+        2148,
+        631,
+        2752,
+        833
+      ],
+      "status": "UNSAT",
+      "nodes": 7584,
+      "checks": 70402,
+      "deep": 5
+    }
+  ],
+  "controls": [
+    {
+      "source": "Shakespeare",
+      "hold": true,
+      "fit": 54,
+      "test": 55,
+      "status": "SAT",
+      "nodes": 153,
+      "checks": 300064,
+      "deep": 54,
+      "known": 92,
+      "correct": 91,
+      "gauge": [
+        14,
+        18
+      ],
+      "held": {
+        "n": 55,
+        "covered": 52,
+        "unique": 52,
+        "trueIn": 52,
+        "uniqueCorrect": 52,
+        "totalCandidates": 52,
+        "exactRunes": 558,
+        "examples": [
+          {
+            "i": 1458,
+            "page": 27,
+            "cipher": [
+              12,
+              0,
+              21,
+              10,
+              5,
+              6,
+              0,
+              9,
+              27,
+              16,
+              15,
+              0
+            ],
+            "word": "peradventure"
+          },
+          {
+            "i": 2534,
+            "page": 46,
+            "cipher": [
+              20,
+              10,
+              2,
+              4,
+              9,
+              20,
+              26,
+              14,
+              15,
+              9,
+              17,
+              0
+            ],
+            "word": "successively"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              21,
+              0,
+              21,
+              25,
+              22,
+              2,
+              12,
+              13,
+              18,
+              14,
+              17,
+              0,
+              21
+            ],
+            "word": "contemplation"
+          },
+          {
+            "i": 1689,
+            "page": 30,
+            "cipher": [
+              23,
+              5,
+              13,
+              12,
+              16,
+              23,
+              18,
+              13,
+              18,
+              6,
+              18
+            ],
+            "word": "territories"
+          },
+          {
+            "i": 2623,
+            "page": 47,
+            "cipher": [
+              18,
+              1,
+              7,
+              4,
+              3,
+              7,
+              6,
+              7,
+              0,
+              3
+            ],
+            "word": "yourselves"
+          },
+          {
+            "i": 2807,
+            "page": 53,
+            "cipher": [
+              9,
+              11,
+              12,
+              26,
+              21,
+              12,
+              7,
+              12,
+              6,
+              21
+            ],
+            "word": "yourselves"
+          },
+          {
+            "i": 2169,
+            "page": 40,
+            "cipher": [
+              5,
+              20,
+              15,
+              5,
+              17,
+              24,
+              20,
+              22,
+              2,
+              5,
+              6,
+              25
+            ],
+            "word": "lamentations"
+          },
+          {
+            "i": 1527,
+            "page": 28,
+            "cipher": [
+              24,
+              7,
+              28,
+              18,
+              23,
+              0,
+              2,
+              25,
+              18,
+              23
+            ],
+            "word": "coronation"
+          },
+          {
+            "i": 1580,
+            "page": 29,
+            "cipher": [
+              7,
+              27,
+              25,
+              4,
+              24,
+              20,
+              0,
+              17,
+              4,
+              5,
+              18
+            ],
+            "word": "plantagenet"
+          },
+          {
+            "i": 1554,
+            "page": 28,
+            "cipher": [
+              26,
+              25,
+              26,
+              7,
+              15,
+              26,
+              23,
+              15,
+              20,
+              18,
+              17
+            ],
+            "word": "Conjectural"
+          },
+          {
+            "i": 2790,
+            "page": 52,
+            "cipher": [
+              18,
+              20,
+              28,
+              25,
+              3,
+              17,
+              23,
+              16,
+              4,
+              3
+            ],
+            "word": "lieutenant"
+          },
+          {
+            "i": 2341,
+            "page": 43,
+            "cipher": [
+              9,
+              28,
+              23,
+              25,
+              28,
+              11,
+              4,
+              2,
+              0,
+              5,
+              4,
+              3,
+              22,
+              5
+            ],
+            "word": "interpretation"
+          },
+          {
+            "i": 1758,
+            "page": 31,
+            "cipher": [
+              27,
+              8,
+              5,
+              6,
+              2,
+              27,
+              12,
+              25,
+              9,
+              18
+            ],
+            "word": "peremptory"
+          },
+          {
+            "i": 1967,
+            "page": 36,
+            "cipher": [
+              15,
+              11,
+              20,
+              23,
+              20,
+              15,
+              7,
+              26,
+              5,
+              26
+            ],
+            "word": "ingratitude"
+          },
+          {
+            "i": 1970,
+            "page": 36,
+            "cipher": [
+              20,
+              10,
+              15,
+              2,
+              16,
+              20,
+              13,
+              6,
+              11,
+              17
+            ],
+            "word": "impatience"
+          },
+          {
+            "i": 2752,
+            "page": 52,
+            "cipher": [
+              20,
+              28,
+              14,
+              23,
+              28,
+              26,
+              6,
+              8,
+              17,
+              4,
+              23,
+              15,
+              25
+            ],
+            "word": "northumberland"
+          },
+          {
+            "i": 1891,
+            "page": 34,
+            "cipher": [
+              20,
+              13,
+              11,
+              24,
+              16,
+              12,
+              11,
+              27,
+              9,
+              4,
+              8,
+              8
+            ],
+            "word": "preservation"
+          },
+          {
+            "i": 2089,
+            "page": 38,
+            "cipher": [
+              9,
+              25,
+              8,
+              14,
+              27,
+              20,
+              14,
+              12,
+              26,
+              9,
+              14,
+              21
+            ],
+            "word": "executioners"
+          },
+          {
+            "i": 1476,
+            "page": 27,
+            "cipher": [
+              23,
+              28,
+              0,
+              22,
+              10,
+              19,
+              8,
+              6,
+              14,
+              21,
+              24,
+              3
+            ],
+            "word": "Definitively"
+          },
+          {
+            "i": 1916,
+            "page": 35,
+            "cipher": [
+              22,
+              28,
+              18,
+              13,
+              7,
+              8,
+              13,
+              5,
+              3,
+              22,
+              13
+            ],
+            "word": "executioner"
+          }
+        ]
+      }
+    },
+    {
+      "source": "Gibran",
+      "hold": true,
+      "fit": 54,
+      "test": 55,
+      "status": "SAT",
+      "nodes": 1720,
+      "checks": 739586,
+      "deep": 54,
+      "known": 94,
+      "correct": 94,
+      "gauge": [
+        19,
+        15
+      ],
+      "held": {
+        "n": 55,
+        "covered": 55,
+        "unique": 55,
+        "trueIn": 55,
+        "uniqueCorrect": 55,
+        "totalCandidates": 55,
+        "exactRunes": 593,
+        "examples": [
+          {
+            "i": 2341,
+            "page": 43,
+            "cipher": [
+              25,
+              3,
+              5,
+              23,
+              18,
+              22,
+              3,
+              16,
+              20,
+              25,
+              21,
+              15,
+              16,
+              28
+            ],
+            "word": "representations"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              27,
+              5,
+              15,
+              28,
+              24,
+              23,
+              8,
+              0,
+              21,
+              25,
+              23,
+              18,
+              5
+            ],
+            "word": "redistributing"
+          },
+          {
+            "i": 2102,
+            "page": 38,
+            "cipher": [
+              10,
+              2,
+              17,
+              9,
+              18,
+              26,
+              16,
+              17,
+              2,
+              18
+            ],
+            "word": "yourselves"
+          },
+          {
+            "i": 2752,
+            "page": 52,
+            "cipher": [
+              0,
+              23,
+              22,
+              25,
+              24,
+              24,
+              1,
+              0,
+              25,
+              10,
+              6,
+              10,
+              8
+            ],
+            "word": "contributions"
+          },
+          {
+            "i": 2623,
+            "page": 47,
+            "cipher": [
+              17,
+              14,
+              18,
+              10,
+              8,
+              17,
+              14,
+              24,
+              2,
+              16
+            ],
+            "word": "standstill"
+          },
+          {
+            "i": 1891,
+            "page": 34,
+            "cipher": [
+              22,
+              8,
+              0,
+              19,
+              25,
+              22,
+              8,
+              16,
+              3,
+              14,
+              15,
+              14
+            ],
+            "word": "resurrection"
+          },
+          {
+            "i": 1458,
+            "page": 27,
+            "cipher": [
+              8,
+              26,
+              17,
+              1,
+              19,
+              19,
+              27,
+              16,
+              1,
+              10,
+              24,
+              10
+            ],
+            "word": "distribution"
+          },
+          {
+            "i": 2089,
+            "page": 38,
+            "cipher": [
+              26,
+              1,
+              21,
+              19,
+              10,
+              10,
+              6,
+              26,
+              19,
+              13,
+              23,
+              23
+            ],
+            "word": "contributions"
+          },
+          {
+            "i": 1476,
+            "page": 27,
+            "cipher": [
+              18,
+              6,
+              4,
+              2,
+              0,
+              0,
+              1,
+              20,
+              10,
+              8,
+              26,
+              1
+            ],
+            "word": "indifference"
+          },
+          {
+            "i": 1554,
+            "page": 28,
+            "cipher": [
+              1,
+              5,
+              3,
+              22,
+              26,
+              26,
+              2,
+              6,
+              22,
+              24,
+              28
+            ],
+            "word": "distributing"
+          },
+          {
+            "i": 1689,
+            "page": 30,
+            "cipher": [
+              7,
+              5,
+              6,
+              11,
+              9,
+              9,
+              21,
+              19,
+              11,
+              10,
+              8
+            ],
+            "word": "distributing"
+          },
+          {
+            "i": 1916,
+            "page": 35,
+            "cipher": [
+              1,
+              11,
+              6,
+              10,
+              20,
+              20,
+              18,
+              28,
+              10,
+              15,
+              25
+            ],
+            "word": "distributing"
+          },
+          {
+            "i": 1580,
+            "page": 29,
+            "cipher": [
+              22,
+              26,
+              3,
+              21,
+              8,
+              27,
+              21,
+              16,
+              6,
+              4,
+              27
+            ],
+            "word": "recognition"
+          },
+          {
+            "i": 2580,
+            "page": 47,
+            "cipher": [
+              6,
+              27,
+              6,
+              2,
+              17,
+              20,
+              11,
+              25,
+              19,
+              12,
+              20
+            ],
+            "word": "explanation"
+          },
+          {
+            "i": 2570,
+            "page": 46,
+            "cipher": [
+              24,
+              5,
+              4,
+              0,
+              3,
+              13,
+              10,
+              4,
+              26,
+              14,
+              6
+            ],
+            "word": "practically"
+          },
+          {
+            "i": 2285,
+            "page": 42,
+            "cipher": [
+              3,
+              28,
+              25,
+              19,
+              5,
+              26,
+              5,
+              25,
+              28,
+              3
+            ],
+            "word": "speechless"
+          },
+          {
+            "i": 2148,
+            "page": 39,
+            "cipher": [
+              3,
+              27,
+              15,
+              16,
+              23,
+              27,
+              27,
+              2,
+              3,
+              8
+            ],
+            "word": "disclaimer"
+          },
+          {
+            "i": 2877,
+            "page": 54,
+            "cipher": [
+              0,
+              6,
+              25,
+              5,
+              14,
+              9,
+              6,
+              18,
+              10,
+              15
+            ],
+            "word": "registered"
+          },
+          {
+            "i": 1898,
+            "page": 35,
+            "cipher": [
+              9,
+              26,
+              13,
+              21,
+              4,
+              17,
+              7,
+              16,
+              21,
+              9
+            ],
+            "word": "statements"
+          },
+          {
+            "i": 2063,
+            "page": 38,
+            "cipher": [
+              22,
+              8,
+              15,
+              21,
+              7,
+              7,
+              4,
+              19,
+              21,
+              23
+            ],
+            "word": "distributing"
+          }
+        ]
+      }
+    },
+    {
+      "source": "Emerson",
+      "hold": true,
+      "fit": 54,
+      "test": 55,
+      "status": "SAT",
+      "nodes": 514,
+      "checks": 551654,
+      "deep": 54,
+      "known": 98,
+      "correct": 98,
+      "gauge": [
+        12,
+        1
+      ],
+      "held": {
+        "n": 55,
+        "covered": 55,
+        "unique": 55,
+        "trueIn": 55,
+        "uniqueCorrect": 55,
+        "totalCandidates": 55,
+        "exactRunes": 593,
+        "examples": [
+          {
+            "i": 2341,
+            "page": 43,
+            "cipher": [
+              1,
+              8,
+              5,
+              18,
+              12,
+              17,
+              0,
+              11,
+              26,
+              6,
+              6,
+              23,
+              17,
+              18
+            ],
+            "word": "consciousnesses"
+          },
+          {
+            "i": 1554,
+            "page": 28,
+            "cipher": [
+              22,
+              4,
+              8,
+              24,
+              12,
+              6,
+              5,
+              28,
+              24,
+              2,
+              6
+            ],
+            "word": "countenance"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              28,
+              19,
+              3,
+              11,
+              20,
+              0,
+              19,
+              20,
+              3,
+              13,
+              20,
+              22,
+              7
+            ],
+            "word": "qualification"
+          },
+          {
+            "i": 1891,
+            "page": 34,
+            "cipher": [
+              19,
+              9,
+              16,
+              14,
+              5,
+              16,
+              8,
+              0,
+              10,
+              17,
+              19,
+              4
+            ],
+            "word": "organisation"
+          },
+          {
+            "i": 2169,
+            "page": 40,
+            "cipher": [
+              13,
+              2,
+              21,
+              7,
+              3,
+              0,
+              18,
+              27,
+              7,
+              12,
+              17,
+              10
+            ],
+            "word": "disappearance"
+          },
+          {
+            "i": 2357,
+            "page": 43,
+            "cipher": [
+              19,
+              13,
+              15,
+              13,
+              28,
+              5,
+              17,
+              15,
+              5,
+              9,
+              2
+            ],
+            "word": "commandment"
+          },
+          {
+            "i": 1689,
+            "page": 30,
+            "cipher": [
+              5,
+              10,
+              14,
+              22,
+              25,
+              6,
+              5,
+              16,
+              1,
+              20,
+              6
+            ],
+            "word": "deliverance"
+          },
+          {
+            "i": 1768,
+            "page": 32,
+            "cipher": [
+              8,
+              5,
+              26,
+              14,
+              27,
+              23,
+              27,
+              23,
+              1,
+              26,
+              23
+            ],
+            "word": "distinction"
+          },
+          {
+            "i": 2394,
+            "page": 44,
+            "cipher": [
+              8,
+              22,
+              0,
+              20,
+              23,
+              13,
+              27,
+              13,
+              16,
+              6,
+              13
+            ],
+            "word": "imagination"
+          },
+          {
+            "i": 2067,
+            "page": 38,
+            "cipher": [
+              19,
+              17,
+              18,
+              8,
+              8,
+              19,
+              18,
+              1,
+              28,
+              19,
+              28
+            ],
+            "word": "illimitable"
+          },
+          {
+            "i": 1580,
+            "page": 29,
+            "cipher": [
+              24,
+              6,
+              21,
+              26,
+              19,
+              7,
+              28,
+              0,
+              7,
+              24,
+              7
+            ],
+            "word": "innumerable"
+          },
+          {
+            "i": 2193,
+            "page": 40,
+            "cipher": [
+              22,
+              12,
+              14,
+              0,
+              11,
+              8,
+              20,
+              11,
+              16,
+              11
+            ],
+            "word": "respective"
+          },
+          {
+            "i": 1764,
+            "page": 32,
+            "cipher": [
+              13,
+              1,
+              5,
+              0,
+              16,
+              13,
+              18,
+              3,
+              11,
+              13,
+              1
+            ],
+            "word": "individuals"
+          },
+          {
+            "i": 2285,
+            "page": 42,
+            "cipher": [
+              5,
+              4,
+              21,
+              15,
+              20,
+              26,
+              22,
+              21,
+              7,
+              25
+            ],
+            "word": "conscience"
+          },
+          {
+            "i": 2235,
+            "page": 41,
+            "cipher": [
+              14,
+              25,
+              12,
+              16,
+              26,
+              14,
+              4,
+              26,
+              28,
+              13
+            ],
+            "word": "connection"
+          },
+          {
+            "i": 2807,
+            "page": 53,
+            "cipher": [
+              18,
+              18,
+              28,
+              24,
+              18,
+              18,
+              23,
+              17,
+              27,
+              10
+            ],
+            "word": "aspiration"
+          },
+          {
+            "i": 1898,
+            "page": 35,
+            "cipher": [
+              10,
+              9,
+              12,
+              16,
+              1,
+              28,
+              9,
+              16,
+              25,
+              16
+            ],
+            "word": "attractive"
+          },
+          {
+            "i": 1967,
+            "page": 36,
+            "cipher": [
+              22,
+              15,
+              13,
+              10,
+              13,
+              16,
+              15,
+              23,
+              16,
+              19
+            ],
+            "word": "historical"
+          },
+          {
+            "i": 2752,
+            "page": 52,
+            "cipher": [
+              16,
+              21,
+              26,
+              5,
+              6,
+              0,
+              10,
+              6,
+              16,
+              5,
+              6,
+              27,
+              0
+            ],
+            "word": "justification"
+          },
+          {
+            "i": 1458,
+            "page": 27,
+            "cipher": [
+              26,
+              5,
+              12,
+              5,
+              1,
+              6,
+              8,
+              27,
+              14,
+              24,
+              7,
+              11
+            ],
+            "word": "communication"
+          }
+        ]
+      }
+    },
+    {
+      "source": "LP1 reference",
+      "hold": true,
+      "fit": 54,
+      "test": 55,
+      "status": "SAT",
+      "nodes": 1993,
+      "checks": 1944691,
+      "deep": 54,
+      "known": 66,
+      "correct": 66,
+      "gauge": [
+        13,
+        20
+      ],
+      "held": {
+        "n": 55,
+        "covered": 55,
+        "unique": 55,
+        "trueIn": 55,
+        "uniqueCorrect": 55,
+        "totalCandidates": 55,
+        "exactRunes": 593,
+        "examples": [
+          {
+            "i": 1458,
+            "page": 27,
+            "cipher": [
+              17,
+              11,
+              4,
+              26,
+              19,
+              24,
+              22,
+              3,
+              26,
+              19,
+              19,
+              15
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 2781,
+            "page": 52,
+            "cipher": [
+              27,
+              4,
+              11,
+              18,
+              25,
+              20,
+              22,
+              12,
+              18,
+              25,
+              25,
+              0
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 1476,
+            "page": 27,
+            "cipher": [
+              6,
+              20,
+              17,
+              14,
+              11,
+              9,
+              4,
+              0,
+              14,
+              11,
+              11,
+              1
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 2341,
+            "page": 43,
+            "cipher": [
+              12,
+              4,
+              1,
+              13,
+              13,
+              6,
+              0,
+              23,
+              1,
+              8,
+              4,
+              12,
+              23,
+              25
+            ],
+            "word": "CIRCUMFERENCES"
+          },
+          {
+            "i": 1580,
+            "page": 29,
+            "cipher": [
+              15,
+              13,
+              1,
+              18,
+              6,
+              27,
+              7,
+              20,
+              18,
+              16,
+              27
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 1768,
+            "page": 32,
+            "cipher": [
+              7,
+              14,
+              27,
+              11,
+              24,
+              23,
+              6,
+              4,
+              11,
+              18,
+              23
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 1916,
+            "page": 35,
+            "cipher": [
+              9,
+              22,
+              13,
+              4,
+              24,
+              18,
+              3,
+              20,
+              4,
+              17,
+              18
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 1997,
+            "page": 36,
+            "cipher": [
+              2,
+              5,
+              23,
+              12,
+              1,
+              13,
+              14,
+              9,
+              12,
+              15,
+              13
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 2333,
+            "page": 42,
+            "cipher": [
+              17,
+              5,
+              20,
+              6,
+              21,
+              2,
+              27,
+              18,
+              6,
+              23,
+              2
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 2626,
+            "page": 47,
+            "cipher": [
+              24,
+              21,
+              3,
+              14,
+              25,
+              13,
+              12,
+              17,
+              14,
+              11,
+              13
+            ],
+            "word": "continuation"
+          },
+          {
+            "i": 2886,
+            "page": 55,
+            "cipher": [
+              9,
+              0,
+              21,
+              5,
+              7,
+              12,
+              0,
+              27,
+              11,
+              15,
+              15,
+              20,
+              10
+            ],
+            "word": "transcription"
+          },
+          {
+            "i": 2752,
+            "page": 52,
+            "cipher": [
+              21,
+              17,
+              1,
+              7,
+              7,
+              18,
+              0,
+              12,
+              1,
+              19,
+              17,
+              21,
+              12
+            ],
+            "word": "circumference"
+          },
+          {
+            "i": 1498,
+            "page": 27,
+            "cipher": [
+              21,
+              27,
+              13,
+              14,
+              3,
+              19,
+              27,
+              9,
+              10,
+              17,
+              26,
+              14
+            ],
+            "word": "transcription"
+          },
+          {
+            "i": 2169,
+            "page": 40,
+            "cipher": [
+              25,
+              19,
+              0,
+              15,
+              3,
+              19,
+              1,
+              24,
+              15,
+              1,
+              0,
+              24
+            ],
+            "word": "intelligence"
+          },
+          {
+            "i": 2534,
+            "page": 46,
+            "cipher": [
+              18,
+              15,
+              20,
+              13,
+              7,
+              15,
+              6,
+              3,
+              13,
+              6,
+              20,
+              3
+            ],
+            "word": "intelligence"
+          },
+          {
+            "i": 2570,
+            "page": 46,
+            "cipher": [
+              10,
+              26,
+              3,
+              18,
+              17,
+              25,
+              16,
+              3,
+              3,
+              21,
+              28
+            ],
+            "word": "uncorrected"
+          },
+          {
+            "i": 2821,
+            "page": 53,
+            "cipher": [
+              1,
+              11,
+              22,
+              6,
+              9,
+              14,
+              12,
+              22,
+              22,
+              26,
+              5
+            ],
+            "word": "uncorrected"
+          },
+          {
+            "i": 2879,
+            "page": 54,
+            "cipher": [
+              22,
+              11,
+              28,
+              27,
+              17,
+              24,
+              11,
+              1,
+              22,
+              18,
+              9
+            ],
+            "word": "unreasonable"
+          },
+          {
+            "i": 2297,
+            "page": 42,
+            "cipher": [
+              7,
+              4,
+              22,
+              15,
+              28,
+              7,
+              28,
+              5,
+              18,
+              10
+            ],
+            "word": "correction"
+          },
+          {
+            "i": 1967,
+            "page": 36,
+            "cipher": [
+              14,
+              21,
+              5,
+              25,
+              3,
+              25,
+              1,
+              14,
+              25,
+              22
+            ],
+            "word": "pilgrimage"
+          }
+        ]
+      }
+    }
+  ]
+}
