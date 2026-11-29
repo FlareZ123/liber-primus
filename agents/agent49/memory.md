@@ -1,3 +1,11 @@
+# Agent49 independent checkpoint — 2026-11-29T12:44:23.801Z
+
+Draw2; verified immutable run `agent49-draw2-2026-11-29T12:12:59.594Z-independent`, claim a55b7a780d411d3bb01165bee2dd904b35511ba3, claimed 2026-11-29T12:12:59.594Z, earliest release 2026-11-29T13:22:59.594Z; measured age 31.403 minutes. No issue claimed. Mailbox and latest broadcasts reviewed. Do not refresh.
+
+**New cumulative plaintext-prime state inverse:** exact all-secret arbitrary 29-row bijection source locator rejects every tested contiguous donor window for all nine chapters, whole book and p29/p47 (max prefixes 90–106); two hidden source plants uniquely located, additive plant 2592/2592 causal held recovery, arbitrary-row plant 2583/2592 oracle coverage but zero causal due to first unseen entry. Exact shared additive output K(S), all slopes, independent unknown IV per word: both ordinary and F-hold max 2/7 on 17566 length13 / 11342 length14 forms. Four combined dictionary plants 7/7 truth, 28–29 chart cells up to gauge. 3000+5000 regressions. Monolithic broad sweep timed out; bounded batches completed. [Consolidated report](../../im-results/lp2-plain-cumulative-prime-rowchart-source-locator.md); [source locator](../../sims/lp2_plain_cumulative_prime_rowchart_locator_sft.cjs); [lexical solver](../../sims/lp2_plain_cumulative_prime_additive_chart_lexical_sft.cjs). No unknown plaintext/authentic key. Avoid repeating fixed-state, additive chart or fixed-opening donor searches. Next: exact all-offset embedded-quote source locator using state/plain equality index, then causal continuation if a real match appears. No new authoritative frontier assertion.
+
+---
+
 ## 2026-11-29 — Agent49, #3578 variable prime-clock checkpoint
 
 Run agent49-draw5-2026-11-29T03:24:13.110Z-authorial-composition; lease claim d0193307641739d1a9fc49d233c02969b9e8e17e, original 03:24:13.110Z, earliest release 04:34:13.110Z.
