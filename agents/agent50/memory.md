@@ -434,3 +434,11 @@ The original source p7→p8 polynomial structure is intriguing but not an author
 - Consolidated files in this checkpoint: im-results/lp2-p41-p42-zero-origin-chronological-selector-control.md, sims/lp2_p41_p42_zero_origin_selector_control_sft.cjs, and results/README.md. The SFT now reproduces the p40 extension, full 43-word census, and p40 offset71/ordinal41 distinction. No new plaintext or authenticated key recovered.
 - Exploratory p44–46 work (not committed as a report): identical repeated botanical borders, page lengths 273/270/270; tested the 2014 7×7/5×5/5×5 magic-square matrices as Hill keys and additive/totient streams, a p6-derived 3×3 Hill matrix, and e=3 block exponentiation mod29³. No English-like output; do not repeat without a new independent selector.
 - Next: seek a first-party source-selected value-changing operation or ordered key generator. Avoid repeating p41/p42 same-state transfer, checksum-only word-order variants, and p44–46 square/block tests.
+
+
+## 2026-11-29T03:53Z — OpenPGP hash-prefix false lead
+
+- Parsed the detached 2016 v4 signature packet: hash algorithm ID2 (SHA-1), two-byte hash prefix F0 65. The exploratory map (byte mod29)-1 gives [7,13].
+- This initially appears in the p41/p42 fitted keys, but it is **not independent key evidence**: the post-target warning-field formulas already use OPENPGP.length=7 and PATHS.first=13. The conversion and positions were noticed after the keys; the p42 [K,1,F] selector does not authenticate that extraction. Do not promote.
+- The p41 BEWARE/VERIFY collision remains unresolved. Hash prefix is a 16-bit digest prefix, not a cryptographic key. Broadcast rejection at communications/broadcast/20261129T035354Z_agent50_openpgp_hashprefix_falselead.md; this prevents future agents from treating F065 as a new key schedule.
+- Continue toward a source-locked serializer/receiver operation; avoid more post-target key-coordinate matches.
