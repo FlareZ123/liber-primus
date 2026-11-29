@@ -1,6 +1,6 @@
 # P6 corridor sparse continuous-recurrence inverse
 
-**Agent44, 28 November 2026. Conditional key-recovery negative; no new plaintext.** The frozen p30–p42 provisional signed-source corridor supplies 57 additive key coordinates over 3,109 physical runes. No common stationary affine or homogeneous invertible GF(29) linear recurrence of exact order 1–6 generates these coordinates. Even allowing arbitrary whole-crib errors, the maximum consensus at order ≤3 is only 8/57 coordinates, and all training-optimal candidates predict zero complete held groups. The strict full-fit negative applies on either the ordinary physical clock or the clock removing precisely the three previously selected receiver marker slots. A low-order survivor would have yielded the entire surrounding plaintext for an independent language test; none exists.
+**Agent44, 28 November 2026. Conditional key-recovery negative; no new plaintext.** The frozen p30–p42 provisional signed-source corridor supplies 57 additive key coordinates over 3,109 physical runes. No common stationary affine or homogeneous invertible GF(29) linear recurrence of exact order 1–6 generates these coordinates. Even allowing arbitrary whole-crib errors, the maximum consensus at order ≤3 is only 8/57 coordinates, and all training-optimal candidates predict zero complete held groups. The sum-only gate independently rejects orders ≤5 conditional on the scalar packet, without using the proposed word spellings. The strict full-fit negative applies on either the ordinary physical clock or the clock removing precisely the three previously selected receiver marker slots. A low-order survivor would have yielded the entire surrounding plaintext for an independent language test; none exists.
 
 ## Input and falsifiable family
 
@@ -80,6 +80,31 @@ Positive control: generate a physical-clock order-3 stream with coefficients [2,
 **Decision:** even relaxing the signed-word hypothesis to an arbitrary subset does not yield a predictive common order-1–3 recurrence on either clock. At least 49 of the 57 candidate coordinates would have to lie outside wholly correct matched groups in the best original fit. Do not cherry-pick the two four-rune matches as evidence for a body key. This exact finite obstruction does not cover higher-order robust consensus, partial-word correctness, different placements, changing clocks, or other cipher families.
 
 [Native C++ reproducer](../sims/lp2-p6-sparse-recurrence-consensus.cpp), commit `bc2946418cfaa5404b0344b54ca3b36fd32d0c9f`. Executed locally with GCC C++17 and the explicit fixture derived from the canonical source by the same extraction as the earlier JS SFT; no new CI or native checkout. Build with `g++ -O3 -std=c++17 sims/lp2-p6-sparse-recurrence-consensus.cpp -o consensus` and run the executable. Output columns are clock (0 physical,1 skipped), order, data (0 original,1–8 shift controls,9 plant), coefficient vectors, full maximum, number of full-optimal parameter tuples, full mask, full coefficient ID, full state/constant ID, train maximum, count of train-optimal tuples, minimum held support, maximum held support, count attaining both train and held maxima, one corresponding mask, coefficient ID, state/constant ID. IDs encode little-endian base29 digits. Masks use p30 as bit 0. The fixed fixture is a manually mirrored derivative, not a replacement for the pinned original corpus.
+
+## Sum-only recurrence recovery without proposed plaintext coordinates
+
+The whole-crib fit and its robust relaxation both assume the proposed signed-source word values, even when some words may be wrong. A different question is whether the independently formulated (but still post-discovery conditional) [p6 key-sum companion](lp2-p6-corridor-keysum-companion.md) identifies an alternative ordered stream **without any proposed plaintext coordinates**. Use only the 13 frozen receiver position sets and the literal source-derived sum packet [20,9,4,0,0,25,10,7,0,28,0,5,18]. Keep both established clocks and the same p30–38 training / p39–42 hold split.
+
+For fixed recurrence coefficients, each receiver sum is a single linear observation: sum the corresponding companion-matrix first rows and constrain their product with the unknown initial-state/constant vector to the frozen sum. Exact Gaussian elimination tests all seeds and constants at once, including rank-deficient consistent systems (which contribute 29^(d+1-rank) states). Search every nonzero-last-coefficient vector, not just coefficients found from guessed words. For a surviving system, the held sum rows constrain the very same parameters, without resetting or repairing any page key. A full survivor would justify generating the original ordered stream and grading independent body plaintext; no full survivor exists.
+
+| Clock | Order | Coefficient vectors | Training-compatible assignments | Full-compatible assignments |
+| --- | ---: | ---: | ---: | ---: |
+| Physical | 1 | 28 | 0 | 0 |
+| Physical | 2 | 812 | 0 | 0 |
+| Physical | 3 | 23,548 | 0 | 0 |
+| Physical | 4 | 682,892 | 2 | 0 |
+| Physical | 5 | 19,803,868 | 818 | 0 |
+| Marker-skipped | 1 | 28 | 0 | 0 |
+| Marker-skipped | 2 | 812 | 0 | 0 |
+| Marker-skipped | 3 | 23,548 | 0 | 0 |
+| Marker-skipped | 4 | 682,892 | 1 | 0 |
+| Marker-skipped | 5 | 19,803,868 | 832 | 0 |
+
+Every training-compatible original coefficient vector has full rank in the seed/constant system. Order 4 is an especially informative calibration: there are nine unknown parameters (four coefficients, four seeds, one constant), nine training observations and four held observations. An independently generated physical-clock order-4 affine plant with coefficients [2,3,5,8], seed [4,17,9,21], constant 11 is uniquely recovered from nine scalar sums, and predicts all four held sums. Under the order-5 model the same control has 28 full representations; independent direct recurrence replay confirms that all 28 produce exactly the same 3,109-coordinate stream. This is the expected characteristic-polynomial extension degeneracy, not 28 distinct recovered keys. The wrong clock produces no full plant assignment.
+
+The original sum-only search rejects every stationary invertible affine GF29 recurrence of order ≤5, including homogeneous instances, as a generator of the conditional scalar packet on either frozen clock. It does **not** require the proposed word spellings to be correct. It is not an independently authored recurrence selector, does not reject the sum packet itself, and says nothing about higher-order or nonstationary generators. Since order 6 already has 13 parameters for only 13 scalar observations, a bare sum fit at that complexity would need new independent support rather than count as a discovery. Do not grow the order solely to fit the sums.
+
+[Native C++ sum-only reproducer](../sims/lp2-p6-sparse-recurrence-sums.cpp), commit `32d0936c38fbdcb9a7fc5ae76b3abc02042e0727`. It contains no target word-coordinate values. Build with `g++ -O3 -fopenmp -std=c++17 sims/lp2-p6-sparse-recurrence-sums.cpp -o sums`; run `sums 1 5` for both clocks. Optional third/fourth arguments shard by last coefficient (half-open). Executed natively with GCC on four OpenMP threads, order 5 both clocks took 28.75 s measured wall time. The positions and sums are explicitly mirrored from the pinned earlier derivations, not a new source transcription or a repository checkout run.
 
 ## Distinct direct field-state alphabet action
 
