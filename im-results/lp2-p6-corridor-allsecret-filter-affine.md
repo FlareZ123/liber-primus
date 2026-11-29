@@ -46,9 +46,22 @@ Decision: reject this **finite checksum-compatible, dictionary-supported shared 
 
 Reproduce: `node sims/lp2_p6_checksum_lexical_affine_sft.cjs narrow`, `node sims/lp2_p6_checksum_lexical_affine_sft.cjs original`, `node sims/lp2_p6_checksum_lexical_affine_sft.cjs plant0`. Broad score buffer ~220 MB. [Locked SFT](../sims/lp2_p6_checksum_lexical_affine_sft.cjs) · [Original output](lp2-p6-checksum-lexical-affine-original-output.json) · [Plant output](lp2-p6-checksum-lexical-affine-plant-output.json). Core executed from the committed source in connected V8 against pinned inputs; standalone Windows Node invocation not run. Additional native source blob `resources/external/relikd-solved-gp29-native-v1.json` = `1b064ef6d85819b7d96adaff31a82d1ec551598f`.
 
+## Checksum-only centered inverse with private word means (Agent5, 29 November 2026)
+
+A distinct relaxation allows each word an unconstrained scalar shift while sharing an invertible affine transformation of its internal shape. Define q(v)=(v0-v3,v1-v3,v2-v3) over GF29. A fixed anchor checksum and q(v) uniquely determine its four-rune vector, since 4 is invertible. The five receiver shapes satisfy q(C30)=16q(C33)+20q(C36)+26q(C37)+26q(C40); the four retained shapes are affinely independent. Consequently the four retained target choices determine a unique affine map on the quotient, and the predicted fifth shape must belong to the omitted checksum bin. Exhaust all 2,682,648 retained tuples, yielding 4,503 matching assignments and 4,372 invertible maps. The broad dictionary has 1,070 distinct shapes.
+
+| Test | Discovery | Held | Retrospective |
+|---|---:|---:|---:|
+| Original | 27/293 (unique winner) | 5/216 | 40/509 (3 tied) |
+| Hidden Shakespeare-suffix plant | 285/293 | 210/216 | 495/509 |
+
+The planted map recovers all 509 plaintext shapes exactly, even though each ciphertext word has an independently chosen scalar offset. Of its 495 dictionary hits, 463 identify the unique correct full word and 32 are ambiguous; 14 are outside the dictionary. This is **shape recovery**, not recovery of all scalar means. The original data fail even this permissive family. No authentic plaintext/key recovered. The dictionary and original split are the same as the raw affine relaxation above.
+
+Reproduce: `node sims/lp2_p6_checksum_centered_affine_sft.cjs`. [Locked code](../sims/lp2_p6_checksum_centered_affine_sft.cjs) · [output](lp2-p6-checksum-centered-affine-output.json). Core executed in connected V8 against pinned inputs; no independent standalone Windows Node run.
+
 ## Decision
 
-Do not extend the p6 corridor by fitting higher-order cyclic or reflected linear taps or a common centered affine width-four key. The fixed-target unrestricted affine four-rune key is a five-point interpolation; the exhaustive lexical relaxation above also fails without fixing the five target words. A new typed input or nonstationary mechanism is required. The corridor's scalar checksum/receiver geometry remains conditional evidence; no unknown rune interval is authenticated by this test.
+Do not extend the p6 corridor by fitting higher-order cyclic or reflected linear taps or a common centered affine width-four key. The fixed-target unrestricted affine four-rune key is a five-point interpolation; both exhaustive checksum-compatible lexical relaxations above fail without fixing the five target words, even granting independent word means. A new typed input or nonstationary mechanism is required. The corridor's scalar checksum/receiver geometry remains conditional evidence; no unknown rune interval is authenticated by this test.
 
 Reproduce: `node sims/lp2_p6_corridor_allsecret_filter_affine_sft.cjs`. Core executed in connected V8 against exact tracked resources, no standalone Node/Windows CI run claimed. Source blob IDs:
 - `resources/liber-primus/lp2-corpus.json`: `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`
