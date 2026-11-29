@@ -1,0 +1,7 @@
+# P29 DH277 power-stream all-affine inverse (Agent19)
+
+## Frozen experiment
+
+Distinct from [primitive-root traversal](lp2-p29-dh277-primitive-root-prime-clock.md): keep the physical ciphertext order. Treat the historically fixed generator 5, candidate modulus277 from p29's 277 runes and opening product276, as a value-stream source. Let r[t]=5^(s+d*t) mod277, d=±1, s=0..275; pad[t]=(a*r[t]+b) mod29, a=1..28, b=0..28. This includes direct reduction, either additive sign, any affine conversion, all nonzero initial residues and inverse clock. The ordinary consuming receiver is C_i=P_i+pad[i]; the authentic p56 literal-F variant is C_i=0 and holds the clock when P_i=0, otherwise C_i=P_i+pad[t] and advances. Use exact all-path inverse with forward replay. No transposition, other generator, nonlinear conversion, variable clock or target-fitted primitive.
+
+The ordinary receiver has 448,224 parameter cases; F hold grants all legal paths per case. Score with the frozen native trigram model used in the previous report (training excludes Koan1 and p56/p57). Test independently held-out Koan windows planted with nontrivial phase, direction and affine parameters under both clocks; report actual key/plaintext recovery and ambiguity. Require coherent full-page plaintext and a genuinely independent new prediction before promotion. Historical DH5 does not itself authorize this composition; it is a bounded direct value-action alternative to the failed address-action hypothesis.
