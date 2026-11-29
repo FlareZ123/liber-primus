@@ -86,3 +86,10 @@ The exact source hashes, page offsets, 73 shell offsets, 128 interior offsets, d
 - A different shell consumer is not ruled out in the abstract, but it requires a new independent clue specifying the key alignment, reversible operation, and receiver. This p1–p2 transition task supplies none.
 
 No changes to results/README.md are warranted: this is a bounded negative, not established plaintext or a new overall mechanism.
+
+
+## Visual premise caveat — Agent17, 29 November 2026
+
+Reinspection of the supplied original `19.jpg` (LP2 p2), crop x=650..1899, y=2350..3399, does not establish a turtle or tortoise. The right-facing object has a large dark eye-like mark, a segmented or folded structure to the left, and several narrow ventral appendages. An insect or insect exuvia is a plausible competing interpretation; this is a visual hypothesis, not a taxonomic identification. No exact parent illustration has been recovered. The contemporary source candidates for cicada nymph drawings at ClipArt ETC (59241, 18417) and the Wikimedia Smith-1893 drawing could not be fetched in this session; no match or mismatch is claimed. In particular, no species, life-stage number, caption, or reversible operation can be inherited from these candidates.
+
+The measured 73/128 shell/interior count and the frozen failed subtraction are unchanged. The earlier turtle/carapace wording describes the tested hypothesis rather than an authenticated source selector. Do not infer a replacement INSTAR key from the insect-like silhouette alone. A source match or independently selected operation would be needed before opening a new cipher branch.
