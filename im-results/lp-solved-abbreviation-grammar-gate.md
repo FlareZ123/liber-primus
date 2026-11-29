@@ -50,3 +50,26 @@ No LP2 unknown ciphertext scored or key fitted. No authentic new expansion or pl
 ## Reproduce
 
 `node sims/lp_solved_abbreviation_grammar_gate_sft.cjs` — pure CommonJS with exact source-file reads. [SFT](../sims/lp_solved_abbreviation_grammar_gate_sft.cjs). Core executed in connected JavaScript against repository inputs, standalone wrapper not independently run. Inputs: `resources/transcriptions/liber_primus_master.txt`, `resources/external/relikd-solved-gp29-native-v1.json`, `resources/liber-primus/lp1-plaintext-reference.txt`, `resources/liber-primus/lp2-corpus.json`.
+
+## Source-native morphological unit versus ordinary glyph serialization (Director #3574)
+
+The previous abbreviation gate already established no extra compression or expansion over 739 authentic solved groups; the distinct question here is whether the author visibly selects a **subword boundary** even when the GP tape is unchanged. The historical GP chart has Rune/Letter/Value rows, no morpheme or stem field. We reuse the aligned authentic records and exact known cipher replay above rather than train a tokenizer. Match independently attested standalone bases in the nine solved sections against a bounded ordinary affix list (stored in SFT); also charge every two-part compound with both parts independently attested and at least two Latin letters each. This is an inventory of candidate morphology, not an assumption that all matching substrings are semantic units.
+
+There are 12 literal affix/base candidates, all exactly concatenative in native GP, and 6 independently attested two-part compounds, all exactly concatenative. However the same test licenses spurious AND=AN+D, ONLY=ON+LY and DOOR=DO+OR: concatenation is evidence of ordinary orthography, not selection of a morph. Three genuine rewrite examples have standalone bases: REALITY→REALITIES, CONSUME→CONSUMING, PRESERVE→PRESERVING. They require ordinary Latin spelling changes, not a fixed append-only GP suffix; the chart gives no morph rewrite/state rule.
+
+A deliberately conservative subset (six unambiguous inflections, two compound/pronominal forms) illustrates exact boundary ambiguity:
+
+| Printed group | Independently attested base/components | Occurrences | GP split lengths |
+|---|---|---:|---:|
+| GOING | GO + ING | 1 | 2+1 |
+| BEING | BE + ING | 2 | 2+1 |
+| FOLLOWING | FOLLOW + ING | 1 | 6+1 |
+| EXPLAINED | EXPLAIN + ED | 1 | 7+2 |
+| STUDENTS | STUDENT + S | 1 | 7+1 |
+| CIRCUMFERENCES | CIRCUMFERENCE + S | 1 | 13+1 |
+| WITHIN | WITH + IN | 6 | 3+2 |
+| YOURSELF | YOUR + SELF | 3 | 4+4 |
+
+Every listed form is a single printed rune group; none displays an internal delimiter. In the ordinary source-native GP representation, treating it as one unit or splitting at the given boundary yields exactly the same glyph tape. Even if we require a consistent choice for every occurrence of each form, 256 distinct segmentation grammars agree with the actual solved source; allowing per-occurrence choices gives 65536. This is a constructive ambiguity in the segmentation, not ciphertext ambiguity or evidence any of those grammars was used. LP1 singular CIRCUMFERENCE and LP2 p57 plural CIRCUMFERENCES form an especially useful independent morphological attestation, but the prior [native long-word holdout](lp2-p7-morph-native-heldout-sharedq-gate.md) already exploits the ordinary plural rule; it does not identify a separate cipher event. No new compression, native split delimiter or independently source-selected deterministic morph tokenizer is established. Thus no original LP2 fragment decoder or altered state clock is licensed, and no unknown target is scored. The missing operand is an author-visible rule specifying which morpheme split determines an encryption event (and how stem rewrites/reassembly are transmitted), not a larger contemporary dictionary.
+
+[Source-only SFT](../sims/lp_solved_morpheme_boundary_ambiguity_sft.cjs) · [Executed JSON](lp-solved-morpheme-boundary-ambiguity.json). Core executed under connected V8 on pinned inputs; Node wrapper not separately executed.

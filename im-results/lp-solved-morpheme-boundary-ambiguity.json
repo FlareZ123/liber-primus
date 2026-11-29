@@ -1,0 +1,719 @@
+{
+  "total": 739,
+  "types": 270,
+  "affix": [
+    {
+      "word": "AND",
+      "stem": "AN",
+      "affix": "D",
+      "side": "suffix",
+      "occ": 15,
+      "stable": true,
+      "baseSections": [
+        "WELCOME",
+        "KOAN1",
+        "LOSS OF DIVINITY",
+        "AN INSTRUCTION",
+        "AN END"
+      ],
+      "derivedSections": [
+        "WELCOME",
+        "KOAN1",
+        "LOSS OF DIVINITY",
+        "KOAN2",
+        "PARABLE"
+      ]
+    },
+    {
+      "word": "ONLY",
+      "stem": "ON",
+      "affix": "LY",
+      "side": "suffix",
+      "occ": 3,
+      "stable": true,
+      "baseSections": [
+        "AN INSTRUCTION"
+      ],
+      "derivedSections": [
+        "WELCOME",
+        "KOAN1"
+      ]
+    },
+    {
+      "word": "GOING",
+      "stem": "GO",
+      "affix": "ING",
+      "side": "suffix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "KOAN1"
+      ],
+      "derivedSections": [
+        "WELCOME"
+      ]
+    },
+    {
+      "word": "BEING",
+      "stem": "BE",
+      "affix": "ING",
+      "side": "suffix",
+      "occ": 2,
+      "stable": true,
+      "baseSections": [
+        "WARNING",
+        "SOME WISDOM",
+        "LOSS OF DIVINITY"
+      ],
+      "derivedSections": [
+        "WELCOME",
+        "KOAN1"
+      ]
+    },
+    {
+      "word": "UNTO",
+      "stem": "TO",
+      "affix": "UN",
+      "side": "prefix",
+      "occ": 2,
+      "stable": true,
+      "baseSections": [
+        "WARNING",
+        "WELCOME",
+        "KOAN1",
+        "LOSS OF DIVINITY",
+        "KOAN2",
+        "AN END",
+        "PARABLE"
+      ],
+      "derivedSections": [
+        "WELCOME"
+      ]
+    },
+    {
+      "word": "BECAUSE",
+      "stem": "CAUSE",
+      "affix": "BE",
+      "side": "prefix",
+      "occ": 2,
+      "stable": true,
+      "baseSections": [
+        "LOSS OF DIVINITY"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "FOLLOWING",
+      "stem": "FOLLOW",
+      "affix": "ING",
+      "side": "suffix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "LOSS OF DIVINITY",
+        "AN INSTRUCTION"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "BELONG",
+      "stem": "LONG",
+      "affix": "BE",
+      "side": "prefix",
+      "occ": 3,
+      "stable": true,
+      "baseSections": [
+        "KOAN1"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "BECOME",
+      "stem": "COME",
+      "affix": "BE",
+      "side": "prefix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "KOAN1"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "EXPLAINED",
+      "stem": "EXPLAIN",
+      "affix": "ED",
+      "side": "suffix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "KOAN2"
+      ],
+      "derivedSections": [
+        "KOAN2"
+      ]
+    },
+    {
+      "word": "STUDENTS",
+      "stem": "STUDENT",
+      "affix": "S",
+      "side": "suffix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "KOAN1",
+        "KOAN2"
+      ],
+      "derivedSections": [
+        "KOAN2"
+      ]
+    },
+    {
+      "word": "CIRCUMFERENCES",
+      "stem": "CIRCUMFERENCE",
+      "affix": "S",
+      "side": "suffix",
+      "occ": 1,
+      "stable": true,
+      "baseSections": [
+        "LOSS OF DIVINITY",
+        "KOAN2"
+      ],
+      "derivedSections": [
+        "PARABLE"
+      ]
+    }
+  ],
+  "comp": [
+    {
+      "word": "WITHIN",
+      "a": "WITH",
+      "b": "IN",
+      "stable": true,
+      "occ": 6,
+      "sections": [
+        "WARNING",
+        "WELCOME",
+        "LOSS OF DIVINITY",
+        "AN END",
+        "PARABLE"
+      ]
+    },
+    {
+      "word": "YOURSELF",
+      "a": "YOUR",
+      "b": "SELF",
+      "stable": true,
+      "occ": 3,
+      "sections": [
+        "WELCOME",
+        "AN INSTRUCTION"
+      ]
+    },
+    {
+      "word": "DOOR",
+      "a": "DO",
+      "b": "OR",
+      "stable": true,
+      "occ": 1,
+      "sections": [
+        "KOAN1"
+      ]
+    },
+    {
+      "word": "BECAUSE",
+      "a": "BE",
+      "b": "CAUSE",
+      "stable": true,
+      "occ": 2,
+      "sections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "BELONG",
+      "a": "BE",
+      "b": "LONG",
+      "stable": true,
+      "occ": 3,
+      "sections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "BECOME",
+      "a": "BE",
+      "b": "COME",
+      "stable": true,
+      "occ": 1,
+      "sections": [
+        "LOSS OF DIVINITY"
+      ]
+    }
+  ],
+  "rewrite": [
+    {
+      "word": "REALITIES",
+      "base": "REALITY",
+      "rule": "Y→IES",
+      "occ": 1,
+      "baseSections": [
+        "WELCOME",
+        "LOSS OF DIVINITY"
+      ],
+      "derivedSections": [
+        "WELCOME"
+      ]
+    },
+    {
+      "word": "CONSUMING",
+      "base": "CONSUME",
+      "rule": "drop E + ING",
+      "occ": 1,
+      "baseSections": [
+        "LOSS OF DIVINITY"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    },
+    {
+      "word": "PRESERVING",
+      "base": "PRESERVE",
+      "rule": "drop E + ING",
+      "occ": 1,
+      "baseSections": [
+        "LOSS OF DIVINITY"
+      ],
+      "derivedSections": [
+        "LOSS OF DIVINITY"
+      ]
+    }
+  ],
+  "conservative": {
+    "witnesses": [
+      {
+        "word": "GOING",
+        "parts": [
+          "GO",
+          "ING"
+        ],
+        "left": [
+          6,
+          3
+        ],
+        "right": [
+          21
+        ],
+        "occ": [
+          {
+            "section": "WELCOME",
+            "j": 89,
+            "gp": [
+              6,
+              3,
+              21
+            ]
+          }
+        ],
+        "leftSections": [
+          "KOAN1"
+        ]
+      },
+      {
+        "word": "BEING",
+        "parts": [
+          "BE",
+          "ING"
+        ],
+        "left": [
+          17,
+          18
+        ],
+        "right": [
+          21
+        ],
+        "occ": [
+          {
+            "section": "WELCOME",
+            "j": 99,
+            "gp": [
+              17,
+              18,
+              21
+            ]
+          },
+          {
+            "section": "KOAN1",
+            "j": 107,
+            "gp": [
+              17,
+              18,
+              21
+            ]
+          }
+        ],
+        "leftSections": [
+          "WARNING",
+          "SOME WISDOM",
+          "LOSS OF DIVINITY"
+        ]
+      },
+      {
+        "word": "FOLLOWING",
+        "parts": [
+          "FOLLOW",
+          "ING"
+        ],
+        "left": [
+          0,
+          3,
+          20,
+          20,
+          3,
+          7
+        ],
+        "right": [
+          21
+        ],
+        "occ": [
+          {
+            "section": "LOSS OF DIVINITY",
+            "j": 24,
+            "gp": [
+              0,
+              3,
+              20,
+              20,
+              3,
+              7,
+              21
+            ]
+          }
+        ],
+        "leftSections": [
+          "LOSS OF DIVINITY",
+          "AN INSTRUCTION"
+        ]
+      },
+      {
+        "word": "EXPLAINED",
+        "parts": [
+          "EXPLAIN",
+          "ED"
+        ],
+        "left": [
+          18,
+          14,
+          13,
+          20,
+          24,
+          10,
+          9
+        ],
+        "right": [
+          18,
+          23
+        ],
+        "occ": [
+          {
+            "section": "KOAN2",
+            "j": 7,
+            "gp": [
+              18,
+              14,
+              13,
+              20,
+              24,
+              10,
+              9,
+              18,
+              23
+            ]
+          }
+        ],
+        "leftSections": [
+          "KOAN2"
+        ]
+      },
+      {
+        "word": "STUDENTS",
+        "parts": [
+          "STUDENT",
+          "S"
+        ],
+        "left": [
+          15,
+          16,
+          1,
+          23,
+          18,
+          9,
+          16
+        ],
+        "right": [
+          15
+        ],
+        "occ": [
+          {
+            "section": "KOAN2",
+            "j": 84,
+            "gp": [
+              15,
+              16,
+              1,
+              23,
+              18,
+              9,
+              16,
+              15
+            ]
+          }
+        ],
+        "leftSections": [
+          "KOAN1",
+          "KOAN2"
+        ]
+      },
+      {
+        "word": "CIRCUMFERENCES",
+        "parts": [
+          "CIRCUMFERENCE",
+          "S"
+        ],
+        "left": [
+          5,
+          10,
+          4,
+          5,
+          1,
+          19,
+          0,
+          18,
+          4,
+          18,
+          9,
+          5,
+          18
+        ],
+        "right": [
+          15
+        ],
+        "occ": [
+          {
+            "section": "PARABLE",
+            "j": 13,
+            "gp": [
+              5,
+              10,
+              4,
+              5,
+              1,
+              19,
+              0,
+              18,
+              4,
+              18,
+              9,
+              5,
+              18,
+              15
+            ]
+          }
+        ],
+        "leftSections": [
+          "LOSS OF DIVINITY",
+          "KOAN2"
+        ]
+      },
+      {
+        "word": "WITHIN",
+        "parts": [
+          "WITH",
+          "IN"
+        ],
+        "left": [
+          7,
+          10,
+          2
+        ],
+        "right": [
+          10,
+          9
+        ],
+        "occ": [
+          {
+            "section": "WARNING",
+            "j": 34,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          },
+          {
+            "section": "WELCOME",
+            "j": 76,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          },
+          {
+            "section": "WELCOME",
+            "j": 90,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          },
+          {
+            "section": "LOSS OF DIVINITY",
+            "j": 27,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          },
+          {
+            "section": "AN END",
+            "j": 2,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          },
+          {
+            "section": "PARABLE",
+            "j": 17,
+            "gp": [
+              7,
+              10,
+              2,
+              10,
+              9
+            ]
+          }
+        ],
+        "leftSections": [
+          "KOAN1"
+        ]
+      },
+      {
+        "word": "YOURSELF",
+        "parts": [
+          "YOUR",
+          "SELF"
+        ],
+        "left": [
+          26,
+          3,
+          1,
+          4
+        ],
+        "right": [
+          15,
+          18,
+          20,
+          0
+        ],
+        "occ": [
+          {
+            "section": "WELCOME",
+            "j": 101,
+            "gp": [
+              26,
+              3,
+              1,
+              4,
+              15,
+              18,
+              20,
+              0
+            ]
+          },
+          {
+            "section": "WELCOME",
+            "j": 107,
+            "gp": [
+              26,
+              3,
+              1,
+              4,
+              15,
+              18,
+              20,
+              0
+            ]
+          },
+          {
+            "section": "AN INSTRUCTION",
+            "j": 8,
+            "gp": [
+              26,
+              3,
+              1,
+              4,
+              15,
+              18,
+              20,
+              0
+            ]
+          }
+        ],
+        "leftSections": [
+          "WARNING",
+          "WELCOME",
+          "KOAN1",
+          "LOSS OF DIVINITY",
+          "KOAN2",
+          "AN INSTRUCTION"
+        ]
+      }
+    ],
+    "types": 8,
+    "occurrences": 16,
+    "consistentTypeGrammars": "256",
+    "independentOccurrenceSegmentations": "65536"
+  },
+  "inputs": [
+    {
+      "path": "resources/transcriptions/liber_primus_master.txt",
+      "sha": "ba553b1d43bc491a1bab66ebd02534249263ae90"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "resources/liber-primus/lp1-plaintext-reference.txt",
+      "sha": "8ed037a6ddeef2b20a10bd6a84830e7cf9f43f7d"
+    },
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    }
+  ]
+}

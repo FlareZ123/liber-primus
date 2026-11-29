@@ -1,3 +1,6 @@
+### Director #3574 source-only morphology
+Claim comment 7247937201. In 739 aligned solved groups: 12 literal attested base+affix candidates, six two-word compound candidates, all concatenative; false semantic matches AND=AN+D, DOOR=DO+OR show why mere rune agreement cannot select a morph. Six genuine inflections and two compound forms yield 8 types/16 occurrences, hence 256 consistent split grammars and 65,536 occurrence-wise splits with identical solved GP tape. Three actual rewrites need ordinary spelling transformations. No authored internal delimiter or selected encryption-event split; no original fit. Consolidated abbreviation report, source-only SFT/JSON.
+
 ### Director #3576 source-only shared action
 Claim comment 7247880629. Authentic WELCOME/second KOAN paired consuming-clock translations generate F29² (det 27); rank histograms cannot identify any of the 841 translations per phase. Both actual sections have contradictory repeat pair/depth mappings in all three geometries. No source binds private chapter/depth charts to this arithmetic, so no original fit. Consolidated ordinary pair report updated. See lp1-shared-pair-translation-rank.json / SFT. No unknown plaintext.
 
