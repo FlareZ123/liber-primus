@@ -96,7 +96,31 @@ function run(j,native){
     assert.equal(s.status,'SAT');assert(s.states.some(t=>enc(t)===enc(q)));
     control.push({w,k,length:plain.length,end:s.end,max:s.max});
   }
-  return {local,paths,anchors,originalPairCount:pairs.length,results,control};
+  // Exact all-width identity-feedback certificate.
+  const p27=pages.find(p=>p.page===27).indices;
+  assert.deepEqual(p27.slice(83,91),[3,3,5,24,18,26,18,18]);
+  const allWidth=[];
+  for(let w=1;w<=3;w++){
+    const contradictions=[];
+    for(const p of pages){
+      const a=p.indices.findIndex((x,i)=>i>0&&x!==0&&x===p.indices[i-1]);
+      if(a<0)continue;
+      const r=support(p.indices,a,p.indices.length-1,w);
+      assert(r.status!=='UNKNOWN');
+      if(r.status==='UNSAT')contradictions.push({page:p.page,a,at:r.at,max:r.max});
+    }
+    assert(contradictions.length>0);
+    allWidth.push({w,contradictions});
+  }
+  for(let w=4;w<=8;w++){
+    const r=support(p27,84,90,w);
+    assert.equal(r.status,'UNSAT');allWidth.push({w,witness:{page:27,a:84,b:90,...r}});
+  }
+  // Width >=8: initial marked block of 7 original k's (plus any extra copies)
+  // survives the six transitions. Rotation moves a whole leading equal run;
+  // acceptance removes at most one marked k. Extra copies can never be observed
+  // by the choice of first distinct key or the homogeneity test. Compress to w=8.
+  return {local,paths,anchors,originalPairCount:pairs.length,results,control,allWidth};
 }
 module.exports={send,inverse,support,run};
 if(require.main===module){
