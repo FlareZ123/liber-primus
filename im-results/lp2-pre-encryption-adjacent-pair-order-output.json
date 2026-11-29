@@ -1,0 +1,2791 @@
+{
+  "sourceBlobs": {
+    "resources/liber-primus/lp2-corpus.json": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "resources/transcriptions/liber_primus_master.txt": "ba553b1d43bc491a1bab66ebd02534249263ae90",
+    "resources/external/relikd-solved-gp29-native-v1.json": "1b064ef6d85819b7d96adaff31a82d1ec551598f",
+    "resources/transcriptions/lp2-image-corrected.txt": "f7b534a33edeb212d427329798438325307463d7",
+    "resources/control/gibran_prophet_58585.txt": "df260a07d56bf5998d40a6360b6132c35c252d10",
+    "resources/control/shakespeare_first300k.txt": "94c677ad9dd50771c6670e0c4e4dad9052b46d85",
+    "resources/control/emerson_essays_2944.txt": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+  },
+  "original": {
+    "n": 12956,
+    "groups": 2896,
+    "inside": 63,
+    "seam": 23,
+    "total": 86
+  },
+  "checks": 640,
+  "replays": {
+    "welcome": 515,
+    "p56": 85
+  },
+  "solved": [
+    {
+      "name": "0_warning",
+      "divinity": {
+        "base": {
+          "n": 184,
+          "groups": 45,
+          "inside": 3,
+          "seam": 0,
+          "total": 3
+        },
+        "draws": 181,
+        "distinct": 22,
+        "strict": 9,
+        "ties": 13,
+        "greedy": {
+          "n": 184,
+          "groups": 45,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "greedySwaps": 2,
+        "example": {
+          "startClock": 17,
+          "previous": 12,
+          "orders": [
+            {
+              "plain": [
+                [
+                  0,
+                  4,
+                  3,
+                  19
+                ],
+                [
+                  2,
+                  10,
+                  15
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  14,
+                  4,
+                  0
+                ],
+                [
+                  11,
+                  20,
+                  2
+                ]
+              ],
+              "endClock": 23,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  2,
+                  10,
+                  15
+                ],
+                [
+                  0,
+                  4,
+                  3,
+                  19
+                ]
+              ],
+              "cipher": [
+                [
+                  12,
+                  11,
+                  25
+                ],
+                [
+                  0,
+                  13,
+                  13,
+                  6
+                ]
+              ],
+              "endClock": 23,
+              "cost": 2
+            }
+          ]
+        },
+        "optimal": {
+          "n": 184,
+          "groups": 45,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "minInside": 1,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 12,
+        "minimumWorstCaseOrderBits": 10,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 184,
+          "groups": 45,
+          "inside": 2,
+          "seam": 5,
+          "total": 7
+        },
+        "draws": 181,
+        "distinct": 22,
+        "strict": 12,
+        "ties": 10,
+        "greedy": {
+          "n": 184,
+          "groups": 45,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "greedySwaps": 6,
+        "example": {
+          "startClock": 58,
+          "previous": 25,
+          "orders": [
+            {
+              "plain": [
+                [
+                  5,
+                  9,
+                  3,
+                  7,
+                  20,
+                  18,
+                  23,
+                  6,
+                  18
+                ],
+                [
+                  0,
+                  10,
+                  9,
+                  23
+                ]
+              ],
+              "cipher": [
+                [
+                  20,
+                  28,
+                  24,
+                  9,
+                  7,
+                  9,
+                  16,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  27,
+                  7,
+                  23
+                ]
+              ],
+              "endClock": 70,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  0,
+                  10,
+                  9,
+                  23
+                ],
+                [
+                  5,
+                  9,
+                  3,
+                  7,
+                  20,
+                  18,
+                  23,
+                  6,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  25,
+                  28,
+                  15
+                ],
+                [
+                  7,
+                  25,
+                  23,
+                  0,
+                  17,
+                  0,
+                  11,
+                  4,
+                  18
+                ]
+              ],
+              "endClock": 70,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 184,
+          "groups": 45,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "minInside": 1,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 10,
+        "minimumWorstCaseOrderBits": 12,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "0_welcome",
+      "divinity": {
+        "base": {
+          "n": 515,
+          "groups": 124,
+          "inside": 12,
+          "seam": 4,
+          "total": 16
+        },
+        "draws": 504,
+        "distinct": 61,
+        "strict": 28,
+        "ties": 33,
+        "greedy": {
+          "n": 515,
+          "groups": 124,
+          "inside": 3,
+          "seam": 1,
+          "total": 4
+        },
+        "greedySwaps": 11,
+        "example": {
+          "startClock": 47,
+          "previous": 10,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  24,
+                  20,
+                  20
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  18,
+                  1,
+                  21
+                ]
+              ],
+              "endClock": 51,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  24,
+                  20,
+                  20
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  21,
+                  14,
+                  1
+                ],
+                [
+                  4,
+                  0
+                ]
+              ],
+              "endClock": 51,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 515,
+          "groups": 124,
+          "inside": 3,
+          "seam": 1,
+          "total": 4
+        },
+        "minInside": 3,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 33,
+        "minimumWorstCaseOrderBits": 28,
+        "budget": {
+          "inside": 2,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 515,
+          "groups": 124,
+          "inside": 16,
+          "seam": 5,
+          "total": 21
+        },
+        "draws": 504,
+        "distinct": 61,
+        "strict": 30,
+        "ties": 31,
+        "greedy": {
+          "n": 515,
+          "groups": 124,
+          "inside": 3,
+          "seam": 0,
+          "total": 3
+        },
+        "greedySwaps": 14,
+        "example": {
+          "startClock": 47,
+          "previous": 1,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  24,
+                  20,
+                  20
+                ]
+              ],
+              "cipher": [
+                [
+                  22,
+                  0
+                ],
+                [
+                  18,
+                  16,
+                  20
+                ]
+              ],
+              "endClock": 51,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  24,
+                  20,
+                  20
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  14,
+                  14,
+                  16
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "endClock": 51,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 515,
+          "groups": 124,
+          "inside": 3,
+          "seam": 0,
+          "total": 3
+        },
+        "minInside": 3,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 29,
+        "minimumWorstCaseOrderBits": 32,
+        "budget": {
+          "inside": 2,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "0_wisdom",
+      "divinity": {
+        "base": {
+          "n": 157,
+          "groups": 31,
+          "inside": 4,
+          "seam": 2,
+          "total": 6
+        },
+        "draws": 152,
+        "distinct": 15,
+        "strict": 7,
+        "ties": 8,
+        "greedy": {
+          "n": 157,
+          "groups": 31,
+          "inside": 1,
+          "seam": 1,
+          "total": 2
+        },
+        "greedySwaps": 3,
+        "example": {
+          "startClock": 115,
+          "previous": 21,
+          "orders": [
+            {
+              "plain": [
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ],
+                [
+                  19,
+                  3,
+                  17,
+                  10,
+                  1,
+                  15
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  13,
+                  13,
+                  0
+                ],
+                [
+                  6,
+                  0,
+                  11,
+                  20,
+                  2,
+                  25
+                ]
+              ],
+              "endClock": 124,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  19,
+                  3,
+                  17,
+                  10,
+                  1,
+                  15
+                ],
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  12,
+                  27,
+                  26,
+                  27,
+                  9
+                ],
+                [
+                  0,
+                  13,
+                  5,
+                  0
+                ]
+              ],
+              "endClock": 124,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 157,
+          "groups": 31,
+          "inside": 1,
+          "seam": 1,
+          "total": 2
+        },
+        "minInside": 1,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 9,
+        "minimumWorstCaseOrderBits": 6,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 157,
+          "groups": 31,
+          "inside": 7,
+          "seam": 1,
+          "total": 8
+        },
+        "draws": 152,
+        "distinct": 15,
+        "strict": 8,
+        "ties": 7,
+        "greedy": {
+          "n": 157,
+          "groups": 31,
+          "inside": 3,
+          "seam": 1,
+          "total": 4
+        },
+        "greedySwaps": 4,
+        "example": {
+          "startClock": 36,
+          "previous": 23,
+          "orders": [
+            {
+              "plain": [
+                [
+                  0,
+                  1,
+                  9,
+                  5,
+                  16,
+                  27,
+                  9
+                ],
+                [
+                  10,
+                  15
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  12,
+                  26,
+                  26,
+                  14,
+                  2,
+                  15
+                ],
+                [
+                  26,
+                  4
+                ]
+              ],
+              "endClock": 44,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  10,
+                  15
+                ],
+                [
+                  0,
+                  1,
+                  9,
+                  5,
+                  16,
+                  27,
+                  9
+                ]
+              ],
+              "cipher": [
+                [
+                  21,
+                  3
+                ],
+                [
+                  0,
+                  22,
+                  7,
+                  9,
+                  22,
+                  14,
+                  27
+                ]
+              ],
+              "endClock": 44,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 157,
+          "groups": 31,
+          "inside": 3,
+          "seam": 1,
+          "total": 4
+        },
+        "minInside": 3,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 8,
+        "minimumWorstCaseOrderBits": 7,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "0_koan_1",
+      "divinity": {
+        "base": {
+          "n": 780,
+          "groups": 208,
+          "inside": 22,
+          "seam": 8,
+          "total": 30
+        },
+        "draws": 767,
+        "distinct": 104,
+        "strict": 34,
+        "ties": 70,
+        "greedy": {
+          "n": 780,
+          "groups": 208,
+          "inside": 7,
+          "seam": 2,
+          "total": 9
+        },
+        "greedySwaps": 16,
+        "example": {
+          "startClock": 48,
+          "previous": 15,
+          "orders": [
+            {
+              "plain": [
+                [
+                  23,
+                  3,
+                  3,
+                  4
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  17,
+                  13,
+                  4,
+                  14
+                ],
+                [
+                  12,
+                  0
+                ]
+              ],
+              "endClock": 53,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  23,
+                  3,
+                  3,
+                  4
+                ]
+              ],
+              "cipher": [
+                [
+                  26,
+                  0
+                ],
+                [
+                  4,
+                  4,
+                  13,
+                  13
+                ]
+              ],
+              "endClock": 53,
+              "cost": 2
+            }
+          ]
+        },
+        "optimal": {
+          "n": 780,
+          "groups": 208,
+          "inside": 6,
+          "seam": 2,
+          "total": 8
+        },
+        "minInside": 5,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 68,
+        "minimumWorstCaseOrderBits": 36,
+        "budget": {
+          "inside": 3,
+          "seam": 1,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 780,
+          "groups": 208,
+          "inside": 16,
+          "seam": 8,
+          "total": 24
+        },
+        "draws": 767,
+        "distinct": 104,
+        "strict": 27,
+        "ties": 77,
+        "greedy": {
+          "n": 780,
+          "groups": 208,
+          "inside": 4,
+          "seam": 4,
+          "total": 8
+        },
+        "greedySwaps": 15,
+        "example": {
+          "startClock": 248,
+          "previous": 23,
+          "orders": [
+            {
+              "plain": [
+                [
+                  24
+                ],
+                [
+                  13,
+                  4,
+                  3,
+                  0,
+                  18,
+                  15,
+                  15,
+                  3,
+                  4
+                ]
+              ],
+              "cipher": [
+                [
+                  7
+                ],
+                [
+                  0,
+                  5,
+                  8,
+                  0,
+                  0,
+                  28,
+                  3,
+                  26,
+                  0
+                ]
+              ],
+              "endClock": 257,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  13,
+                  4,
+                  3,
+                  0,
+                  18,
+                  15,
+                  15,
+                  3,
+                  4
+                ],
+                [
+                  24
+                ]
+              ],
+              "cipher": [
+                [
+                  25,
+                  20,
+                  4,
+                  0,
+                  23,
+                  26,
+                  28,
+                  20,
+                  27
+                ],
+                [
+                  20
+                ]
+              ],
+              "endClock": 257,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 780,
+          "groups": 208,
+          "inside": 4,
+          "seam": 1,
+          "total": 5
+        },
+        "minInside": 4,
+        "minSeam": 1,
+        "log2OptimalCountFloor": 70,
+        "minimumWorstCaseOrderBits": 34,
+        "budget": {
+          "inside": 3,
+          "seam": 1,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "0_loss_of_divinity",
+      "divinity": {
+        "base": {
+          "n": 755,
+          "groups": 181,
+          "inside": 25,
+          "seam": 6,
+          "total": 31
+        },
+        "draws": 747,
+        "distinct": 90,
+        "strict": 36,
+        "ties": 54,
+        "greedy": {
+          "n": 755,
+          "groups": 181,
+          "inside": 6,
+          "seam": 1,
+          "total": 7
+        },
+        "greedySwaps": 18,
+        "example": {
+          "startClock": 6,
+          "previous": 25,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  23,
+                  10,
+                  1,
+                  10,
+                  9,
+                  10,
+                  16,
+                  26
+                ]
+              ],
+              "cipher": [
+                [
+                  19,
+                  0
+                ],
+                [
+                  20,
+                  4,
+                  11,
+                  11,
+                  19,
+                  19,
+                  26,
+                  13
+                ]
+              ],
+              "endClock": 15,
+              "cost": 2
+            },
+            {
+              "plain": [
+                [
+                  23,
+                  10,
+                  1,
+                  10,
+                  9,
+                  10,
+                  16,
+                  26
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  10,
+                  7,
+                  24,
+                  20,
+                  10,
+                  20,
+                  25,
+                  7
+                ],
+                [
+                  19,
+                  0
+                ]
+              ],
+              "endClock": 15,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 755,
+          "groups": 181,
+          "inside": 6,
+          "seam": 0,
+          "total": 6
+        },
+        "minInside": 4,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 53,
+        "minimumWorstCaseOrderBits": 37,
+        "budget": {
+          "inside": 3,
+          "seam": 1,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 755,
+          "groups": 181,
+          "inside": 20,
+          "seam": 6,
+          "total": 26
+        },
+        "draws": 747,
+        "distinct": 90,
+        "strict": 38,
+        "ties": 52,
+        "greedy": {
+          "n": 755,
+          "groups": 181,
+          "inside": 6,
+          "seam": 0,
+          "total": 6
+        },
+        "greedySwaps": 18,
+        "example": {
+          "startClock": 15,
+          "previous": 14,
+          "orders": [
+            {
+              "plain": [
+                [
+                  2,
+                  18
+                ],
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  25,
+                  18
+                ],
+                [
+                  7,
+                  18,
+                  16,
+                  19,
+                  21,
+                  14,
+                  0,
+                  19,
+                  13,
+                  2,
+                  24,
+                  24,
+                  10
+                ]
+              ],
+              "endClock": 29,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ],
+                [
+                  2,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  28,
+                  10,
+                  6,
+                  13,
+                  13,
+                  4,
+                  0,
+                  9,
+                  28,
+                  19,
+                  18,
+                  18,
+                  4
+                ],
+                [
+                  21,
+                  10
+                ]
+              ],
+              "endClock": 29,
+              "cost": 2
+            }
+          ]
+        },
+        "optimal": {
+          "n": 755,
+          "groups": 181,
+          "inside": 6,
+          "seam": 0,
+          "total": 6
+        },
+        "minInside": 6,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 51,
+        "minimumWorstCaseOrderBits": 39,
+        "budget": {
+          "inside": 3,
+          "seam": 1,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "jpg107-167",
+      "divinity": {
+        "base": {
+          "n": 319,
+          "groups": 87,
+          "inside": 9,
+          "seam": 3,
+          "total": 12
+        },
+        "draws": 317,
+        "distinct": 43,
+        "strict": 13,
+        "ties": 30,
+        "greedy": {
+          "n": 319,
+          "groups": 87,
+          "inside": 3,
+          "seam": 0,
+          "total": 3
+        },
+        "greedySwaps": 7,
+        "example": {
+          "startClock": 49,
+          "previous": 0,
+          "orders": [
+            {
+              "plain": [
+                [
+                  2,
+                  18
+                ],
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  12,
+                  19
+                ],
+                [
+                  15,
+                  19,
+                  14,
+                  21,
+                  27,
+                  13,
+                  0,
+                  28,
+                  5,
+                  28,
+                  18,
+                  15,
+                  5
+                ]
+              ],
+              "endClock": 63,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ],
+                [
+                  2,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  15,
+                  11,
+                  14,
+                  14,
+                  11,
+                  6,
+                  0,
+                  15,
+                  27,
+                  28,
+                  10,
+                  15,
+                  27
+                ],
+                [
+                  12,
+                  5
+                ]
+              ],
+              "endClock": 63,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 319,
+          "groups": 87,
+          "inside": 3,
+          "seam": 0,
+          "total": 3
+        },
+        "minInside": 3,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 24,
+        "minimumWorstCaseOrderBits": 19,
+        "budget": {
+          "inside": 1,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 319,
+          "groups": 87,
+          "inside": 3,
+          "seam": 2,
+          "total": 5
+        },
+        "draws": 317,
+        "distinct": 43,
+        "strict": 11,
+        "ties": 32,
+        "greedy": {
+          "n": 319,
+          "groups": 87,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "greedySwaps": 4,
+        "example": {
+          "startClock": 49,
+          "previous": 0,
+          "orders": [
+            {
+              "plain": [
+                [
+                  2,
+                  18
+                ],
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  27,
+                  18
+                ],
+                [
+                  11,
+                  18,
+                  22,
+                  0,
+                  2,
+                  26,
+                  0,
+                  27,
+                  19,
+                  8,
+                  1,
+                  7,
+                  5
+                ]
+              ],
+              "endClock": 63,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18
+                ],
+                [
+                  2,
+                  18
+                ]
+              ],
+              "cipher": [
+                [
+                  1,
+                  10,
+                  10,
+                  13,
+                  19,
+                  14,
+                  0,
+                  19,
+                  11,
+                  27,
+                  24,
+                  24,
+                  10
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "endClock": 63,
+              "cost": 2
+            }
+          ]
+        },
+        "optimal": {
+          "n": 319,
+          "groups": 87,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "minInside": 1,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 31,
+        "minimumWorstCaseOrderBits": 12,
+        "budget": {
+          "inside": 1,
+          "seam": 0,
+          "log2CountFloor": 31,
+          "minimumWorstCaseOrderBits": 12
+        }
+      }
+    },
+    {
+      "name": "jpg229",
+      "divinity": {
+        "base": {
+          "n": 89,
+          "groups": 18,
+          "inside": 5,
+          "seam": 2,
+          "total": 7
+        },
+        "draws": 87,
+        "distinct": 9,
+        "strict": 2,
+        "ties": 7,
+        "greedy": {
+          "n": 89,
+          "groups": 18,
+          "inside": 2,
+          "seam": 0,
+          "total": 2
+        },
+        "greedySwaps": 2,
+        "example": {
+          "startClock": 43,
+          "previous": 3,
+          "orders": [
+            {
+              "plain": [
+                [
+                  26,
+                  3,
+                  1,
+                  4,
+                  15,
+                  18,
+                  20,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  20,
+                  20,
+                  3,
+                  7
+                ]
+              ],
+              "cipher": [
+                [
+                  7,
+                  12,
+                  11,
+                  20,
+                  12,
+                  12,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  4,
+                  1,
+                  0,
+                  13,
+                  23
+                ]
+              ],
+              "endClock": 55,
+              "cost": 2
+            },
+            {
+              "plain": [
+                [
+                  0,
+                  3,
+                  20,
+                  20,
+                  3,
+                  7
+                ],
+                [
+                  26,
+                  3,
+                  1,
+                  4,
+                  15,
+                  18,
+                  20,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  13,
+                  0,
+                  1,
+                  19,
+                  4
+                ],
+                [
+                  20,
+                  13,
+                  2,
+                  14,
+                  24,
+                  28,
+                  7,
+                  0
+                ]
+              ],
+              "endClock": 55,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 89,
+          "groups": 18,
+          "inside": 2,
+          "seam": 0,
+          "total": 2
+        },
+        "minInside": 2,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 7,
+        "minimumWorstCaseOrderBits": 2,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 89,
+          "groups": 18,
+          "inside": 2,
+          "seam": 3,
+          "total": 5
+        },
+        "draws": 87,
+        "distinct": 9,
+        "strict": 6,
+        "ties": 3,
+        "greedy": {
+          "n": 89,
+          "groups": 18,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "greedySwaps": 4,
+        "example": {
+          "startClock": 43,
+          "previous": 5,
+          "orders": [
+            {
+              "plain": [
+                [
+                  26,
+                  3,
+                  1,
+                  4,
+                  15,
+                  18,
+                  20,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  20,
+                  20,
+                  3,
+                  7
+                ]
+              ],
+              "cipher": [
+                [
+                  15,
+                  25,
+                  25,
+                  11,
+                  5,
+                  12,
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  26,
+                  28,
+                  21,
+                  2
+                ]
+              ],
+              "endClock": 55,
+              "cost": 2
+            },
+            {
+              "plain": [
+                [
+                  0,
+                  3,
+                  20,
+                  20,
+                  3,
+                  7
+                ],
+                [
+                  26,
+                  3,
+                  1,
+                  4,
+                  15,
+                  18,
+                  20,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  21,
+                  13,
+                  15,
+                  10,
+                  26
+                ],
+                [
+                  20,
+                  28,
+                  1,
+                  10,
+                  23,
+                  7,
+                  15,
+                  0
+                ]
+              ],
+              "endClock": 55,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 89,
+          "groups": 18,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "minInside": 0,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 3,
+        "minimumWorstCaseOrderBits": 6,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": 3,
+          "minimumWorstCaseOrderBits": 6
+        }
+      }
+    },
+    {
+      "name": "p56_an_end",
+      "divinity": {
+        "base": {
+          "n": 85,
+          "groups": 25,
+          "inside": 2,
+          "seam": 1,
+          "total": 3
+        },
+        "draws": 84,
+        "distinct": 12,
+        "strict": 3,
+        "ties": 9,
+        "greedy": {
+          "n": 85,
+          "groups": 25,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "greedySwaps": 2,
+        "example": {
+          "startClock": 51,
+          "previous": 19,
+          "orders": [
+            {
+              "plain": [
+                [
+                  23,
+                  1,
+                  16,
+                  26
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  4,
+                  10,
+                  26,
+                  13
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "endClock": 56,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  23,
+                  1,
+                  16,
+                  26
+                ]
+              ],
+              "cipher": [
+                [
+                  13,
+                  0
+                ],
+                [
+                  3,
+                  11,
+                  3,
+                  23
+                ]
+              ],
+              "endClock": 56,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 85,
+          "groups": 25,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "minInside": 0,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 9,
+        "minimumWorstCaseOrderBits": 3,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": 9,
+          "minimumWorstCaseOrderBits": 3
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 85,
+          "groups": 25,
+          "inside": 1,
+          "seam": 1,
+          "total": 2
+        },
+        "draws": 84,
+        "distinct": 12,
+        "strict": 4,
+        "ties": 8,
+        "greedy": {
+          "n": 85,
+          "groups": 25,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "greedySwaps": 2,
+        "example": null,
+        "optimal": {
+          "n": 85,
+          "groups": 25,
+          "inside": 0,
+          "seam": 0,
+          "total": 0
+        },
+        "minInside": 0,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 8,
+        "minimumWorstCaseOrderBits": 4,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": 8,
+          "minimumWorstCaseOrderBits": 4
+        }
+      }
+    },
+    {
+      "name": "p57_parable",
+      "divinity": {
+        "base": {
+          "n": 95,
+          "groups": 20,
+          "inside": 7,
+          "seam": 0,
+          "total": 7
+        },
+        "draws": 92,
+        "distinct": 10,
+        "strict": 6,
+        "ties": 4,
+        "greedy": {
+          "n": 95,
+          "groups": 20,
+          "inside": 2,
+          "seam": 0,
+          "total": 2
+        },
+        "greedySwaps": 4,
+        "example": {
+          "startClock": 49,
+          "previous": 17,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  7,
+                  9
+                ],
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18,
+                  15
+                ]
+              ],
+              "cipher": [
+                [
+                  13,
+                  8,
+                  19
+                ],
+                [
+                  14,
+                  20,
+                  20,
+                  2,
+                  24,
+                  0,
+                  0,
+                  19,
+                  14,
+                  27,
+                  19,
+                  21,
+                  15,
+                  9
+                ]
+              ],
+              "endClock": 65,
+              "cost": 2
+            },
+            {
+              "plain": [
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18,
+                  15
+                ],
+                [
+                  3,
+                  7,
+                  9
+                ]
+              ],
+              "cipher": [
+                [
+                  15,
+                  11,
+                  14,
+                  14,
+                  11,
+                  6,
+                  0,
+                  15,
+                  27,
+                  28,
+                  10,
+                  15,
+                  27,
+                  25
+                ],
+                [
+                  19,
+                  4,
+                  3
+                ]
+              ],
+              "endClock": 65,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 95,
+          "groups": 20,
+          "inside": 2,
+          "seam": 0,
+          "total": 2
+        },
+        "minInside": 2,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 4,
+        "minimumWorstCaseOrderBits": 6,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 95,
+          "groups": 20,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "draws": 92,
+        "distinct": 10,
+        "strict": 6,
+        "ties": 4,
+        "greedy": {
+          "n": 95,
+          "groups": 20,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "greedySwaps": 0,
+        "example": {
+          "startClock": 49,
+          "previous": 27,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  7,
+                  9
+                ],
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18,
+                  15
+                ]
+              ],
+              "cipher": [
+                [
+                  28,
+                  7,
+                  15
+                ],
+                [
+                  13,
+                  28,
+                  28,
+                  6,
+                  8,
+                  28,
+                  0,
+                  4,
+                  23,
+                  10,
+                  11,
+                  21,
+                  9,
+                  8
+                ]
+              ],
+              "endClock": 65,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  5,
+                  10,
+                  4,
+                  5,
+                  1,
+                  19,
+                  0,
+                  18,
+                  4,
+                  18,
+                  9,
+                  5,
+                  18,
+                  15
+                ],
+                [
+                  3,
+                  7,
+                  9
+                ]
+              ],
+              "cipher": [
+                [
+                  1,
+                  10,
+                  10,
+                  13,
+                  19,
+                  14,
+                  0,
+                  19,
+                  11,
+                  27,
+                  24,
+                  24,
+                  10,
+                  17
+                ],
+                [
+                  19,
+                  27,
+                  2
+                ]
+              ],
+              "endClock": 65,
+              "cost": 2
+            }
+          ]
+        },
+        "optimal": {
+          "n": 95,
+          "groups": 20,
+          "inside": 1,
+          "seam": 0,
+          "total": 1
+        },
+        "minInside": 1,
+        "minSeam": 0,
+        "log2OptimalCountFloor": 4,
+        "minimumWorstCaseOrderBits": 6,
+        "budget": {
+          "inside": 0,
+          "seam": 0,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    }
+  ],
+  "donors": [
+    {
+      "name": "Gibran",
+      "geometry": {
+        "start": 4940,
+        "end": 7836,
+        "n": 11246,
+        "lag": 1122,
+        "score": 17100983
+      },
+      "divinity": {
+        "base": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 292,
+          "seam": 98,
+          "total": 390
+        },
+        "draws": 10933,
+        "distinct": 1448,
+        "strict": 541,
+        "ties": 907,
+        "greedy": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 78,
+          "seam": 23,
+          "total": 101
+        },
+        "greedySwaps": 255,
+        "example": {
+          "startClock": 76,
+          "previous": 14,
+          "orders": [
+            {
+              "plain": [
+                [
+                  6,
+                  3,
+                  23
+                ],
+                [
+                  15,
+                  18,
+                  20,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  15,
+                  13,
+                  10
+                ],
+                [
+                  12,
+                  12,
+                  1,
+                  0
+                ]
+              ],
+              "endClock": 82,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  15,
+                  18,
+                  20,
+                  0
+                ],
+                [
+                  6,
+                  3,
+                  23
+                ]
+              ],
+              "cipher": [
+                [
+                  24,
+                  28,
+                  7,
+                  0
+                ],
+                [
+                  3,
+                  26,
+                  4
+                ]
+              ],
+              "endClock": 82,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 77,
+          "seam": 15,
+          "total": 92
+        },
+        "minInside": 56,
+        "minSeam": 2,
+        "log2OptimalCountFloor": 897,
+        "minimumWorstCaseOrderBits": 551,
+        "budget": {
+          "inside": 52,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 260,
+          "seam": 118,
+          "total": 378
+        },
+        "draws": 10933,
+        "distinct": 1448,
+        "strict": 532,
+        "ties": 916,
+        "greedy": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 71,
+          "seam": 19,
+          "total": 90
+        },
+        "greedySwaps": 256,
+        "example": {
+          "startClock": 26,
+          "previous": 22,
+          "orders": [
+            {
+              "plain": [
+                [
+                  7,
+                  10,
+                  20,
+                  20
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  22,
+                  0,
+                  12,
+                  16
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              "endClock": 31,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  7,
+                  10,
+                  20,
+                  20
+                ]
+              ],
+              "cipher": [
+                [
+                  18,
+                  0
+                ],
+                [
+                  26,
+                  2,
+                  16,
+                  1
+                ]
+              ],
+              "endClock": 31,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 11246,
+          "groups": 2896,
+          "inside": 67,
+          "seam": 10,
+          "total": 77
+        },
+        "minInside": 56,
+        "minSeam": 4,
+        "log2OptimalCountFloor": 892,
+        "minimumWorstCaseOrderBits": 556,
+        "budget": {
+          "inside": 52,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "Shakespeare",
+      "geometry": {
+        "start": 11600,
+        "end": 14496,
+        "n": 12030,
+        "lag": 1534,
+        "score": 9260571
+      },
+      "divinity": {
+        "base": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 404,
+          "seam": 101,
+          "total": 505
+        },
+        "draws": 11829,
+        "distinct": 1436,
+        "strict": 614,
+        "ties": 822,
+        "greedy": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 114,
+          "seam": 31,
+          "total": 145
+        },
+        "greedySwaps": 312,
+        "example": {
+          "startClock": 22,
+          "previous": 23,
+          "orders": [
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  11,
+                  1,
+                  23,
+                  6,
+                  19,
+                  18,
+                  9,
+                  16
+                ]
+              ],
+              "cipher": [
+                [
+                  19,
+                  0
+                ],
+                [
+                  8,
+                  24,
+                  4,
+                  7,
+                  0,
+                  27,
+                  19,
+                  3
+                ]
+              ],
+              "endClock": 31,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  11,
+                  1,
+                  23,
+                  6,
+                  19,
+                  18,
+                  9,
+                  16
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  27,
+                  27,
+                  17,
+                  16,
+                  20,
+                  28,
+                  18,
+                  26
+                ],
+                [
+                  19,
+                  0
+                ]
+              ],
+              "endClock": 31,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 112,
+          "seam": 20,
+          "total": 132
+        },
+        "minInside": 93,
+        "minSeam": 5,
+        "log2OptimalCountFloor": 793,
+        "minimumWorstCaseOrderBits": 643,
+        "budget": {
+          "inside": 57,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 313,
+          "seam": 94,
+          "total": 407
+        },
+        "draws": 11829,
+        "distinct": 1436,
+        "strict": 522,
+        "ties": 914,
+        "greedy": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 88,
+          "seam": 20,
+          "total": 108
+        },
+        "greedySwaps": 269,
+        "example": {
+          "startClock": 71,
+          "previous": 11,
+          "orders": [
+            {
+              "plain": [
+                [
+                  24,
+                  6,
+                  24,
+                  10,
+                  9
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  5,
+                  24,
+                  19,
+                  11,
+                  14
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              "endClock": 77,
+              "cost": 1
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  24,
+                  6,
+                  24,
+                  10,
+                  9
+                ]
+              ],
+              "cipher": [
+                [
+                  13,
+                  0
+                ],
+                [
+                  13,
+                  1,
+                  25,
+                  15,
+                  20
+                ]
+              ],
+              "endClock": 77,
+              "cost": 0
+            }
+          ]
+        },
+        "optimal": {
+          "n": 12030,
+          "groups": 2896,
+          "inside": 86,
+          "seam": 13,
+          "total": 99
+        },
+        "minInside": 79,
+        "minSeam": 3,
+        "log2OptimalCountFloor": 897,
+        "minimumWorstCaseOrderBits": 539,
+        "budget": {
+          "inside": 57,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    },
+    {
+      "name": "Emerson",
+      "geometry": {
+        "start": 3423,
+        "end": 6319,
+        "n": 12422,
+        "lag": 2128,
+        "score": 5340023
+      },
+      "divinity": {
+        "base": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 377,
+          "seam": 77,
+          "total": 454
+        },
+        "draws": 12059,
+        "distinct": 1448,
+        "strict": 620,
+        "ties": 828,
+        "greedy": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 99,
+          "seam": 19,
+          "total": 118
+        },
+        "greedySwaps": 293,
+        "example": {
+          "startClock": 149,
+          "previous": 18,
+          "orders": [
+            {
+              "plain": [
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  13,
+                  20,
+                  16
+                ],
+                [
+                  26,
+                  0
+                ]
+              ],
+              "endClock": 153,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ]
+              ],
+              "cipher": [
+                [
+                  13,
+                  0
+                ],
+                [
+                  0,
+                  19,
+                  1,
+                  13
+                ]
+              ],
+              "endClock": 153,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 94,
+          "seam": 12,
+          "total": 106
+        },
+        "minInside": 84,
+        "minSeam": 1,
+        "log2OptimalCountFloor": 799,
+        "minimumWorstCaseOrderBits": 649,
+        "budget": {
+          "inside": 59,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      },
+      "prime": {
+        "base": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 299,
+          "seam": 86,
+          "total": 385
+        },
+        "draws": 12059,
+        "distinct": 1448,
+        "strict": 521,
+        "ties": 927,
+        "greedy": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 104,
+          "seam": 20,
+          "total": 124
+        },
+        "greedySwaps": 231,
+        "example": {
+          "startClock": 149,
+          "previous": 6,
+          "orders": [
+            {
+              "plain": [
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "cipher": [
+                [
+                  0,
+                  24,
+                  10,
+                  0
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              "endClock": 153,
+              "cost": 0
+            },
+            {
+              "plain": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  4,
+                  19
+                ]
+              ],
+              "cipher": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  9,
+                  14,
+                  2
+                ]
+              ],
+              "endClock": 153,
+              "cost": 1
+            }
+          ]
+        },
+        "optimal": {
+          "n": 12422,
+          "groups": 2896,
+          "inside": 103,
+          "seam": 14,
+          "total": 117
+        },
+        "minInside": 91,
+        "minSeam": 2,
+        "log2OptimalCountFloor": 913,
+        "minimumWorstCaseOrderBits": 535,
+        "budget": {
+          "inside": 59,
+          "seam": 23,
+          "log2CountFloor": null,
+          "minimumWorstCaseOrderBits": null
+        }
+      }
+    }
+  ]
+}
