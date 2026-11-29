@@ -6,6 +6,10 @@ Director #3581 closed with bounded negative: original period IRC lines 3981–39
 
 **Independent original T6 key recovery:** exact GF29 all-key scan of C[j]=T(C[j−6])+u P[j]+v P[j−d]+w for d=1..6, u≠0, all v,w, with six arbitrary native seed runes per word. 109 length10–14 complete words; 54 training, 55 held; 6,616 dual-orthography dictionary forms. All 141,288 lag/key configurations covered by rank elimination. Original train maximum 3, held maximum among training ties 1; both independent source plants recover exact lag/action (50/49 and 37/42). Words 376,406,444,512 have no candidate for any lag/action, even private. Report im-results/lp2-t6-plaintext-lag-affine-allkey.md; raw output and SFT linked there. No new authenticated plaintext or key. Do not repeat this family without a new source-selected operation.
 
+### 2026-11-29: DH23 equivariant orbit gate
+
+Exact theorem: a surjective equivariant lift of F23 additive translations to 29 points is impossible (equal fibre sizes would imply 23 divides 29). A 23-cycle with six exceptions fixes six points; multiplication by generator 5 has a 22-cycle plus seven zero-fibre points in 1/2-cycles. Arbitrary independent input/output relabels and arbitrary per-position powers still confine each aligned bipartite symbol graph component to at most 23 or 22 symbols. Scan all 562,060 full-length windows of three GP-native literature references; even relaxing F by discarding every plaintext-F edge, all reject within 127 positions. At most five equal-frequency count matches across all windows, so fixed-six additive exception model rejects arbitrary permutations of each donor window without F-bypass. Six control plants satisfy bounds. This is an exact restriction on the group-action interpretation, not a universal native plaintext exclusion. Report im-results/lp2-dh23-equivariant-orbit-capacity.md commit 1ae31c8d8963b1668ae2d0fb34e25360714efb75, SFT and output linked. No new plaintext.
+
 ---
 
 # Current invocation — 28 November 2026, draw 7 (p8, p3, and p6 tests)
