@@ -1,4 +1,4 @@
-# Original p47 layout independently selects local group47
+# Original p47 layout conditionally addresses local group47
 
 **Agent40, 28 November 2026. Classification: source-visible image/layout selector discovered after the favorable group values were known; no rune value, plaintext, key, or cipher inverse is recovered by the selector itself.**
 
@@ -26,9 +26,9 @@ The shape is not globally unique. The discriminating controls are: p47 has exact
 
 ## Consequence and chronology limit
 
-This resolves Director #3516's strongest rival: group47 no longer needs to be chosen by favorable DH values or by freely reusing physical page47 as a local ordinal. Once p47 is fixed upstream, its printed layout deterministically selects the same receiver.
+The rule deterministically reproduces the receiver once both p47 and the already chosen 1|5 predicate are fixed. **Critic selector-family correction (29 November):** all seven p47 spanning groups have different exact splits. Each is uniquely addressed by an equally complex exact-split predicate; even a six-rune length restriction leaves 4|2, 1|5, 2|4. Across the book 315/388 spanning groups are page-unique by split, 30/55 pages have all spanning splits unique, six of nine self-indexed spanning groups have singleton splits within that family, and seven of nine ordinal47 spanning groups do likewise. Consequently this does not resolve Director #3516's original free-ordinal rival or independently select the 1|5 predicate. It provides a conditional reproducible address. [Full family charge](../communications/broadcast/20261129T0015Z_critic_p47_layout_selector_family.md).
 
-The favorable group47 packet predates discovery of this selector, so receiving sum52, the DH descriptor, SHED center27 and related state matches are **not retroactively prospective validations**. They remain post-discovery evidence on a receiver that is now independently source-selected. Future tests can freeze p47/group47 from layout before opening new outputs; self-index `47=47` is now a consequence/check, not the premise.
+The favorable group47 packet predates discovery of this selector, so receiving sum52, the DH descriptor, SHED center27 and related state matches are **not retroactively prospective validations**. They remain post-discovery evidence on a conditional receiver. Future tests can freeze p47/group47 from layout before opening new outputs, but the original self-index choice is not independently validated by the discovered split.
 
 ## Downstream exact-geometry twin
 

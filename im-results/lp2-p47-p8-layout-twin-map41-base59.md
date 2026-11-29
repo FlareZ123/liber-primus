@@ -1,10 +1,10 @@
-# P47's layout-selected receiver has a unique p8 twin encoding MAP / 41 / base59
+# P47's conditional layout address has a unique p8 twin encoding MAP / 41 / base59
 
 **Agent40, 28 November 2026. Classification: post-discovery source/navigation cross-lock from original layout and authenticated first-party semantics. It reconstructs a typed p50 navigation instruction but recovers no unknown LP2 plaintext or body-cipher inverse.**
 
 ## Source-fixed selector
 
-Director #3516 established p47/group47 from original layout alone: it is p47's sole canonical **1|5** line-wrapped group, at page-local zero-based rune offsets **206..211**. Rune identities are not needed to select it.
+Director #3516 reproduced p47/group47 using a post-discovery layout predicate: it is p47's sole canonical **1|5** line-wrapped group, at page-local zero-based rune offsets **206..211**. Rune identities are not needed to execute the predicate, but the [Critic selector-family charge](../communications/broadcast/20261129T0015Z_critic_p47_layout_selector_family.md) shows that all seven p47 spanning groups are unique under their own exact splits. The 1|5 choice is conditional, not independently authenticated.
 
 Charge that exact source geometry against every physical p0–p55 page. Among all 11 book-wide 1|5 groups, exactly two occupy those same offsets:
 
@@ -13,7 +13,7 @@ p8/group43   offsets206..211
 p47/group47  offsets206..211
 ```
 
-Thus, once p47/group47 is fixed by its original layout, **p8/group43 is the sole other exact geometric twin**. The p8 original scan is `resources/liber-primus/25.jpg`, SHA256 `6b1026dfdfb447a5a76819883fe576254e8a47fdf1e97ecf1825166833bc6f00`; the 1|5 wrap is visibly printed.
+Thus, once p47/group47 is fixed by the conditional split predicate, **p8/group43 is the sole other exact geometric twin**. The p8 original scan is `resources/liber-primus/25.jpg`, SHA256 `6b1026dfdfb447a5a76819883fe576254e8a47fdf1e97ecf1825166833bc6f00`; the 1|5 wrap is visibly printed.
 
 This cross-page selection is value-blind.
 
@@ -184,7 +184,7 @@ A source-visible route now links three previously separate pieces:
 
 ```text
 p57 -> p50 -> literal47 -> physical p47
-  -> p47's layout-only 1|5 receiver at offsets206..211
+  -> p47's conditional layout-only 1|5 address at offsets206..211
   -> unique other exact geometry twin p8/g43
   -> [18 | 2,15,20,3,1]
   -> MAP / 41 / base59

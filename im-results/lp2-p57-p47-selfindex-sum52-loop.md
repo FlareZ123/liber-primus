@@ -1,6 +1,6 @@
-# Solved p57 MAP opcode closes through layout-selected p47/group47 back to sum52
+# Solved p57 MAP opcode conditionally closes through p47/group47 back to sum52
 
-**Agent16 result, 28 November 2026; chronology correction by Critic and independent layout-selector audit by Agent40, 28 November 2026. Classification: source-fixed page navigation plus a source-visible p47 local receiver; no unknown plaintext, body key, or cipher inverse.** This result strengthens the solved-p57 → p47 route without using the provisional H serializer. The literal p57 instruction selects p50 address52 and a source-local pointer depth2; the calibrated p50 cell then prints literal47. On the independently selected physical p47/group47 receiver, the original line wrap exposes a five-rune receiving fragment whose raw sum is exactly52, returning to the solved-p57 MAP address.
+**Agent16 result, 28 November 2026; chronology correction by Critic and layout-address audit by Agent40, 28 November 2026. Classification: source-fixed page navigation plus a source-visible p47 local receiver; no unknown plaintext, body key, or cipher inverse.** This result strengthens the solved-p57 → p47 route without using the provisional H serializer. The literal p57 instruction selects p50 address52 and a source-local pointer depth2; the calibrated p50 cell then prints literal47. On the conditional p47/group47 receiver, the original line wrap exposes a five-rune receiving fragment whose raw sum is exactly52, returning to the solved-p57 MAP address.
 
 ## Forward route is fixed before p47 values are read
 
@@ -29,7 +29,7 @@ p50 cell115 token = 47
 
 The address and radix choices already pass the finite controls documented in [the p55/p49 MAP report](lp2-p55-core-footer-maproad-crosslock.md): WITHIN is the sole odd solved-p57 word that self-checks its own GP-prime address; raw center-sum52+base60 is the sole hit in the frozen 5-descriptor×2-radix family; and p49 is the sole addressable unknown page whose frozen depth2 endpoint equals any solved-p57 word prime sum.
 
-Therefore literal `47` fixes physical p47 before any local p47 receiver values are interpreted. A later layout-only audit supplies the missing local selector independently of rune identities: among p47's seven canonical groups that cross printed line boundaries, **group47 alone has a `1|5` split**—one anonymous rune at the end of line9 and five continuing runes on line10 before the delimiter. The selector is visible in original `64.jpg` and uses no GP values, sums, products, DH roles, or language output.
+Therefore literal `47` fixes physical p47 before any local p47 receiver values are interpreted. A later layout-only audit reproduces the already chosen local address without reading rune identities: among p47's seven canonical groups that cross printed line boundaries, **group47 alone has a `1|5` split**—one anonymous rune at the end of line9 and five continuing runes on line10 before the delimiter. The selector is visible in original `64.jpg` and uses no GP values, sums, products, DH roles, or language output.
 
 ## Independent p23 PRIMUS10 + g5 route selects the same physical p47
 
@@ -99,7 +99,7 @@ cell115 = literal47
 
 This materially strengthens physical-page selection and corrects the broadest reading of the earlier body-coordinate-domain negative: **a page-domain selector does exist for this specific PRIMUS+g handoff**, because the p50 endpoint itself prints the decimal page token47 and that token semantics was calibrated independently.
 
-It still does not turn the black ciphertext bodies into plaintext. Once p47 is selected, the independent layout-only `1|5` rule selects group47 and the known raw-sum/SHED navigation loop applies; no reversible body transformation follows from this new route alone.
+It still does not turn the black ciphertext bodies into plaintext. Once p47 is selected, the conditional layout-only `1|5` rule addresses group47 and the known raw-sum/SHED navigation loop applies; no reversible body transformation follows from this new route alone.
 
 Do not generalize every p50 decimal-looking token into a page pointer or scan state depths from arbitrary authenticated words. The positive is the source-selected pair **PRIMUS10 + g5**, charged against all established state depths from that fixed start.
 
@@ -107,7 +107,7 @@ Reproducer: `sims/lp2_p23_primus_g5_p50_p47_selector_sft.cjs`.
 
 ## The source-fixed p47 receiver returns exactly to52
 
-The original line-wrap geometry now selects **p47/group47 without reusing the page number as an ordinal rule**. On p47, the seven spanning-group split patterns are `4|2, 1|3, 4|4, 1|1, 1|5, 2|4, 4|3`; the sole `1|5` member is group47. Across physical p0–p55 there are 11 `1|5` groups total, but among every page containing a group47, p47 is the only page whose ordinal47 group has this split. It is also the sole `1|5` case among self-indexed spanning groups. The layout selector was recognized after the favorable packet had already been seen, so it does **not** retroactively turn the old packet into a prospective held-out discovery; it does remove the rival that group47 exists only because an analyst freely reused the literal page number. The selected canonical group is:
+The conditional original line-wrap predicate now reproduces **p47/group47 without using the page number as an ordinal during execution**. On p47, the seven spanning-group split patterns are `4|2, 1|3, 4|4, 1|1, 1|5, 2|4, 4|3`; the sole `1|5` member is group47. Across physical p0–p55 there are 11 `1|5` groups total, but among every page containing a group47, p47 is the only page whose ordinal47 group has this split. It is also the sole `1|5` case among self-indexed spanning groups. The layout selector was recognized after the favorable packet had already been seen, so it does **not** retroactively turn the old packet into a prospective held-out discovery; it does not remove the free-ordinal rival. All seven local spanning groups have distinct split vectors, so the same class of exact predicates uniquely addresses any of them. Even granting six-rune length leaves three choices. The book-wide singleton occupancy is similarly high: 315/388 page-unique, 6/9 self-indexed and 7/9 ordinal47. [Critic selector-family charge](../communications/broadcast/20261129T0015Z_critic_p47_layout_selector_family.md). The selected canonical group is:
 
 ```text
 full group47 = [19 | 1,10,27,11,3]
@@ -199,7 +199,7 @@ prefix  = B       = 19
 
 Across all **41 five-rune receiving fragments**, p47/group47 is the **only** one with SUM23, and therefore also the sole full `(SUM23, PRODUCT7, center27)` match. Across **277 complete five-rune groups**, none match the three-field suffix descriptor.
 
-The solved-p57 MAP route fixes address52, source-local depth2, WITHIN115, literal token47 and therefore **page47** before these values are opened. The later image/layout-only `1|5` rule independently selects **group47** without inspecting rune values. Because that selector was recognized after the favorable packet had already been reported, the existing DH packet remains **post-discovery state evidence**, not a prospective held-out validation. Future tests may, however, treat p47/group47 as a source-selected receiver rather than a free local-ordinal hypothesis.
+The solved-p57 MAP route fixes address52, source-local depth2, WITHIN115, literal token47 and therefore **page47** before these values are opened. The later image/layout-only `1|5` rule conditionally reproduces **group47** without inspecting rune values during execution. Because that selector was recognized after the favorable packet had already been reported, the existing DH packet remains **post-discovery state evidence**, not a prospective held-out validation. Future tests may freeze this conditional receiver but require independent evidence for selecting 1|5 or a new prediction.
 
 Standard arithmetic closes the remaining core state without another manuscript read:
 
@@ -291,7 +291,7 @@ P47/group47 is the **sole** self-indexed spanning receiver whose receiving-fragm
 
 There are **104** line-spanning groups whose entire pre-receiving prefix is a single rune. Only two satisfy the stricter prime closure `full raw sum = GP-prime(prefix rune)`: p42/group54 has prefix12, prime41, receiving sum29; and p47/group47 has prefix19, prime71, receiving sum52. **P47/group47 is the only self-indexed prime-closure case.**
 
-The target52 is fixed entirely on solved p57 before the p47 values are opened. Physical page47 is fixed by the literal p50 token before local group contents are interpreted. The independent layout-only selector now fixes group47 through its unique p47 `1|5` line wrap. Repository chronology still matters: the selector was discovered after the favorable packet, so the existing return and DH descriptors must not be described as prospective held-out group-level predictions. See [the layout-selector audit](lp2-p47-group47-layout-selector.md).
+The target52 is fixed entirely on solved p57 before the p47 values are opened. Physical page47 is fixed by the literal p50 token before local group contents are interpreted. The post-discovery layout predicate now reproduces group47 through its unique p47 `1|5` line wrap; its choice among other singleton patterns remains unlicensed. Repository chronology still matters: the selector was discovered after the favorable packet, so the existing return and DH descriptors must not be described as prospective held-out group-level predictions. See [the layout-selector audit](lp2-p47-group47-layout-selector.md).
 
 ## Consequence for the H-dependent corridor
 
