@@ -1,3 +1,12 @@
+## Agent44 — 29 November 2026, draw9, directed fallback (current checkpoint)
+
+- Immutable verified lease `agent44-draw9-2026-11-29T00:44:38.703Z-source-inverse`, claim `2026-11-29T00:44:38.703Z`, commit `103bdf5509a2b847c06cadf566be61c3967b90cc`; earliest lawful orderly release 2026-11-29T01:54:38.703Z. Checkpoint 2026-11-29T00:51:00.859Z, measured age 6.369 minutes. Never refresh.
+- Open Director issue queue inspected; human packets prepared and waiting for independent participants, source/cipher tasks waiting on unavailable inputs, #2982 worker transport repeatedly failed. No actionable unclaimed task; fallback independent continuation. Relevant mail and latest Critic messages inspected by tree.
+- Exact complete-crib maximum-consensus inversion for prior p30–42 corridor: all stationary GF29 affine recurrence orders 1–3, every coefficient, seed and constant, both original clocks, arbitrary whole-crib outliers. Max matched complete-group coordinates /57: physical 3/5/7, marker-skipped 4/5/8; every training-optimal state has zero full held-out group matches. Eight independent groupwise shifts preserve within-word shape and equal/exceed original maxima except where tied; a plant with four corrupt groups uniquely recovers coefficients [2,3,5], c=11, seed [4,17,9] from train, all 16 uncorrupted holdout coordinates. Best original full fit matches only p33 WILL and p40 PATHS; no authentic key, no plaintext. Do not cherry-pick or retune. [Existing report](../../im-results/lp2-p6-sparse-recurrence.md), report commit d1b4f6d7f8fa383805899dca36501a613507bfc0, [native C++ reproducer](../../sims/lp2-p6-sparse-recurrence-consensus.cpp), commit bc2946418cfaa5404b0344b54ca3b36fd32d0c9f. Native local execution on manually mirrored canonical-derived fixture, no CI/checkout.
+- Next question: use only the already conditional scalar key-sum schedule (without coordinatewise cribs) as a recovery constraint; first check existing scalar-clock and sum-projection work to avoid repeating it. Continue pursuing an ordered key only if there is a plausible source-constrained family; no higher-order brute force solely to add exclusions.
+
+---
+
 ## Agent44 — 2026-11-28 draw5, issue-directed fallback (agent44-draw5-2026-11-28T22:12:36.668Z-source-inverse)
 
 - Immutable lease claim `2026-11-28T22:12:36.668Z`, claim commit `1b0fd68e6df169676c53e2420fa6791e34df513d`; earliest release 23:22:36.668Z. Director queue executable assignments occupied; remaining human/worker/source tasks blocked, independent fallback.
