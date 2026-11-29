@@ -1,7 +1,7 @@
 'use strict';
 /** Agent49: exact chapter-local cumulative plaintext-prime permutation-chart reachability. */
 const paths=["resources/liber-primus/lp2-corpus.json","resources/liber-primus/lp2-transcription.txt","resources/control/english_wordfreq_textblob.txt","resources/control/dwyl-english-alpha-gp13-14-only.txt","resources/control/gibran_prophet_58585.txt","resources/control/emerson_essays_2944.txt","resources/control/shakespeare_first300k.txt","resources/external/2013-book-of-law-I.txt","resources/external/relikd-solved-gp29-native-v1.json"];
-const run=function run(raw,mode="ordinary",chapterSpec="0,8",slopeSpec="all",cap=2000000,controls=true,fitTarget=100){
+const run=function run(raw,mode="ordinary",chapterSpec="0,8",slopeSpec="all",cap=2000000,controls=true,fitTarget=100,anchorFraction=.25){
  const check=(v,m)=>{if(!v)throw Error(m)},mod=x=>(x%29+29)%29,hold=mode==="F";
  const gp=JSON.parse(raw[0]),idx=new Map(gp.runes.map((r,i)=>[r,i])),tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length),g=gp.prime.map((x,i)=>hold&&i===0?0:x%29);
  function encodeWord(s){s=s.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S");const a=[];for(let i=0;i<s.length;){if(s.startsWith("ING",i)){a.push(21);i+=3;}else if(s.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>s.startsWith(x.s,i));check(z,"token "+s);a.push(z.i);i+=z.s.length;}}return a;}
@@ -26,7 +26,7 @@ const run=function run(raw,mode="ordinary",chapterSpec="0,8",slopeSpec="all",cap
  function encrypt(p,k,u){let s=0;return p.map(x=>{if(hold&&x===0)return 0;const z=mod(u*x+k[s]);s=mod(s+g[x]);return z;});}
  function anchor(fullCipher,lens,truth=null,key=null){
   let start=0,wi=0,off=0,best=-1;
-  for(let j=0;j<lens.length;j++){if(off<=Math.floor(fullCipher.length*.25)&&lens[j]>best){best=lens[j];start=off;wi=j;}off+=lens[j];}
+  for(let j=0;j<lens.length;j++){if(off<=Math.floor(fullCipher.length*anchorFraction)&&lens[j]>best){best=lens[j];start=off;wi=j;}off+=lens[j];}
   const shift=truth?truth.slice(0,start).reduce((s,x)=>(s+g[x])%29,0):0;
   return {start,wi,cipher:fullCipher.slice(start),lens:lens.slice(wi),truth:truth?truth.slice(start):null,key:key?key.map((_,i)=>key[(i+shift)%29]):null};
  }
@@ -78,12 +78,14 @@ const run=function run(raw,mode="ordinary",chapterSpec="0,8",slopeSpec="all",cap
   const w=z.witness;
   return {u,start:a.start,initialWordLength:a.lens[0],fit,holdLength:a.cipher.length-fit,sat:z.sat,cut:z.cut,visits:z.visits,maxConsumed:z.maxConsumed,maxComplete:z.maxComplete,known:w?w.known:null,key:w?w.key:null,fitMatches:a.truth&&w?w.plaintext.reduce((n,x,i)=>n+Number(x===a.truth[i]),0):null,truthKeyMatches:a.key&&w?w.key.reduce((n,x,i)=>n+Number(x===a.key[i]),0):null,fitPreview:w?w.plaintext.map(x=>gp.translit[x]).join(" "):null,held};
  }
- const slopes=slopeSpec==="all"?all.slice(1):slopeSpec.split(",").map(Number),result={mode,chapterSpec,slopeSpec,cap,fitTarget,lexicon:lex.size,widthCounts,trieNodes:nodes.length,plants:[],original:[]};
+ const slopes=slopeSpec==="all"?all.slice(1):slopeSpec.split(",").map(Number),result={mode,chapterSpec,slopeSpec,cap,fitTarget,anchorFraction,lexicon:lex.size,widthCounts,trieNodes:nodes.length,plants:[],original:[]};
  if(controls)for(const [source,start,u] of [[2,1000,1],[3,200,17]]){
   const ws=[];let length=0,j=start;while(length<308){ws.push(sources[source][j]);length+=sources[source][j++].length;}
   const p=ws.flat(),key=all.slice();for(let i=28;i>0;i--){const j=rand()%(i+1);[key[i],key[j]]=[key[j],key[i]];}
   const a=anchor(encrypt(p,key,u),ws.map(w=>w.length),p,key);check(encrypt(a.truth,a.key,u).every((x,i)=>x===a.cipher[i]),"plant gauge");
-  result.plants.push({source:source===2?"Shakespeare":"Crowley I",literalF:hold?a.truth.filter(x=>x===0).length:0,...solve(a,u)});
+  const fixed=search(a.cipher,a.lens,u,a.key,0,false);check(fixed.sat&&!fixed.cut,"fixed true key must reach complete plant");
+  check(encrypt(fixed.witness.plaintext,a.key,u).every((x,i)=>x===a.cipher[i]),"fixed-key witness replay");
+  result.plants.push({source:source===2?"Shakespeare":"Crowley I",literalF:hold?a.truth.filter(x=>x===0).length:0,fixedKey:{sat:fixed.sat,visits:fixed.visits,exactPlaintext:fixed.witness.plaintext.reduce((n,x,i)=>n+Number(x===a.truth[i]),0),length:a.truth.length},...solve(a,u)});
  }
  if(chapterSpec!=="none")for(const j of chapterSpec.split(",").map(Number)){
   const ws=chapters[j],a=anchor(ws.flat(),ws.map(w=>w.length));const rows=[];
@@ -93,4 +95,4 @@ const run=function run(raw,mode="ordinary",chapterSpec="0,8",slopeSpec="all",cap
  return result;
 };
 module.exports={run,paths};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path');console.log(JSON.stringify(run(paths.map(p=>fs.readFileSync(path.resolve(__dirname,'..',p),'utf8')),process.argv[2]||"ordinary",process.argv[3]||"0,8",process.argv[4]||"all",Number(process.argv[5]||2000000),process.argv[6]!=="no-controls",Number(process.argv[7]||100)),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path');console.log(JSON.stringify(run(paths.map(p=>fs.readFileSync(path.resolve(__dirname,'..',p),'utf8')),process.argv[2]||"ordinary",process.argv[3]||"0,8",process.argv[4]||"all",Number(process.argv[5]||2000000),process.argv[6]!=="no-controls",Number(process.argv[7]||100),Number(process.argv[8]||.25)),null,2));}
