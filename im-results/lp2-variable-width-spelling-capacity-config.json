@@ -1,0 +1,25 @@
+{
+  "issue": 3592,
+  "model": "Fixed lexical order; all published GP chart parses after source-native QU→CW K/Q→C V→U Z→S normalization; ING and IO aliases; no deletions, substitutions, or inserted characters. Non-greedy parses are an optimistic chart relaxation, not attested actual author choices.",
+  "target": {
+    "groups": 2896,
+    "runes": 12956,
+    "repeatsMax": 86,
+    "lag5Hits": 104,
+    "lag5Slots": 2105
+  },
+  "clocks": [
+    "DIVINITY [23,10,1,10,9,10,16,26] phase zero",
+    "prime-minus-one from first prime 2"
+  ],
+  "plaintextF": "F held at zero and does not consume key; segmentation preserves F count",
+  "donors": [
+    "Gibran Prophet source anchor |Almustafa, the{7}",
+    "Shakespeare source First Citizen:",
+    "Emerson Essays anchor There is one mind common to all individual men",
+    "Crowley Liber AL three pinned books concatenated",
+    "Blake Marriage body THE ARGUMENT to Gutenberg end"
+  ],
+  "selection": "Census every contiguous 2896-word window by exact attainable width interval; run first three mutually nonoverlapping eligible windows per donor (leftmost eligible each time) plus eligible maximum-slack window (leftmost tie, skip duplicate). Window selection purely by plaintext lengths, never by ciphertext statistics.",
+  "objective": "Exact minimal adjacent matches at target total width, tie maximize integer lag-five rate surplus 2105*hits−104*slots. If min repeats >86 then exact joint contradiction; otherwise perform repeat-budget constrained max lag optimization. Re-encrypt witnesses; check tiny exhaustive cases. No original key fitting."
+}
