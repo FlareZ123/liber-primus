@@ -1,0 +1,30 @@
+{
+  "experiment": "Distinct rotation-marginal estimand, not a replacement of the failed absolute-phase gate",
+  "source": "p15 black-body through p22, same original interval as Agent38, q16 conditional hypothesis motivated by 16-cell p15 source; no claim the period or channel is author-selected",
+  "fit": 1479,
+  "held": 404,
+  "model": "strict accepted GP29 nonrepeat, independent deletion d=.187, native first-order GP Markov model",
+  "estimator": "Unchanged pair-mixture annealing and ordered HMM local search (four default seeds, 20k iterations, six sweeps); exact accepted-state closure; choose distinct cycle by uniform-initial-phase integrated FIT log likelihood. Predict held via conditional likelihood from same integrated phase law; retained posterior marginalizes phase and all hidden events.",
+  "controls": [
+    {
+      "source": "gibran",
+      "offset": 12000,
+      "keySeed": 3251254017,
+      "deleteSeed": 2654435769
+    },
+    {
+      "source": "emerson",
+      "offset": 40000,
+      "keySeed": 2976579765,
+      "deleteSeed": 608135816
+    },
+    {
+      "source": "shakespeare",
+      "offset": 60000,
+      "keySeed": 1779033703,
+      "deleteSeed": 3144134277
+    }
+  ],
+  "gate": "All three new controls recover all 16 cyclic values; held positional retained-mode accuracy >=.75; phase-marginal held likelihood no more than .03 nats/rune below truth-cycle oracle. No absolute phase criterion because the newly proved ceiling makes it a distinct nonidentifiable quantity. Run one original only after all three pass, with unchanged estimator. Original predictive gate: held log likelihood >= worst new control minus .08 nats/rune, held mean conditional entropy <= max new control plus .15 bits. These are diagnostic gates, not proof of plaintext. Independently coherent original text required for any genuine recovery claim.",
+  "failure": "Retain failed prior exact-phase gate as failed. If any new gate fails, no rescue or alternative parameters on this original."
+}
