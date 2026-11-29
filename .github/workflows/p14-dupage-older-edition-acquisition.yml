@@ -25,7 +25,7 @@ jobs:
               "https://www.villageofbloomingdale.org/DocumentCenter/View/1591",
               "https://www.villageofbloomingdale.org/744/DuPage-Wetland-Streams-Stormwater-Manage",
           ]
-          urls=[]
+          urls=["https://web.archive.org/web/20170108200454id_/https://www.villageofbloomingdale.org/DocumentCenter/View/1591"]
           for original in originals:
               try:
                   response=requests.get("https://archive.org/wayback/available",params={"url":original},timeout=12)
@@ -58,6 +58,7 @@ jobs:
                   (out/"source.json").write_text(json.dumps(meta,indent=2))
                   for label,i in labels:
                       page=doc[i]
+                      page.set_rotation(0)
                       hits=page.search_for(label)
                       # Credit caption is located by proximity to the artist's name.
                       credits=page.search_for("Karen J. Couch")
@@ -68,6 +69,14 @@ jobs:
                       page.get_pixmap(matrix=pymupdf.Matrix(1.5,1.5),alpha=False).save(out/f"page-{i+1}.png")
                       for info in page.get_image_info(xrefs=True):
                           print("IMAGE",i,info.get("xref"),info.get("bbox"),info.get("width"),info.get("height"),flush=True)
+                      xref={"Mayfly":75,"Alder":17}[label]
+                      embedded=doc.extract_image(xref)
+                      raw=embedded["image"]
+                      (out/f"{label.lower()}-embedded.{embedded['ext']}").write_bytes(raw)
+                      print("EMBEDDED",label,xref,hashlib.sha256(raw).hexdigest(),len(raw),flush=True)
+                      im=Image.open(io.BytesIO(raw)).convert("RGB")
+                      buf=io.BytesIO(); im.save(buf,format="PNG")
+                      print("EMBEDDED_"+label.upper()+"_PNG:"+base64.b64encode(buf.getvalue()).decode(),flush=True)
                       if hits and credits:
                           h,c=min(((h,c) for h in hits for c in credits),key=lambda pair: abs(pair[0].x0-pair[1].x0)+abs(pair[0].y0-pair[1].y0))
                           clip=pymupdf.Rect(min(h.x0,c.x0)-100,min(h.y0,c.y0)-120,max(h.x1,c.x1)+100,max(h.y1,c.y1)+120)&page.rect
