@@ -83,6 +83,16 @@ function branch(label, origin) {
   return {label, origin, page, ordinal:target.ordinal, targetLength:target.gp.length, receiver};
 }
 
+const pathsZero = branch("PATHS", "zero");
+const pathsOne = branch("PATHS", "one");
+assert.deepEqual([pathsZero.page, pathsZero.ordinal, pathsZero.targetLength], [40,41,4]);
+assert.deepEqual(pathsZero.receiver.values, [0,23,4,28,6]);
+assert.equal(pathsZero.receiver.values.filter(x => x === 0).length, 1);
+assert.equal(pathsZero.receiver.values.length - 1, pathsZero.targetLength);
+assert.deepEqual([pathsOne.page, pathsOne.ordinal], [41,41]);
+assert.deepEqual(pathsOne.receiver.values, [7,16,22,26,1]);
+assert.equal(pathsOne.receiver.values.filter(x => x === 0).length, 0);
+
 const verifyZero = branch("VERIFY", "zero");
 const verifyOne = branch("VERIFY", "one");
 assert.deepEqual([verifyZero.page, verifyZero.ordinal, verifyZero.targetLength], [41,42,6]);
@@ -93,6 +103,17 @@ assert.equal(verifyZero.receiver.values.length - 1, verifyZero.targetLength);
 assert.deepEqual([verifyOne.page, verifyOne.ordinal], [42,42]);
 assert.deepEqual(verifyOne.receiver.values, [11,13,11]);
 assert.notEqual(verifyOne.receiver.values.length, 7);
+
+const zeroFLengthHits = [];
+const oneFLengthHits = [];
+for (const s of signed) {
+  const z = word(s.index, s.ordinal);
+  const o = word(s.ordinal, s.ordinal);
+  if (z && z.values.filter(x => x === 0).length === 1 && z.values.length === s.gp.length + 1) zeroFLengthHits.push(s.label);
+  if (o && o.values.filter(x => x === 0).length === 1 && o.values.length === s.gp.length + 1) oneFLengthHits.push(s.label);
+}
+assert.deepEqual(zeroFLengthHits, ["ARE", "PATHS", "VERIFY"]);
+assert.deepEqual(oneFLengthHits, ["THE"]);
 
 const K = 2;
 const selectorHits = [];
@@ -114,6 +135,20 @@ assert.deepEqual(selectorHits, [{
   page:42, ordinal:43, start:206,
   destination:{ordinal:45,start:211,values:[10,0,14,1,3,26,8,2]},
 }]);
+
+const zeroK1FSelectors = signed.filter(s => hpair(word(s.index, s.ordinal))?.join(",") === "2,1,0").map(s => s.label);
+const oneK1FSelectors = signed.filter(s => hpair(word(s.ordinal, s.ordinal))?.join(",") === "2,1,0").map(s => s.label);
+assert.deepEqual(zeroK1FSelectors, ["OPENPGP"]);
+assert.deepEqual(oneK1FSelectors, []);
+
+const p40Actual = local(40).find(w => w.start === 71);
+assert.deepEqual(p40Actual.values, [4,15,14,21]);
+const p6PathKey = [20,20,12,6];
+const p40ActualPlain = p40Actual.values.map((x,i) => mod29(x - p6PathKey[i]));
+assert.deepEqual(p40ActualPlain, gp("PATHS"));
+const p40OrdinalPrepared = pathsZero.receiver.values.filter(x => x !== 0);
+const p40OrdinalUnderSameKey = p40OrdinalPrepared.map((x,i) => mod29(x - p6PathKey[i]));
+assert.deepEqual(p40OrdinalUnderSameKey, [3,13,16,0]);
 
 const openZero = branch("OPENPGP", "zero");
 const openOne = branch("OPENPGP", "one");
@@ -137,6 +172,13 @@ console.log(JSON.stringify({
     p41Commit:"bb414a6b574faf5e806e79aebd29776e601915af @ 08:50:41Z",
     p42Commit:"3f394505b4d6f066390e472c24a88fc741f88b39 @ 08:52:47Z",
   },
+  paths:{
+    zero:{page:40,ordinal:41,values:pathsZero.receiver.values,passesCenterFLength:true},
+    oneBased:{page:41,ordinal:41,values:pathsOne.receiver.values,passesCenterFLength:false},
+    p6Offset71:{values:p40Actual.values,key:p6PathKey,plaintext:p40ActualPlain},
+    ordinalCandidateUnderSameP6Key:p40OrdinalUnderSameKey,
+  },
+  wordMapCensus:{zeroOriginFLengthHits:zeroFLengthHits,oneBasedFLengthHits:oneFLengthHits,zeroOriginK1FSelectors:zeroK1FSelectors,oneBasedK1FSelectors:oneK1FSelectors},
   verify:{
     zero:{page:41,ordinal:42,values:verifyZero.receiver.values,passesCenterFLength:true},
     oneBased:{page:42,ordinal:42,values:verifyOne.receiver.values,passesCenterFLength:false},
@@ -146,6 +188,6 @@ console.log(JSON.stringify({
     oneBased:{page:43,ordinal:43,values:openOne.receiver.values,hpair:hpair(openOne.receiver),passesK1F:false},
     globalK1FSelectorHits:selectorHits,
   },
-  score:{zeroOrigin:"2/2",oneBased:"0/2"},
-  inferenceLimit:"chronological post-gate consistency only; investigations followed zero-origin route, so not an origin-blind p-value or plaintext proof",
+  score:{zeroOriginTail:"3/3 structural predicates",oneBasedTail:"0/3",notAPValue:true},
+  inferenceLimit:"chronological post-gate consistency only; isolated F-length+1 matches also occur (zero-origin ARE and one-based THE), p40 ordinal41 is not the p6 PATHS receiver, p41 admits the BEWARE/VERIFY checksum collision, and p42 keying remains post-target; no origin-blind p-value or plaintext proof",
 }, null, 2));
