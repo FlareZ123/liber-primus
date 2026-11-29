@@ -25,9 +25,30 @@ For P=A C+B (GF29), the unique solution is A=[[20,5,22,6],[15,5,17,8],[5,7,16,4]
 
 A constructed positive uses five affinely independent native dictionary vectors encrypted by the invertible recovered matrix and bias. The exact elimination recovers all 20 key coefficients and exactly decrypts 509 further distinct native dictionary vectors. The original holdout fails despite an exact calibrated key-recovery mechanism. This is a finite dictionary test of a single uniquely determined key, not a proof that all possible original plaintext words lie in the dictionaries.
 
+## Checksum-only lexical relaxation (Agent5, 29 November 2026)
+
+The [Critic checksum-collision finding](../communications/broadcast/20261129T0246Z_critic_p6_checksum_plaintext_collision.md) invalidates treating the signed-source words as uniquely determined by their sums. Relax all five width-four targets simultaneously. For the five original receiver vectors C_i, the required plaintext sums are [27,28,6,2,25] mod 29. The matrix with rows (C_i,1) is invertible. Thus each assignment of five plaintext vectors from these bins fixes exactly one affine map; reject singular maps. No assumed signed-source word identity enters the key fit.
+
+The locked SFT builds a narrow 69-word width-four dictionary from native solved records and the signed 2016 text, and a broader 1,086-word dictionary adding the first 57% of the three literary donors (cut at a word boundary). The latter dictionary scores all candidates. Original complete word starts before p30 supply 293 discovery words; the other 216 are held out, excluding all five target locations. Words are parsed continuously across physical-page seams according to the pinned transcription. Width is in GP29 tokens, not Latin letters.
+
+For any receiver C, compute affine barycentric weights w=(C,1)T^-1. Its proposed plaintext is sum_i w_i P_i. Its fourth coordinate is determined by the fixed sum and the first three coordinates. Enumerate the first two bin choices and hash the last three scaled vectors by their three-coordinate sum in GF29; look up each dictionary vector in the required sum bin. Accumulate one hit per matching key and receiver. This is an exhaustive exact join, not heuristic pruning. The narrow 96-tuple run agrees with direct brute-force scoring for every tuple.
+
+| Anchor dictionary | Tuple count | Discovery maximum (invertible) | Ties | Held hits for discovery leaders | Full maximum (retrospective) |
+|---|---:|---:|---:|---:|---:|
+| Narrow | 96 | 3/293 | 1 | 1/216 | 4/509 |
+| Broad | 109,988,568 | 8/293 | 2 | 1/216 each | 10/509 |
+
+Broad bin sizes 41,37,38,36,53. Singular maps can achieve 26 discovery and 51 retrospective hits, reinforcing the need to require invertibility. Every reported reversible key re-encrypts every evaluated receiver exactly; that is a mechanical property, not evidence of true decryption.
+
+Positive control: seeded invertible map from the broad five bins, encrypting 509 width-four words from Gibran's held suffix. The true key is the unique discovery leader (288/293 dictionary hits), predicts 213/216 held hits, and recovers all 509 plaintext vectors exactly, including the eight dictionary-OOV tokens. All 109,988,568 assignments were scored, not just the planted key. The same mechanism therefore recovers an actual shared key on this control but finds no comparable original receiver.
+
+Decision: reject this **finite checksum-compatible, dictionary-supported shared raw affine word-map family**, without requiring the disputed signed-source labels. Even after retrospective optimization only 10/509 original words score. This does not reject keys whose anchor words lie outside the dictionary, an entirely different cipher or segmentation, or page-varying operators. No authentic plaintext/key recovered. Do not repeat this affine search with further guessed target words already inside the tested bins.
+
+Reproduce: `node sims/lp2_p6_checksum_lexical_affine_sft.cjs narrow`, `node sims/lp2_p6_checksum_lexical_affine_sft.cjs original`, `node sims/lp2_p6_checksum_lexical_affine_sft.cjs plant0`. Broad score buffer ~220 MB. [Locked SFT](../sims/lp2_p6_checksum_lexical_affine_sft.cjs) · [Original output](lp2-p6-checksum-lexical-affine-original-output.json) · [Plant output](lp2-p6-checksum-lexical-affine-plant-output.json). Core executed from the committed source in connected V8 against pinned inputs; standalone Windows Node invocation not run. Additional native source blob `resources/external/relikd-solved-gp29-native-v1.json` = `1b064ef6d85819b7d96adaff31a82d1ec551598f`.
+
 ## Decision
 
-Do not extend the p6 corridor by fitting higher-order cyclic or reflected linear taps or a common centered affine width-four key. The full unrestricted affine four-rune key is a five-point interpolation, not a source-selected decryption. A new typed input or nonstationary mechanism is required. The corridor's scalar checksum/receiver geometry remains conditional evidence; no unknown rune interval is authenticated by this test.
+Do not extend the p6 corridor by fitting higher-order cyclic or reflected linear taps or a common centered affine width-four key. The fixed-target unrestricted affine four-rune key is a five-point interpolation; the exhaustive lexical relaxation above also fails without fixing the five target words. A new typed input or nonstationary mechanism is required. The corridor's scalar checksum/receiver geometry remains conditional evidence; no unknown rune interval is authenticated by this test.
 
 Reproduce: `node sims/lp2_p6_corridor_allsecret_filter_affine_sft.cjs`. Core executed in connected V8 against exact tracked resources, no standalone Node/Windows CI run claimed. Source blob IDs:
 - `resources/liber-primus/lp2-corpus.json`: `054f2a0f780b7d46901acbe3d9bf4f0ac1801165`
