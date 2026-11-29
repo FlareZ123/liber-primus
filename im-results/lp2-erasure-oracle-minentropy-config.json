@@ -1,0 +1,26 @@
+{
+  "experiment": "Oracle-clock conditional plaintext min-entropy and finite side-information budget",
+  "models": [
+    "GP29 strict nonrepeat + independent deletion d=.187",
+    "mod36 strict nonrepeat + silent outputs 29..35, GP30 plaintext incl spaces"
+  ],
+  "key": "Fixed original p15 numeric spiral 16 values modulo respective alphabet, as already tested; not asserted LP2 authored key",
+  "sourceOffsets": {
+    "gibran": 14500,
+    "emerson": 50000,
+    "shakespeare": 65000
+  },
+  "seeds": {
+    "gibran": 19661001,
+    "emerson": 19661002,
+    "shakespeare": 19661003
+  },
+  "visibleLengths": [
+    1883,
+    12956
+  ],
+  "oracle": "Exact accepted raw index j_t, kept/deleted mask, retained ciphertext, supplied key, known initial origin and no unobserved suffix after final retained event",
+  "prior": "Existing independently trained native first-order Markov GP law; donor samples are actual held native text, not random draws from that law",
+  "method": "Exact forward weighted path sum + max-product path; conditional min entropy = log2 Z/maxPath. Shannon entropy by weighted log-prob semiring. Any B-bit sidecar with arbitrary encoding can identify at most 2^B candidate paths, so its conditional exact success <= min(1,2^(B-Hinf)), even under this oracle. Also record observed truth probability. Compare B=2048 and ceil(512 log2 60) generous char capacity. Tiny exhaustive checks; no original fitting or actual sidecar claim.",
+  "note": "Model-conditional bounds on specific planted observations, not English entropy or original manuscript posterior. Do not extrapolate to alternative channels."
+}
