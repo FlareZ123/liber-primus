@@ -12,6 +12,16 @@ Three independent matched-length word plants, with random nonlinear charts and i
 
 Original word indices 754 and 1967 already conflict under globally shared charts within this finite vocabulary (the unique signature candidates are SEQUESTRECTOMY and TAPESTRIES). Independent disjoint long-word subsets also exhaust without a solution. Chapters p8–14 and p15–22 are UNSAT; p0–2, p23–26 and p54–55 have feasible partial constraints; four chapters reach explicit search caps. Thus the exact global all-chart family fails under the lexicon; unknown words, changed boundaries, or additional state remain possible.
 
+## Exact nonlinear five-phase model with arbitrary affine word masks
+
+Extend the shared-chart equation to C = a_w*pi[j mod 5](P)+b_w, where a_w is any of 28 nonzero field elements and b_w any of 29 residues. Also test transparent plaintext F separately, with literal zero, no consuming phase advance, and consuming zeros allowed. The exact solver enumerates all 812 inverse affine maps per word through 29-bit intercept masks, enforces common phase-chart injectivity, and uses a global affine gauge to fix the first word map. The same-phase equality signature is necessary in either case. The register has 5,800 distinct GP spellings of length >=10; all 109 original long groups have nonempty individual candidate domains.
+
+For ordinary plants, the Gibran and Emerson fits (54 words) recover respectively 97/97 and 101/101 assigned chart entries up to a global affine gauge. Both frozen charts uniquely recover all 55 held words (593/593 runes each). Shakespeare reaches the search cap, as do all three transparent-F plants. Each generated plant has an exact forward/inverse check, but blind recovery for the capped conditions is unestablished.
+
+The original ordinary fit is exactly UNSAT from only groups 754 (p13, SEQUESTRECTOMY) and 1967 (p36, TAPESTRIES), whose individual signatures admit exactly those spellings in the register. With transparent F, groups 754 and 1353 (p25, METEMPSYCHOSIS) are individually unique and jointly exactly UNSAT. In both cases the first word fixes the global gauge and the second word has zero valid inverse maps; the solver exhausts one node, one option check. Thus the ordinary exclusion is stronger than the previous additive-only result, and the transparent-F branch has an exact finite-register contradiction despite its uncalibrated blind recovery performance. These are conditional on intact groups, word-reset consuming phase and vocabulary coverage, particularly the two rare words. No claim that these candidate words are authentic plaintext. No original fit or held scoring follows an exact contradiction.
+
+- [Affine CSP SFT](../sims/lp2_fivephase_nonlinear_wordaffine_csp_sft.cjs), [pinned raw output](lp2-fivephase-nonlinear-wordaffine-csp-output.json). Core executed in V8; standalone wrapper not independently run.
+
 ## General quotient capacity theorem
 
 Consider ANY deterministic length-preserving word encoder E_s(P) with at most S state labels within a scope, followed by an arbitrary word-specific additive mask h. Neither affine structure nor invertibility of E is needed for the following necessary condition. Define the quotient shape d(C) = (C[1]-C[0], ..., C[L-1]-C[0]) mod 29. The mask cancels identically. Each plaintext word type can produce at most S distinct quotient shapes in its scope.
