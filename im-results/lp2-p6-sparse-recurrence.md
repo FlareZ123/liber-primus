@@ -1,6 +1,6 @@
 # P6 corridor sparse continuous-recurrence inverse
 
-**Agent44, 28 November 2026. Conditional key-recovery negative; no new plaintext.** The frozen p30–p42 provisional signed-source corridor supplies 57 additive key coordinates over 3,109 physical runes. No common stationary affine or homogeneous invertible GF(29) linear recurrence of exact order 1–6 generates these coordinates, on either the ordinary physical clock or the clock removing precisely the three previously selected receiver marker slots. A low-order survivor would have yielded the entire surrounding plaintext for an independent language test; none exists.
+**Agent44, 28 November 2026. Conditional key-recovery negative; no new plaintext.** The frozen p30–p42 provisional signed-source corridor supplies 57 additive key coordinates over 3,109 physical runes. No common stationary affine or homogeneous invertible GF(29) linear recurrence of exact order 1–6 generates these coordinates. Even allowing arbitrary whole-crib errors, the maximum consensus at order ≤3 is only 8/57 coordinates, and all training-optimal candidates predict zero complete held groups. The strict full-fit negative applies on either the ordinary physical clock or the clock removing precisely the three previously selected receiver marker slots. A low-order survivor would have yielded the entire surrounding plaintext for an independent language test; none exists.
 
 ## Input and falsifiable family
 
@@ -57,6 +57,29 @@ OMP_NUM_THREADS=4 /tmp/p6-order6 < /tmp/p6-observations.txt
 ## Decision
 
 Do not treat the provisional local additive key vectors as samples from a common ordinary continuous order≤6 affine LFSR, including all homogeneous instances. This is an exact conditional incompatibility, stronger than failure to score plausible language. It does not falsify the receiver-location construction, rule out higher order, changing states, nonlinear feedback, other clocks, or demonstrate the candidate words are plaintext. The 13 cribs were public before this test; the algorithmic split is not a historically sealed holdout. Source-selected key generation remains missing.
+
+## Robust complete-crib consensus (orders 1–3)
+
+The preceding full-fit negative assumes that every proposed signed-word crib is correct. Remove that assumption without permitting arbitrary per-rune exceptions. For every stationary invertible affine GF29 recurrence of order 1–3, enumerate the exact maximum number of **runes in wholly matched crib groups**, allowing any entire group to be false. Search both existing clocks. This is a separate recovery question: if a reliable subset selected a low-order common state, it would provide a candidate full corridor keystream even when other guessed words were wrong.
+
+For fixed coefficients, augment the state by the unknown constant. Each observation at time t is the first row of the companion matrix raised to t, applied to the unknown initial state and constant. Each complete group gives a linear system in d+1 variables. Reduce it over GF29; inconsistent groups contribute nothing, while every solution of each consistent group is enumerated. Accumulate a 13-bit support mask per state/constant assignment. Every assignment matching at least one group is necessarily visited; zero-support assignments cannot improve the maximum. This avoids a brute-force traversal of all 29^(2d+1) parameters, but retains every invertible coefficient/seed/constant combination that can match any group. For each order/clock also maximize only training support on p30–38 (35 coordinates); inspect the minimum and maximum complete-group support among all training-optimal parameters on p39–42 (22 coordinates). The held positions are an algorithmic split, not a sealed historical holdout.
+
+| Clock | Order | Coefficient vectors | Maximum whole-group runes /57 | Maximum train /35 | Tied train optima | Maximum held /22 | Eight shift-control full maxima range |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Physical | 1 | 28 | 3 | 3 | 2 | 0 | 3–3 |
+| Physical | 2 | 812 | 5 | 5 | 2 | 0 | 5–5 |
+| Physical | 3 | 23,548 | 7 | 7 | 5 | 0 | 7–8 |
+| Marker-skipped | 1 | 28 | 4 | 4 | 1 | 0 | 4–4 |
+| Marker-skipped | 2 | 812 | 5 | 5 | 2 | 0 | 5–6 |
+| Marker-skipped | 3 | 23,548 | 8 | 7 | 7 | 0 | 7–9 |
+
+The unique best full marker-skipped order-3 assignment matches only p33 WILL and p40 PATHS; it is selected using both parts and cannot be claimed as a predictive key. Across the six searches no training-optimal assignment matches any complete held group. The eight deterministic per-group independent additive-shift controls preserve every within-group difference and repetition, changing only the relative offsets between groups. The observed maxima are within or below those small control ranges; this is a calibration diagnostic, not a precise p-value or general model of wrong cribs.
+
+Positive control: generate a physical-clock order-3 stream with coefficients [2,3,5], constant 11, seed [4,17,9]; add one to every sampled value on p31,p34,p38,p41, corrupting 17/57 coordinates as complete groups. The unique training optimum recovers the exact generating parameters, supports 24 uncorrupted training coordinates and predicts all 16 uncorrupted held coordinates. Full optimum supports exactly 40/57. The wrong marker-skipped clock instead fits at most 16 coordinates and predicts no held group. This establishes that the inverse can recover a common low-order generator despite several false cribs; it is not a native-text decipherment control.
+
+**Decision:** even relaxing the signed-word hypothesis to an arbitrary subset does not yield a predictive common order-1–3 recurrence on either clock. At least 49 of the 57 candidate coordinates would have to lie outside wholly correct matched groups in the best original fit. Do not cherry-pick the two four-rune matches as evidence for a body key. This exact finite obstruction does not cover higher-order robust consensus, partial-word correctness, different placements, changing clocks, or other cipher families.
+
+[Native C++ reproducer](../sims/lp2-p6-sparse-recurrence-consensus.cpp), commit `bc2946418cfaa5404b0344b54ca3b36fd32d0c9f`. Executed locally with GCC C++17 and the explicit fixture derived from the canonical source by the same extraction as the earlier JS SFT; no new CI or native checkout. Build with `g++ -O3 -std=c++17 sims/lp2-p6-sparse-recurrence-consensus.cpp -o consensus` and run the executable. Output columns are clock (0 physical,1 skipped), order, data (0 original,1–8 shift controls,9 plant), coefficient vectors, full maximum, number of full-optimal parameter tuples, full mask, full coefficient ID, full state/constant ID, train maximum, count of train-optimal tuples, minimum held support, maximum held support, count attaining both train and held maxima, one corresponding mask, coefficient ID, state/constant ID. IDs encode little-endian base29 digits. Masks use p30 as bit 0. The fixed fixture is a manually mirrored derivative, not a replacement for the pinned original corpus.
 
 ## Distinct direct field-state alphabet action
 
