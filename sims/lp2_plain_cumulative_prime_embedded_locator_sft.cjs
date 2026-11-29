@@ -1,14 +1,14 @@
 'use strict';
 /** Exact all-offset GP29 cumulative-plaintext row-permutation quote locator. */
 const paths=require('./lp2_plain_cumulative_prime_rowchart_locator_sft.cjs').paths;
-const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
+const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary",L=128){
  const check=(v,m)=>{if(!v)throw Error(m)},mod=x=>(x%29+29)%29;
  const gp=JSON.parse(raw[0]),idx=new Map(gp.runes.map((r,i)=>[r,i]));
  const C=Uint8Array.from(gp.pages.filter(p=>p.page<56).flatMap(p=>p.indices)),T=Array.from(raw[1]).filter(ch=>idx.has(ch)).map(ch=>idx.get(ch));
  check(C.length===12956&&T.length>=C.length&&C.every((x,i)=>x===T[i]),"canonical tape");
  const tok=gp.translit.map((s,i)=>({s,i})).sort((a,b)=>b.s.length-a.s.length);
  function encode(text){const a=[];for(const w of text.toUpperCase().replace(/QU/g,"CW").replace(/V/g,"U").replace(/[KQ]/g,"C").replace(/Z/g,"S").match(/[A-Z]+/g)||[]){for(let i=0;i<w.length;){if(w.startsWith("ING",i)){a.push(21);i+=3;}else if(w.startsWith("IO",i)){a.push(27);i+=2;}else{const z=tok.find(x=>w.startsWith(x.s,i));check(z,"token");a.push(z.i);i+=z.s.length;}}}return Uint8Array.from(a);}
- const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake"],lengths=[62492,217106,321327,6958,7059,7484,18355],hold=mode.startsWith("fhold"),W=gp.prime.map((q,i)=>hold&&i===0?0:q),L=128,H=32;
+ const names=["Gibran","Shakespeare","Emerson","Crowley I","Crowley II","Crowley III","Blake"],lengths=[62492,217106,321327,6958,7059,7484,18355],hold=mode.startsWith("fhold"),W=gp.prime.map((q,i)=>hold&&i===0?0:q),H=32;check(Number.isInteger(L)&&L>=3&&L<=256,"fit length");
  const state=p=>{const s=new Uint8Array(p.length+1);for(let i=0;i<p.length;i++)s[i+1]=(s[i]+W[p[i]])%29;return s;};
  function oracle(c,p,s,a,b,l){const f=new Map(),r=new Map();for(let i=0;i<l;i++){const q=s[b+i]*29,x=p[b+i],y=c[a+i];if(hold&&x===0){if(y!==0)return i;continue;}if(f.has(q+x)&&f.get(q+x)!==y||r.has(q+y)&&r.get(q+y)!==x)return i;f.set(q+x,y);r.set(q+y,x);}return l;}
  function scan(c,p,l,stop=1000){
@@ -51,7 +51,7 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
  const out=[];
  for(const k of sourceIDs){const p=encode(raw[2+k]);check(p.length===lengths[k],"source length "+names[k]);const c=C.slice();let planted=null;
   if(mode.endsWith("plant")){const target=4011,donor=18000,n=256;check(k===0,"plant Gibran only");const q=p.slice(donor,donor+n),s=state(q),r=rng(0x49c0fe),maps=Array.from({length:29},()=>{const a=Array.from({length:29},(_,i)=>i);for(let i=28;i>0;i--){const j=r()%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;});for(let i=0;i<n;i++)c[target+i]=hold&&q[i]===0?0:maps[s[i]][q[i]];planted={target,donor,n};}
-  if(mode==="shuffle"){const r=rng(0x49d0ce);for(let i=c.length-1;i>0;i--){const j=r()%(i+1);[c[i],c[j]]=[c[j],c[i]];}}
+  if(mode.endsWith("shuffle")){const r=rng(0x49d0ce);for(let i=c.length-1;i>0;i--){const j=r()%(i+1);[c[i],c[j]]=[c[j],c[i]];}}
   const result=scan(c,p,L);if(planted){const full=oracle(c,p,state(p),planted.target,planted.donor,planted.n);check(full===planted.n&&result.maxRun>=planted.n-L+1&&result.bestExact.length>=planted.n,"embedded quote control");}
   // Fit only first L symbols of each recorded hit; check next H
   // against unchanged partial chart, distinguishing extension feasibility
@@ -65,4 +65,4 @@ const run=function run(raw,sourceIDs=[0,1,2,3,4,5,6],mode="ordinary"){
  return {mode,fit:L,hold:H,regressions,output:out};
 };
 module.exports={run,paths};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path');const ids=process.argv[2]?process.argv[2].split(',').map(Number):[0,1,2,3,4,5,6];console.log(JSON.stringify(run(paths.map((p,i)=>i<2||ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null),ids,process.argv[3]||'ordinary'),null,2));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path');const ids=process.argv[2]?process.argv[2].split(',').map(Number):[0,1,2,3,4,5,6];console.log(JSON.stringify(run(paths.map((p,i)=>i<2||ids.includes(i-2)?fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'):null),ids,process.argv[3]||'ordinary',Number(process.argv[4]||128)),null,2));}
