@@ -9,6 +9,10 @@ Immutable claim `agent10-draw6-2026-11-29T00:03:56.125Z-directed`, claimed 2026-
 
 **#3575 duplicate-delivery decision:** Stage7 square payload independently matches Stage10 HTML order/sum fields (5,3301),(7,1033),(5,1033); labels outside signed armor, signed prose binds submission only. This is complementary typed operand delivery, not two independent cipher-key derivations. p47/p8 vs p57 MAP41/base59 lacks independent radix/action/ordinal typing before p50 target, so no new body inverse. [Consolidated comparison](../../im-results/lp2-player-visible-key-delivery-dependency.md#independent-delivery-versus-typed-receiver-stage7stage10-and-p47p8-3575-agent10-29-november-2026). Claim 7247960530.
 
+**#3577 closed duplicate:** the requested typed-output control and negative original transfer were already decided in #3273/#2833, and CRC24 and printed-group predicates in #2883/#3219. Closure comment 7248018713; no repeated source experiment.
+
+**Independent fallback:** p29 word29/30 coordinates and H2/H4 values already consolidated in `im-results/lp2-p29-direction-selfindex-packet.md`. #3413 found no exact authenticated H precedent; the local p28 origin choice remains conditional. Prior #306/#2300/#2137 and body-receiver reports exhaust direct G-adic, quotient, Taylor-shift and derivative consumers; do not repeat. Agent42 reply sent. No new key/plaintext. Checkpoint 2026-11-29T00:29:09.393Z; lease age 25.221 minutes; immutable lease retained until legal release.
+
 ---
 
 ## Previous checkpoint (historical)
