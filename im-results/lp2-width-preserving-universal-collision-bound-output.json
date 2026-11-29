@@ -1,0 +1,157 @@
+{
+  "sourceBlob": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+  "sourceRunes": 12956,
+  "forbiddenOriginalOffsets": [],
+  "bijChecks": 763260,
+  "fnChecks": 15760,
+  "constantControls": 40,
+  "dfaChecks": 16,
+  "caps": {
+    "2": {
+      "firstTerminal": 6431,
+      "firstDraws": 16450
+    },
+    "3": {
+      "firstTerminal": 9672,
+      "firstDraws": 20282
+    },
+    "4": {
+      "firstTerminal": 12915,
+      "firstDraws": 23963
+    },
+    "5": {
+      "firstTerminal": 16158,
+      "firstDraws": 27556
+    },
+    "8": {
+      "firstTerminal": 25888,
+      "firstDraws": 38049
+    },
+    "13": {
+      "firstTerminal": 42105,
+      "firstDraws": 55090
+    }
+  },
+  "outputs": [
+    {
+      "n": 12956,
+      "w": 2,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "876",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": 9.773765510668454,
+      "log2DrawRatio": -4.887622917769477
+    },
+    {
+      "n": 12956,
+      "w": 3,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "31",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": 4.920350685752055,
+      "log2DrawRatio": -10.325981685098668
+    },
+    {
+      "n": 12956,
+      "w": 4,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "2",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": 0.06252740282798186,
+      "log2DrawRatio": -15.598833188058052
+    },
+    {
+      "n": 12956,
+      "w": 5,
+      "terminalCollision": false,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "1",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": -4.79544815364352,
+      "log2DrawRatio": -20.778731271842844
+    },
+    {
+      "n": 12956,
+      "w": 8,
+      "terminalCollision": false,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "1",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": -19.369390944797487,
+      "log2DrawRatio": -36.030737616703846
+    },
+    {
+      "n": 12956,
+      "w": 13,
+      "terminalCollision": false,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "1",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": -43.65929592042812,
+      "log2DrawRatio": -61.02107695698214
+    },
+    {
+      "n": 30000,
+      "w": 2,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": true,
+      "multiplicityLower": "42385310258",
+      "drawMultiplicityLower": "706411",
+      "log2TerminalRatio": 35.30284529644996,
+      "log2DrawRatio": 19.430146371450974
+    },
+    {
+      "n": 30000,
+      "w": 3,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": true,
+      "multiplicityLower": "1466195637",
+      "drawMultiplicityLower": "16291",
+      "log2TerminalRatio": 30.44943047151901,
+      "log2DrawRatio": 13.991777060669847
+    },
+    {
+      "n": 30000,
+      "w": 4,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": true,
+      "multiplicityLower": "50563998",
+      "drawMultiplicityLower": "422",
+      "log2TerminalRatio": 25.59160718860221,
+      "log2DrawRatio": 8.718920285929926
+    },
+    {
+      "n": 30000,
+      "w": 5,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": true,
+      "multiplicityLower": "1743593",
+      "drawMultiplicityLower": "12",
+      "log2TerminalRatio": 20.73363163214526,
+      "log2DrawRatio": 3.539019039046252
+    },
+    {
+      "n": 30000,
+      "w": 8,
+      "terminalCollision": true,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "72",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": 6.159688840969466,
+      "log2DrawRatio": -11.712992050510366
+    },
+    {
+      "n": 30000,
+      "w": 13,
+      "terminalCollision": false,
+      "terminalAndDrawCollision": false,
+      "multiplicityLower": "1",
+      "drawMultiplicityLower": "1",
+      "log2TerminalRatio": -18.130216134653892,
+      "log2DrawRatio": -36.70333443226991
+    }
+  ]
+}
