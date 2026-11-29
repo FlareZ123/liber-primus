@@ -1,0 +1,573 @@
+{
+  "title": "P50 plaintext-row 8-state Mealy donor locator",
+  "classification": "finite candidate-source exclusion; no unknown plaintext or key",
+  "source_blobs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-grid-256.json",
+      "sha": "2550eae357442912220e05dc51147523a61dd75a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    },
+    {
+      "path": "resources/control/latin-vulgate-gp-wholewords.txt",
+      "sha": "fd15f9c814291e551c4b8b93337b4245a095ea85"
+    },
+    {
+      "path": "resources/external/2013-book-of-law-I.txt",
+      "sha": "64876892683fab1467481fe87d85743a8ea17982"
+    },
+    {
+      "path": "resources/external/2013-book-of-law-II.txt",
+      "sha": "cb4353b080d7584441f85502aeccb60796e6fe0f"
+    },
+    {
+      "path": "resources/external/2013-book-of-law-III.txt",
+      "sha": "36e716252a271d31f5c4ba25b3cb78199ccc1114"
+    },
+    {
+      "path": "resources/external/cicada2012-blake-marriage-gutenberg45315.txt",
+      "sha": "44149cc32fa8a46501a95059283526a8a3429705"
+    }
+  ],
+  "sft": {
+    "path": "sims/lp2_p50_plain_mealy_allsecret_locator_sft.cjs",
+    "blob_sha": "aa6904962a3c9132d5659c65e2c64d037fa24922"
+  },
+  "ciphertext": {
+    "pages": "p0–55",
+    "runes": 12956,
+    "adjacent_equalities": 86,
+    "exempted_equalities": 86
+  },
+  "model": {
+    "contexts": 232,
+    "construction": "previous plaintext GP29 rune × 8-state",
+    "rows_used": 29,
+    "rows_unused": [
+      29,
+      30,
+      31
+    ],
+    "output_maps": "one arbitrary GP29 bijection per context",
+    "state_updates": [
+      "byte >>> 5",
+      "byte & 7"
+    ],
+    "radices": [
+      59,
+      60
+    ],
+    "clocks": [
+      "global",
+      "physical-page reset"
+    ],
+    "initial_states": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "donor_bank": [
+    {
+      "name": "Gibran",
+      "length": 62492,
+      "windows": 49537
+    },
+    {
+      "name": "Shakespeare",
+      "length": 217106,
+      "windows": 204151
+    },
+    {
+      "name": "Emerson",
+      "length": 321327,
+      "windows": 308372
+    },
+    {
+      "name": "Latin Vulgate",
+      "length": 204802,
+      "windows": 191847
+    },
+    {
+      "name": "Crowley I–III joined",
+      "length": 21501,
+      "windows": 8546
+    },
+    {
+      "name": "Blake",
+      "length": 33276,
+      "windows": 20321
+    }
+  ],
+  "configurations": [
+    {
+      "radix": 60,
+      "state_bits": "high3",
+      "clock": "global",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 157,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 192,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 166,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 145,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 146,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 150,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 59,
+      "state_bits": "high3",
+      "clock": "global",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 160,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 190,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 169,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 146,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 133,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 153,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 59,
+      "state_bits": "low3",
+      "clock": "global",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 160,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 162,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 162,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 142,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 131,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 142,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 60,
+      "state_bits": "low3",
+      "clock": "global",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 143,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 178,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 173,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 155,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 138,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 170,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 59,
+      "state_bits": "high3",
+      "clock": "page-reset",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 160,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 190,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 169,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 146,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 133,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 153,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 59,
+      "state_bits": "low3",
+      "clock": "page-reset",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 166,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 191,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 163,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 145,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 136,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 146,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 60,
+      "state_bits": "high3",
+      "clock": "page-reset",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 161,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 178,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 174,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 158,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 146,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 165,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    },
+    {
+      "radix": 60,
+      "state_bits": "low3",
+      "clock": "page-reset",
+      "donors": [
+        {
+          "name": "Gibran",
+          "windows": 49537,
+          "max_consistent_prefix": 153,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Shakespeare",
+          "windows": 204151,
+          "max_consistent_prefix": 164,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Emerson",
+          "windows": 308372,
+          "max_consistent_prefix": 173,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Latin Vulgate",
+          "windows": 191847,
+          "max_consistent_prefix": 152,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Crowley I–III joined",
+          "windows": 8546,
+          "max_consistent_prefix": 136,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        },
+        {
+          "name": "Blake",
+          "windows": 20321,
+          "max_consistent_prefix": 170,
+          "prefix_survivors": 0,
+          "full_survivors": 0
+        }
+      ],
+      "windows_per_configuration": 782774,
+      "initial_states": 8,
+      "trials": 6262192
+    }
+  ],
+  "aggregate": {
+    "windows_per_configuration": 782774,
+    "initial_states_per_window": 8,
+    "trials_per_configuration": 6262192,
+    "configurations": 8,
+    "total_trials": 50097536,
+    "prefix_cap": 512,
+    "prefix_survivors": 0,
+    "full_survivors": 0,
+    "maximum_consistent_prefix": 192
+  },
+  "positive_control": {
+    "donor": "Gibran",
+    "source_offset": 18000,
+    "initial_state": 3,
+    "radix": 60,
+    "state_bits": "high3",
+    "clock": "global",
+    "training_symbols": 9717,
+    "held_symbols": 3239,
+    "full_replay_symbols": 12956,
+    "chart_count": 232,
+    "chart_type": "independently shuffled bijections",
+    "blind_locator_uniqueness_tested": false
+  },
+  "limitations": [
+    "Only six eligible contiguous donor sequences; individual Crowley I/II/III are each too short and were tested only as a concatenation.",
+    "Only top-three and low-three bit extraction were tested.",
+    "No F-hold semantics; all 86 adjacent ciphertext equality events were exempted.",
+    "Rows 29–31 are unused in the hypothesized 29-row selector.",
+    "The 232 output bijections are arbitrary and not source-derived.",
+    "Unknown-language plaintext and different source-selected state architectures remain open."
+  ],
+  "execution": "Connected V8 reimplementation of the checked-in SFT partial-injection core, with 512-position cap. No candidate reached the cap; max consistent prefix was 192, so all candidate exclusions are exact. Standalone Node wrapper not run."
+}
