@@ -1,0 +1,23 @@
+name: LP2 glibc TYPE_4 keyskip1 gate
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run frozen TYPE_4 gate
+        run: node sims/lp2_glibc215_type4_keyskip1_sft.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lp2-glibc215-type4-keyskip1-results
+          path: |
+            im-results/lp2-glibc215-type4-keyskip1-full-gate.json
+            im-results/lp2-glibc215-type4-keyskip1-candidates.csv
+            im-results/lp2-glibc215-type4-keyskip1-nulls.csv
