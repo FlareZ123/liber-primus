@@ -1,0 +1,155 @@
+{
+  "pins": {
+    "corpus": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165",
+    "transcript": "43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7",
+    "geb": "da652686147aa1c8585be659c89d0db60c831571"
+  },
+  "sourceChars": 1951562,
+  "carroll": {
+    "start": 119157,
+    "end": 126323,
+    "cleanChars": 7104
+  },
+  "chapter": {
+    "runes": 729,
+    "words": 158
+  },
+  "variants": [
+    {
+      "name": "Carroll",
+      "split": false,
+      "sourceWords": 1288,
+      "sourceRunes": 4985,
+      "word": {
+        "windows": 1131,
+        "count": 0,
+        "bestPrefix": 4,
+        "bestOffset": 366,
+        "minHamming": 123,
+        "hammingOffset": 452,
+        "edit": {
+          "distance": 94,
+          "endpoint": 1284
+        }
+      },
+      "chart": {
+        "events": 258,
+        "windows": 4724,
+        "hits": 0,
+        "example": [],
+        "bestPrefix": 140,
+        "bestOffset": 3331,
+        "plantedFound": false
+      },
+      "controls": {
+        "wordCount": 1,
+        "chartHits": 1,
+        "chartExamples": [
+          100
+        ]
+      }
+    },
+    {
+      "name": "GEB",
+      "split": false,
+      "sourceWords": 317740,
+      "sourceRunes": 1388909,
+      "word": {
+        "windows": 317583,
+        "count": 0,
+        "bestPrefix": 5,
+        "bestOffset": 4767,
+        "minHamming": 117,
+        "hammingOffset": 9663,
+        "edit": {
+          "distance": 92,
+          "endpoint": 122427
+        }
+      },
+      "chart": {
+        "events": 258,
+        "windows": 1388648,
+        "hits": 0,
+        "example": [],
+        "bestPrefix": 177,
+        "bestOffset": 1335358,
+        "plantedFound": false
+      },
+      "controls": {
+        "wordCount": 1,
+        "chartHits": 1,
+        "chartExamples": [
+          100
+        ]
+      }
+    },
+    {
+      "name": "Carroll",
+      "split": true,
+      "sourceWords": 1288,
+      "sourceRunes": 5039,
+      "word": {
+        "windows": 1131,
+        "count": 0,
+        "bestPrefix": 4,
+        "bestOffset": 366,
+        "minHamming": 122,
+        "hammingOffset": 630,
+        "edit": {
+          "distance": 97,
+          "endpoint": 184
+        }
+      },
+      "chart": {
+        "events": 258,
+        "windows": 4778,
+        "hits": 0,
+        "example": [],
+        "bestPrefix": 140,
+        "bestOffset": 3365,
+        "plantedFound": false
+      },
+      "controls": {
+        "wordCount": 1,
+        "chartHits": 1,
+        "chartExamples": [
+          100
+        ]
+      }
+    },
+    {
+      "name": "GEB",
+      "split": true,
+      "sourceWords": 317740,
+      "sourceRunes": 1411203,
+      "word": {
+        "windows": 317583,
+        "count": 0,
+        "bestPrefix": 5,
+        "bestOffset": 4767,
+        "minHamming": 117,
+        "hammingOffset": 9663,
+        "edit": {
+          "distance": 92,
+          "endpoint": 122427
+        }
+      },
+      "chart": {
+        "events": 258,
+        "windows": 1410942,
+        "hits": 0,
+        "example": [],
+        "bestPrefix": 170,
+        "bestOffset": 837676,
+        "plantedFound": false
+      },
+      "controls": {
+        "wordCount": 1,
+        "chartHits": 1,
+        "chartExamples": [
+          100
+        ]
+      }
+    }
+  ]
+}
