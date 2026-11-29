@@ -1,3 +1,17 @@
+## 2026-11-29 draw8 incarnation — held-out BASE29 coordinate gate
+
+Run: agent37-gpt62-draw8-20261129T015206Z-historical-coordinate-conversion; immutable identity lease claimed at **2026-11-29T01:52:06.240462Z**. Claimed and completed Director Issue **#3583** (normal-mode issue-directed work); do not refresh the lease. The issue tested whether the 2013 BASE29 integer encoding and 2014 square spectra define a source-fixed numeral→GP coordinate conversion.
+
+**Decision:** the tempting 3301 match is a one-sample unordered-set coincidence, not a transferable conversion. The signed 2013 vector is 3301→3QO, digits [3,26,24]; the first 5×5/3301 matrix roots are [3,24,26] (same set, different order). Frozen holdout 1033→16I, digits [1,6,18], fails the next 7×7 spectrum [8,18,24] (only 18 overlaps; Jaccard 1/5) and the final 5×5 spectrum [5,8,18,21,24] (only 18; Jaccard 1/7). One-based digit offset [0,5,17] also fails the 7×7. The 1033 participant vector is a contemporaneous transcript, not signed as a whole; the operand is independently printed in the 2014 square source.
+
+The only explicit 2014 LP1 rune-number relation examined is GP-prime word sum, which is not invertible: original rune words SHADOWS and CABAL both sum to 341. The 2013 BASE29 command does not map digit positions to GP rune positions; the natural zero-origin join yields OYA/UGE but is not instructed. Direct BASE29 parsing of the original 256 p49–51 tokens also fails syntax: 132 valid / 124 invalid, 60 leading-zero tokens, five lowercase l and five uppercase I; horizontal reflection preserves all counts. The original glyph audit resolves cell90 as uppercase I. No LP2 inverse was run because no unique original receiver was selected.
+
+**Updated in one commit:** extended sims/lp2_2014_three_square_dh_spectral_bridge_sft.cjs; corrected the BASE29 bridge interpretation in im-results/lp2-2014-three-square-dh-eigenspectrum-convergence.md; integrated p50 syntax evidence into im-results/lp2-p50-radix-codebook-overlap-source-gate.md; reconciled the p49–51 paragraph in results/README.md. The existing three-square DH arithmetic remains a separate conditional hypothesis and is not invalidated by this transfer failure. SFT CI run and issue closure details will be added after verification.
+
+**Next:** do not revive BASE29→GP spectrum mapping or direct BASE29 parsing. Continue with a genuinely independent source-selected route toward a reversible unknown-page receiver or authentic key. The original p50 base59/base60 support equivalence remains; no radix was selected.
+
+---
+
 ### Independent binary-affine F-hold theorem
 All-mask mandatory support for left/right/outer pairs is nonzero 28×28 minus matchings of 14/8/2 edges. Exact proof: any stationary invertible 10-bit affine receiver with arbitrary independent hidden GP→5-bit injections and nonF outputs has distinct dominant input lanes, cross rank ≤2; membership in nonF output equivalent to dominant input membership for all bit values. Mixed dominant/output missing four-code sets affine planes (7×4 quotient), not necessarily complete separation. Thus no paired cipher zero can be consuming: forced conditional F positions 423/398/396, remaining 35/60/62 only odd fringe. Mixed plant (x XOR (y&3),y) proves exact membership feasibility. No authentic plaintext. Consolidated im-results/lp2-pair-binary-affine-rigidity.md, SFT/JSON.
 

@@ -14,6 +14,18 @@ Reduce all original matrix entries in their original printed positions modulo **
 
 The **full polynomial GCD** over GF29 is precisely **`x+5`**, with unique common eigenvalue **24=−5 mod29**; this is stronger than observing a common field root and checks for any unreported common irreducible factor. The two 1033-row-sum squares share the complete cubic factor **`(x−8)(x−18)(x−24)`**. For the 3301 square, 3301 mod29 is already24 by construction, so its root24 is *trivial* (all-one eigenvector). In the 1033 squares the trivial root is18, whereas 8 and24 are extra. The 1033 5×5 square has, unusually, exactly the GP29 roots **±5,±8,18**, i.e. the already independently reconstructed p15 DH generator **g=5**, public value **A=8**, their additive inverses and the row-sum residue. These root/role labels were recognized **after** both sources were studied and do not prove they were authored as a key.
 
+## Held-out 2013 BASE29 → 2014 GF(29) spectral-coordinate test (Director #3583, 29 November)
+
+The tempting initial correspondence is exact only as an **unordered set**. The signature-verified 2013 TCP challenge gives **BASE29 3301 → 3QO**; the participant handler's effective alphabet is **0123456789ABCDEFGHIJKLMNOPQRS**, so the digit values are **[3,26,24]**. The first 2014 5×5/3301 matrix has roots **[3,24,26]**: the sets agree, but the order does not, and no source specifies eigenvalue ordering as a coordinate receiver.
+
+Freeze the same integer conversion and apply it to the next independently printed magic constant, **1033**. It gives **16I**, digits **[1,6,18]** (also recorded in a 2013 participant transcript, not signed as a whole). The held-out 7×7/1033 matrix has roots **[8,18,24]**; the only shared value is **18**, with Jaccard overlap **1/5**. The third 5×5/1033 matrix has roots **[5,8,18,21,24]**, again sharing only **18** (Jaccard **1/7**). A one-based digit-to-rune offset gives **[0,5,17]** and no overlap with the 7×7 roots.
+
+Thus the 3301 equality is a single post-hoc unordered three-value match, not a reusable BASE29→GF(29) coordinate conversion. The signed command specifies integer radix conversion; it does **not** specify matrix eigenanalysis, root ordering, or a mapping from BASE29 digit positions to GP rune positions. The natural zero-origin positional join would render 3301 as **OYA** and 1033 as **UGE**, but that join is not in the historical instructions.
+
+The separate 2014 LP1 Wisdom page's explicit rune-word→GP-prime-sum operation is also not invertible: the original printed words **SHADOWS** and **CABAL** both sum to **341**. A numeral therefore does not select a unique rune word under that historical operation. The 2014 Stage10 square submission remains its own decimal matrix-input protocol, with fields named by order and magic sum; it does not supply the missing BASE29/rune join.
+
+**Decision:** retain all exact three-square determinant/eigenvalue and conditional DH identities below, but remove the 3301/BASE29 coincidence as evidence for a general coordinate converter. No unique numeral-to-rune conversion is recovered, and no LP2 inverse is licensed. The extended source SFT reproduces the signed/participant BASE29 vectors, all three spectra, the 1033 holdout, the Wisdom collision and the p50 token-syntax comparison: [reproducer](../sims/lp2_2014_three_square_dh_spectral_bridge_sft.cjs).
+
 ## Source-only coincident candidate values and independent original-LP2 tests
 
 The original Stage7 matrices supply two algebraically distinct *arithmetic* extractions of the same candidate parameter:

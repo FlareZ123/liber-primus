@@ -155,6 +155,135 @@ assert.equal(determinants[1],KFromB);assert.equal(determinants[0],mod(gFromSum*K
 assert.equal(mod(-gFromSum),24);
 const corpus=JSON.parse(fs.readFileSync(path.join(root,'resources/liber-primus/lp2-corpus.json'),'utf8'));
 assert.equal(corpus.pages.find(p=>p.page===8).indices.slice(0,3).map(i=>corpus.translit[i]).join(''),'XIX');
+
+// Director #3583: freeze the 2013 integer BASE29 syntax on its signed 3301
+// vector, then test the next independently known 2014 square operand 1033.
+// The participant CODE handler is secondary evidence; the signed source
+// authenticates the 3301 vector and command, not that handler source.
+const tcpVectors=JSON.parse(fs.readFileSync(path.join(root,'resources/external/2013-tcp-live-test-vectors.json'),'utf8'));
+const base29Alphabet=tcpVectors.base29Framing.alphabet;
+assert.equal(base29Alphabet,'0123456789ABCDEFGHIJKLMNOPQRS');
+assert.equal(base29Alphabet.length,29);
+function historicalBase29(n){
+  assert.ok(Number.isSafeInteger(n)&&n>=0);
+  if(n===0)return '0';
+  let out='';
+  while(n>0){out=base29Alphabet[n%29]+out;n=Math.floor(n/29);}
+  return out;
+}
+const historicalBase29Digits=n=>[...historicalBase29(n)].map(ch=>base29Alphabet.indexOf(ch));
+const sortedNumbers=a=>a.slice().sort((x,y)=>x-y);
+function setComparison(a,b){
+  const left=[...new Set(a)],right=[...new Set(b)];
+  const intersection=sortedNumbers(left.filter(x=>right.includes(x)));
+  const union=sortedNumbers([...new Set([...left,...right])]);
+  return {intersection,union,jaccard:intersection.length/union.length};
+}
+const signed3301=tcpVectors.base29Framing.signedProtocolVector;
+const participant1033=tcpVectors.base29Framing.participantVectors.find(v=>v.input===1033);
+const participant30=tcpVectors.base29Framing.participantVectors.find(v=>v.input===30);
+assert.ok(participant1033&&participant30);
+assert.equal(historicalBase29(3301),signed3301.output);
+assert.equal(historicalBase29(1033),participant1033.output);
+assert.equal(historicalBase29(30),participant30.output);
+const digits3301=historicalBase29Digits(3301),digits1033=historicalBase29Digits(1033);
+const base29SpectrumTransfer={
+  signed3301:{
+    input:3301,output:historicalBase29(3301),digits:digits3301,
+    gpPositionalTranslit:digits3301.map(i=>corpus.translit[i]),
+    squareEigenRoots:eigenRoots[0],
+    unorderedSetComparison:setComparison(digits3301,eigenRoots[0]),
+    orderedSequenceMatch:digits3301.every((v,i)=>v===eigenRoots[0][i])
+  },
+  heldOut1033Order7:{
+    input:1033,output:historicalBase29(1033),digits:digits1033,
+    gpPositionalTranslit:digits1033.map(i=>corpus.translit[i]),
+    squareEigenRoots:eigenRoots[1],
+    unorderedSetComparison:setComparison(digits1033,eigenRoots[1])
+  },
+  second1033Order5:{
+    input:1033,output:historicalBase29(1033),digits:digits1033,
+    squareEigenRoots:eigenRoots[2],
+    unorderedSetComparison:setComparison(digits1033,eigenRoots[2])
+  },
+  oneBasedHeldOut1033:{
+    digits:digits1033.map(i=>mod(i-1)),
+    squareEigenRoots:eigenRoots[1],
+    unorderedSetComparison:setComparison(digits1033.map(i=>mod(i-1)),eigenRoots[1])
+  },
+  sourceLimit:'BASE29 converts an integer to positional digits. No first-party source maps those digit positions to GP rune positions or orders a matrix spectrum as a receiver.'
+};
+assert.deepEqual(digits3301,[3,26,24]);
+assert.deepEqual(digits1033,[1,6,18]);
+assert.deepEqual(base29SpectrumTransfer.signed3301.unorderedSetComparison.intersection,[3,24,26]);
+assert.equal(base29SpectrumTransfer.signed3301.unorderedSetComparison.jaccard,1);
+assert.equal(base29SpectrumTransfer.signed3301.orderedSequenceMatch,false);
+assert.deepEqual(base29SpectrumTransfer.heldOut1033Order7.unorderedSetComparison.intersection,[18]);
+assert.equal(base29SpectrumTransfer.heldOut1033Order7.unorderedSetComparison.jaccard,1/5);
+assert.deepEqual(base29SpectrumTransfer.second1033Order5.unorderedSetComparison.intersection,[18]);
+assert.equal(base29SpectrumTransfer.second1033Order5.unorderedSetComparison.jaccard,1/7);
+assert.deepEqual(base29SpectrumTransfer.oneBasedHeldOut1033.unorderedSetComparison.intersection,[]);
+
+// The 2014 LP1 Wisdom word->GP-prime-sum operation is not invertible:
+// original rune cells SHADOWS and CABAL both sum to 341.
+const wisdomSourceText=fs.readFileSync(path.join(root,'resources/external/2013-0-wisdom-source.md'),'utf8');
+const wisdomWords={SHADOWS:'ᛋᚻᚪᛞᚩᚹᛋ',CABAL:'ᚳᚪᛒᚪᛚ'};
+const wisdomPrimeSum=word=>[...word].reduce((sum,rune)=>{
+  const index=corpus.runes.indexOf(rune);
+  assert.ok(index>=0,'unknown source rune '+rune);
+  return sum+corpus.prime[index];
+},0);
+for(const runeWord of Object.values(wisdomWords))assert.ok(wisdomSourceText.includes(runeWord));
+const wisdomSums=Object.fromEntries(Object.entries(wisdomWords).map(([word,runes])=>[word,wisdomPrimeSum(runes)]));
+assert.deepEqual(wisdomSums,{SHADOWS:341,CABAL:341});
+const base29For341=historicalBase29(341);
+assert.equal(base29For341,'BM');
+const wisdomPrimeSumCollision={
+  runeWords:wisdomWords,primeSums:wisdomSums,
+  base29OfSharedSum:base29For341,
+  positionalGpIndices:historicalBase29Digits(341),
+  positionalGpTranslit:historicalBase29Digits(341).map(i=>corpus.translit[i]),
+  conclusion:'The printed prime-sum relation is many-to-one; neither it nor BASE29 supplies a unique numeral-to-rune inverse.'
+};
+
+// Direct BASE29 syntax is tested on the exact adjudicated 256 source tokens,
+// both in printed order and after the source-selected horizontal c->7-c
+// reflection. Reflection changes only cell order, not token spelling.
+const grid256=JSON.parse(fs.readFileSync(path.join(root,'resources/liber-primus/lp2-grid-256.json'),'utf8'));
+const p50Tokens=grid256.pages.flatMap(page=>page.tokens);
+const p50ReflectedTokens=[];
+for(const page of grid256.pages)for(let row=0;row<page.rows;row++)
+  p50ReflectedTokens.push(...page.tokens.slice(row*page.cols,(row+1)*page.cols).reverse());
+const p50TokenStats=tokens=>{
+  const invalid=tokens.filter(token=>[...token].some(ch=>!base29Alphabet.includes(ch)));
+  return {
+    tokenCount:tokens.length,
+    distinctTokens:new Set(tokens).size,
+    validBase29Tokens:tokens.length-invalid.length,
+    invalidBase29Tokens:invalid.length,
+    invalidCharacters:[...new Set(invalid.flatMap(token=>[...token].filter(ch=>!base29Alphabet.includes(ch))))].sort(),
+    leadingZeroTokens:tokens.filter(token=>token[0]==='0').length,
+    lowercaseLTokens:tokens.filter(token=>token.includes('l')).length,
+    uppercaseITokens:tokens.filter(token=>token.includes('I')).length,
+    fixedWidthTwo:tokens.every(token=>[...token].length===2)
+  };
+};
+const p50Base29Syntax={
+  printed:p50TokenStats(p50Tokens),
+  horizontalReflection:p50TokenStats(p50ReflectedTokens),
+  minimalWidthControl:{input:30,output:historicalBase29(30),participantOutput:participant30.output},
+  conclusion:'A direct BASE29 token parser is not compatible with the original two-character table; a base59/60 decode followed by BASE29 would be an additional, unselected conversion.'
+};
+const expectedP50Syntax={
+  tokenCount:256,distinctTokens:161,validBase29Tokens:132,invalidBase29Tokens:124,
+  invalidCharacters:['T','U','V','W','X','Y','Z','a','b','c','d','e','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x'],
+  leadingZeroTokens:60,lowercaseLTokens:5,uppercaseITokens:5,fixedWidthTwo:true
+};
+assert.deepEqual(p50Base29Syntax.printed,expectedP50Syntax);
+assert.deepEqual(p50Base29Syntax.horizontalReflection,expectedP50Syntax);
+const glyphAudit=fs.readFileSync(path.join(root,'im-results/lp2-grid-11-original-glyph-adjudication.md'),'utf8');
+assert.ok(glyphAudit.includes('cell **90** has that exact mask'));
+assert.ok(glyphAudit.includes('3l')&&glyphAudit.includes('3I'));
 // Independently source-directed by the authentic solved p57 injunction
 // to shed circumferences: strip one full outer border from EACH of the
 // original 5x5,7x7,5x5 Stage7 matrices, preserving source order.
@@ -418,7 +547,7 @@ assert.deepEqual(columnDiagnostics,[
   {n:5040,root8:197,root18:5040,root24:229,both8and24:9},
   {n:120,root8:7,root18:120,root24:19,both8and24:3}
 ]);
-const sftResult={status:'PASS',sources:['resources/cicada2014-openpuff-magic-squares.txt','resources/liber-primus/lp2-corpus.json'],modulus:q,expectedSums,determinants,eigenRoots,characteristicPolynomials,coreDeterminants,coreRoots,reflectedCornerPairs,gFromMirroredCorners,kFromMirroredCorners,sixPairs,equalizedFiveH,alignedState,innerHSequence,outerHSequence,title12AdditiveGate,p55GeometryH,matrixSimilarGate,sourceHChecks:{BFromFirstInnerSum,KFromMiddleInnerSum,gFromLastInnerDifference,firstDifferencePrediction,outerAFromFirstSum},p55DirectGate,p55CoreCellGate,commonGcdAscending:common,commonOf1033SquaresAscending:pair1033,sourceOnly:gFromSum===gFromDet?{gFromSum,gFromDet,aFromSums,firstDetAsGTimesSecond:mod(gFromSum*determinants[1]),thirdDet:determinants[2],sharedEigenvalue:24}:null,borrowedExternalChecks:{p15Prime:borrowedDhPrime,p8RomanB:borrowedRomanB,AFromGAndA,KFromB},outerDhTranscript,sourceTotients,sourcePrimeFromTotient,sourceOtherTotientResidue,allSourceDh,stage7ToP7Chapter,inverseCandidate:{sourceE,dhGroupOrder,inverseInGroup,geMod29:mod(gFromThreeDeterminants*sourceE),ge2ModOrder:(gFromThreeDeterminants*sourceE*sourceE)%dhGroupOrder},columnDiagnostics,classification:'exact arithmetic, unselected eigen/determinant opcode, no unknown LP2 plaintext'};
+const sftResult={status:'PASS',sources:['resources/cicada2014-openpuff-magic-squares.txt','resources/liber-primus/lp2-corpus.json','resources/external/2013-tcp-live-test-vectors.json','resources/liber-primus/lp2-grid-256.json','resources/external/2013-0-wisdom-source.md','im-results/lp2-grid-11-original-glyph-adjudication.md'],modulus:q,expectedSums,determinants,eigenRoots,characteristicPolynomials,base29SpectrumTransfer,p50Base29Syntax,wisdomPrimeSumCollision,coreDeterminants,coreRoots,reflectedCornerPairs,gFromMirroredCorners,kFromMirroredCorners,sixPairs,equalizedFiveH,alignedState,innerHSequence,outerHSequence,title12AdditiveGate,p55GeometryH,matrixSimilarGate,sourceHChecks:{BFromFirstInnerSum,KFromMiddleInnerSum,gFromLastInnerDifference,firstDifferencePrediction,outerAFromFirstSum},p55DirectGate,p55CoreCellGate,commonGcdAscending:common,commonOf1033SquaresAscending:pair1033,sourceOnly:gFromSum===gFromDet?{gFromSum,gFromDet,aFromSums,firstDetAsGTimesSecond:mod(gFromSum*determinants[1]),thirdDet:determinants[2],sharedEigenvalue:24}:null,borrowedExternalChecks:{p15Prime:borrowedDhPrime,p8RomanB:borrowedRomanB,AFromGAndA,KFromB},outerDhTranscript,sourceTotients,sourcePrimeFromTotient,sourceOtherTotientResidue,allSourceDh,stage7ToP7Chapter,inverseCandidate:{sourceE,dhGroupOrder,inverseInGroup,geMod29:mod(gFromThreeDeterminants*sourceE),ge2ModOrder:(gFromThreeDeterminants*sourceE*sourceE)%dhGroupOrder},columnDiagnostics,classification:'exact three-square arithmetic; BASE29 spectral-coordinate transfer fails the held-out 1033 squares; no source-selected p50 receiver or unknown LP2 plaintext'};
 const sftOutput=JSON.stringify(sftResult,null,2);
 console.log(sftOutput);
 if(process.env.RUNNER_TEMP){
