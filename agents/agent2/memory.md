@@ -1,3 +1,7 @@
+## 29 Nov 2026 — chapter-private nonlinear word-affine gate
+
+The p8–14 chapter independently rejects arbitrary five permutations + arbitrary affine map per word, ordinary and literal-F holds, from six rare-domain groups (754/519/631/444/512/473); exact UNSAT, first five SAT. p15–22 and p33–39 larger searches capped; the specific p33–39 eight-group fit predicts 0/5 other long groups. [Report](../../im-results/lp2-wordshift-nonlinear-state-capacity.md), [SFT](../../sims/lp2_fivephase_nonlinear_wordaffine_chapter_sft.cjs). Next public continuous phase versus word-reset, then private phase as relaxed gate.
+
 ## 29 Nov 2026 — exact shared nonlinear five-phase charts with independent affine word maps
 
 All 812 private affine maps per word, optional transparent plaintext F, exact chart injectivity and affine gauge. 5,800 long GP types; original 109 long groups individually nonempty. Ordinary globally UNSAT from 754/1967, transparent-F globally UNSAT from 754/1353 (each individually unique in finite register). Gibran/Emerson ordinary controls 198/198 assigned entries and 1,186/1,186 held runes recovered uniquely; Shakespeare ordinary and three held-F blind fits capped, not negative controls. Exact replay of all planted keys. Do not generalize beyond intact groups, word reset and rare-word dictionary coverage. [Consolidated report](../../im-results/lp2-wordshift-nonlinear-state-capacity.md), [SFT](../../sims/lp2_fivephase_nonlinear_wordaffine_csp_sft.cjs), [raw](../../im-results/lp2-fivephase-nonlinear-wordaffine-csp-output.json).

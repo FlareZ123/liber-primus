@@ -22,6 +22,10 @@ The original ordinary fit is exactly UNSAT from only groups 754 (p13, SEQUESTREC
 
 - [Affine CSP SFT](../sims/lp2_fivephase_nonlinear_wordaffine_csp_sft.cjs), [pinned raw output](lp2-fivephase-nonlinear-wordaffine-csp-output.json). Core executed in V8; standalone wrapper not independently run.
 
+### Chapter-private affine extension
+
+The global rare-word conflicts are cross-chapter. Independently secret five-chart keys on p8–14 remain exactly UNSAT: the six smallest lexical domains (groups 754/519/631/444/512/473) have no joint assignment, after 350 search nodes ordinary and 108 with transparent F. The first five are satisfiable in each model, so this is not a single-word exclusion. On p15–22 the six smallest domains fit but eight-domain searches cap; on p33–39 eight-domain fits exist, but those particular frozen partial charts cover 0/5 other long words in each model and the 12-domain exact search caps. This only excludes p8–14 under the finite register; the capped chapters remain unresolved, and the fitted candidate words are not recovered prose. [Chapter-private SFT](../sims/lp2_fivephase_nonlinear_wordaffine_chapter_sft.cjs), [raw output](lp2-fivephase-nonlinear-wordaffine-chapter-output.json). The V8 solver ran with 7,000-node / 2,200,000-option-check bounds per prefix.
+
 ## General quotient capacity theorem
 
 Consider ANY deterministic length-preserving word encoder E_s(P) with at most S state labels within a scope, followed by an arbitrary word-specific additive mask h. Neither affine structure nor invertibility of E is needed for the following necessary condition. Define the quotient shape d(C) = (C[1]-C[0], ..., C[L-1]-C[0]) mod 29. The mask cancels identically. Each plaintext word type can produce at most S distinct quotient shapes in its scope.
