@@ -141,7 +141,7 @@ function run(raw){
  }
  return {controls,segments,results,method:"Ignore seed-dependent prefix until W+1 non-F events; allow every width 1..W. Backward saturation DP exact post-prefix minima when all states reach width1 by end; otherwise only unavoidable F-F repeats. Never fit original rune values."};
 }
-module.exports={run,build,encrypt,repeats,check};
+module.exports={run,build,encrypt,repeats,check,encode};
 if(require.main===module){
  const fs=require("node:fs"),path=require("node:path"),r=path.resolve(__dirname,".."),read=p=>fs.readFileSync(path.join(r,p),"utf8");
  console.log(JSON.stringify(run({gp:read("resources/liber-primus/lp2-corpus.json"),emerson:read("resources/control/emerson_essays_2944.txt"),gibran:read("resources/control/gibran_prophet_58585.txt"),shakespeare:read("resources/control/shakespeare_first300k.txt")}),null,2));
