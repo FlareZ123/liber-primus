@@ -34,32 +34,37 @@ function forwardExperiment(texts,which=[0,1,2,3,4,5,6,7,8,9,10,11],doControls=tr
   }return nulls;
  }
  function scan(t,target){
-  const pass=[0,0,0,0,0,0],matches=[];let fullRankBase=0,singularBase=0,rankDeficient=0;
+  const pass=[0,0,0,0,0,0],matches=[];let fullRankBase=0,singularBase=0,rankDeficient=0,duplicateRejected=0;
   for(let phase=0;phase<6;phase++){
-   const F=[];for(let off=phase;off+6<=t.length;off+=6)F.push(feature(t.slice(off,off+6)));
+   const F=[],codes=[];for(let off=phase;off+6<=t.length;off+=6){const row=t.slice(off,off+6);F.push(feature(row));codes.push(row.reduce((s,x)=>29*s+x,0));}
    if(F.length<29)continue;
-   const B=F.slice(0,N);let I=inverse(B),slot=0;
-   const v=new Uint8Array(N),u=new Uint8Array(N),w=new Uint8Array(N),C=rows(target);
+   const B=F.slice(0,N),bc=codes.slice(0,N),counts=new Map();let dups=0;for(const k of bc){const n=counts.get(k)||0;if(n)dups++;counts.set(k,n+1);}let I=dups?null:inverse(B),slot=0;
+   const v=new Uint8Array(N),u=new Uint8Array(N),w=new Uint8Array(N),acc=new Uint16Array(N),C=rows(target),uniqueTarget=new Set(C.map(r=>r.join(','))).size===29;
    for(let i=0;i+N<F.length;i++){
-    const last=F[i+N];let good=true;
+    const last=F[i+N],lc=codes[i+N],duplicate=dups>0||counts.has(lc);let good=true;
+    if(uniqueTarget&&duplicate){duplicateRejected++;good=false;}
     if(I){
      fullRankBase++;
      v.fill(0);
-     // v = last * I; accumulate all products before one reduction per column.
-     for(let j=0;j<N;j++){let s=0;for(let k=0;k<N;k++)s+=last[k]*I[k][j];v[j]=s%Q;}
-     for(let j=0;j<6;j++){
+     // A repeated feature row is already a basis row. Otherwise compute v = last * I.
+     const at=bc.indexOf(lc);
+     if(at>=0)v[at]=1;
+     else {acc.fill(0);for(let k=0;k<N;k++){const a=last[k],r=I[k];if(a)for(let j=0;j<N;j++)acc[j]+=a*r[j];}for(let j=0;j<N;j++)v[j]=acc[j]%Q;}
+     if(good)for(let j=0;j<6;j++){
       let s=0;for(let k=0;k<N;k++)s+=v[(slot+k)%N]*C[k][j];
       if(s%Q!==C[N][j]){good=false;break;}pass[j]++;
      }
     }else{
      singularBase++;
-     const nulls=leftNull(F.slice(i,i+N+1));if(nulls.length>1)rankDeficient++;
+     if(good){const nulls=leftNull(F.slice(i,i+N+1));if(nulls.length>1)rankDeficient++;
      for(let j=0;j<6;j++){
       if(nulls.some(w=>dot(w,C.map(r=>r[j]))!==0)){good=false;break;}pass[j]++;
-     }
+     }}
     }
     if(good)matches.push(phase+6*i);
     if(i+N+1===F.length)break;
+    const oc=bc[slot],oldCount=counts.get(oc);if(oldCount>1){dups--;counts.set(oc,oldCount-1);}else counts.delete(oc);
+    const newCount=counts.get(lc)||0;if(newCount)dups++;counts.set(lc,newCount+1);bc[slot]=lc;
     // Sherman-Morrison replacement of the oldest row slot, exact over GF(29).
     if(I&&v[slot]){
      const d=inv[v[slot]];
@@ -70,13 +75,13 @@ function forwardExperiment(texts,which=[0,1,2,3,4,5,6,7,8,9,10,11],doControls=tr
       for(let j=0;j<N;j++)dst[j]=sub[dst[j]][m[w[j]]];
      }
      B[slot]=last;
-    }else{B[slot]=last;I=inverse(B);}
+    }else{B[slot]=last;I=dups?null:inverse(B);}
     slot=(slot+1)%N;
    }
   }
   matches.sort((a,b)=>a-b);
   check(fullRankBase+singularBase===Math.max(0,t.length-173),"window count");
-  return {windows:fullRankBase+singularBase,fullRankBase,singularBase,rankDeficient,pass,matches};
+  return {windows:fullRankBase+singularBase,fullRankBase,singularBase,duplicateRejected,rankDeficientNonduplicate:rankDeficient,pass,matches};
  }
  function fit(p,c){
   const X=rows(p).map(feature),Y=rows(c);
@@ -107,7 +112,7 @@ function forwardExperiment(texts,which=[0,1,2,3,4,5,6,7,8,9,10,11],doControls=tr
  check(target.length===174,"target");
  const solved=native.sections.map(s=>[s.name,[...s.source_text].map(x=>ri.get(x)).filter(x=>x!==undefined)]);
  const donors=texts.slice(2).map((t,i)=>[["Shakespeare","Gibran","Emerson"][i],encode(t,corpus.translit)]).concat(solved);
- const original=which.map(i=>{const [name,t]=donors[i];return {name,...scan(t,target)};});
+ const original=which.map(x=>{const [i,lo,hi]=Array.isArray(x)?x:[x,0,Infinity];const [name,t]=donors[i];const start=Math.min(lo,t.length),end=Math.min(hi+173,t.length);const s=scan(t.slice(start,end),target);return {name,start,endOfStarts:start+s.windows,...s,matches:s.matches.map(j=>j+start)};});
  const controls=doControls?[0,1,2].map(n=>{
   const [name,t]=donors[n],off=[3301,1033,2014][n],p=t.slice(off,off+174),c=shear(p,n+4,1);
   check(eq(shear(c,n+4,-1),p),"plant invertibility");
