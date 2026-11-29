@@ -153,9 +153,9 @@ B^a mod p = 19^6 mod23 = 2 = middle inner H sum
 
 The same original numeric square set and operation were used in all six cases; no item-level tuning, alphabet shift, ciphertext crib or new external source was introduced. This **materially simplifies the hypothesized intended route to a candidate DH state** and ties it to the original p6 source-pair H transform. It does **not** prove H is what the authors wanted: the important choices **historical square linkage, H sum/difference, top corners, modulus29, and interpretation of source residues as GP29 DH values were proposed after other puzzle research**. The three source-value equalities are cross-relations within one retrospectively studied historical object, not three statistically independent validations. A next-page decipherment or an independent explicit instruction to read shell/inner corner H is required for promotion.
 
-### Less arbitrary private-exponent schedule: e=3 and the actual group modular inverse
+### Conditional private-exponent schedule: e=3 and a group modular inverse
 
-The original final 2014 5×5 determinant already fixes the candidate **e=3**. In the independently authenticated 2013 DH state, the third parameter e is specifically `e=b⁻¹ mod(p−1)`, not just an unrelated exponent. If the proposed self-contained source modulus is `p=φ(3301) mod29=23`, the **standard** inverse reconstructs b without the earlier extra hypothesis `b=g·e`:
+The original final 2014 5×5 determinant already fixes the candidate **e=3**. The signed 2013 DH transcript does not mention an exponent e or any inverse-exponent operation. From its public shares one can derive b=15, whose multiplicative inverse modulo22 is 3. **If** the inferred determinant role is `e=b⁻¹ mod(p−1)` and the proposed self-contained source modulus is `p=φ(3301) mod29=23`, modular inversion reconstructs b without using the earlier product hypothesis `b=g·e`:
 
 ```text
 e := det(third historical 5×5) mod29 = 3
@@ -167,7 +167,7 @@ Independent source arithmetic: (det first / det middle)·det last
 Additional identity: g·e² = 5·9 = 45 ≡1 (mod φ(p)=22)
 ```
 
-This is arguably a more **creator-plausible cryptographic step** than choosing the product `g·e` as a private exponent, because modular inversion is explicitly used in the signed 2013 worked state. But **the historical square itself does not label its final determinant 'e'**; that input-role selection remains retrospective and cannot be proven by this identity. In the full conditional source-only recipe below, either definition gives the same candidate b15, but **prefer the independently known DH group-inverse semantics** and regard `b=g·e` as an exact cross-check, not the source instruction.
+Modular inversion is a standard mathematical operation, but it is **not used or prescribed in the signed 2013 DH worked example**. Neither the determinant's e role nor the extra inverse-exponent equation is independently selected by the historical source. Ordinary DH with p=23,g=5,A=8,K=2 admits both (b,B)=(4,4) and (15,19), because A has order11; the inverse hypothesis selects the latter. The signed example prints B19, which separately fixes b15, but this cannot establish an LP2 rule for reading the determinant. In the conditional recipe both formulas give the same candidate b15; neither is an authenticated operation. [Exact Critic audit](../communications/broadcast/20261129T0233Z_critic_dh23_inverse_role_identifiability.md).
 
 ### Source-only candidate DH modulus via genuine Euler totients of the two authentic row sums
 

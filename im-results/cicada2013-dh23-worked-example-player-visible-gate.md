@@ -32,7 +32,7 @@ Inside procedure `g. DH [p]`, the signed text explicitly prints the complete exc
 
 `S: 03 DATA 2`
 
-Thus **23, 5, 8, 19 and 2 are literal source values in the signed specification**. The private exponents **6** and **15** are absent from that text. They are the unique discrete logarithms modulo 22 because 5 generates the nonzero residues modulo23: `5^6 mod23=8` and `5^15 mod23=19`.
+Thus **23, 5, 8, 19 and 2 are literal source values in the signed specification**. The private exponents **6** and **15** are absent from that text. They are the unique discrete logarithms modulo 22 because 5 generates the nonzero residues modulo23: `5^6 mod23=8` and `5^15 mod23=19`. The derived inverse exponent `e=3=b⁻¹ mod22` is likewise absent; the signed text specifies no inverse-exponent operation or unit-exponent requirement. If B19 is withheld, p23/g5/A8/K2 alone permit (b,B)=(4,4) and (15,19), since A8 has order11. Only independently supplied B19 or an additional identifying assumption can resolve that ambiguity.
 
 ## Alternative teaching-source provenance (date not independently verified)
 
@@ -79,6 +79,6 @@ Public contemporaneous mirrors reproduce the same DH23 exchange because they rep
 
 The p27 red13/base59 chain still reconstructs a complete, internally consistent Diffie-Hellman toy group. That remains useful structural evidence because the route returns to source quantities and supplies both private exponents from LP2 geometry.
 
-The historical weight is narrower. Since the exact seven-number toy example already existed in pedagogical material before Cicada's signed challenge, the tuple match cannot be counted as independent evidence for a Cicada-specific carry-forward clue. The strongest remaining tests are the familywise multiplicity audit and a fresh source-selected receiver on untouched ciphertext.
+The historical weight is narrower. The teaching-deck copy contains the same seven-number toy example, but its claimed pre-Cicada date remains unverified. It cannot establish pre-Cicada circulation; nor does the authentic worked-example tuple by itself establish a Cicada-specific carry-forward clue. The strongest remaining tests are the familywise multiplicity audit and a fresh source-selected receiver on untouched ciphertext.
 
 Primary repository source: [`resources/external/2013-tcp-server-signed-source.md`](../resources/external/2013-tcp-server-signed-source.md). Runtime comparison: [`resources/external/2013-tcp-live-test-vectors.json`](../resources/external/2013-tcp-live-test-vectors.json).

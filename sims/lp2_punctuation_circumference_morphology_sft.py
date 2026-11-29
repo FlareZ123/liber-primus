@@ -197,6 +197,9 @@ assert K_values == {2}
 e = next(iter(e_values))
 K = next(iter(K_values))
 
+ordinary_dh_candidates = [(value, pow(g, value, p)) for value in range(1, p - 1) if pow(A, value, p) == K]
+assert ordinary_dh_candidates == [(4, 4), (15, 19)]
+# Additional retrospective role, not specified in the signed DH example.
 b_candidates = [value for value in range(1, p - 1) if (e * value) % (p - 1) == 1]
 assert b_candidates == [15]
 b = b_candidates[0]
@@ -229,11 +232,14 @@ print(
             ],
             "terminal_source_image": terminal["source_image"],
             "recovered_dh_state": state,
+            "ordinary_dh_candidates_b_B": ordinary_dh_candidates,
+            "inverse_exponent_role_is_assumed": True,
             "classification": (
                 "P57's solved circumference instruction turns the complete original red-punctuation "
                 "morphology into a uniform hidden-state register: 13-marks leave3=e, 10-marks leave2=K, "
                 "and the unique 23-mark supplies p=23, five columns g=5, inner circumference A=8; "
-                "ordinary DH then forces a=6,b=15,B=19. No unknown body plaintext."
+                "ordinary DH fixes a=6 but permits (b,B)=(4,4) or (15,19); "
+                "the assumed e=b^-1 mod22 selects the latter. No unknown body plaintext."
             ),
         },
         indent=2,

@@ -94,7 +94,7 @@ Under the independently selected signed-2013 DH procedure and the already establ
     e = 3   invariant interior after peeling every 13-mark
     K = 2   invariant interior after peeling every 10-mark
 
-Those five source-visible values are sufficient to recover the rest without tuning:
+These five numerical observations recover the historical state **conditional on the previously assigned inverse-exponent relation** `e=b⁻¹ mod(p−1)`. That relation is not prescribed by ordinary DH or printed in the signed 2013 example:
 
     b = e^-1 mod(p-1) = 3^-1 mod22 = 15
     5^a mod23 = 8     -> unique a=6 in 1..21
@@ -105,7 +105,7 @@ and the shared-key equations verify:
     8^15 mod23 = 2
     19^6 mod23 = 2.
 
-So the morphology reconstructs the full ordinary state:
+Without that extra relation, `A=8` has order11 modulo23 and both `b=4,B=4` and `b=15,B=19` satisfy the shared-key equations for `K=2` (with `a=6`). DH imposes no coprimality condition on the private exponents. The measured 3 does not resolve the ambiguity until it is assigned the inverse-exponent role. Thus the morphology conditionally reconstructs the historical state:
 
     (p,g,a,b,A,B,K,e)
       = (23,5,6,15,8,19,2,3).
@@ -141,7 +141,7 @@ Fixed detector:
 - only the source-established 10/13/23 classes are retained;
 - geometric boundaries include collinear points within1 pixel of the convex-hull edges.
 
-It cross-checks the raster multiplicities against lp2-ink-annotations.json before interpreting geometry, then asserts the three unique morphology signatures and reconstructs the DH state.
+It cross-checks the raster multiplicities against lp2-ink-annotations.json before interpreting geometry, then asserts the three unique morphology signatures and reconstructs the conditional DH state, including the two-branch ambiguity before the inverse-exponent assignment.
 
 The exact local execution on the canonical uploaded original-image archive returned those counts/signatures and the state above.
 
@@ -157,7 +157,7 @@ Exact observations:
 
 Interpretive boundary:
 - p57 explicitly tells its own page to shed circumferences; extending that operation to the visually identical punctuation family across the book is strongly motivated but still an inference;
-- assigning the resulting 23/5/8/3/2 specifically to p/g/A/e/K uses the already established DH state and is post-discovery, not a blind key recovery;
+- assigning the resulting 23/5/8/3/2 specifically to p/g/A/e/K uses the already established DH state and is post-discovery, not a blind key recovery; the additional e↔b inverse relation is not independently authenticated and the public/shared fields alone leave the two exact branches above;
 - the result identifies hidden state structure and an intended-looking visual mechanism; it does not yet specify the black-body cipher or recover unknown plaintext.
 
 Do not mine additional raster thresholds or alternate geometric summaries to fit more state labels. The source-selected navigation step is now `inner8 -> p8`; the productive next step is to find an independently visible **body operation** on that already-structured receiver rather than reopening center1→p1 or alternate raster summaries.

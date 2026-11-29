@@ -111,10 +111,9 @@ const allSourceDh={p:sourcePrimeFromTotient,g:gFromThreeDeterminants,
 };
 allSourceDh.K=powMod(allSourceDh.A,allSourceDh.b,allSourceDh.p);
 assert.deepEqual(allSourceDh,{p:23,g:5,a:6,b:15,A:8,B:19,K:2});
-// Prefer the standard 2013 DH-state inverse semantics for the original
-// final 2014 square determinant e=3: b = e^-1 mod phi(p), not fitted g*e.
-// This derives b=15 with the same original source inputs, and the earlier
-// g*e=15 becomes an extra exact identity, not the definition of b.
+// Conditional extra inverse-exponent role for the final 2014 determinant:
+// e=3, b=e^-1 mod phi(p). The signed 2013 protocol does not prescribe it.
+// This derives b=15 given that extra premise; g*e=15 is a separate identity.
 const sourceE=determinants[2],dhGroupOrder=eulerPhi(sourcePrimeFromTotient);
 const inverseInGroup=Array.from({length:dhGroupOrder-1},(_,i)=>i+1)
   .find(k=>(sourceE*k)%dhGroupOrder===1);
