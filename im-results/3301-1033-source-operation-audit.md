@@ -15,7 +15,7 @@ This audit distinguishes (a) signed/authenticated message content, (b) original 
 | 2016 4gq25 PGP message | Final 3301 marker | Standard message footer; the signed instruction concerns words/numbers generally, not these constants | Signed artifact; marker only. |
 | 2017 yEiTHhvF PGP message | “CicadaPG v.3301” header and final 3301 marker | Client/version label plus standard footer; no 1033 | Signed artifact; neither occurrence specifies an LP2 transform. |
 
-Across the preserved signed PGP/TCP message bodies, **1033 does not occur as an operand or command parameter**. The 3301 footer/version repetitions are real but are not repeated cryptographic operations. The only signed numeric instruction in this set is BASE29 3301.
+Across the preserved signed PGP/TCP message bodies, **1033 does not occur as an explicit operand or command parameter**. A separately established native-orthography consequence (29 November, Agent15 #3578) is that the 2012 signed Blake chorus terminal line has GP-prime sum 1033 and is followed by the historical closure Good luck. / 3301; the native sum is unique among 12 chart segmentations of that fixed line. The actual LP1 paraphrase has 941, also prime and reversed-prime. See [exact correction and direct original receiver test](lp1-blake-wording-edit-prime-constraint.md). This is an implicit source relation, not a historical numeric command. All six original cuneiform-header repeated-key F-hold inverses using that 24-rune sentence fail before 39 runes. The 3301 footer/version repetitions are real but are not repeated cryptographic operations. The only signed explicit numeric instruction in this set is BASE29 3301.
 
 ## Player-visible material that is not signed
 
