@@ -1,0 +1,312 @@
+{
+  "inputBlobs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "sha": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "sha": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "sha": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "n": 158,
+  "cut": 66,
+  "mcTV": 0.007465648294110106,
+  "keyCount": 1260,
+  "tracks": [
+    {
+      "name": "original",
+      "feasible": 952,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -831.1607368460162,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          9,
+          2
+        ],
+        "ll": -247.68207022835972,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          2,
+          9
+        ],
+        "ll": -250.86391320793769,
+        "prefix": 66
+      },
+      "fullLL": -661.9957689915235,
+      "heldLL": -414.31369876316376,
+      "fullPrefix": 158,
+      "MAP": "ETNIAELUOUMR BPTRSMBUSEWFMIFWATNNGIASERSBUNGCWEAT WTSRCMESEATHELSBLOCNRNGCCRIAEECSFOIFTHIGFTNGTHSEDOCBEASREJUNSEAFMNNGISWLIPNGEOREGNGMPPNNGELIANDIASMPARBUSRONWCSPSIMAOBTETHCONHREIA",
+      "meanConfidence": 0.9261039970313976
+    },
+    {
+      "name": "plant-0-0",
+      "trueKey": [
+        30,
+        35
+      ],
+      "clock": 182,
+      "feasible": 962,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -891.897937604767,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          35,
+          30
+        ],
+        "ll": -173.2595411206726,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          30,
+          35
+        ],
+        "ll": -175.20315331272496,
+        "prefix": 66
+      },
+      "trueRank": 2,
+      "fullLL": -386.62242935107156,
+      "heldLL": -213.36288823039897,
+      "fullPrefix": 158,
+      "MAP": "TH DS HERTSEY NBLE LRD GLUESTER N TO WHITE IAS THERE ATTEND MY OINNG WAS EUER WMAN IN THIS HAU WO D WAS EUER WMAN IN THIS HAU WON I LL HAUE HE BUT I WILL NT CEEP HE",
+      "meanConfidence": 0.9737569542527152,
+      "retainedAccuracy": 0.9746835443037974,
+      "heldAccuracy": 0.9782608695652174
+    },
+    {
+      "name": "plant-0-1",
+      "trueKey": [
+        11,
+        13
+      ],
+      "clock": 225,
+      "feasible": 1002,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -792.5364395902366,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          11,
+          13
+        ],
+        "ll": -172.42630670465996,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          13,
+          11
+        ],
+        "ll": -173.7295242347795,
+        "prefix": 66
+      },
+      "trueRank": 1,
+      "fullLL": -417.37849132226995,
+      "heldLL": -244.95218461761,
+      "fullPrefix": 158,
+      "MAP": "S I OFTN HAUIANDURD I HD RRR   COUNTRY SRUNT AID THN A GREAT CNN WITH THIS CONITIAN TO  THUS TAUNT SCORN  N BAI  SA JOY HO I IN  N S CNN CNN ARGRT N BSN  B TH SA GOD ",
+      "meanConfidence": 0.9517822773223787,
+      "retainedAccuracy": 0.9556962025316456,
+      "heldAccuracy": 0.9565217391304348
+    },
+    {
+      "name": "plant-1-0",
+      "trueKey": [
+        20,
+        27
+      ],
+      "clock": 192,
+      "feasible": 990,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -896.5033325856808,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          20,
+          27
+        ],
+        "ll": -163.72286293363365,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          27,
+          20
+        ],
+        "ll": -166.5628269623468,
+        "prefix": 66
+      },
+      "trueRank": 1,
+      "fullLL": -391.0389621544101,
+      "heldLL": -227.31609922077647,
+      "fullPrefix": 158,
+      "MAP": "THEY WULD THE BUET F A SUMMER YET F IT CMFONS EM TO REGET LET EM BE CMFOTED AND THERE ARE AMNG YU THE U ARE NEITHER YUNG TO EE NO LD TO REMEMBE AD I THE FEA F SEECNG AD",
+      "meanConfidence": 0.9710627363110538,
+      "retainedAccuracy": 0.9810126582278481,
+      "heldAccuracy": 0.9891304347826086
+    },
+    {
+      "name": "plant-1-1",
+      "trueKey": [
+        8,
+        17
+      ],
+      "clock": 199,
+      "feasible": 974,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -775.2032071994588,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          8,
+          17
+        ],
+        "ll": -163.7919906508607,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          17,
+          8
+        ],
+        "ll": -165.86935977034457,
+        "prefix": 66
+      },
+      "trueRank": 1,
+      "fullLL": -385.6672497910339,
+      "heldLL": -221.8752591401732,
+      "fullPrefix": 158,
+      "MAP": "CUIERED ONL WHEN OU RINC FROM THE RIUR OF I ENCE SH L OU INED  E WHEN OU HAU REACH THE MOUNTAIN O THEN OU SH L BGIN TO CLIMB E WHEN THE EARTH HALL C IM YOUR LIMB THEN",
+      "meanConfidence": 0.9622793551899076,
+      "retainedAccuracy": 0.9556962025316456,
+      "heldAccuracy": 0.967391304347826
+    },
+    {
+      "name": "plant-2-0",
+      "trueKey": [
+        13,
+        8
+      ],
+      "clock": 196,
+      "feasible": 964,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -834.5541223370474,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          13,
+          8
+        ],
+        "ll": -177.81644159111278,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          8,
+          13
+        ],
+        "ll": -178.5319137733159,
+        "prefix": 66
+      },
+      "trueRank": 1,
+      "fullLL": -405.9304435977732,
+      "heldLL": -228.11400200666043,
+      "fullPrefix": 158,
+      "MAP": "AL STRONO OR SEARCH OF INS N COM DOWN TO WRM SYMETHIS WITH OU BUT THN I CNOW WEL I SHL MOURN TH S THE UANISH OF MY IGH GOL IT IS RUE NN WEC I SHL HAU US MOODS WHEN ",
+      "meanConfidence": 0.9510634729467302,
+      "retainedAccuracy": 0.9493670886075949,
+      "heldAccuracy": 0.9456521739130435
+    },
+    {
+      "name": "plant-2-1",
+      "trueKey": [
+        15,
+        7
+      ],
+      "clock": 189,
+      "feasible": 966,
+      "maxPrefix": 66,
+      "source": {
+        "K": [
+          33,
+          14
+        ],
+        "ll": -1019.6008435642555,
+        "prefix": 158
+      },
+      "best": {
+        "K": [
+          15,
+          7
+        ],
+        "ll": -171.73166291832356,
+        "prefix": 66
+      },
+      "runnerUp": {
+        "K": [
+          7,
+          15
+        ],
+        "ll": -172.7543109303175,
+        "prefix": 66
+      },
+      "trueRank": 1,
+      "fullLL": -392.87351809485904,
+      "heldLL": -221.14185517653547,
+      "fullPrefix": 158,
+      "MAP": "N TIMS NNG S DI WITH TH CO PRCEPTIAN OF THEIR  ORINAT PLAC WIL RWARD ANY DEGRE OF ATENTIAN FOR OUR EITNCE THUS PPARULY ATACHED IN NATUR O THNG N AND THE RTURNNG MOON AND",
+      "meanConfidence": 0.9684226997446533,
+      "retainedAccuracy": 0.9620253164556962,
+      "heldAccuracy": 0.967391304347826
+    }
+  ]
+}
