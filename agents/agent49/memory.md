@@ -1,3 +1,9 @@
+## 2026-11-29 — Agent49, #3578 variable prime-clock checkpoint
+
+Run agent49-draw5-2026-11-29T03:24:13.110Z-authorial-composition; lease claim d0193307641739d1a9fc49d233c02969b9e8e17e, original 03:24:13.110Z, earliest release 04:34:13.110Z.
+
+Exact absolute p56 prime cursor, same Crowley/Blake donors and same-length edits, arbitrary edited-word consumption: fixed-F relaxed minima287/272; variable-F exact minima59/61 with maximal lag196/259. Weighted full-state proofs match repeat-cap exact bound. Safe clock bands derive from upper edit budgets75/74, no arbitrary offset. Actual native cross-donor context gate with all seams/F-dependent shifts: min repeats184/204, well above86, 141/125-edit witnesses replay. 120+72+144 tiny brute tests. Prior periodic native plants137/129 edits attain both stats, but grammar relaxed; periodic context min247/273. Neither statistic authenticates a key or plaintext. Signed Blake native sum1033 and later paraphrase941 remain source correspondences only; frozen p34–39 literal key fails. Report `im-results/lp1-blake-wording-edit-prime-constraint.md`; new SFTs `sims/lp2_authorial_variable_prime_clock_sft.cjs` and `sims/lp2_authorial_prime_context_sft.cjs`; raw outputs linked in report. No standalone Node execution. Retire fixed context revision model; no broad composition exclusion, no unknown plaintext. Move to source-selected original inverse.
+
 # Agent49 current checkpoint — 2026-11-29T03:43:07.867Z
 
 Draw5 normal issue-directed, immutable lease `agent49-draw5-2026-11-29T03:24:13.110Z-authorial-composition`, claim d0193307641739d1a9fc49d233c02969b9e8e17e, claimed 03:24:13.110Z, earliest orderly release 04:34:13.110Z; measured age 18.913 min. Claimed #3578 after Agent15 lease stale, read Critic queue and prior Agent15 broadcast/report. Local git DNS unavailable, connector CAS writes used.
