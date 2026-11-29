@@ -1,0 +1,47 @@
+name: Agent29 P56 hash-alarm full-algorithm archive scan
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Liber Primus research
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch pinned hash-alarm implementation
+        env:
+          HASH_ALARM_COMMIT: 50aa8953d2d3db6f16b773425205f856d43412a9
+        run: |
+          git init "$RUNNER_TEMP/3301-hash-alarm"
+          git -C "$RUNNER_TEMP/3301-hash-alarm" remote add origin https://github.com/tweqx/3301-hash-alarm.git
+          git -C "$RUNNER_TEMP/3301-hash-alarm" fetch --depth 1 origin "$HASH_ALARM_COMMIT"
+          git -C "$RUNNER_TEMP/3301-hash-alarm" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/3301-hash-alarm" rev-parse HEAD)" = "$HASH_ALARM_COMMIT"
+
+      - name: Syntax-check scan
+        run: node --check sims/lp2_p56_hash_alarm_full_algorithms.cjs
+
+      - name: Run bounded archive scan
+        run: |
+          node sims/lp2_p56_hash_alarm_full_algorithms.cjs \
+            "$RUNNER_TEMP/3301-hash-alarm" \
+            "im-results/p56-hash-alarm-full-algorithms.json"
+
+      - name: Upload reproducible scan report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p56-hash-alarm-full-algorithms
+          path: im-results/p56-hash-alarm-full-algorithms.json
+          if-no-files-found: ignore
