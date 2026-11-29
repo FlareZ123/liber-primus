@@ -94,9 +94,12 @@ function run(raw,base){
   let a=0;l.segments=l.groups.map(s=>{const q={id:s.id,offset:a,len:s.C.length,R:repeatOffsets(s.C)};a+=q.len;return q});
   ok(a===N,"layout");delete l.groups;
  }
- const W=64,results=[];
+ const W=64,results=[],independentP19=[];
  for(const name of ["emerson","gibran","shakespeare"]){
   const P=base.encode(raw[name],gp),d=base.build(P,W),x=index(P,W);
+  const p19=pages.find(p=>p.page===19).indices,R19=repeatOffsets(p19);let matches19=0;
+  for(let a=0;a+p19.length<=P.length;a++)if(x.query(a,a+p19.length,R19).pass)matches19++;
+  independentP19.push({name,windows:P.length-p19.length+1,matches:matches19});
   for(const l of layouts){
    const order=l.segments.slice().sort((a,b)=>b.R.length-a.R.length||b.len-a.len);
    let countCompatible=0,patternCompatible=0,countChecks=0,patternChecks=0;
@@ -115,7 +118,7 @@ function run(raw,base){
    results.push({name,W,scope:l.name,windows:P.length-N+1,countCompatible,patternCompatible,countChecks,patternChecks,survivors,fails});
   }
  }
- return {controls,layouts,results,scope:"all widths <=64; arbitrary independent seed per reset; equality pattern only on known suffix and F-F prefix necessities. No original rune-value fit."};
+ return {controls,layouts,results,independentP19,scope:"all widths <=64; arbitrary independent seed per reset; equality pattern only on known suffix and F-F prefix necessities. No original rune-value fit."};
 }
 module.exports={run,index,check};
 if(require.main===module){
