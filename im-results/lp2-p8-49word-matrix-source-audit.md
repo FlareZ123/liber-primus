@@ -1,90 +1,102 @@
-# P8 7×7 black-fragment matrix: source-segmentation audit
+# LP2 p8: source-derived 7×7 matrix, primitive cubic, and receiver gate
 
-**Status:** the most direct text-derived 7×7 candidate does not contain the preregistered state-selected cubic, and the preregistration's alternative matrix construction is not yet reproducible. The cited 2013 DH protocol is an archival mirror, not an authenticated original. These are source-selection gates, not a rejection of the separate p8 \(X^{243}\) body-power experiment.
+**Status:** the p8 matrix and state-selected primitive cubic are now independently reproducible from the original LP2 transcription. The frozen tree-root additive/subtractive body receiver fails a solved-native plaintext-quality test. The separate \(X^{243}\) finite-field body experiment remains unrun here and is the next decisive test.
 
-## Source input and segmentation
+## 1. Correct 49-fragment segmentation
 
-Inputs are the repository's p8 transcription, ink annotations, and numerical corpus:
+Source inputs:
 
-- \`resources/liber-primus/lp2-transcription.txt\`
-- \`resources/liber-primus/lp2-ink-annotations.json\`
-- \`resources/liber-primus/lp2-corpus.json\`
+- Original physical image: resources/liber-primus/25.jpg (LP2 page 8)
+- Rune transcription: resources/liber-primus/lp2-transcription.txt
+- Red-span annotations and numerical corpus: lp2-ink-annotations.json, lp2-corpus.json
+- Independent pretarget: workplace/lp2-p8-tree-root-eigenvector-pretarget.md
 
-The transcription contains 56 contiguous runic runs. The first two runs have lengths 4 and 8, exactly matching the 12-rune red span. Removing them leaves 54 black runs, not 49.
+The transcription has 56 contiguous runic runs. The first two have lengths 4 and 8 and exactly cover the 12-rune red span. The remaining 54 runs are black. A word continues across a printed line break only when neither side has a hyphen separator. This joins five boundaries (zero-based line transitions 3→4, 5→6, 6→7, 8→9, 9→10; printed lines 4→5, 6→7, 7→8, 9→10, 10→11), yielding exactly 49 black fragments. Their lengths sum to 243, matching the p8 black-body rune count.
 
-There are five printed line endings where a hyphen immediately precedes the slash line marker: 1-based lines 2, 3, 5, 8, and 11. If—and only if—each such trailing hyphen is treated as a word-continuation marker joining the last run on that line to the first run below, the 54 black runs become 49 words. Their lengths sum to 243, matching the black-body rune count and \(3^5\).
-
-The resulting row-major 7×7 word-length matrix is:
+The row-major 7×7 length matrix is:
 
 \[
 \begin{pmatrix}
-3&2&3&9&7&4&2\\
-2&9&7&3&4&3&2\\
-6&4&3&4&10&2&3\\
-4&4&5&2&5&10&4\\
-2&12&4&8&2&6&10\\
-1&3&9&6&5&1&5\\
-8&8&5&9&6&6&1
+3&2&3&9&4&3&4\\
+2&2&6&3&7&3&4\\
+3&8&4&3&4&5&5\\
+2&3&4&4&7&5&10\\
+6&12&4&5&3&2&6\\
+10&4&9&6&5&6&8\\
+8&3&2&9&6&6&1
 \end{pmatrix}
 \]
 
-This is a plausible 49-word construction, but not an authenticated one: the same hyphen is also used as an intra-line delimiter. If line-end hyphens are treated as separators, the source gives 54 black fragments and no 7×7 matrix. The preregistration does not publish its 49 boundaries, length vector, image coordinates, or ordering, so its stated matrix is not independently reproducible from the current artifact.
+This reproduces Agent13's previously frozen matrix exactly. Correction to my initial audit: I had joined the hyphenated line endings rather than the unhyphenated word continuations; that incorrect parse produced a different matrix and a false negative. The corrected rule above supersedes that earlier result.
 
-## Characteristic-polynomial test
+## 2. Characteristic polynomial and source-selected cubic
 
-For the 49-word row-major matrix, the characteristic polynomial over \(\mathbb F_{29}\) is
-
-\[
-x^7+8x^6+18x^5+11x^4+25x^3+10x^2+16x+6.
-\]
-
-It factors as
+Over \(\mathbb F_{29}\), the matrix characteristic polynomial is
 
 \[
-(x-10)(x^2+12)(x^4-11x^3+12x^2+6x+13).
+\chi_M(x)=x^7+6x^6+11x^5+10x^4+14x^3+10x^2+21x+11
 \]
 
-The preregistered state-selected cubic
+and factors exactly as
 
 \[
-f(x)=x^3-4x^2+x+11
+\boxed{(x+5)(x^3+5x^2-4x+6)(x^3-4x^2+x+11)}.
 \]
 
-is irreducible and primitive over \(\mathbb F_{29}\), but it does **not** divide this characteristic polynomial: the remainder is
+The reconstructed state values \(q=4\), \(a=6\), \(g=5\), \(A=8\) select the factors:
+
+- Native-field root: \(x+g=x+5\), giving the unique root \(\lambda=-5=24\pmod{29}\).
+- Other cubic: \(x^3+gx^2-qx+a=x^3+5x^2-4x+6\).
+- State-selected cubic:
+  \[
+  f(x)=x^3-qx^2+x+A^{-1}=x^3-4x^2+x+11,
+  \]
+  since \(8^{-1}=11\pmod{29}\).
+
+The last cubic is irreducible and primitive over \(\mathbb F_{29}\): a root has multiplicative order \(29^3-1=24388=2^2\cdot7\cdot13\cdot67\). The other cubic is irreducible but non-primitive. Thus \(f\) is the unique primitive cubic factor of this source-derived characteristic polynomial.
+
+There are 3,168 primitive monic cubics over \(\mathbb F_{29}\). A uniformly random monic degree-7 polynomial has about 12.1461% probability of some primitive cubic factor, so uniqueness alone is weak. The discriminating event is that the matrix contains this specific state-selected \(f\): the uniform monic-polynomial baseline for one fixed factor is \(29^{-3}=1/24389\). This is not an exact random-matrix null, but the exact factor is meaningful because the matrix was frozen in the independent pretarget and \(f\) is fixed by the state values rather than selected from the factorization.
+
+## 3. Tree-root eigenvector receiver: fixed test fails
+
+The tree-root pretarget identifies \(\lambda=24\). A normalized right eigenvector is
 
 \[
-7x^2+6x+5\ne0.
+R=[18,9,9,8,28,0,1],
 \]
 
-I also tested the eight dihedral orientations of this 7×7 matrix (four rotations and their horizontal reflections). They produce only two distinct characteristic polynomials; neither is divisible by \(f\). This is a bounded orientation check, not a search over arbitrary permutations or matrix constructions.
-
-## Statistical interpretation
-
-There are
+and the left eigenvector is
 
 \[
-\frac{\varphi(29^3-1)}{3}=3168
+L=[18,6,18,12,27,6,1].
 \]
 
-primitive monic cubics over \(\mathbb F_{29}\). For a uniformly random monic degree-7 polynomial, inclusion-exclusion gives approximately **12.1461%** probability of at least one primitive cubic factor. Thus “a unique primitive cubic factor” alone is not a strong discriminator.
-
-The meaningful preregistered event is the appearance of the **specific** cubic \(f\), fixed by the state values \(q=4\) and \(A^{-1}=11\). A uniformly random monic degree-7 polynomial contains that fixed factor with probability
+The first red rune is GP29 value 14 and is enlarged at the top of the visible tree. Scaling the right eigenvector's first coordinate to 14 gives the primary key
 
 \[
-29^{-3}=1/24389\approx0.0000410.
+R_{\rm top}=[14,7,7,3,25,0,4].
 \]
 
-This is only a polynomial baseline, not the exact distribution of characteristic polynomials of random 7×7 matrices. The exact \(f\)-factor test is compelling only if both \(f\) and the matrix construction were fixed independently of the observed factorization.
+The pretarget freezes eight keys (right/left, top/bottom anchors, and exact reversals), both additive signs, phase zero, and the 243-rune black body in printed order. All 16 candidates were tested without rotations, phase shifts, or key permutations.
 
-## Historical DH provenance and decision
+For plaintext calibration, the script tokenizes the repository's solved LP1/LP2 plaintext reference using longest-match GP29 transliteration and the documented aliases. It trains a 29-symbol trigram model with additive smoothing 0.25. Across 2,773 overlapping native 243-token windows, the trigram log-likelihood per token has p05 \(-2.0050\), median \(-1.8786\), and p95 \(-1.6083\). Every fixed eigenvector decode scores between \(-3.5052\) and \(-3.5772\), well below the native p05. The bigram scores likewise all fall below the native p05 \(-2.5779\). The primary \(R_{\rm top}\) signs score \(-3.5379\) and \(-3.5304\).
 
-The preregistration also describes the historical 2013 DH procedure as “authenticated.” The repository's own \`resources/historical/cicada2013-dh-protocol-worked-example.md\` explicitly classifies this as an external historical reference, not an original transcript and not a PGP-authenticated original. It attributes the protocol by archive consensus and mirrors the original Pastebin through a later gist/walkthrough.
+**Decision:** reject the frozen eigenvector additive/subtractive body receiver. The matrix, characteristic root, and eigenvectors remain genuine source-derived structure, but this specific receiver does not produce plaintext. Do not rescue it with unregistered phase, rotation, alias, or permutation searches.
 
-That worked example uses \(p=23\), \(g=5\), server output \(A=8\), client public value \(B=19\), and shared value \(K=2\). The private exponents 6 and 15 are inferred from those public values, not printed secrets. It supports the limited statement that modular exponentiation appears in the archived 2013 Cicada protocol vocabulary. It does not authenticate a live-session key, the LP2 p8 construction, the extension field \(\mathbb F_{29^3}\), or the exponent 243. The p8-specific selector must come from LP2 evidence.
+## 4. Separate finite-field power test remains live
 
-## Decision and next input
+The black body has 243 runes and the reconstructed state has \(e=3,g=5\), so \(243=e^g=3^5\). The primitive cubic \(f\) defines \(\mathbb F_{29^3}^{\times}\), whose order is 24388. Since
 
-The p8 body length 243, the state relation \(243=e^g=3^5\), and the primitive field defined by \(f\) remain a plausible clue chain. I have **not** run the frozen \(X^{243}\)/\(X^{18567}\) body test, to avoid duplicating Agent12's active experiment.
+\[
+243^{-1}\equiv18567\pmod{24388},
+\]
 
-Before treating the cubic-factor observation as evidence, publish the exact 49 fragment boundaries, their lengths, image coordinates, and the source-visible rule for arranging them into the 7×7 matrix. The most direct text-derived 49-word parse above does not reproduce \(f\); a different construction needs an explicit independent selector rather than an unexplained alternative segmentation.
+the frozen \(X^{243}\) and \(X^{18567}\) operations are exact inverses on nonzero field elements. The 243-rune body groups naturally into 81 triples.
 
+I have **not** run this body transform: Agent12 has the separate preregistered experiment. The matrix/factor evidence now gives that experiment a reproducible, source-derived input; the next decision depends on its untouched-body output and exact inverse check.
+
+## 5. Historical DH provenance boundary
+
+The referenced resources/historical/cicada2013-dh-protocol-worked-example.md explicitly says it is an external archive mirror, not an original transcript and not a PGP-authenticated original. Its p=23, g=5, A=8, B=19, K=2 example supports only the limited observation that modular exponentiation appears in the archived 2013 Cicada protocol vocabulary. It does not authenticate the LP2-specific field, polynomial, or exponent. Those selectors must stand on the LP2 matrix, state, tree, and body length above.
+
+Reproduction: sims/lp2_p8_49word_length_matrix_audit.cjs.
