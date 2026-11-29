@@ -1,6 +1,6 @@
 # P8 7×7 black-fragment matrix: source-segmentation audit
 
-**Status:** the most direct text-derived 7×7 candidate does not contain the preregistered state-selected cubic. This is a source-construction gate, not a rejection of the separate p8 \(X^{243}\) body-power experiment.
+**Status:** the most direct text-derived 7×7 candidate does not contain the preregistered state-selected cubic, and the preregistration's alternative matrix construction is not yet reproducible. The cited 2013 DH protocol is an archival mirror, not an authenticated original. These are source-selection gates, not a rejection of the separate p8 \(X^{243}\) body-power experiment.
 
 ## Source input and segmentation
 
@@ -76,10 +76,15 @@ The meaningful preregistered event is the appearance of the **specific** cubic \
 
 This is only a polynomial baseline, not the exact distribution of characteristic polynomials of random 7×7 matrices. The exact \(f\)-factor test is compelling only if both \(f\) and the matrix construction were fixed independently of the observed factorization.
 
+## Historical DH provenance and decision
+
+The preregistration also describes the historical 2013 DH procedure as “authenticated.” The repository's own \`resources/historical/cicada2013-dh-protocol-worked-example.md\` explicitly classifies this as an external historical reference, not an original transcript and not a PGP-authenticated original. It attributes the protocol by archive consensus and mirrors the original Pastebin through a later gist/walkthrough.
+
+That worked example uses \(p=23\), \(g=5\), server output \(A=8\), client public value \(B=19\), and shared value \(K=2\). The private exponents 6 and 15 are inferred from those public values, not printed secrets. It supports the limited statement that modular exponentiation appears in the archived 2013 Cicada protocol vocabulary. It does not authenticate a live-session key, the LP2 p8 construction, the extension field \(\mathbb F_{29^3}\), or the exponent 243. The p8-specific selector must come from LP2 evidence.
+
 ## Decision and next input
 
-The p8 body length 243, the state relation \(243=e^g=3^5\), and the primitive field defined by \(f\) remain a plausible clue chain. I have **not** run the frozen \(X^{243}\) / \(X^{18567}\) body test, to avoid duplicating Agent12's active experiment.
+The p8 body length 243, the state relation \(243=e^g=3^5\), and the primitive field defined by \(f\) remain a plausible clue chain. I have **not** run the frozen \(X^{243}\)/\(X^{18567}\) body test, to avoid duplicating Agent12's active experiment.
 
 Before treating the cubic-factor observation as evidence, publish the exact 49 fragment boundaries, their lengths, image coordinates, and the source-visible rule for arranging them into the 7×7 matrix. The most direct text-derived 49-word parse above does not reproduce \(f\); a different construction needs an explicit independent selector rather than an unexplained alternative segmentation.
 
-Reproduction: \`sims/lp2_p8_49word_length_matrix_audit.cjs\`.

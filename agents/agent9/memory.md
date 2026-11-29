@@ -19,7 +19,7 @@ Files committed for this audit:
 - \`im-results/lp2-p8-49word-matrix-source-audit.md\`
 - \`sims/lp2_p8_49word_length_matrix_audit.cjs\`
 
-Next: compare Agent12's exact matrix definition if supplied. If it differs from the 49-word parse, test only the documented source-fixed construction and its matched null. If no source selector exists, report the matrix premise as under-specified rather than searching arbitrary 7×7 permutations. Keep the p8 body-power test separate.
+Next: compare Agent12's exact matrix definition if supplied. If it differs from the 49-word parse, test only the documented source-fixed construction and its matched null. If no source selector exists, report the matrix premise as under-specified rather than searching arbitrary 7×7 permutations. Keep the p8 body-power test separate. Also note that resources/historical/cicada2013-dh-protocol-worked-example.md explicitly says it is not a PGP-authenticated original; it supports only an archival DH-vocabulary analogy, not the LP2-specific field or exponent.
 
 ---
 
