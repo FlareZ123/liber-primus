@@ -1,0 +1,1297 @@
+{
+  "mode": "prime",
+  "weights": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109
+  ],
+  "regressions": 3000,
+  "sourceLengths": [
+    [
+      "Gibran",
+      62492
+    ],
+    [
+      "Shakespeare",
+      217106
+    ],
+    [
+      "Emerson",
+      321327
+    ],
+    [
+      "Crowley I",
+      6958
+    ],
+    [
+      "Crowley II",
+      7059
+    ],
+    [
+      "Crowley III",
+      7484
+    ],
+    [
+      "Blake",
+      18355
+    ]
+  ],
+  "authenticP56": {
+    "matches": 85,
+    "consumed": 84
+  },
+  "plants": [
+    {
+      "source": "Gibran",
+      "start": 18000,
+      "seed": 4836094,
+      "additive": false,
+      "fit": 10364,
+      "holdout": 2592,
+      "trainingHits": 1,
+      "learnedEntries": 712,
+      "compact": false,
+      "conditionalKnown": 2583,
+      "causalRecovered": 0,
+      "training": [
+        {
+          "source": "Gibran",
+          "windows": 52129,
+          "maxCompatiblePrefix": 10364,
+          "example": 18000,
+          "fitHits": 1,
+          "fitExamples": [
+            18000
+          ],
+          "fullHits": 1,
+          "fullExamples": [
+            18000
+          ],
+          "checks": 1316588
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 206743,
+          "maxCompatiblePrefix": 90,
+          "example": 47492,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5126028
+        },
+        {
+          "source": "Emerson",
+          "windows": 310964,
+          "maxCompatiblePrefix": 93,
+          "example": 220622,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7819742
+        },
+        {
+          "source": "Crowley I",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley II",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley III",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Blake",
+          "windows": 7992,
+          "maxCompatiblePrefix": 74,
+          "example": 616,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 208676
+        }
+      ]
+    },
+    {
+      "source": "Shakespeare",
+      "start": 30000,
+      "seed": 4831934,
+      "additive": true,
+      "fit": 10364,
+      "holdout": 2592,
+      "trainingHits": 1,
+      "learnedEntries": 714,
+      "compact": true,
+      "conditionalKnown": 2587,
+      "causalRecovered": 2592,
+      "training": [
+        {
+          "source": "Gibran",
+          "windows": 52129,
+          "maxCompatiblePrefix": 89,
+          "example": 30683,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1238391
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 206743,
+          "maxCompatiblePrefix": 10364,
+          "example": 30000,
+          "fitHits": 1,
+          "fitExamples": [
+            30000
+          ],
+          "fullHits": 1,
+          "fullExamples": [
+            30000
+          ],
+          "checks": 4903915
+        },
+        {
+          "source": "Emerson",
+          "windows": 310964,
+          "maxCompatiblePrefix": 88,
+          "example": 50684,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7398634
+        },
+        {
+          "source": "Crowley I",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley II",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley III",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Blake",
+          "windows": 7992,
+          "maxCompatiblePrefix": 85,
+          "example": 616,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 198351
+        }
+      ]
+    }
+  ],
+  "original": [
+    {
+      "name": "p0-55",
+      "lo": 0,
+      "hi": 12956,
+      "length": 12956,
+      "fit": 10364,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 49537,
+          "maxCompatiblePrefix": 85,
+          "example": 28787,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1266209
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 204151,
+          "maxCompatiblePrefix": 90,
+          "example": 152178,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5167808
+        },
+        {
+          "source": "Emerson",
+          "windows": 308372,
+          "maxCompatiblePrefix": 89,
+          "example": 305818,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7919806
+        },
+        {
+          "source": "Crowley I",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley II",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Crowley III",
+          "windows": 0,
+          "maxCompatiblePrefix": -1,
+          "example": null,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 0
+        },
+        {
+          "source": "Blake",
+          "windows": 5400,
+          "maxCompatiblePrefix": 78,
+          "example": 630,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 141753
+        }
+      ]
+    },
+    {
+      "name": "chapter0",
+      "lo": 0,
+      "hi": 729,
+      "length": 729,
+      "fit": 583,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 61764,
+          "maxCompatiblePrefix": 85,
+          "example": 28787,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1592672
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 216378,
+          "maxCompatiblePrefix": 90,
+          "example": 152178,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5476479
+        },
+        {
+          "source": "Emerson",
+          "windows": 320599,
+          "maxCompatiblePrefix": 89,
+          "example": 305818,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 8248384
+        },
+        {
+          "source": "Crowley I",
+          "windows": 6230,
+          "maxCompatiblePrefix": 70,
+          "example": 2627,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 160409
+        },
+        {
+          "source": "Crowley II",
+          "windows": 6331,
+          "maxCompatiblePrefix": 87,
+          "example": 2594,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 161303
+        },
+        {
+          "source": "Crowley III",
+          "windows": 6756,
+          "maxCompatiblePrefix": 82,
+          "example": 6092,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 177281
+        },
+        {
+          "source": "Blake",
+          "windows": 17627,
+          "maxCompatiblePrefix": 78,
+          "example": 630,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 455704
+        }
+      ]
+    },
+    {
+      "name": "chapter1",
+      "lo": 729,
+      "hi": 1874,
+      "length": 1145,
+      "fit": 916,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 61348,
+          "maxCompatiblePrefix": 98,
+          "example": 61185,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1602825
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 215962,
+          "maxCompatiblePrefix": 97,
+          "example": 209974,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5505487
+        },
+        {
+          "source": "Emerson",
+          "windows": 320183,
+          "maxCompatiblePrefix": 98,
+          "example": 320031,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 8331449
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5814,
+          "maxCompatiblePrefix": 74,
+          "example": 4239,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 151048
+        },
+        {
+          "source": "Crowley II",
+          "windows": 5915,
+          "maxCompatiblePrefix": 84,
+          "example": 2660,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 153010
+        },
+        {
+          "source": "Crowley III",
+          "windows": 6340,
+          "maxCompatiblePrefix": 86,
+          "example": 6091,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 169655
+        },
+        {
+          "source": "Blake",
+          "windows": 17211,
+          "maxCompatiblePrefix": 106,
+          "example": 606,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 451846
+        }
+      ]
+    },
+    {
+      "name": "chapter2",
+      "lo": 1874,
+      "hi": 3612,
+      "length": 1738,
+      "fit": 1390,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 60755,
+          "maxCompatiblePrefix": 88,
+          "example": 8338,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1465220
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 215369,
+          "maxCompatiblePrefix": 92,
+          "example": 209981,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5035522
+        },
+        {
+          "source": "Emerson",
+          "windows": 319590,
+          "maxCompatiblePrefix": 95,
+          "example": 39283,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7666398
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5221,
+          "maxCompatiblePrefix": 76,
+          "example": 4245,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 122659
+        },
+        {
+          "source": "Crowley II",
+          "windows": 5322,
+          "maxCompatiblePrefix": 82,
+          "example": 2662,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 125658
+        },
+        {
+          "source": "Crowley III",
+          "windows": 5747,
+          "maxCompatiblePrefix": 73,
+          "example": 1308,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 138286
+        },
+        {
+          "source": "Blake",
+          "windows": 16618,
+          "maxCompatiblePrefix": 85,
+          "example": 625,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 398904
+        }
+      ]
+    },
+    {
+      "name": "chapter3",
+      "lo": 3612,
+      "hi": 5506,
+      "length": 1894,
+      "fit": 1515,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 60599,
+          "maxCompatiblePrefix": 82,
+          "example": 44718,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1428857
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 215213,
+          "maxCompatiblePrefix": 91,
+          "example": 209083,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 4976012
+        },
+        {
+          "source": "Emerson",
+          "windows": 319434,
+          "maxCompatiblePrefix": 86,
+          "example": 64536,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7512844
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5065,
+          "maxCompatiblePrefix": 72,
+          "example": 1483,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 117648
+        },
+        {
+          "source": "Crowley II",
+          "windows": 5166,
+          "maxCompatiblePrefix": 74,
+          "example": 124,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 121925
+        },
+        {
+          "source": "Crowley III",
+          "windows": 5591,
+          "maxCompatiblePrefix": 77,
+          "example": 2059,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 132811
+        },
+        {
+          "source": "Blake",
+          "windows": 16462,
+          "maxCompatiblePrefix": 85,
+          "example": 625,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 388514
+        }
+      ]
+    },
+    {
+      "name": "chapter4",
+      "lo": 5506,
+      "hi": 6527,
+      "length": 1021,
+      "fit": 816,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 61472,
+          "maxCompatiblePrefix": 88,
+          "example": 53093,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1532054
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 216086,
+          "maxCompatiblePrefix": 91,
+          "example": 54890,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5266670
+        },
+        {
+          "source": "Emerson",
+          "windows": 320307,
+          "maxCompatiblePrefix": 97,
+          "example": 305813,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7954504
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5938,
+          "maxCompatiblePrefix": 78,
+          "example": 4235,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 147722
+        },
+        {
+          "source": "Crowley II",
+          "windows": 6039,
+          "maxCompatiblePrefix": 90,
+          "example": 1283,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 148132
+        },
+        {
+          "source": "Crowley III",
+          "windows": 6464,
+          "maxCompatiblePrefix": 83,
+          "example": 1283,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 162402
+        },
+        {
+          "source": "Blake",
+          "windows": 17335,
+          "maxCompatiblePrefix": 91,
+          "example": 619,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 431910
+        }
+      ]
+    },
+    {
+      "name": "chapter5",
+      "lo": 6527,
+      "hi": 7960,
+      "length": 1433,
+      "fit": 1146,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 61060,
+          "maxCompatiblePrefix": 79,
+          "example": 45160,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1482987
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 215674,
+          "maxCompatiblePrefix": 87,
+          "example": 162877,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5182193
+        },
+        {
+          "source": "Emerson",
+          "windows": 319895,
+          "maxCompatiblePrefix": 95,
+          "example": 234952,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7761863
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5526,
+          "maxCompatiblePrefix": 69,
+          "example": 1486,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 134908
+        },
+        {
+          "source": "Crowley II",
+          "windows": 5627,
+          "maxCompatiblePrefix": 84,
+          "example": 112,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 136566
+        },
+        {
+          "source": "Crowley III",
+          "windows": 6052,
+          "maxCompatiblePrefix": 72,
+          "example": 3984,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 148525
+        },
+        {
+          "source": "Blake",
+          "windows": 16923,
+          "maxCompatiblePrefix": 82,
+          "example": 15730,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 414620
+        }
+      ]
+    },
+    {
+      "name": "chapter6",
+      "lo": 7960,
+      "hi": 9640,
+      "length": 1680,
+      "fit": 1344,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 60813,
+          "maxCompatiblePrefix": 83,
+          "example": 53102,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1636650
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 215427,
+          "maxCompatiblePrefix": 95,
+          "example": 154971,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5689183
+        },
+        {
+          "source": "Emerson",
+          "windows": 319648,
+          "maxCompatiblePrefix": 90,
+          "example": 51100,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 8582294
+        },
+        {
+          "source": "Crowley I",
+          "windows": 5279,
+          "maxCompatiblePrefix": 77,
+          "example": 4230,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 140250
+        },
+        {
+          "source": "Crowley II",
+          "windows": 5380,
+          "maxCompatiblePrefix": 85,
+          "example": 113,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 142683
+        },
+        {
+          "source": "Crowley III",
+          "windows": 5805,
+          "maxCompatiblePrefix": 72,
+          "example": 3490,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 158940
+        },
+        {
+          "source": "Blake",
+          "windows": 16676,
+          "maxCompatiblePrefix": 90,
+          "example": 620,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 451048
+        }
+      ]
+    },
+    {
+      "name": "chapter7",
+      "lo": 9640,
+      "hi": 12648,
+      "length": 3008,
+      "fit": 2406,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 59485,
+          "maxCompatiblePrefix": 84,
+          "example": 22498,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1599030
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 214099,
+          "maxCompatiblePrefix": 94,
+          "example": 54887,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5665079
+        },
+        {
+          "source": "Emerson",
+          "windows": 318320,
+          "maxCompatiblePrefix": 94,
+          "example": 234945,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 8555544
+        },
+        {
+          "source": "Crowley I",
+          "windows": 3951,
+          "maxCompatiblePrefix": 71,
+          "example": 1301,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 102727
+        },
+        {
+          "source": "Crowley II",
+          "windows": 4052,
+          "maxCompatiblePrefix": 80,
+          "example": 2592,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 111274
+        },
+        {
+          "source": "Crowley III",
+          "windows": 4477,
+          "maxCompatiblePrefix": 71,
+          "example": 3453,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 122086
+        },
+        {
+          "source": "Blake",
+          "windows": 15348,
+          "maxCompatiblePrefix": 87,
+          "example": 625,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 417987
+        }
+      ]
+    },
+    {
+      "name": "chapter8",
+      "lo": 12648,
+      "hi": 12956,
+      "length": 308,
+      "fit": 246,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 62185,
+          "maxCompatiblePrefix": 86,
+          "example": 22496,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1446114
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 216799,
+          "maxCompatiblePrefix": 89,
+          "example": 209984,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 4979126
+        },
+        {
+          "source": "Emerson",
+          "windows": 321020,
+          "maxCompatiblePrefix": 99,
+          "example": 50675,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7456379
+        },
+        {
+          "source": "Crowley I",
+          "windows": 6651,
+          "maxCompatiblePrefix": 75,
+          "example": 1480,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 155225
+        },
+        {
+          "source": "Crowley II",
+          "windows": 6752,
+          "maxCompatiblePrefix": 79,
+          "example": 2646,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 155584
+        },
+        {
+          "source": "Crowley III",
+          "windows": 7177,
+          "maxCompatiblePrefix": 83,
+          "example": 3455,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 167399
+        },
+        {
+          "source": "Blake",
+          "windows": 18048,
+          "maxCompatiblePrefix": 93,
+          "example": 609,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 424597
+        }
+      ]
+    },
+    {
+      "name": "p29",
+      "lo": 7030,
+      "hi": 7307,
+      "length": 277,
+      "fit": 221,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 62216,
+          "maxCompatiblePrefix": 90,
+          "example": 8336,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1508165
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 216830,
+          "maxCompatiblePrefix": 91,
+          "example": 162899,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5186317
+        },
+        {
+          "source": "Emerson",
+          "windows": 321051,
+          "maxCompatiblePrefix": 91,
+          "example": 146422,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7790434
+        },
+        {
+          "source": "Crowley I",
+          "windows": 6682,
+          "maxCompatiblePrefix": 79,
+          "example": 4227,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 162122
+        },
+        {
+          "source": "Crowley II",
+          "windows": 6783,
+          "maxCompatiblePrefix": 83,
+          "example": 115,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 162795
+        },
+        {
+          "source": "Crowley III",
+          "windows": 7208,
+          "maxCompatiblePrefix": 74,
+          "example": 41,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 176502
+        },
+        {
+          "source": "Blake",
+          "windows": 18079,
+          "maxCompatiblePrefix": 82,
+          "example": 621,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 440529
+        }
+      ]
+    },
+    {
+      "name": "p47",
+      "lo": 11503,
+      "hi": 11777,
+      "length": 274,
+      "fit": 219,
+      "rows": [
+        {
+          "source": "Gibran",
+          "windows": 62219,
+          "maxCompatiblePrefix": 82,
+          "example": 25531,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 1486189
+        },
+        {
+          "source": "Shakespeare",
+          "windows": 216833,
+          "maxCompatiblePrefix": 93,
+          "example": 154973,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 5096282
+        },
+        {
+          "source": "Emerson",
+          "windows": 321054,
+          "maxCompatiblePrefix": 86,
+          "example": 43772,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 7655574
+        },
+        {
+          "source": "Crowley I",
+          "windows": 6685,
+          "maxCompatiblePrefix": 75,
+          "example": 5471,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 159553
+        },
+        {
+          "source": "Crowley II",
+          "windows": 6786,
+          "maxCompatiblePrefix": 79,
+          "example": 6143,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 159628
+        },
+        {
+          "source": "Crowley III",
+          "windows": 7211,
+          "maxCompatiblePrefix": 79,
+          "example": 6087,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 174431
+        },
+        {
+          "source": "Blake",
+          "windows": 18082,
+          "maxCompatiblePrefix": 87,
+          "example": 617,
+          "fitHits": 0,
+          "fitExamples": [],
+          "fullHits": 0,
+          "fullExamples": [],
+          "checks": 435218
+        }
+      ]
+    }
+  ]
+}
