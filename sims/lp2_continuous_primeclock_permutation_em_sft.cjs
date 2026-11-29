@@ -25,4 +25,21 @@ function decode(G,M,A,B){const {C,K,h,off,size}=G,N=C.length,inv=inverse(A),D=ne
 // Fixed budget. Select candidates by prefix likelihood, never by withheld truth.
 function run(C,K,M,seed,config={}){const R=rng(seed),n=C.length,initial=config.initial||512,first=Math.min(n,initial),width=config.width||12,keep=config.keep||4,iters=config.iters||12,stages=config.stages||[first,Math.min(n,first*2),Math.min(n,first*4),Math.min(n,first*8),n];let pool=Array.from({length:width},()=>({A:perm(R,true),B:perm(R)}));const logs=[];for(let si=0;si<stages.length;si++){const len=stages[si],G=geometry(C.slice(0,len),K),mix=si===0?.2:si===1?.12:si===2?.06:.025;pool=pool.map(x=>fit(G,M,x.A,x.B,mix,iters)).sort((a,b)=>b.ll-a.ll).slice(0,keep);logs.push({len,mix,ll:pool.map(x=>x.ll),keys:pool.map(x=>({A:x.A,B:x.B}))});if(si<stages.length-1){const fresh=[];while(pool.length+fresh.length<width){const p=pool[fresh.length%pool.length],A=p.A.slice(),B=p.B.slice();for(let i=0;i<2;i++){let a=1+Math.floor(R()*28),b=1+Math.floor(R()*28);[A[a],A[b]]=[A[b],A[a]];a=Math.floor(R()*29);b=Math.floor(R()*29);[B[a],B[b]]=[B[b],B[a]]}fresh.push({A,B})}pool.push(...fresh)}}const G=geometry(C,K),ranked=pool.map(x=>({A:x.A,B:x.B,ll:expect(G,M.f,x.A,x.B,0,false).ll,decode:decode(G,M,x.A,x.B)})).sort((a,b)=>b.ll-a.ll);return {logs,ranked}}
 function tinyCheck(){const R=rng(3301);for(let t=0;t<50;t++){const n=12,A=perm(R,true),B=perm(R),K=primekey(n),P=Array.from({length:n},()=>Math.floor(R()*Q)),M=model(P),{C}=encode(P,A,B,K),G=geometry(C,K),mix=.2,{e}=emissions(M.f,A,B,mix);let Z=0;const Ztab=new Float64Array(Q*Q);function visit(i,j,w,events){if(i===n){Z+=w;for(const k of events)Ztab[k]+=w;return}const c=C[i],k=K[j];visit(i+1,j+1,w*e[c*Q+k],[...events,c*Q+k]);if(c===0)visit(i+1,j,w*M.f[0],events)}visit(0,0,1,[]);const x=expect(G,M.f,A,B,mix);check(Math.abs(x.ll-Math.log(Z))<1e-10,'forward');check(x.tab.every((v,i)=>Math.abs(v-Ztab[i]/Z)<1e-9),'posterior');const d=decode(G,M,A,B);check(d.P&&encode(d.P,A,B,K).C.join()==C.join(),'hard decode')}return 50}
-module.exports={rng,perm,inverse,primekey,encode,model,geometry,expect,fit,decode,run,match,tinyCheck};
+
+ // For a fixed residual tape, maximize native bigram score over inner alphabet
+ // using exact swap deltas. Re-Viterbi after each update; alpha(F)=0 fixed.
+function optimizeInner(P,A,M,R,restarts=24,steps=20000){
+ const Z=P.map(p=>A[p]),B=new Int32Array(Q*Q);for(let i=1;i<Z.length;i++)B[Z[i-1]*Q+Z[i]]++;
+ const L=M.bi,F=M.f.map(Math.log),first=Z[0];
+ function score(inv){let s=F[inv[first]];for(let i=0;i<Q;i++)for(let j=0;j<Q;j++)s+=B[i*Q+j]*L[inv[i]][inv[j]];return s}
+ let best=inverse(A),bs=score(best);
+ for(let r=0;r<restarts;r++){const inv=best.slice();if(r>0){const n=r%4===0?28:4;for(let i=0;i<n;i++){const a=1+Math.floor(R()*28),b=1+Math.floor(R()*28);[inv[a],inv[b]]=[inv[b],inv[a]]}}let sc=score(inv);
+ for(let it=0;it<steps;it++){const a=1+Math.floor(R()*28),b=1+Math.floor(R()*28);if(a===b)continue;const va=inv[a],vb=inv[b];let d=(first===a?F[vb]-F[va]:first===b?F[va]-F[vb]:0);
+ d+=B[a*Q+a]*(L[vb][vb]-L[va][va])+B[b*Q+b]*(L[va][va]-L[vb][vb])+B[a*Q+b]*(L[vb][va]-L[va][vb])+B[b*Q+a]*(L[va][vb]-L[vb][va]);
+ for(let c=0;c<Q;c++)if(c!==a&&c!==b){const vc=inv[c];d+=B[a*Q+c]*(L[vb][vc]-L[va][vc])+B[b*Q+c]*(L[va][vc]-L[vb][vc])+B[c*Q+a]*(L[vc][vb]-L[vc][va])+B[c*Q+b]*(L[vc][va]-L[vc][vb])}
+ const t=Math.max(.05,(Z.length/250)*(1-it/steps)**2);if(d>=0||R()<Math.exp(d/t)){inv[a]=vb;inv[b]=va;sc+=d;if(sc>bs+1e-8){const exact=score(inv);check(Math.abs(exact-sc)<1e-5,'swap delta');bs=exact;best=inv.slice();sc=exact}}
+ }}return {A:inverse(best),score:bs}}
+function refine(G,M,A,B,seed,config={}){const R=rng(seed),iters=config.iters||6,restarts=config.restarts||24,steps=config.steps||20000;let d=decode(G,M,A,B),trace=[];if(!d.P)return {A,B,decode:d,trace};
+ for(let i=0;i<iters;i++){const x=optimizeInner(d.P,A,M,R,restarts,steps),z=decode(G,M,x.A,B);check(z.P&&z.score+1e-6>=d.score,'inner coordinate descent');trace.push({old:d.score,fixed:x.score,new:z.score,A:x.A});if(z.score-d.score<1e-7)break;A=x.A;d=z}return {A,B,decode:d,trace}}
+
+module.exports={rng,perm,inverse,primekey,encode,model,geometry,expect,fit,decode,run,match,tinyCheck,optimizeInner,refine};
