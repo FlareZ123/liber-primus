@@ -1,0 +1,977 @@
+{
+  "inputs": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "blob": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/liber-primus/lp2-grid-256.json",
+      "blob": "2550eae357442912220e05dc51147523a61dd75a"
+    },
+    {
+      "path": "resources/control/gibran_prophet_58585.txt",
+      "blob": "df260a07d56bf5998d40a6360b6132c35c252d10"
+    },
+    {
+      "path": "resources/control/shakespeare_first300k.txt",
+      "blob": "94c677ad9dd50771c6670e0c4e4dad9052b46d85"
+    },
+    {
+      "path": "resources/control/emerson_essays_2944.txt",
+      "blob": "a92be8ba5b3511a003a22ba31523c14397aaa83a"
+    }
+  ],
+  "result": {
+    "N": 12956,
+    "rhos": [
+      0.8333333333333334,
+      0.6666666666666666
+    ],
+    "original": {
+      "integrated_shared": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          30,
+          662
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -47808.21181908032,
+          "perFactor": -3.750546153532621,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "N-IA-U-U-U-A-R-W-X-O-T-I-T-W-S-E-F-S-A-N-J-S-P-EO-EA-R-N-L-Y-W-S-A-R-D-N-N-M-D-F-H-S-OE-C-D-M-NG-G-OE-L-M-C-A-A-T-R-C-F-P-B-Y-B-EA-R-W-L-X-E-M-D-F-U-L-O-C-EA-EO-S-S-EO-N-AE-U-P-X-O"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 6262,
+            "retained": 6305,
+            "logLikelihood": -27851.90478750892,
+            "perFactor": -4.447765057091811,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "L-S-D-E-R-W-A-EA-B-X-C-G-C-T-Y-U-P-NG-NG-N-F-D-I-EA-P-C-R-EA-C-J-AE-H-F-E-T-B-OE-A-EO-EA-A-F-EA-L-B-Y-L-P-H-EO-Y-R-O-EA-A-P-A-A-G-J-F-EO-N-OE-L-TH-TH-L-P-OE-EO-B-AE-N-L-TH-I-T-D-G-P-X-AE-W-G-EA-C-E-W-H-D-C-D-Y-AE-Y-E-OE-IA-P"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 6435,
+            "retained": 6478,
+            "logLikelihood": -28685.148901216966,
+            "perFactor": -4.4576765969257135,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "T-IA-U-U-S-OE-R-W-X-Y-P-E-EA-R-S-E-EO-R-F-M-J-S-P-E-TH-TH-G-C-E-N-AE-G-AE-NG-G-EO-R-OE-T-T-N-F-T-X-NG-H-AE-A-W-EA-F-I-O-EO-R-J-TH-E-M-B-OE-AE-R-NG-B-EO-P-A-EA-D-IA-E-T-L-S-EA-F-O-NG-OE-AE-U-P-G-M"
+            }
+          }
+        ]
+      },
+      "integrated_eventL": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          41,
+          1024
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -44640.457947722854,
+          "perFactor": -3.502036396620605,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "L-EA-L-S-L-D-E-OE-F-Y-X-OE-EO-I-D-O-I-U-D-B-S-M-NG-E-Y-EA-R-D-A-C-S-M-EO-S-U-N-Y-D-F-T-EO-H-IA-N-NG-J-G-OE-L-E-T-F-E-T-R-J-OE-F-EO-EA-C-L-I-TH-F-H-OE-N-D-F-C-G-H-T-S-EA-I-EA-S-P-EA-T-C-H-O"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 6262,
+            "retained": 6305,
+            "logLikelihood": -27842.756508091916,
+            "perFactor": -4.446304137350992,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "T-X-F-B-EA-S-A-EA-B-X-C-G-G-X-IA-P-IA-C-F-C-EO-M-E-Y-M-F-E-F-EA-NG-Y-R-H-EA-TH-J-P-N-N-C-P-IA-A-M-M-AE-AE-IA-S-AE-OE-B-G-TH-W-M-P-IA-S-J-O-N-U-G-TH-N-O-H-EO-O-N-TH-EA-X-G-S-NG-T-H-A-NG-A-EO-T-O-NG-H-NG-Y-N-P-R-X-D-B-S-N-OE-P-U"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 6194,
+            "retained": 6237,
+            "logLikelihood": -27672.647904654412,
+            "perFactor": -4.467653843179595,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "B-U-R-S-L-D-E-EO-NG-P-M-OE-EO-TH-H-E-X-R-F-O-AE-N-N-NG-E-X-X-S-OE-C-EO-M-EO-S-U-G-C-C-J-T-N-Y-O-X-NG-J-G-OE-L-E-T-F-A-Y-AE-L-IA-NG-AE-O-B-EA-I-TH-EA-G-EO-O-F-S-OE-O-P-AE-P-IA-I-IA-L-J-EA-B-C-S-G"
+            }
+          }
+        ]
+      },
+      "integrated_eventHL": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          44,
+          1236
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -40498.65618481398,
+          "perFactor": -3.1771127469062512,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "X-S-EA-B-L-D-E-H-O-C-L-T-EA-R-S-IA-N-D-A-N-M-TH-I-R-AE-Y-TH-G-L-O-L-A-I-T-T-I-H-D-NG-C-A-F-A-U-NG-F-F-O-W-L-U-N-F-A-R-C-E-T-TH-TH-I-OE-A-L-S-IA-N-B-U-S-L-G-H-I-F-O-S-IA-N-H-D-F-O-T-F"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 5693,
+            "retained": 5736,
+            "logLikelihood": -25417.065614712166,
+            "perFactor": -4.464617181576,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "T-X-EO-B-N-IA-X-EA-B-X-C-AE-M-A-P-J-E-OE-G-N-EA-C-W-P-AE-IA-EO-F-EA-G-IA-NG-Y-W-I-TH-NG-OE-TH-U-A-IA-A-NG-E-L-NG-R-L-Y-D-AE-G-Y-U-X-E-H-Y-J-O-Y-G-L-G-L-M-W-Y-R-F-I-I-X-F-S-NG-T-D-I-NG-A-EO-T-G-S-H-TH-Y-L-EO-W-F-EO-TH-EO-E-B-U-L"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 5304,
+            "retained": 5347,
+            "logLikelihood": -23756.937850484268,
+            "perFactor": -4.479060680709703,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "S-W-Y-F-AE-D-E-TH-EA-EA-T-A-OE-AE-N-NG-P-Y-J-M-IA-E-W-I-E-X-E-L-S-X-B-H-E-T-T-H-C-EA-E-X-P-N-A-J-NG-J-G-X-D-S-TH-N-F-P-N-C-E-M-OE-R-I-OE-A-OE-L-G-F-H-F-S-N-EO-E-EA-F-O-S-EO-NG-J-D-D-C-AE-X"
+            }
+          }
+        ]
+      },
+      "direct_shared": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          28,
+          662
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -48038.9411802674,
+          "perFactor": -3.7686468330012866,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "I-C-W-L-P-EA-R-TH-D-J-P-A-A-B-OE-T-S-S-P-D-M-S-H-S-M-AE-A-R-EO-EA-IA-AE-IA-J-NG-Y-L-E-D-OE-I-U-P-TH-P-R-J-EO-T-C-S-D-T-O-C-U-F-O-H-F-TH-R-M-TH-M-P-W-I-L-EA-F-U-T-D-AE-AE-F-I-N-A-D-L-L-I-F"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 6262,
+            "retained": 6305,
+            "logLikelihood": -28069.360432782123,
+            "perFactor": -4.4824912859760655,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "X-R-IA-OE-M-R-J-M-C-W-A-P-M-E-X-E-B-B-I-P-T-B-D-U-T-OE-N-E-AE-Y-G-EA-U-A-AE-H-E-AE-U-S-L-P-F-TH-A-M-TH-EA-F-F-O-B-TH-C-J-B-EA-IA-P-G-AE-A-W-W-I-W-C-NG-D-N-T-H-S-H-AE-O-N-N-X-D-E-D-D-H-C-E-X-TH-S-TH-N-OE-OE-X-Y-G-J-P-N-I"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 6435,
+            "retained": 6478,
+            "logLikelihood": -28655.85974533402,
+            "perFactor": -4.453125057549964,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "W-F-U-EA-R-P-B-R-B-P-M-IA-Y-R-L-E-T-I-X-A-I-I-NG-Y-NG-P-EO-I-EA-J-H-X-TH-TH-P-U-G-A-X-F-I-X-IA-AE-P-R-AE-O-I-E-S-D-T-R-R-D-L-G-D-H-EA-R-EA-EO-EA-J-U-G-OE-AE-N-L-C-S-E-W-D-T-EO-T-NG-G-A-AE-EO"
+            }
+          }
+        ]
+      },
+      "direct_eventL": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          39,
+          1024
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -44738.99440159271,
+          "perFactor": -3.5097665648068337,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "I-C-W-L-TH-M-B-U-D-NG-Y-B-O-L-EO-U-W-H-EA-J-E-P-G-T-N-NG-AE-EO-U-EA-X-M-NG-J-R-L-I-S-F-T-O-N-P-L-R-C-D-N-T-D-IA-AE-L-F-Y-L-E-TH-L-F-F-O-J-Y-U-J-R-U-P-TH-I-U-T-U-C-X-TH-C-R-A-D-L-OE-X-EO"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 6262,
+            "retained": 6305,
+            "logLikelihood": -27945.619443694657,
+            "perFactor": -4.462730668108377,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "E-IA-EO-J-P-I-IA-T-I-OE-N-G-M-E-AE-J-Y-IA-W-Y-C-J-U-IA-F-W-D-E-AE-R-B-NG-A-A-OE-R-H-EA-S-N-L-Y-S-EA-Y-E-T-AE-N-TH-EA-W-D-C-J-EA-TH-P-P-G-AE-TH-N-G-OE-X-R-E-NG-U-OE-N-Y-F-EO-A-P-EO-I-OE-N-H-A-G-S-I-C-W-C-TH-N-IA-AE-I-F-H-J-P-A-O"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 6194,
+            "retained": 6237,
+            "logLikelihood": -27673.771466899994,
+            "perFactor": -4.467835238440426,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "NG-X-S-EA-T-B-B-AE-NG-M-U-TH-A-L-EO-TH-F-A-X-A-I-I-NG-B-N-NG-AE-TH-S-L-F-P-E-W-J-P-B-J-O-F-I-X-T-L-R-C-D-N-T-D-G-X-AE-E-D-L-E-S-H-F-G-T-EA-EO-X-EO-W-F-L-S-J-TH-M-S-EO-W-TH-P-R-U-C-L-X-X-EO"
+            }
+          }
+        ]
+      },
+      "direct_eventHL": {
+        "events": 86,
+        "blocks": 86,
+        "agreement": [
+          49,
+          1236
+        ],
+        "full": {
+          "total": 12747,
+          "covered": 12747,
+          "retained": 12833,
+          "logLikelihood": -40509.98621109038,
+          "perFactor": -3.1780015855566313,
+          "truePerFactor": null,
+          "correct": null,
+          "first": {
+            "start": 123,
+            "plaintext": "EA-S-L-L-N-P-B-U-D-NG-IA-AE-F-R-R-TH-N-F-L-EO-E-N-X-EO-EO-R-E-R-F-EA-EA-N-IA-J-A-N-Y-O-NG-T-O-C-EA-B-O-T-S-D-W-O-U-G-I-E-Y-OE-O-T-T-F-X-X-M-B-U-J-H-I-L-G-I-U-M-X-EA-U-R-C-U-O-W-G-M-E-A"
+          }
+        },
+        "folds": [
+          {
+            "total": 6262,
+            "covered": 5693,
+            "retained": 5736,
+            "logLikelihood": -25528.37398813992,
+            "perFactor": -4.484168977365171,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 6651,
+              "plaintext": "M-B-TH-W-EA-OE-IA-Y-C-W-IA-R-OE-E-EA-IA-U-W-A-A-D-P-A-H-IA-W-J-E-IA-J-TH-W-D-TH-H-TH-H-EA-S-N-L-P-L-R-H-O-T-C-TH-M-I-T-L-Y-P-W-NG-EA-P-G-AE-TH-OE-G-OE-EA-X-B-TH-U-OE-H-J-L-IA-T-NG-EA-T-L-S-O-NG-EA-F-W-S-EO-L-X-D-X-I-I-F-H-J-D-N-OE"
+            }
+          },
+          {
+            "total": 6485,
+            "covered": 5304,
+            "retained": 5347,
+            "logLikelihood": -23868.39943494637,
+            "perFactor": -4.500075308247807,
+            "truePerFactor": null,
+            "correct": null,
+            "first": {
+              "start": 123,
+              "plaintext": "IA-C-AE-X-D-C-B-AE-F-C-G-P-W-B-OE-T-Y-D-A-N-B-J-TH-P-U-P-D-I-P-X-C-U-AE-L-J-I-Y-O-M-B-T-W-F-H-EO-M-E-EA-NG-I-N-X-AE-E-E-N-W-OE-H-F-F-E-X-H-T-AE-AE-I-IA-J-A-AE-M-G-S-W-TH-P-M-O-NG-R-T-F-U"
+            }
+          }
+        ]
+      }
+    },
+    "controls": {
+      "integrated_shared": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13321,
+          "discarded": 366,
+          "events": 91,
+          "blocks": 91,
+          "agreement": [
+            315,
+            587
+          ],
+          "full": {
+            "total": 12782,
+            "covered": 12782,
+            "retained": 12873,
+            "logLikelihood": -33834.158547438026,
+            "perFactor": -2.6470160027724945,
+            "truePerFactor": -2.6714213760816095,
+            "correct": 12459,
+            "first": {
+              "start": 172,
+              "plaintext": "S-H-E-W-O-U-N-D-E-D-U-O-L-U-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I-TH-E-L-E-F-T-A-R-M-TH-E-R-E-W-I-L-L-B-E-L-A-R-G-E-I-C-A-T-R-I-C-E-S-T-O-S-H-O-W-E-P-EO-P-L-E-W-H-E-N-H-E-S-H-A-L-S-T-A-N-D-F-O-R-H-I-S-P-L-A"
+            }
+          },
+          "folds": [
+            {
+              "total": 7109,
+              "covered": 7109,
+              "retained": 7155,
+              "logLikelihood": -20812.6520098239,
+              "perFactor": -2.9276483344807853,
+              "truePerFactor": -2.6627019799960245,
+              "correct": 6090,
+              "first": {
+                "start": 5805,
+                "plaintext": "T-E-R-O-TH-E-P-EO-P-L-E-W-E-D-O-R-E-C-U-E-S-T-Y-O-U-R-C-I-N-D-E-S-T-EA-R-S-A-N-D-A-F-T-E-R-Y-O-U-R-L-O-U-NG-M-O-T-IA-N-T-O-W-A-R-D-TH-E-C-O-M-M-O-N-B-O-D-Y-O-Y-I-E-L-D-W-H-A-T-P-A-S-S-E-S-H-E-R-E-S-I-C-I-N"
+              }
+            },
+            {
+              "total": 5673,
+              "covered": 5559,
+              "retained": 5604,
+              "logLikelihood": -15269.366797991488,
+              "perFactor": -2.7467830181672044,
+              "truePerFactor": -2.6826655572097007,
+              "correct": 5437,
+              "first": {
+                "start": 172,
+                "plaintext": "S-H-E-W-O-U-N-D-E-D-U-O-L-U-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I-TH-E-L-E-F-T-A-R-M-TH-E-R-E-W-I-L-L-B-E-L-A-R-G-E-I-C-A-T-R-I-C-E-S-T-O-S-H-O-W-E-P-EO-P-L-E-W-H-E-N-H-E-S-H-A-L-S-T-A-N-D-F-O-R-H-I-S-P-L-A"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13368,
+          "discarded": 413,
+          "events": 91,
+          "blocks": 91,
+          "agreement": [
+            304,
+            473
+          ],
+          "full": {
+            "total": 12695,
+            "covered": 12695,
+            "retained": 12786,
+            "logLikelihood": -33317.82364472883,
+            "perFactor": -2.62448394208183,
+            "truePerFactor": -2.6554400113112857,
+            "correct": 12091,
+            "first": {
+              "start": 170,
+              "plaintext": "S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-H-E-I-S-P-U-S-E-D-T-O-R-M-E-N-T-E-D-D-E-F-EA-T-E-D-H-E-H-A-S-A-C-H-A"
+            }
+          },
+          "folds": [
+            {
+              "total": 5491,
+              "covered": 5491,
+              "retained": 5537,
+              "logLikelihood": -14900.426721413402,
+              "perFactor": -2.7136089458046624,
+              "truePerFactor": -2.6594164422551145,
+              "correct": 5420,
+              "first": {
+                "start": 7461,
+                "plaintext": "O-S-M-O-N-S-T-E-R-S-W-H-O-L-O-O-C-A-C-C-W-A-R-D-S-A-N-D-Y-E-T-E-C-O-M-P-E-N-S-A-T-IA-N-S-O-F-C-A-L-A-M-I-T-Y-A-R-E-M-A-D-E-A-P-P-A-R-E-N-T-T-O-TH-U-N-D-E-R-S-T-A-N-D-NG-A-L"
+              }
+            },
+            {
+              "total": 7204,
+              "covered": 6464,
+              "retained": 6509,
+              "logLikelihood": -18482.89707024105,
+              "perFactor": -2.8593590764605588,
+              "truePerFactor": -2.652137079553035,
+              "correct": 5796,
+              "first": {
+                "start": 170,
+                "plaintext": "S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-H-E-I-S-P-U-S-E-D-T-O-R-M-E-N-T-E-D-D-E-F-EA-T-E-D-H-E-H-A-S-A-C-H-A"
+              }
+            }
+          ]
+        }
+      ],
+      "integrated_eventL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13326,
+          "discarded": 371,
+          "events": 104,
+          "blocks": 104,
+          "agreement": [
+            390,
+            897
+          ],
+          "full": {
+            "total": 12284,
+            "covered": 12284,
+            "retained": 12388,
+            "logLikelihood": -32555.811251567917,
+            "perFactor": -2.650261417418424,
+            "truePerFactor": -2.6744004227072438,
+            "correct": 11754,
+            "first": {
+              "start": 621,
+              "plaintext": "N-M-E-N-D-I-E-H-E-R-A-L-D-C-N-O-W-R-O-M-E-TH-A-T-A-L-L-A-L-O-N-E-M-A-R-C-I-U-S-D-I-D-F-I-G-H-T-I-TH-I-N-C-O-R-IA-L-I-G-A-T-E-S-W-H-E-R-E-H-E-H-A-TH-W-O-N-W-I-TH-F-A-M-E-A-N-A-M-E-T-O-C-A-I-U-S-M-A-R-C-I-U"
+            }
+          },
+          "folds": [
+            {
+              "total": 7044,
+              "covered": 6933,
+              "retained": 6985,
+              "logLikelihood": -22028.191288257265,
+              "perFactor": -3.177295728870224,
+              "truePerFactor": -2.6700285083842843,
+              "correct": 5232,
+              "first": {
+                "start": 5860,
+                "plaintext": "Y-O-U-R-L-O-U-M-O-T-IA-N-T-O-W-A-R-D-TH-E-C-O-M-M-O-N-B-O-D-Y-T-O-Y-I-E-L-D-W-H-A-T-P-A-S-S-E-S-H-E-R-E-S-I-C-I-N-I-U-S-W-E-A-R-E-C-O-N-U-E-N-T-E-D-P-O-N-A-P-L-EA-S-NG-T-R-P-P-EO-A-N-D-H-A-U-E-H-EA-R-T-S-I"
+              }
+            },
+            {
+              "total": 5240,
+              "covered": 5240,
+              "retained": 5292,
+              "logLikelihood": -15046.091202019828,
+              "perFactor": -2.8713914507671428,
+              "truePerFactor": -2.682701656023678,
+              "correct": 4824,
+              "first": {
+                "start": 621,
+                "plaintext": "N-M-E-N-D-I-E-H-E-R-A-L-D-C-N-O-W-R-O-M-E-TH-A-T-A-L-L-A-L-O-N-E-M-A-R-C-I-U-S-D-I-D-F-I-G-H-T-I-TH-I-N-C-O-R-IA-L-I-G-A-T-E-S-W-H-E-R-E-H-E-H-A-TH-W-O-N-W-I-TH-F-A-M-E-A-N-A-M-E-T-O-C-A-I-U-S-M-IA-R-C-I-U"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13298,
+          "discarded": 343,
+          "events": 93,
+          "blocks": 93,
+          "agreement": [
+            371,
+            614
+          ],
+          "full": {
+            "total": 12784,
+            "covered": 12784,
+            "retained": 12877,
+            "logLikelihood": -33660.549072827445,
+            "perFactor": -2.633021673406402,
+            "truePerFactor": -2.6532765349560754,
+            "correct": 12379,
+            "first": {
+              "start": 79,
+              "plaintext": "I-C-H-A-R-M-S-I-T-S-L-F-W-I-TH-S-E-C-R-E-T-F-O-R-C-E-S-D-OE-S-N-O-T-A-W-A-C-E-N-U-N-T-I-W-E-A-R-E-P-R-C-C-E-D-A-N-D-S-T-U-NG-A-N-S-O-R-E-L-Y-S-S-A-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E"
+            }
+          },
+          "folds": [
+            {
+              "total": 6023,
+              "covered": 5934,
+              "retained": 5981,
+              "logLikelihood": -17607.81618536342,
+              "perFactor": -2.96727606763792,
+              "truePerFactor": -2.6543738097016303,
+              "correct": 5009,
+              "first": {
+                "start": 6886,
+                "plaintext": "E-S-T-NG-N-O-T-A-D-U-A-N-C-NG-R-E-S-I-S-T-NG-N-O-T-C-O-O-P-E-R-A-T-NG-W-I-TH-TH-E-D-I-U-I-N-E-E-X-A-N-S-IA-N-TH-I-S-G-R-O-W-TH-O-M-E-S-B-Y-S-H-O-C-C-S-W-E-C-A-N-N-O-T-P-A-R-T-W-I-TH-O-U-F-R-I-E-N-D-S-W-C-A-N-N"
+              }
+            },
+            {
+              "total": 6761,
+              "covered": 6036,
+              "retained": 6082,
+              "logLikelihood": -17542.209530069653,
+              "perFactor": -2.906264004319028,
+              "truePerFactor": -2.6512615111459663,
+              "correct": 5273,
+              "first": {
+                "start": 79,
+                "plaintext": "I-C-H-A-R-M-S-I-T-S-L-F-W-I-TH-S-E-C-R-E-T-F-O-R-C-E-S-D-OE-S-N-O-T-A-W-A-C-E-N-U-N-T-I-W-E-A-R-E-P-R-C-C-E-D-A-N-D-S-T-U-NG-A-N-S-O-R-E-L-Y-S-S-A-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E"
+              }
+            }
+          ]
+        }
+      ],
+      "integrated_eventHL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13332,
+          "discarded": 377,
+          "events": 94,
+          "blocks": 94,
+          "agreement": [
+            488,
+            1149
+          ],
+          "full": {
+            "total": 12751,
+            "covered": 12751,
+            "retained": 12845,
+            "logLikelihood": -33038.54284324641,
+            "perFactor": -2.591055042212094,
+            "truePerFactor": -2.6732643351289562,
+            "correct": 11289,
+            "first": {
+              "start": 162,
+              "plaintext": "E-P-R-O-U-D-W-H-E-E-I-S-H-E-W-O-U-N-D-E-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I-E-L-E-F-T-A-R-M-TH-E-R-E-W-I-L-L-B-E-L-A-R-G-E-C-I-C-A-T-R-I-C-E-S-T-O-S-H-O-W-TH-E-P-EO-P-L-E-W-H-E-N-H-E-S-H-A-L-S"
+            }
+          },
+          "folds": [
+            {
+              "total": 6530,
+              "covered": 5921,
+              "retained": 5968,
+              "logLikelihood": -19074.13718857914,
+              "perFactor": -3.2214384713019997,
+              "truePerFactor": -2.657883117048422,
+              "correct": 4348,
+              "first": {
+                "start": 6519,
+                "plaintext": "I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-O-U-S-O-O-TH-E-D-N-O-T-TH-E-R-E-F-O-R-E-U-R-T-N-B-T-B-U-T-Y-O-U-R-P-EO-P-L-E-I-L-O-U-E-TH-E-A-S-TH-Y-W-E-I-G-H-M-E-N-E-N-I-U-S-P-R-A-Y-N-O-W-S-I-T-D-O-W-N-C-O-R-IA-L-A-N-U-S-I"
+              }
+            },
+            {
+              "total": 6221,
+              "covered": 5945,
+              "retained": 5992,
+              "logLikelihood": -18307.25350856539,
+              "perFactor": -3.0794370914323617,
+              "truePerFactor": -2.687448745802429,
+              "correct": 4786,
+              "first": {
+                "start": 162,
+                "plaintext": "E-P-R-O-U-D-W-H-E-E-I-S-H-E-W-O-U-N-D-E-D-U-M-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-R-A-N-D-I-E-L-E-F-T-A-R-M-TH-E-R-E-W-TH-L-L-B-E-L-A-R-G-E-C-I-C-A-T-R-I-C-E-S-T-O-S-H-O-W-TH-E-P-EO-P-L-E-W-H-E-G-D-E-S-H-A-L-S"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13359,
+          "discarded": 404,
+          "events": 96,
+          "blocks": 96,
+          "agreement": [
+            404,
+            1354
+          ],
+          "full": {
+            "total": 12738,
+            "covered": 12738,
+            "retained": 12834,
+            "logLikelihood": -32880.12969421244,
+            "perFactor": -2.5812631256250933,
+            "truePerFactor": -2.6538562795034144,
+            "correct": 11239,
+            "first": {
+              "start": 162,
+              "plaintext": "M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-E-I-S-U-S-H-E-D-T-O-R-M-E-N-T-D-D-E-F-EA-T-E-D-E-H"
+            }
+          },
+          "folds": [
+            {
+              "total": 6557,
+              "covered": 6374,
+              "retained": 6422,
+              "logLikelihood": -20898.095553585288,
+              "perFactor": -3.2786469334146986,
+              "truePerFactor": -2.6559355046326822,
+              "correct": 4374,
+              "first": {
+                "start": 6351,
+                "plaintext": "A-N-E-W-H-O-U-S-E-I-N-P-R-O-P-O-R-T-IA-N-T-O-TH-E-U-I-G-O-R-O-F-TH-E-I-N-D-I-U-I-D-U-A-L-TH-E-S-E-R-E-U-O-L-U-T-IA-N-S-A-R-E-F-R-E-C-U-E-N-T-U-N-T-I-L-I-S-O-M-H-A-P-P-I-E-R-M-I-N-D-TH-E-Y-A-R-E-I-N-C-E-S-A"
+              }
+            },
+            {
+              "total": 6181,
+              "covered": 5888,
+              "retained": 5936,
+              "logLikelihood": -19570.27563991607,
+              "perFactor": -3.3237560529748764,
+              "truePerFactor": -2.6493477122650937,
+              "correct": 3797,
+              "first": {
+                "start": 162,
+                "plaintext": "X-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-E-I-S-U-S-H-E-D-T-O-R-M-E-N-T-D-D-E-F-EA-T-E-D-E-H"
+              }
+            }
+          ]
+        }
+      ],
+      "direct_shared": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13331,
+          "discarded": 376,
+          "events": 80,
+          "blocks": 80,
+          "agreement": [
+            314,
+            661
+          ],
+          "full": {
+            "total": 12542,
+            "covered": 12542,
+            "retained": 12622,
+            "logLikelihood": -32974.6401803213,
+            "perFactor": -2.6291373130538434,
+            "truePerFactor": -2.673695049524967,
+            "correct": 11825,
+            "first": {
+              "start": 334,
+              "plaintext": "I-TH-E-N-E-C-C-A-N-D-T-W-O-I-TH-E-TH-I-G-H-TH-E-R-E-S-N-I-N-E-TH-A-T-I-C-O-W-U-O-L-U-M-N-IA-H-E-H-A-D-B-E-F-O-R-E-I-S-L-A-S-T-E-X-P-E-D-I-T-IA-N-T-W-E-N-T-Y-F-I-U-E-W"
+            }
+          },
+          "folds": [
+            {
+              "total": 5910,
+              "covered": 5910,
+              "retained": 5950,
+              "logLikelihood": -16806.128653530137,
+              "perFactor": -2.8436765911218504,
+              "truePerFactor": -2.6578235256533054,
+              "correct": 5376,
+              "first": {
+                "start": 7006,
+                "plaintext": "L-Y-C-O-U-N-T-E-R-P-O-I-S-E-D-A-T-I-X-T-E-E-N-Y-EA-R-S-W-H-E-N-T-A-R-C-U-I-N-M-A-D-E-A-H-EA-D-F-O-R-R-O-M-E-H-E-F-O-U-G-H-T-B-E-Y-O-N-D-TH-E-M-A-R-C-O-F-O-TH-E-R-S-O-U-R-TH-E-N-D-I-C-T-A-T-O-R-W-H-O-M-W-I"
+              }
+            },
+            {
+              "total": 6632,
+              "covered": 6327,
+              "retained": 6367,
+              "logLikelihood": -18298.99135703534,
+              "perFactor": -2.89220663142648,
+              "truePerFactor": -2.6918812647334773,
+              "correct": 5706,
+              "first": {
+                "start": 334,
+                "plaintext": "I-TH-E-N-E-C-C-A-N-D-T-W-O-I-TH-E-TH-I-G-H-TH-E-R-E-S-N-I-N-E-TH-A-T-I-C-O-W-U-O-L-U-M-N-IA-H-E-H-A-D-B-E-F-O-R-E-I-S-L-A-S-T-E-X-P-E-D-I-T-IA-N-T-W-E-N-T-Y-F-I-U-E-W"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13318,
+          "discarded": 363,
+          "events": 113,
+          "blocks": 113,
+          "agreement": [
+            323,
+            510
+          ],
+          "full": {
+            "total": 12801,
+            "covered": 12801,
+            "retained": 12914,
+            "logLikelihood": -33653.55888454017,
+            "perFactor": -2.628978898878226,
+            "truePerFactor": -2.651949616918655,
+            "correct": 12523,
+            "first": {
+              "start": 91,
+              "plaintext": "W-I-TH-S-E-C-R-E-T-F-O-R-C-E-S-D-OE-S-N-O-T-A-W-A-C-E-N-U-N-T-I-L-W-E-A-R-E-P-R-I-C-C-E-D-A-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-L-E-W-I-L"
+            }
+          },
+          "folds": [
+            {
+              "total": 6425,
+              "covered": 6264,
+              "retained": 6321,
+              "logLikelihood": -17727.154914324088,
+              "perFactor": -2.8300055738065275,
+              "truePerFactor": -2.655435836157286,
+              "correct": 5764,
+              "first": {
+                "start": 6477,
+                "plaintext": "L-L-W-O-R-L-D-L-Y-R-E-L-A-T-IA-N-H-A-NG-U-E-R-Y-L-O-O-S-E-L-Y-A-B-O-U-T-H-I-M-B-E-C-O-M-NG-A-S-I-T-W-E-R-E-A-T-R-A-N-S-P-A-R-E-N-T-F-L-U-I-D-M-E-M-B-R-A-N-E-TH-R-O-U-G-H-W-H-I-C-H-TH-E-L-I-U-NG-F-O-R-M-I-S"
+              }
+            },
+            {
+              "total": 6376,
+              "covered": 6376,
+              "retained": 6432,
+              "logLikelihood": -17239.21880324199,
+              "perFactor": -2.70376706449843,
+              "truePerFactor": -2.649040330041922,
+              "correct": 6258,
+              "first": {
+                "start": 91,
+                "plaintext": "W-I-TH-S-E-C-R-E-T-F-O-R-C-E-S-D-OE-S-N-O-T-A-W-A-C-E-N-U-N-T-I-L-W-E-A-R-E-P-R-I-C-C-E-D-A-D-S-T-U-NG-A-N-D-S-O-R-E-L-Y-A-S-S-A-I-L-E-D-A-G-R-EA-T-M-A-N-I-S-A-L-W-A-Y-S-W-I-L-L-NG-T-O-B-E-L-I-T-L-E-W-I-L"
+              }
+            }
+          ]
+        }
+      ],
+      "direct_eventL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13305,
+          "discarded": 350,
+          "events": 98,
+          "blocks": 98,
+          "agreement": [
+            381,
+            656
+          ],
+          "full": {
+            "total": 12379,
+            "covered": 12379,
+            "retained": 12477,
+            "logLikelihood": -32392.629896530583,
+            "perFactor": -2.6167404391736477,
+            "truePerFactor": -2.670216446421038,
+            "correct": 11580,
+            "first": {
+              "start": 479,
+              "plaintext": "C-TH-E-T-U-M-P-E-T-S-U-O-L-U-M-N-IA-TH-E-S-E-A-R-E-TH-E-U-S-H-E-R-S-O-F-M-A-R-C-I-U-S-B-E-F-O-R-E-H-I-M-H-E-C-A-R-R-I-S-N-O-I-S-E-A-N-D-B-E-H-I-N-D-H-I-M-H-E-L-EA-U-E-S-T-EA-R-S-D-EA-TH-TH-A-T-A-R-C-S-P-I-R-I"
+            }
+          },
+          "folds": [
+            {
+              "total": 6567,
+              "covered": 6283,
+              "retained": 6332,
+              "logLikelihood": -19069.390266330647,
+              "perFactor": -3.0350772348130906,
+              "truePerFactor": -2.6643364683806485,
+              "correct": 5175,
+              "first": {
+                "start": 6447,
+                "plaintext": "E-M-Y-W-O-R-D-S-D-I-S-B-E-N-C-H-D-Y-O-U-N-O-T-C-O-R-IA-L-A-N-U-N-O-S-I-R-Y-E-T-O-F-W-H-E-N-B-L-O-W-S-H-A-U-E-M-A-D-E-M-E-S-T-A-Y-I-F-L-E-D-F-R-O-M-W-O-R-D-S-Y-O-U-S-O-O-TH-E-D-N-O-B-TH-E-R-E-F-O-R-E-H-U"
+              }
+            },
+            {
+              "total": 5812,
+              "covered": 5244,
+              "retained": 5293,
+              "logLikelihood": -14813.787472425885,
+              "perFactor": -2.824902264001885,
+              "truePerFactor": -2.68314024659894,
+              "correct": 4912,
+              "first": {
+                "start": 479,
+                "plaintext": "C-TH-E-T-U-M-P-E-T-S-U-O-L-U-M-N-IA-TH-E-S-E-A-R-E-TH-E-U-S-H-E-R-S-O-F-M-A-R-C-I-U-S-B-E-F-O-R-E-H-I-M-H-E-C-A-R-R-I-S-N-O-I-S-E-A-N-D-B-E-H-I-N-D-H-I-M-H-E-L-EA-U-E-S-T-EA-R-S-D-EA-TH-TH-A-T-A-R-C-S-P-I-R-I"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13329,
+          "discarded": 374,
+          "events": 104,
+          "blocks": 104,
+          "agreement": [
+            435,
+            729
+          ],
+          "full": {
+            "total": 12681,
+            "covered": 12681,
+            "retained": 12785,
+            "logLikelihood": -33045.06152498624,
+            "perFactor": -2.6058718969313333,
+            "truePerFactor": -2.6559665686974663,
+            "correct": 12078,
+            "first": {
+              "start": 171,
+              "plaintext": "S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-H-E-I-S-P-U-S-H-D-T-O-R-M-E-N-T-E-D-D-E-F-EA-T-E-D-H-E-H-A-S-A-C-H-A"
+            }
+          },
+          "folds": [
+            {
+              "total": 5698,
+              "covered": 5698,
+              "retained": 5750,
+              "logLikelihood": -16414.166138515375,
+              "perFactor": -2.8806890379984864,
+              "truePerFactor": -2.661778210149018,
+              "correct": 5132,
+              "first": {
+                "start": 7206,
+                "plaintext": "E-L-NG-E-R-I-N-TH-E-R-U-I-N-S-O-F-TH-E-O-L-D-T-E-N-T-W-H-E-R-E-O-N-C-E-W-E-H-A-D-B-R-EA-D-A-N-D-S-H-E-L-T-E-R-A-N-D-O-R-G-A-N-S-N-O-R-B-E-L-I-E-U-E-TH-A-T-TH-E-S-P-I-R-I-T-C-A-N-F-E-E-D-C-O-U-E-R-A-N-D-N-E"
+              }
+            },
+            {
+              "total": 6983,
+              "covered": 6566,
+              "retained": 6618,
+              "logLikelihood": -18940.639133905624,
+              "perFactor": -2.8846541477163608,
+              "truePerFactor": -2.64670775438576,
+              "correct": 5800,
+              "first": {
+                "start": 171,
+                "plaintext": "S-W-I-L-L-NG-T-O-B-E-L-I-T-T-L-E-W-H-I-L-S-T-H-E-S-I-T-S-O-N-TH-E-C-U-S-H-IA-N-O-F-A-D-U-A-N-T-A-G-E-S-H-E-G-OE-S-T-O-S-L-E-E-P-W-H-E-N-H-E-I-S-P-U-S-H-D-T-O-R-M-E-N-T-E-D-D-E-F-EA-T-E-D-H-E-H-A-S-A-C-H-A"
+              }
+            }
+          ]
+        }
+      ],
+      "direct_eventHL": [
+        {
+          "source": 1,
+          "offset": 30000,
+          "consumed": 13286,
+          "discarded": 331,
+          "events": 91,
+          "blocks": 91,
+          "agreement": [
+            480,
+            1334
+          ],
+          "full": {
+            "total": 12797,
+            "covered": 12797,
+            "retained": 12888,
+            "logLikelihood": -32790.51709596117,
+            "perFactor": -2.5623597011769297,
+            "truePerFactor": -2.6706183061214936,
+            "correct": 11068,
+            "first": {
+              "start": 126,
+              "plaintext": "S-M-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-A-S-M-O-R-E-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-H-E-R-E-I-S-H-E-W-O-U-N-D-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-L-D-E-D-A-N-D-I-TH-E-L-E-F-Y-O-R-M-E-N-I-TH-E-N-E-S-B-E-E-A-R"
+            }
+          },
+          "folds": [
+            {
+              "total": 6763,
+              "covered": 6143,
+              "retained": 6189,
+              "logLikelihood": -20343.721862720922,
+              "perFactor": -3.3116916592415633,
+              "truePerFactor": -2.664358539217282,
+              "correct": 4105,
+              "first": {
+                "start": 6147,
+                "plaintext": "B-E-E-N-S-I-L-E-N-IA-P-L-EA-S-E-Y-O-U-O-H-EA-R-C-O-M-I-N-I-U-S-S-P-EA-C-N-S-U-U-H-E-S-T-W-I-L-L-NG-L-Y-B-U-T-Y-E-T-M-Y-C-A-EA-AE-EO-N-W-A-S-O-O-R-E-P-H-R-T-I-N-TH-S-T-TH-A-N-E-L-NG-G-N-M-E-Y-U-G-I-U-E-I-NG-M-E-N"
+              }
+            },
+            {
+              "total": 6034,
+              "covered": 5780,
+              "retained": 5825,
+              "logLikelihood": -18134.81302417187,
+              "perFactor": -3.137510903835964,
+              "truePerFactor": -2.679013357712603,
+              "correct": 4488,
+              "first": {
+                "start": 126,
+                "plaintext": "G-NG-A-R-C-I-U-S-I-S-C-O-M-NG-H-O-M-E-H-E-H-NG-S-M-O-EO-B-C-A-U-S-E-T-O-B-E-P-R-O-U-D-W-H-E-R-E-I-S-H-E-W-O-U-N-D-D-U-O-L-U-M-N-IA-I-TH-E-S-H-O-U-C-IA-G-E-EA-H-Y-I-U-Y-D-T-F-T-A-R-M-E-S-AE-J-IA-E-J-L-EO-Y-EO-J-X"
+              }
+            }
+          ]
+        },
+        {
+          "source": 2,
+          "offset": 100000,
+          "consumed": 13318,
+          "discarded": 363,
+          "events": 96,
+          "blocks": 96,
+          "agreement": [
+            396,
+            975
+          ],
+          "full": {
+            "total": 12634,
+            "covered": 12634,
+            "retained": 12730,
+            "logLikelihood": -31124.794231106687,
+            "perFactor": -2.4635740249411655,
+            "truePerFactor": -2.6548378451855865,
+            "correct": 9397,
+            "first": {
+              "start": 327,
+              "plaintext": "C-T-S-L-EA-R-N-S-H-I-S-I-G-N-O-R-A-N-C-E-I-S-C-U-R-E-D-O-F-TH-E-I-N-S-N-I-T-Y-O-F-C-O-N-C-E-I-T-H-A-S-G-O-T-M-O-D-E-R-A-T-IA-N-A-N-D-R-EA-L-S-C-I-L-L-TH-E-W-I-S-E-M-A-N-TH-R-O-W-S-H-I-M-S-E-L-F-O-N-TH-E-S-I"
+            }
+          },
+          "folds": [
+            {
+              "total": 3955,
+              "covered": 3955,
+              "retained": 4003,
+              "logLikelihood": -11498.378210052708,
+              "perFactor": -2.907301696599926,
+              "truePerFactor": -2.6633036223974296,
+              "correct": 3506,
+              "first": {
+                "start": 8998,
+                "plaintext": "E-U-E-R-N-E-G-L-E-C-T-E-D-I-N-TH-E-P-A-S-S-NG-H-A-U-E-A-G-R-A-C-E-I-N-TH-P-A-S-T-E-U-E-N-TH-E-C-O-R-P-S-E-B-A-T-H-A-S-L-A-I-N-I-N-TH-E-H-A-M-B-E-R-S-H-T-S-A-D-D-E-D-A-N-O-L-E-M-N-O-R-N-A-M-E-N-T-W-A-E-H-O"
+              }
+            },
+            {
+              "total": 8679,
+              "covered": 5709,
+              "retained": 5757,
+              "logLikelihood": -18944.413899136875,
+              "perFactor": -3.318341898605163,
+              "truePerFactor": -2.6663668542651533,
+              "correct": 3741,
+              "first": {
+                "start": 327,
+                "plaintext": "C-T-S-L-EA-R-N-S-H-I-S-I-G-N-O-R-A-N-C-E-I-S-C-U-R-E-D-O-F-TH-E-I-N-S-N-I-T-Y-O-F-C-O-N-C-E-I-T-H-A-S-G-O-T-M-O-D-E-R-A-T-IA-N-A-N-D-R-EA-L-S-C-I-L-L-TH-E-W-I-S-E-M-A-N-TH-R-O-W-S-H-I-M-S-E-L-F-O-N-TH-E-S-I"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
