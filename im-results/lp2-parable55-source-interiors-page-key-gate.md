@@ -30,6 +30,16 @@ These are decisive original-input negatives for the simple source-derived consum
 
 [Original-source SFT](../sims/lp2_parable55_page_seeds_sft.cjs) · [manual Windows/Node22 workflow](../.github/workflows/lp2-parable55-page-seeds.yml) · [first successful controls, CI run 43373949195](https://github.com/FlareZ123/liber-primus/actions/runs/43373949195) · [extended source-page readout run 43374229771](https://github.com/FlareZ123/liber-primus/actions/runs/43374229771).
 
+## Follow-up: interior symbols as page-specific literal interrupters (29 November)
+
+The authentic p56 rule has a literal plaintext F that neither receives a shift nor advances the prime clock. An alternative direct role for each of the 55 interior symbols is to replace F with the corresponding page-specific literal symbol s, without changing any other part of the p56 rule. This is a conjectural role, not an authenticated instruction. For each observed rune c at prime index j, the consuming branch is p = c - (prime[j]-1) mod 29, permitted only when p != s; the nonconsuming branch exists exactly when c = s and emits s. Dynamic programming retains all legal branches, merging identical prime indices. No dictionary, guessed interrupter decisions, or language threshold enters the rejection.
+
+At origin zero, literal title-first interior alignment with page resets leaves **0/55** pages with a legal complete inverse. Body-first alignment, previously proposed for the p50 division, leaves only **3/55** (p14, p49, p51). With continuous prime state across pages, both alignments already fail in p0, at zero-based rune offsets **77** and **19**, respectively. The rule therefore cannot be the direct full-book consumer under any of these four declared schedules. It does not exclude different starting origins or another source-selected mechanism.
+
+Controls: the actual p56 ciphertext has 22 legal complete inverse branches under its authentic F rule, including the exact published 85-rune plaintext. A native solved-text plant of 12,956 runes in the actual page lengths, with page-specific sentinels, retains the true path at every step and recovers all runes on that path. This validates reachability, not blind selection among competing paths. The numerical experiment was executed in the connected JavaScript runtime; standalone Node CLI and CI were not separately run.
+
+[Reproducer](../sims/lp2_parable55_page_sentinel_prime_sft.cjs) · [Complete output](lp2-parable55-page-sentinel-prime-output.json). No new plaintext or authenticated key. Retire direct origin-zero p56 interruption as a consumer of the proposed interior tape.
+
 ## Interpretation and next decision
 
 The **55 interior runes vs 55 rune-bearing pages** is a compact clue-constrained **candidate key schedule or book-code input**. It merits retention because the source poem itself recommends removing word circumferences, and the recipient structure is independently determined. It does **not** authenticate a recipient operation or prove the original designer selected this transformation; count identities can be coincidental. The simple native operations above fail convincingly despite matching positive controls.
