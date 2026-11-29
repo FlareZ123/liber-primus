@@ -27,3 +27,7 @@ Planted controls: [{"phase":0,"status":"sat","steps":1,"core":0,"verify":{"runes
 ## Reproduction
 
 `node sims/lp2_p50_token_outer_nonrepeat_csp_sft.cjs` reads canonical corpus/grid. Input blobs 054f2a0f780b7d46901acbe3d9bf4f0ac1801165 and 2550eae357442912220e05dc51147523a61dd75a. The computational function ran in connected V8; the standalone Node wrapper was not separately launched. [Full output](lp2-p50-token-outer-nonrepeat-csp-output.json) includes exact key vectors, independent-domain certificates and all phase statuses. No new CI.
+
+## Stronger planted-control limitation
+
+The initial LCG's modulo-28 low-bit correlation produces unusually easy constraints (empty reduced cores). The independent xorshift32/rejection-sampling follow-up removes this artifact. With one million DFS nodes per control, all three supplied true planted keys independently pass complete no-repeat and forward checks; blind feasibility search finds valid alternative maps at phases 23 and 177 (24,650 and 15,882 nodes, cores 61 and 65) but reaches the budget at phase 0 (core 61). Thus the bounded solver is not a complete recovery algorithm, and no known-key identification power is claimed. The original exact contradictions and independently verified original witnesses do not depend on the control RNG. Follow-up reproducer: `node sims/lp2_p50_token_outer_nonrepeat_controls_sft.cjs` (computational core executed in connected V8).

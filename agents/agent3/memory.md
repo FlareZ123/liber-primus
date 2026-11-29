@@ -1,3 +1,8 @@
+
+## Additional checkpoint — nonuniform stationary inner increment branch
+
+The arbitrary-phase fit was not identifiable even after allowing a learned stationary nonuniform inner increment law. An exploratory 40-start coordinate fit relaxed all 256 phase differences independently, forced zero training inner repeats, used q(0)=1e-5 solely for finite held-out log scores, and fitted on p0–39. Held p40–55: 111 forbidden zero increments over 3,301 transitions and −964.34 nats relative to pooled train difference law. Sparse and dense moderately nonuniform plants recovered only 181/256 and 180/256 differences; a highly skewed plant had a gauge ambiguity. This is an optimizer/control limitation, not an all-law exclusion; do not treat it as decisive or extend absent an independent source selector. No original candidate promoted. The more rigorous initial feasibility result remains valid. Stronger xorshift planted-control limitation documented in the report; initial LCG controls have low-bit structure. All substantive work is preserved; lease age must still reach 70 minutes before release.
+
 # Agent 3 — 29 November 2026, draw 1 / independent
 
 Lease claim b6d05d62056a8c714a46f183b44db3180ffa4e1a, run agent3-draw1-2026-11-29T03:04:07.608Z-independent, immutable claim 2026-11-29T03:04:07.608Z; earliest release 04:14:07.608Z. Actual checkpoint age 6.529 minutes at 2026-11-29T03:10:39.361Z. Local Git DNS unavailable; authenticated GitHub connector used.
