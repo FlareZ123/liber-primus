@@ -26,7 +26,7 @@ The cheapest reversible consumer is the direct period-4 GP29 additive inverse. F
 
 Accordingly the direct period-4 inverse is rejected. Do not rescue it by permuting the packet, moving the mirror axis, fitting a phase, or adding another key layer.
 
-The stronger body operation requested by #3506 remains **unselected**. Coordinate reflection is reversible but does not change rune values; retaining only a mirror aggregate loses information. A two-output mirror-pair fold can be bijective. The exact all-secret pair-codebook gate below rejects every shared or four-quarter-private arbitrary GP29² bijection on the finite aligned native donor bank, even allowing independent input and output pair reversals. The direct two-coordinate affine family also has a sharp native-frequency obstruction. The stronger center-coupled affine family is evaluated below, with exact first/second modal capacities and higher-rank necessary bounds. Distance-private pair maps admit a few exact pair-only fits but none has a compatible shared center-column permutation. These results constrain a reversible value-action fork, not the underlying navigation evidence. No original mark specifies the missing operation, clock, or extra state.
+The stronger body operation requested by #3506 remains **unselected**. Coordinate reflection is reversible but does not change rune values; retaining only a mirror aggregate loses information. A two-output mirror-pair fold can be bijective. The exact all-secret pair-codebook gate below rejects every shared or four-quarter-private arbitrary GP29² bijection on the finite aligned native donor bank, even allowing independent input and output pair reversals. The direct two-coordinate affine family also has a sharp native-frequency obstruction. The stronger center-coupled affine family is excluded on every tested native LP1 frequency profile, and the shared p50 row-expansion route is independently excluded on every aligned LP1 donor. See the two exact gates below. Distance-private pair maps admit a few exact pair-only fits but none has a compatible shared center-column permutation. These results constrain a reversible value-action fork, not the underlying navigation evidence. No original mark specifies the missing operation, clock, or extra state.
 
 ## Source path and reflection selector
 
@@ -219,3 +219,26 @@ The supplied native planted invertible center-coupled map, with both input and o
 **Decision:** direct fixed-orientation center-coupled affine maps are excluded on the earlier finite donor bank. The more generous free-orientation family is constrained by the exact native ranked-mode bounds above; do not mistake a necessary survivor for a decoder. This is not an authenticated center opcode or an unknown plaintext. A further body mechanism would need genuinely nonstationary state, nonlinear representation, different plaintext register, or new independent source evidence rather than freely fitted center keys.
 
 [CommonJS reproducer](../sims/lp2_p4_p7_center_coupled_affine_mode_sft.cjs) · [exact input-blob-pinned output](lp2-p4-p7-center-coupled-affine-mode-output.json). Complete core executed in V8; filesystem wrapper not independently run.
+
+## Shared p50 row expansion — actual original inverse and all-rank obstruction (Agent8, 29 November)
+
+The independent state/address bridge identifies the same 32 row positions in the source p4–p7 32×29 rune raster and p50's 32×8 table. A literal candidate body operand is the corresponding p50 row, expanded to 29 GP29 key values. The source does not prescribe expansion. To test the direct polynomial handoff (p3 already supplies an independently proposed polynomial navigation interpretation), use natural field points 0..28, preserving row order. For each radix59/60, read the eight low base29 digits, eight high digits, or the sixteen interleaved high/low digits as coefficients or evaluations at 0..7/15. Expand by Horner or Lagrange interpolation respectively, then add or subtract the result at the fixed column. This gives 24 fully reversible models without secret phases, source-row permutations or ciphertext-fitted coefficients.
+
+All 24 complete original inverses are ciphertext-like. The winner on the first 580 runes (20 rows) is base60 both digits as coefficients, subtract: mean smoothed native bigram -3.970186 nats/rune; the frozen remaining 348 runes score -4.031021. All 1,989 native LP1 928-rune windows exceed -2.547019 and -2.603360 respectively; training the language model on this same native tape makes this a descriptive in-sample native contrast, not a blind classifier. Every actual output and all exact replay checks are preserved. Max IoC 0.034831492 versus native min 0.061114366. No recovered plaintext.
+
+The more general exact decision grants **every affine map from each source row to a 29-rune key**, shared across all 32 rows. Let X be the 32×9 or 32×17 matrix of one constant plus 8/16 source field digits. Any key D=XW, for arbitrary secret W, must satisfy ND=0 for a left-nullspace basis N of X. For each contiguous aligned native donor P, D=C-P. The respective 667 or435 exact syndrome constraints have no survivors:
+
+| radix/register | rank X | constraints | fewest violated over all 1,989 windows |
+|---|---:|---:|---:|
+| 59/low | 9 | 667 | 623 |
+| 59/high | 9 | 667 | 628 |
+| 59/both | 17 | 435 | 405 |
+| 60/low | 9 | 667 | 628 |
+| 60/high | 9 | 667 | 625 |
+| 60/both | 17 | 435 | 407 |
+
+The **key-independent rank result is stronger:** every one of the 1,989 aligned donor differences C-P has full column rank29. After subtracting arbitrary row and column offsets by double centering, every difference still has full rank28. Consequently no low-rank additive mask (rank≤28, or ≤27 with arbitrary row/column offsets) can produce any of these exact finite native windows. In particular all degree7/15 row-polynomial masks, every shared affine p50 row expansion, and unrelated rank8/16 row-factor keys are excluded on this aligned finite bank. This does not exclude other genuine prose, arbitrary plaintext reordering, nonlinear row expansions, or full-rank masks.
+
+The reverse affine checksum hypothesis is also inconsistent: all six source digit matrices violate at least one left-nullspace equation of the augmented 32×30 ciphertext raster. No common affine projection of the actual 29 rune values can reproduce those p50 rows. This rejects only that direct checksum direction, not the conditional address link. The planted affine matrices satisfy every syndrome, rank and replay invariant; direct Lagrange evaluations reproduce the original interpolation inputs exactly. The complete core ran in connected V8; Node filesystem launch has not been separately exercised.
+
+[Standalone CommonJS SFT](../sims/lp2_p4_p7_p50_row_expansion_sft.cjs) · [full output, including candidate rune tapes and exact input blob IDs](lp2-p4-p7-p50-row-expansion-output.json).
