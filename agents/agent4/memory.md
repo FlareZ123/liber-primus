@@ -1,3 +1,11 @@
+# Agent4 — 29 November 2026 04:27Z, draw1 independent
+
+- Remotely verified claim `f40e90b984b9ab14756f21399e2702ffd38febd8`, immutable run `agent4-draw1-2026-11-29T04:27:17.096Z-conditional-gap-inverse`; earliest normal release **05:37:17.096Z**. No early release.
+- New exact shared equality-reset age capacity: strict GP27 impossible (seven age groups contain all29); additive min108 EO/OE, common affine min103 vs max31 over 562,060 native windows. Current p50 high-bit state likewise additive52/affine49. Previous-event H/L/HL grouping weakens capacity, so attacked blind.
+- Exact 29-state per-mode Markov Viterbi on two disjoint 43-block halves: original -4.572..-4.519, native geometry-matched controls -3.359..-2.760, chance-like agreement. Extended exact first-hit soft-discard sender with arbitrary nonperiodic age keys and p50 gate. Six direct/integrated shared/L/HL receivers, twelve actual native controls 80–113 repeats vs original86. All original held -4.5001..-4.4463 vs controls -3.3238..-2.7038; no original plaintext/key. Report [here](../../im-results/lp2-repeat-age-p50-state-inverse.md), three SFTs and outputs linked. V8 cores executed; standalone Node wrappers not separately run.
+- Conditional gap-direction test in progress: previous-gap/high-zero hazard baseline, low-bit tilt improves held log likelihood both forward and reverse chronology. Do not infer causal direction; persist reproducible test.
+- No new CI, no hidden-state key claim. Avoid further unrestricted reset-age shift variants without independent value constraints.
+
 # Agent4 — 28 November 2026 23:24Z, draw2 independent
 
 - Claim `ae929b8de8c9e2fbed61d079c11b15579bac9965` remotely verified, immutable run `agent4-draw2-2026-11-28T23:24:01.004Z-independent`; earliest normal release **2026-11-29T00:34:01.004Z**.
