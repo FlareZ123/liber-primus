@@ -1,6 +1,6 @@
-# LP2 word-private shift: nonlinear shared charts and quotient-state capacity
+# LP2 word-private masks: nonlinear shared charts and orbit-state capacity
 
-2026-11-29, Agent 2. **No original plaintext recovered.** This advances the earlier affine word-drift and independent word-local phase investigations by testing all nonlinear shared charts with arbitrary per-word additive masks, then deriving a much broader key-independent state lower bound.
+2026-11-29, Agent 2. **No original plaintext recovered.** This advances the earlier affine word-drift and independent word-local phase investigations by testing all nonlinear shared charts with arbitrary per-word additive masks, then deriving broader key-independent state lower bounds and constructive original-cipher ambiguity witnesses.
 
 ## Exact nonlinear five-phase model
 
@@ -33,9 +33,50 @@ Minimum globally incompatible positions with S=1: 1,227 / 1,459 / 1,203 / 2,211.
 
 Positive plants with 1, 5, 8 and 13 state labels, independent masks and nonlinear charts all round-trip 12,956/12,956 runes; the global inferred lower bounds 1, 5, 6, 11 never exceed planted state counts.
 
+
+## Arbitrary word-private affine and projective outer maps, including transparent F
+
+The additive-mask theorem extends to an arbitrary per-word member of either AGL(1,29) or PGL(2,29), with any deterministic length-preserving inner encoder E_s. A projective map is defined on the projective line; only maps sending all points actually used by the word to finite GP29 values are allowed. Normalize the first two distinct labels to 0,1 for affine maps; normalize the first three distinct labels to 0,1,infinity for projective maps. Constant and two-label words retain their equality pattern. These are exact orbit invariants; equal signatures give explicit invertible maps (matrix composition of normalizations in the projective case).
+
+The same majorization inequality applies to orbit multiplicities. With authentic transparent plaintext F (emits literal zero and does not advance the inner phase), group native types by their F mask as well as length and scope. A target occurrence must have zero at every held position; additional ciphertext zeros can be consuming outputs. Strip only the required positions and form its orbit signature. Grant each distinct mask its entire eligible target pool independently, even when pools overlap. For each mask group, the top kS eligible shape counts still bound the k largest native-type counts; summing deficits across disjoint native mask groups is valid despite the relaxed overlap. If native mask demand exceeds all eligible target positions, no state count can repair that particular inventory.
+
+### Original and finite native controls
+
+The 2,896 original printed groups are preserved, including singleton groups; page-private grouping excludes the 32 carries. Of 1,132 length >=5 groups, affine normalization leaves 1,131 distinct shapes (one pair), while the stronger projective action leaves 1,080 distinct shapes (61 pairs). All 1,108 complete page-local groups of that length range have distinct shapes even under projective maps.
+
+128 independent seeded length-matched draws per donor, with arbitrary whole-word reassignment inside the stated scope. No source-selected state schedule is assumed. Min/median/max necessary state counts without F holds:
+
+| Native inventory | Affine global / chapter / page | Projective global / chapter / page |
+|---|---|---|
+| Shakespeare | 13/19/26 · 4/6/8 · 2/3/7 | 13/19/26 · 4/5/8 · 2/3/4 |
+| Gibran | 19/26/38 · 6/9/15 · 4/5/8 | 15/25/38 · 4/7/12 · 2/3/5 |
+| Emerson | 10/22/36 · 4/6/11 · 3/4/6 | 7/11/17 · 3/5/9 · 2/3/6 |
+| Selected solved-author reference | 38/53/69 · 9/13/19 · 4/5/7 | 36/52/68 · 8/12/18 · 3/4/7 |
+
+The broader word-private projective family therefore does not uniformly exclude 13 globally shared states on every native sample. It does exclude them on every sampled Gibran and selected solved-author inventory. Do not generalize the donor-dependent floors to all native language or treat the short solved-author sampling as natural prose.
+
+With transparent F, **all 512 sampled inventories fail the global F-mask capacity for every S**, even before enforcing disjoint eligible pools or any actual common encoder. Chapter/page restrictions likewise fail all 512. This is an exact conditional obstruction on each sampled inventory, not a universal rejection of native F holds or the authentic p56 method. At S=13 the minimum projective incompatible-position bounds (across global samples) are 56/99/96/187 for Shakespeare/Gibran/Emerson/solved-author, respectively. These combine mask and orbit constraints; they are not all-state minimum exception counts.
+
+Sixteen independent full-length native plants (two orbit groups, with/without holds, S=1/5/8/13) replay 12,956/12,956 runes each and satisfy every state bound. The planted five-chart encoders are nonlinear permutations; private masks and state labels vary per word. F-hold plants preserve the known held positions explicitly, so this is a bound control rather than a blind F-mask recovery.
+
+### Constructive original-cipher ambiguity, sharp state minima
+
+For the first Shakespeare and Gibran inventories, no-hold global capacity is attained exactly, rather than only bounded. Sort native types by demand and greedily allocate each to original orbit buckets (smallest sufficient remaining bucket, else largest remaining). Within each type, allocate one state per bucket. Choose distinct representative words per state, using an alternate orbit member when necessary; each resulting partial inner encoder E_s is injective and extends to a full bijection at that length. Recover the actual private affine/projective matrix for every target occurrence from its representative and target. The independently replayed inverse returns exactly the allocated native word, and forward replay returns all original runes.
+
+| Inventory | Affine minimum S | Projective minimum S |
+|---|---:|---:|
+| First Shakespeare draw | 19 | 19 |
+| First Gibran draw | 30 | 30 |
+
+All four witnesses cover 2,896/2,896 target groups and 12,956/12,956 original runes; source occurrences are used exactly once. Their exact minima follow from equality of the lower bound and constructive upper bound, within this unrestricted whole-word-transport family. The witnesses use 1,666/1,446 and 1,635/1,391 partial encoder entries respectively. These are different length-matched **sampled word inventories**, not coherent recovered passages. The independent private state labels, word maps, word assignment and encoder entries are effectively side information; no authentic source provides them. Exact inverse/replay alone cannot distinguish the witnesses or identify the actual manuscript.
+
+This materially narrows the decision: increasing outer-map flexibility to full projective actions weakens the finite-register bounds but does not recover an authored key; for unbounded state/word transport it creates concrete ambiguity, and transferring literal F holds further demands a compatible native mask inventory. A successor needs an independent state-to-encoder rule and a word-order/held-mask mechanism, not additional arbitrary word-map parameters.
+
+- [Affine/projective capacity and witness SFT](../sims/lp2_wordprivate_orbit_capacity_sft.cjs), [pinned raw output](lp2-wordprivate-orbit-capacity-output.json). Run with `--witness` to emit the four exact target/source/state/matrix assignments. The exact JS core executed in connected V8; the CommonJS wrapper has not been run independently.
+
 ## Reproduction and decision
 
 - [Nonlinear CSP](../sims/lp2_fivephase_nonlinear_wordshift_csp_sft.cjs), [raw output](lp2-fivephase-nonlinear-wordshift-csp-output.json)
 - [Quotient capacity](../sims/lp2_wordshift_quotient_capacity_sft.cjs), [raw output](lp2-wordshift-quotient-capacity-output.json)
 
-The exact computation cores executed in connected JS/V8 against repository files pinned in output; standalone Node wrappers have not been separately executed. No CI use. These are bounded exclusions and reusable inverse tools, not evidence of a recovered unknown passage. Next: affine quotient (cancel both multiplier and shift), then test a genuinely source-fixed state clock if it survives capacity.
+The exact computation cores executed in connected JS/V8 against repository files pinned in output; standalone Node wrappers have not been separately executed. No CI use. These are bounded exclusions and reusable inverse tools, not evidence of a recovered unknown passage. Next: independently source-select the state-to-encoder law and recoverable order/held-mask information; do not enlarge the already nonidentifiable unrestricted family.
