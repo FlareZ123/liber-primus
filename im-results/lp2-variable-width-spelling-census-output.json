@@ -1,0 +1,98 @@
+{
+  "target": {
+    "n": 12956,
+    "groups": 2896,
+    "repeats": 86,
+    "inside": 63,
+    "seam": 23,
+    "lag": 104,
+    "slots": 2105,
+    "rateSurplus": 0
+  },
+  "replays": {
+    "welcome": 515,
+    "p56": 85
+  },
+  "checks": 64,
+  "census": [
+    {
+      "name": "Gibran",
+      "words": 12353,
+      "windows": 9458,
+      "eligible": 0,
+      "minLo": 10844,
+      "maxHi": 12021,
+      "selected": []
+    },
+    {
+      "name": "Shakespeare",
+      "words": 54189,
+      "windows": 51294,
+      "eligible": 0,
+      "minLo": 11246,
+      "maxHi": 12703,
+      "selected": []
+    },
+    {
+      "name": "Emerson",
+      "words": 74647,
+      "windows": 71752,
+      "eligible": 4518,
+      "minLo": 11455,
+      "maxHi": 13212,
+      "selected": [
+        {
+          "start": 1277,
+          "end": 4173,
+          "lo": 12227,
+          "hi": 12957,
+          "contractions": 1,
+          "expansions": 729
+        },
+        {
+          "start": 4213,
+          "end": 7109,
+          "lo": 12162,
+          "hi": 12957,
+          "contractions": 1,
+          "expansions": 794
+        },
+        {
+          "start": 17458,
+          "end": 20354,
+          "lo": 12172,
+          "hi": 12956,
+          "contractions": 0,
+          "expansions": 784
+        },
+        {
+          "start": 3423,
+          "end": 6319,
+          "lo": 12422,
+          "hi": 13212,
+          "contractions": 256,
+          "expansions": 534
+        }
+      ]
+    },
+    {
+      "name": "Crowley",
+      "words": 5867,
+      "windows": 2972,
+      "eligible": 0,
+      "minLo": 10447,
+      "maxHi": 11488,
+      "selected": []
+    },
+    {
+      "name": "Blake",
+      "words": 4623,
+      "windows": 1728,
+      "eligible": 0,
+      "minLo": 11436,
+      "maxHi": 12452,
+      "selected": []
+    }
+  ],
+  "rows": []
+}
