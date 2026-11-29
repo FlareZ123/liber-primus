@@ -80,6 +80,8 @@ const canonicalPages = unknownSegments.map((text, segment) => ({
   offset: 0,
   runeCount: 0,
   histogram: Array(29).fill(0),
+  firstRune: null,
+  lastRune: null,
   lineCount: text.split(/\r?\n/u).filter((line) =>
     [...line].some((char) => runeIndex.has(char))
   ).length,
@@ -141,6 +143,10 @@ for (let segment = 0; segment < unknownSegments.length; segment += 1) {
       canonicalPages[segment].offset += 1;
       canonicalPages[segment].runeCount += 1;
       canonicalPages[segment].histogram[value] += 1;
+      if (canonicalPages[segment].firstRune === null) {
+        canonicalPages[segment].firstRune = value;
+      }
+      canonicalPages[segment].lastRune = value;
     } else if (char === "/" || /\s/u.test(char)) {
       // Printed line/page wrap can continue a word.
     } else {
@@ -371,6 +377,13 @@ assert.equal(p29PageRecord.lineCount, e * qState);
 assert.equal(p29PageRecord.runeCount, e * qState * p + 1);
 assert.equal(p29PageRecord.carryOut, e);
 assert.equal(p30PageRecord.carryIn, qState);
+const p29CarryPrefix = p29Boundary.values.slice(0, 3);
+const p30CarrySuffix = p29Boundary.values.slice(3);
+assert.deepEqual(p29CarryPrefix, [aState, A, BState]);
+assert.equal(p30CarrySuffix.length, qState);
+assert.equal(p30CarrySuffix[0], p);
+assert.equal(p29PageRecord.firstRune, K);
+assert.equal(p29PageRecord.lastRune, BState);
 
 const byWord = new Map(sourceWords.map((row) => [row.word, row.index]));
 assert.equal(byWord.get("ROAD"), p);
@@ -641,6 +654,8 @@ console.log(JSON.stringify({
   carryCrossLock: {
     totalCrossPageWords: crossPageWords.length,
     p29ToP30: p29Boundary,
+    p29OutgoingPrefix: p29CarryPrefix,
+    p30IncomingSuffix: p30CarrySuffix,
     uniqueThreeFourSplit: split34Boundaries.map((word) => ({
       startPage: word.startPage,
       endPage: word.endPage,
@@ -651,6 +666,8 @@ console.log(JSON.stringify({
   },
   p29PageFrame: {
     firstWord: p29FirstWord,
+    firstRune: p29PageRecord.firstRune,
+    lastRune: p29PageRecord.lastRune,
     lineCount: p29PageRecord.lineCount,
     runeCount: p29PageRecord.runeCount,
     lineCountEqualsE_times_Q: p29PageRecord.lineCount === e * qState,
