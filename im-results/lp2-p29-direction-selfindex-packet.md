@@ -340,9 +340,31 @@ This is a finite original-source control, not a significance claim:
 - P29's first canonical word at offset0 is `[2,23,6]=[K,p,a]`, using `K=2,p=23` from the p29 packet and `a=6` from the independent p47 packet; its length is `e=3`. The actual outgoing three-rune segment is `[6,8,19]=[a,A,B]`, and the four-rune p30 continuation begins with `p=23`. Thus the p29 page begins with `[K,p,a]`, ends with `[a,A,B]`, and its boundary carries `[a,A,B | p,ldots]`; the first and last page runes are respectively `K=2` and `B=19`.
 - The p29 page has **12** rune-bearing lines and **277** runes: `12=e·q` and `277=e·q·p+1`. Its H4 packet also matches four page-local statistics: `p=23=floor(277/12)`, `b=15=max rune frequency`, `A=8=count of rune value 0/F`, and `F=0=min rune value`. The joint statistic signature `(23,15,8,0)` occurs only on p29 among the 55 transcribed unknown pages; p29 is also the only all-four match among the seven page-numbered H4 objects. This is a descriptive self-check noticed after packet extraction, not a p-value or proof of intent. It suggests that word30 may be a self-indexed page descriptor/checksum as well as a candidate DH register. The possible treatment of the extra rune and the actual array-reading operation remain unresolved; do not promote the 3×4×23 capacity into a decoder.
 
-Together these observations cross-check the candidate DH23 register `(p,g,a,b,A,B,K,e,q)=(23,5,6,15,8,19,2,3,4)` across the p29 numbered object, p29's first word and page boundary, and the independently selected p47 Q/ROAD object. The boundary's rune values `[a,A,B]` and the p29 bookends provide stronger evidence than the carry lengths alone. In particular, the 3|4 seam gives a manuscript-local clue for assigning the inverse-exponent role that ordinary DH equations alone do not prescribe. The page-statistic match also leaves a live alternative: H4 may be functioning as a self-describing page checksum rather than solely as cryptographic state. These interpretations are not mutually exclusive, and neither yet supplies a reversible body operation.
+Together these observations cross-check the candidate DH23 register `(p,g,a,b,A,B,K,e,q)=(23,5,6,15,8,19,2,3,4)` across the p29 numbered object, p29's first word and page boundary, and the independently selected p47 Q/ROAD object. The boundary's rune values `[a,A,B]` and the p29 bookends provide stronger evidence than the carry lengths alone. In particular, the 3|4 seam gives a manuscript-local clue for assigning the inverse-exponent role that ordinary DH equations alone do not prescribe. The page-statistic match also leaves a live alternative: H4 may be functioning as a self-describing page checksum rather than solely as cryptographic state. The 29-word source codebook makes a navigation/index interpretation more plausible than a direct DH keystream. These interpretations are not mutually exclusive, and neither yet supplies a reversible body operation.
 
 **Evidence boundary:** this is new source-structural evidence, not recovered p29 plaintext and not a general LP2 cipher. The p47 roles remain conditional on that route, the p29 inverse-exponent interpretation is supported rather than proved, and no body receiver is selected. Do not promote the 3×4×23 capacity relation into a transposition hypothesis without an independent clue selecting its ordering.
+
+### 2016 source-word codebook: a plausible human solve-path clue
+
+The authenticated 2016 signed text has **29 words before its 30th word, DIRECTION**. Under zero-origin indexing, its first 29 words (indices 0–28) are a natural codebook for the 29-symbol Gematria Primus alphabet; the 30th word (index29) is exactly the selector that sends the solver to physical page30 / project p29 and word30. This is a motivated source-derived hypothesis, not an arbitrary external dictionary.
+
+The recovered DH23 state values index the signed text's distinctive content words:
+
+| State value | Source word |
+|---|---|
+| `K=2` | PATH |
+| `e=3` | LIES |
+| `q=4` | EMPTY |
+| `g=5` | EPIPHANY |
+| `a=6` | SEEKS |
+| `A=8` | DEVOTED |
+| `b=15` | WORDS |
+| `B=19` | THEIR |
+| `p=23` | ROAD |
+
+In ascending source-index order these recover the message's key content sequence: **PATH LIES EMPTY EPIPHANY SEEKS DEVOTED WORDS THEIR ROAD**. The selected p29 objects reinforce the same codebook: H2 `[22,23]` → **THE ROAD**; H4 `[22,15,8,0]` → **THE WORDS DEVOTED HELLO**; the first word `[2,23,6]` → **PATH ROAD SEEKS**; and the cross-page boundary `[6,8,19,23,24,13,18]` → **SEEKS DEVOTED THEIR ROAD AND WAY MAP**.
+
+This is a substantial semantic cross-check for the source-selected DH/page-descriptor route. It is **not** a recovered 277-word plaintext: mapping every p29 rune directly to its indexed source word in canonical order produces an ungrammatical word stream. The codebook appears to supply semantic/navigation labels; the missing operation is the source-selected traversal or grouping that turns them into a message or destination. Do not brute-force arbitrary transpositions or key streams to rescue the direct mapping.
 
 ## Human solve-path hypothesis
 

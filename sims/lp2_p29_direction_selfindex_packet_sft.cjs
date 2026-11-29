@@ -263,6 +263,11 @@ assert.deepEqual(
     [31, "SEEK"],
   ]
 );
+assert.equal(sourceWords.slice(0, 29).length, 29);
+assert.deepEqual(
+  [2, 3, 4, 5, 6, 8, 15, 19, 23].map((index) => sourceWords[index].word),
+  ["PATH", "LIES", "EMPTY", "EPIPHANY", "SEEKS", "DEVOTED", "WORDS", "THEIR", "ROAD"]
+);
 
 // Page-local fragment numbering includes the carried groups at page seams.
 const localPages = unknownSegments.map((segment, i) => {
@@ -384,6 +389,20 @@ assert.equal(p30CarrySuffix.length, qState);
 assert.equal(p30CarrySuffix[0], p);
 assert.equal(p29PageRecord.firstRune, K);
 assert.equal(p29PageRecord.lastRune, BState);
+const sourceWord = (index) => sourceWords[index].word;
+assert.deepEqual(p29FirstWord.values.map(sourceWord), ["PATH", "ROAD", "SEEKS"]);
+assert.deepEqual(roadPacket.map(sourceWord), ["THE", "ROAD"]);
+assert.deepEqual(packet.map(sourceWord), ["THE", "WORDS", "DEVOTED", "HELLO"]);
+assert.deepEqual(
+  p29Boundary.values.map(sourceWord),
+  ["SEEKS", "DEVOTED", "THEIR", "ROAD", "AND", "WAY", "MAP"]
+);
+const dhStateSourceWords = [K, e, qState, gState, aState, A, b, BState, p]
+  .map(sourceWord);
+assert.deepEqual(
+  dhStateSourceWords,
+  ["PATH", "LIES", "EMPTY", "EPIPHANY", "SEEKS", "DEVOTED", "WORDS", "THEIR", "ROAD"]
+);
 
 const byWord = new Map(sourceWords.map((row) => [row.word, row.index]));
 assert.equal(byWord.get("ROAD"), p);
@@ -677,6 +696,16 @@ console.log(JSON.stringify({
   pageStatCrossLock: {
     numberedH4Candidates: pageStatRows,
     allTranscribedPageJointMatches: jointPageStatMatches,
+  },
+  sourceWordCodebook: {
+    codebookSize: 29,
+    selector: sourceWords[29],
+    dhStateIndices: [K, e, qState, gState, aState, A, b, BState, p],
+    dhStateWords: dhStateSourceWords,
+    firstWordWords: p29FirstWord.values.map(sourceWord),
+    roadPacketWords: roadPacket.map(sourceWord),
+    directionPacketWords: packet.map(sourceWord),
+    boundaryWords: p29Boundary.values.map(sourceWord),
   },
   numberedObjectControl: {
     existing: numberedObjects.length,
