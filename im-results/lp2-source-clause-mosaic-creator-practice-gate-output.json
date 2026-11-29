@@ -1,0 +1,92 @@
+{
+  "title": "Cicada source-clause mosaic / anthology practice gate",
+  "classification": "historical source-practice audit; no LP2 decryption",
+  "sources": [
+    {
+      "path": "resources/historical/cicada2012-song-is-your-own-path.asc",
+      "blob_sha": "d40ea4207b7db70be6f422865191451de05b63a1",
+      "chars": 4315
+    },
+    {
+      "path": "resources/external/cicada2012-blake-marriage-gutenberg45315.txt",
+      "blob_sha": "44149cc32fa8a46501a95059283526a8a3429705",
+      "chars": 46722
+    },
+    {
+      "path": "resources/historical/cicada2012-midi-49-words.txt",
+      "blob_sha": "4351148626eaaed6854713b0c037fc3cdedff6f1",
+      "chars": 292
+    },
+    {
+      "path": "im-results/2012-midi-49word-parable-continuation-gate.md",
+      "blob_sha": "c600186192329b8a1fcc86361b17fbef341e32da",
+      "chars": 8670
+    },
+    {
+      "path": "resources/cicada2016-4gq25.md",
+      "blob_sha": "9ca050c3c6f3d732fd35828e121d656c26897b98",
+      "chars": 9083
+    },
+    {
+      "path": "resources/historical/cicada2013-welcome-and-congratulations.asc",
+      "blob_sha": "2a76372e671573028809260777169e3a4a0a6950",
+      "chars": 2257
+    },
+    {
+      "path": "resources/historical/cicada2013-wisdom-folly.md",
+      "blob_sha": "15d0103f36d292d5a4cf92f10dfbe914fbbc4c3a",
+      "chars": 2629
+    }
+  ],
+  "positive_source_selection": {
+    "source": "2012 PGP-signed song-is-your-own-path message",
+    "signature_status": "existing repository report records verification against the preserved Cicada key",
+    "selector": "Let the Chorus be your guide to the depths",
+    "selected_block": "one contiguous 55-word Chorus stanza from William Blake, The Marriage of Heaven and Hell",
+    "normalization": [
+      "letchery → lechery",
+      "every thing → everything",
+      "punctuation and line-wrap normalization"
+    ],
+    "exact_contiguous_match_after_normalization": true,
+    "multi_source_mosaic": false,
+    "interpretation": "one complete externally authored stanza selected by an explicit section cue; not a collage of clauses from several independent sources"
+  },
+  "purported_2012_to_p57_reuse": {
+    "archived_track1_wordlist_entries": 49,
+    "distinct_entries": 47,
+    "p57_body_words": 19,
+    "exact_shared_tokens": [],
+    "shared_token_count": 0,
+    "shared_consecutive_bigrams": [],
+    "local_track1_instruction": "encrypt the supplied list with Cicada's public key, sign with participant's key, and email it",
+    "transfer_instruction_to_2013_761_or_p57": false,
+    "caveat": "49-word list is an archived participant-specific derivative; the signed MIDI timing audit corrected Track1 to 50 entries / 48 distinct"
+  },
+  "p57": {
+    "year": 2013,
+    "page": 57,
+    "rune_count": 95,
+    "body_words": 19,
+    "sentence_word_counts": [
+      7,
+      6,
+      6
+    ],
+    "audio_metadata": "Parable 1,595,277,641",
+    "relationship_to_2012": "separate 2013 artifact; no evidence of 2012 prose reuse"
+  },
+  "other_first_party_material": {
+    "welcome_2013": "procedural registration/test/GPG instructions, not a clause mosaic",
+    "wisdom_folly_2013": "two 3,368-byte high-entropy binary files with identical content hash; not prose source texts",
+    "message_2016": "original prose with thematic path/road echoes to 2012, not a repeated complete clause or clause-assembly rule"
+  },
+  "preflight_issues": [
+    2936,
+    3076,
+    2975,
+    3186,
+    3571
+  ],
+  "conclusion": "No independently authenticated instance of a deliberately assembled multi-source clause mosaic with a reproducible clause-selection/assembly rule was found. The only positive precedent is one source-selected contiguous Blake stanza; the supposed 2012-parable/p57 reuse premise is false for the pinned 2012 wordlist and 2013 p57 sources. Do not construct an LP2 clause bank or donor-switching grammar without a new first-party selector."
+}

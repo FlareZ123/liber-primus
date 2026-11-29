@@ -26,7 +26,7 @@ The 2016 key ID 7A35090F is four bytes. Under the PGP list's prescribed parity, 
 - Both table interpretations produce 256 words; each output contains 200 distinct words.
 - Neither output reproduces the 4-byte key ID as a contiguous byte sequence or as its four-word PGP representation, in row-major order or with each printed row horizontally mirrored.
 - The base60 output contains the word **direction** once, at offset 201, because byte 0x4A maps to odd-list word “direction.” The base59 output contains no such word.
-- The single “direction” occurrence is weak evidence. Under a uniform-byte baseline, the chance of at least one occurrence of this particular odd-list word among 128 odd offsets is about **39.4%**. The table is structured, so this is only a rough baseline, not a p-value.
+- The single “direction” occurrence is weak evidence. Under a uniform-byte baseline, the chance of at least one occurrence of this particular odd-list word among 128 odd offsets is about **39.4%**. The table is structured, so this is only a rough baseline, not a p-value. It is also not independent corroboration: the same 2016 MAP/DIRECTION phrase motivated the test and already has a separate conditional p50 signed-register analysis in results/README.md.
 - Neither 256-word sequence reproduces a known Cicada message or an independently specified route. Treating selected place-like or directional words as a path would be post-hoc interpretation.
 
 The full byte arrays, both 256-word outputs, source blob identifiers, and exact anchor checks are in [the machine output](lp2-p50-pgp-biometric-wordlist-gate-output.json).

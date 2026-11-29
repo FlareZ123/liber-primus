@@ -1152,5 +1152,6 @@
     "uniform_byte_null_probability_at_least_one_odd_slot": 0.3940629117709197,
     "assessment": "A single lexical match is weak: under a uniform-byte baseline, the chance of at least one occurrence of this particular odd-list word among 128 odd offsets is about 39.4%. The table is structured, so this is a heuristic baseline, not a p-value."
   },
-  "conclusion": "The fixed row-major PGP word-list outputs do not reproduce the 4-byte OpenPGP key ID, a known Cicada message, or an independently specified route. The lone base60 'direction' token is not discriminating. Retire the p50 biometric-word-list interpretation unless a new source fixes a different operand or semantic route rule."
+  "conclusion": "The fixed row-major PGP word-list outputs do not reproduce the 4-byte OpenPGP key ID, a known Cicada message, or an independently specified route. The lone base60 'direction' token is not discriminating. Retire the p50 biometric-word-list interpretation unless a new source fixes a different operand or semantic route rule.",
+  "cross_context_note": "The sole 'direction' word is post-selected against the 2016 phrase that motivated the PGP test. That same MAP/DIRECTION phrase already has a separate conditional p50 signed-register analysis in results/README.md; the PGP hit is not independent corroboration."
 }
