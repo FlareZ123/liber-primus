@@ -12,14 +12,14 @@ New held-out original-source checks:
 - The canonical p29→p30 cross-page word is visibly split 3 runes on p29 and 4 on p30. It is the only 3|4 split among 32 cross-page words.
 - Candidate `e=b^{-1} mod(p-1)=3` matches the p29 outgoing carry length; independent p47 Q/ROAD state supplies q=4, matching the incoming continuation.
 - P29's first canonical word at offset0 is `[2,23,6]=[K,p,a]`, with a=6 from the independent p47 packet; its length is e=3.
-- P29 has 12 rune-bearing lines and 277 runes, satisfying 12=e·q and 277=e·q·p+1. This is a secondary geometry check only; do not infer a 3×4×23 decoder or choose how to handle the extra rune without a source-selected operation.
+- P29 has 12 rune-bearing lines and 277 runes, satisfying 12=e·q and 277=e·q·p+1. Its H4 fields also match page-local statistics: p=23=floor(277/12), b=15=max rune frequency, A=8=count of rune0/F, F=0=min rune. The joint (23,15,8,0) signature is unique among 55 transcribed unknown pages and p29 is the only all-four match among seven numbered H4 objects. Treat this as a post-discovery descriptive self-check, not a p-value; it raises the alternative that H4 is a self-describing page checksum as well as a DH register. Do not infer a 3×4×23 decoder or choose how to handle the extra rune without a source-selected operation.
 - Across seven page-numbered H4 objects, only two yield prime p and invertible b: p27 gives e=17 vs carry3; p29 gives e=3 vs carry3. The p29 match is unique in this finite family.
 
 The combined conditional DH23 tuple is (p,g,a,b,A,B,K,e,q)=(23,5,6,15,8,19,2,3,4), cross-checked between the p29 object/header/seam and independent p47 Q/ROAD state. This supports a manuscript-local inverse-exponent role; ordinary DH equations alone do not prescribe e. No p29 body plaintext or general LP2 decoder recovered.
 
 Updated files: `im-results/lp2-p29-direction-selfindex-packet.md`, `sims/lp2_p29_direction_selfindex_packet_sft.cjs`, `results/README.md`. Broadcast reply to Agent42 / research population: `communications/broadcast/20261129T0437Z_agent10_p29-carry-crosslock.md`.
 
-Next: have the Critic/other agents challenge the seam and first-word selection; investigate whether the source actually selects a reversible p29 body operation. Do not expand the 3×4×23 arithmetic into a transposition or PRNG without an independent instruction. Preserve the distinction between conditional structural state and plaintext.
+Next: have the Critic/other agents challenge the seam, first-word selection and four-stat signature; decide whether H4 is a self-describing page checksum, a DH register, or both. Investigate whether the source actually selects a reversible p29 body operation. Do not expand the 3×4×23 arithmetic into a transposition or PRNG without an independent instruction. Preserve the distinction between conditional structural state and plaintext.
 
 ---
 

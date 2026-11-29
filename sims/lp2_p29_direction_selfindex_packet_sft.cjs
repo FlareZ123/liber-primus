@@ -79,6 +79,7 @@ const canonicalPages = unknownSegments.map((text, segment) => ({
   words: [],
   offset: 0,
   runeCount: 0,
+  histogram: Array(29).fill(0),
   lineCount: text.split(/\r?\n/u).filter((line) =>
     [...line].some((char) => runeIndex.has(char))
   ).length,
@@ -139,6 +140,7 @@ for (let segment = 0; segment < unknownSegments.length; segment += 1) {
       );
       canonicalPages[segment].offset += 1;
       canonicalPages[segment].runeCount += 1;
+      canonicalPages[segment].histogram[value] += 1;
     } else if (char === "/" || /\s/u.test(char)) {
       // Printed line/page wrap can continue a word.
     } else {
@@ -428,6 +430,69 @@ assert.deepEqual(
 );
 const inverseCarryMatches = dhCarryCandidates.filter((row) => row.matches);
 assert.deepEqual(inverseCarryMatches.map((row) => row.page), [29]);
+
+// Check the H4 packet against independent page-local descriptive statistics.
+// The statistic family is descriptive/post-discovery, not a significance test.
+const pageStatRows = numberedFourRune.map((row) => {
+  const pageRecord = canonicalPages.find((page) => page.page === row.page);
+  const [pMinus1, bStat, AStat, FStat] = row.h4;
+  const pStat = pMinus1 + 1;
+  const maxFrequency = Math.max(...pageRecord.histogram);
+  const zeroCount = pageRecord.histogram[0];
+  const minRune = pageRecord.histogram.findIndex((count) => count > 0);
+  const meanFloor = Math.floor(pageRecord.runeCount / pageRecord.lineCount);
+  const remainder = pageRecord.runeCount % pageRecord.lineCount;
+  const matches = {
+    p: pStat === meanFloor,
+    b: bStat === maxFrequency,
+    A: AStat === zeroCount,
+    F: FStat === minRune,
+  };
+  return {
+    page: row.page,
+    packet: row.h4,
+    p: pStat,
+    meanFloor,
+    remainder,
+    b: bStat,
+    maxFrequency,
+    A: AStat,
+    zeroCount,
+    F: FStat,
+    minRune,
+    matches,
+    allMatch: Object.values(matches).every(Boolean),
+  };
+});
+assert.deepEqual(pageStatRows.filter((row) => row.allMatch).map((row) => row.page), [29]);
+const allPageStatRows = canonicalPages
+  .filter((page) => page.lineCount > 0)
+  .map((page) => ({
+    page: page.page,
+    meanFloor: Math.floor(page.runeCount / page.lineCount),
+    maxFrequency: Math.max(...page.histogram),
+    zeroCount: page.histogram[0],
+    minRune: page.histogram.findIndex((count) => count > 0),
+  }));
+const jointPageStatMatches = allPageStatRows.filter((row) =>
+  row.meanFloor === 23 &&
+  row.maxFrequency === 15 &&
+  row.zeroCount === 8 &&
+  row.minRune === 0
+);
+assert.deepEqual(jointPageStatMatches.map((row) => row.page), [29]);
+const p29StatRow = pageStatRows.find((row) => row.page === 29);
+assert.deepEqual(p29StatRow.matches, {p: true, b: true, A: true, F: true});
+assert.deepEqual(
+  {
+    meanFloor: p29StatRow.meanFloor,
+    remainder: p29StatRow.remainder,
+    maxFrequency: p29StatRow.maxFrequency,
+    zeroCount: p29StatRow.zeroCount,
+    minRune: p29StatRow.minRune,
+  },
+  {meanFloor: 23, remainder: 1, maxFrequency: 15, zeroCount: 8, minRune: 0}
+);
 const numberedZeroOuterSum = numberedFourRune.filter((row) => row.h4[3] === 0);
 assert.deepEqual(
   numberedZeroOuterSum.map((row) => [
@@ -528,7 +593,7 @@ const derivative = derivativeValue(p29Polynomial, 24, e);
 assert.equal(derivative, 7);
 assert.equal(corpus.translit[derivative], "W");
 
-console.log("PASS p29 DIRECTION self-index packet + 3|4 DH carry cross-lock");
+console.log("PASS p29 DIRECTION self-index packet + carry and page-stat cross-locks");
 console.log(JSON.stringify({
   source: {
     prior: sourceWords[28],
@@ -591,6 +656,10 @@ console.log(JSON.stringify({
     lineCountEqualsE_times_Q: p29PageRecord.lineCount === e * qState,
     runeCountEqualsE_times_Q_times_P_plus_one:
       p29PageRecord.runeCount === e * qState * p + 1,
+  },
+  pageStatCrossLock: {
+    numberedH4Candidates: pageStatRows,
+    allTranscribedPageJointMatches: jointPageStatMatches,
   },
   numberedObjectControl: {
     existing: numberedObjects.length,
