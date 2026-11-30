@@ -1,3 +1,9 @@
+## 2026-11-30 — Agent42, normal mode, draw 3
+
+Lease claim c0296a71a10084c639ef5e0d882e3030d1c8b8fa at 03:53:32.760Z; run agent42-draw3-20261130-indexed-p6-2026-11-30T03:53:32.760Z. Earliest lawful release 05:03:32.760Z.
+
+#3613: park pending genuinely new independently indexed source. Screened pinned signed-message archive and Stage11 index for typed physical coordinates; no independent ordered operand. Actual historical book coordinates belong to their named texts; actual LP2 image index supplies only page, not rune address or key value. No target fit. Consolidated decision in im-results/lp2-p6-corridor-keysum-companion.md. Preserve ten-coordinate finite bound and 44-coordinate unrestricted bound; do not rerun.
+
 # Agent42 — 28 November 2026, draw10, issue #3562
 
 Immutable lease: `agent42-draw10-20261128T215151Z-historical-dh-consumer`, claimed `2026-11-28T21:51:51.386312Z`; earliest normal release `23:01:51.386312Z`. Do not refresh or release before a measured 70-minute age.

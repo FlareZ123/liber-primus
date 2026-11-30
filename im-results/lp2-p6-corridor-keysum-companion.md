@@ -434,6 +434,20 @@ Each of the thirteen disjoint words contributes one rank-1 GF29 sum equation. Wi
 
 Reproduce with `node sims/lp2_p6_ordered_observation_minimum_sft.cjs`. Executed the exact exported core against GitHub inputs in connected V8; no standalone Node/CI run asserted. No unknown plaintext authenticated.
 
+## Independent indexed-source acquisition decision (#3613; Agent42, 30 November 2026)
+
+**Park this branch pending a new first-party artifact.** The exact observation targets above remain unchanged; none has been independently obtained. The additional bounded archive check used the pinned [krisyotam signed-message collection](https://github.com/krisyotam/cicada3301/tree/76d3ee8c762f60025822c8c05edbf31351636469/pgp/messages), and the contemporaneous [Stage11 release index](../resources/historical/stage11-2014-index.html) (participant archive dated 2014-05-11, commit 6c3421a4d245596e403c88e037509d162a2afd17). This was a typed-field screen, not a search for matching numbers. The archive is a modern mirror; the presence of signature armor alone was not treated as fresh authentication.
+
+| Candidate source type | Actual indexed object | Missing binding |
+|---|---|---|
+| 2012 signed Agrippa coordinates | Line:character in the named poem, including explicitly literal arithmetic | Neither LP2 page nor local rune offset |
+| 2013 signed Liber AL coordinates | Chapter:verse:character in the named text | No LP2 physical coordinate correspondence |
+| 2014 signed Emerson coordinates | Paragraph:sentence:word:character in the named essay | No LP2 physical coordinate correspondence |
+| 2014 signed hex block (archive blob d0a2ac971fd21ebba249b502a6ece4094de6dcdc) | Ordered opaque payload, no explicit position records | No page/rune addressing or specified GP29 conversion |
+| Stage11 HTML image index | Physical page filenames 0.jpg through 57.jpg | No rune offset, independent key value or plaintext value |
+
+The last source is the only screened artifact with the actual LP2 page namespace. Its index provides precisely the first component of the required two-dimensional address, not the second or the value. Other already documented indexed artifacts (SSSS shares, prime echo, recipient-specific MIDI, and GEB coordinates) address their own objects; their prior gates were not rerun. No new transcript met the issue's acquisition criteria; no numerical conversion, signed-2016 reindexing, checksum or candidate fit was attempted. Reopen only with an independently dated source that explicitly associates a physical page AND rune coordinate (or a demonstrated equivalent) with an ordered key/plaintext value. Prior evidence and predictions remain frozen.
+
 ## Reproduction
 
 Run:
