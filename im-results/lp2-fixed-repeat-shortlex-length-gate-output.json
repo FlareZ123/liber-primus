@@ -1,0 +1,872 @@
+{
+  "book": {
+    "n": 12956,
+    "r": 86,
+    "k": 12888,
+    "variableMax": 12888,
+    "missing": 68,
+    "unusedFixedBasisPoints": 8077,
+    "extraVariableLengthBasisPoints": 1436
+  },
+  "local": {
+    "sumFixed": 12834,
+    "sumVariable": 12834,
+    "jointK": 12864,
+    "pages": [
+      {
+        "page": 0,
+        "n": 262,
+        "r": 2,
+        "k": 260,
+        "variableMax": 260,
+        "missing": 2,
+        "unusedFixedBasisPoints": 7390,
+        "extraVariableLengthBasisPoints": 964
+      },
+      {
+        "page": 1,
+        "n": 266,
+        "r": 1,
+        "k": 263,
+        "variableMax": 263,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9526,
+        "extraVariableLengthBasisPoints": 6925
+      },
+      {
+        "page": 2,
+        "n": 201,
+        "r": 1,
+        "k": 199,
+        "variableMax": 199,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8140,
+        "extraVariableLengthBasisPoints": 1497
+      },
+      {
+        "page": 3,
+        "n": 217,
+        "r": 3,
+        "k": 216,
+        "variableMax": 216,
+        "missing": 1,
+        "unusedFixedBasisPoints": 1051,
+        "extraVariableLengthBasisPoints": 28
+      },
+      {
+        "page": 4,
+        "n": 261,
+        "r": 2,
+        "k": 259,
+        "variableMax": 259,
+        "missing": 2,
+        "unusedFixedBasisPoints": 7460,
+        "extraVariableLengthBasisPoints": 1000
+      },
+      {
+        "page": 5,
+        "n": 263,
+        "r": 0,
+        "k": 260,
+        "variableMax": 260,
+        "missing": 3,
+        "unusedFixedBasisPoints": 5966,
+        "extraVariableLengthBasisPoints": 497
+      },
+      {
+        "page": 6,
+        "n": 196,
+        "r": 1,
+        "k": 194,
+        "variableMax": 194,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8399,
+        "extraVariableLengthBasisPoints": 1798
+      },
+      {
+        "page": 7,
+        "n": 208,
+        "r": 0,
+        "k": 205,
+        "variableMax": 205,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9414,
+        "extraVariableLengthBasisPoints": 5532
+      },
+      {
+        "page": 8,
+        "n": 255,
+        "r": 3,
+        "k": 253,
+        "variableMax": 253,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9281,
+        "extraVariableLengthBasisPoints": 4442
+      },
+      {
+        "page": 9,
+        "n": 268,
+        "r": 3,
+        "k": 266,
+        "variableMax": 266,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9024,
+        "extraVariableLengthBasisPoints": 3177
+      },
+      {
+        "page": 10,
+        "n": 263,
+        "r": 1,
+        "k": 260,
+        "variableMax": 260,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9568,
+        "extraVariableLengthBasisPoints": 7642
+      },
+      {
+        "page": 11,
+        "n": 273,
+        "r": 1,
+        "k": 270,
+        "variableMax": 270,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9410,
+        "extraVariableLengthBasisPoints": 5489
+      },
+      {
+        "page": 12,
+        "n": 261,
+        "r": 1,
+        "k": 258,
+        "variableMax": 258,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9595,
+        "extraVariableLengthBasisPoints": 8158
+      },
+      {
+        "page": 13,
+        "n": 272,
+        "r": 0,
+        "k": 269,
+        "variableMax": 269,
+        "missing": 3,
+        "unusedFixedBasisPoints": 4468,
+        "extraVariableLengthBasisPoints": 266
+      },
+      {
+        "page": 14,
+        "n": 137,
+        "r": 0,
+        "k": 135,
+        "variableMax": 135,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8594,
+        "extraVariableLengthBasisPoints": 2096
+      },
+      {
+        "page": 15,
+        "n": 159,
+        "r": 0,
+        "k": 157,
+        "variableMax": 157,
+        "missing": 2,
+        "unusedFixedBasisPoints": 6958,
+        "extraVariableLengthBasisPoints": 776
+      },
+      {
+        "page": 16,
+        "n": 267,
+        "r": 1,
+        "k": 264,
+        "variableMax": 264,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9511,
+        "extraVariableLengthBasisPoints": 6700
+      },
+      {
+        "page": 17,
+        "n": 273,
+        "r": 0,
+        "k": 270,
+        "variableMax": 270,
+        "missing": 3,
+        "unusedFixedBasisPoints": 4271,
+        "extraVariableLengthBasisPoints": 244
+      },
+      {
+        "page": 18,
+        "n": 260,
+        "r": 1,
+        "k": 257,
+        "variableMax": 257,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9607,
+        "extraVariableLengthBasisPoints": 8428
+      },
+      {
+        "page": 19,
+        "n": 271,
+        "r": 5,
+        "k": 270,
+        "variableMax": 270,
+        "missing": 1,
+        "unusedFixedBasisPoints": 3290,
+        "extraVariableLengthBasisPoints": 156
+      },
+      {
+        "page": 20,
+        "n": 269,
+        "r": 1,
+        "k": 266,
+        "variableMax": 266,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9479,
+        "extraVariableLengthBasisPoints": 6272
+      },
+      {
+        "page": 21,
+        "n": 273,
+        "r": 1,
+        "k": 270,
+        "variableMax": 270,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9410,
+        "extraVariableLengthBasisPoints": 5489
+      },
+      {
+        "page": 22,
+        "n": 131,
+        "r": 1,
+        "k": 130,
+        "variableMax": 130,
+        "missing": 1,
+        "unusedFixedBasisPoints": 2887,
+        "extraVariableLengthBasisPoints": 127
+      },
+      {
+        "page": 23,
+        "n": 213,
+        "r": 1,
+        "k": 211,
+        "variableMax": 211,
+        "missing": 2,
+        "unusedFixedBasisPoints": 7327,
+        "extraVariableLengthBasisPoints": 933
+      },
+      {
+        "page": 24,
+        "n": 270,
+        "r": 5,
+        "k": 269,
+        "variableMax": 269,
+        "missing": 1,
+        "unusedFixedBasisPoints": 3399,
+        "extraVariableLengthBasisPoints": 165
+      },
+      {
+        "page": 25,
+        "n": 273,
+        "r": 3,
+        "k": 271,
+        "variableMax": 271,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8900,
+        "extraVariableLengthBasisPoints": 2779
+      },
+      {
+        "page": 26,
+        "n": 265,
+        "r": 2,
+        "k": 263,
+        "variableMax": 263,
+        "missing": 2,
+        "unusedFixedBasisPoints": 7166,
+        "extraVariableLengthBasisPoints": 859
+      },
+      {
+        "page": 27,
+        "n": 234,
+        "r": 5,
+        "k": 233,
+        "variableMax": 233,
+        "missing": 1,
+        "unusedFixedBasisPoints": 6149,
+        "extraVariableLengthBasisPoints": 538
+      },
+      {
+        "page": 28,
+        "n": 269,
+        "r": 0,
+        "k": 266,
+        "variableMax": 266,
+        "missing": 3,
+        "unusedFixedBasisPoints": 5021,
+        "extraVariableLengthBasisPoints": 335
+      },
+      {
+        "page": 29,
+        "n": 277,
+        "r": 4,
+        "k": 275,
+        "variableMax": 275,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9503,
+        "extraVariableLengthBasisPoints": 6584
+      },
+      {
+        "page": 30,
+        "n": 263,
+        "r": 2,
+        "k": 261,
+        "variableMax": 261,
+        "missing": 2,
+        "unusedFixedBasisPoints": 7317,
+        "extraVariableLengthBasisPoints": 928
+      },
+      {
+        "page": 31,
+        "n": 269,
+        "r": 0,
+        "k": 266,
+        "variableMax": 266,
+        "missing": 3,
+        "unusedFixedBasisPoints": 5021,
+        "extraVariableLengthBasisPoints": 335
+      },
+      {
+        "page": 32,
+        "n": 121,
+        "r": 2,
+        "k": 120,
+        "variableMax": 120,
+        "missing": 1,
+        "unusedFixedBasisPoints": 7447,
+        "extraVariableLengthBasisPoints": 993
+      },
+      {
+        "page": 33,
+        "n": 214,
+        "r": 2,
+        "k": 212,
+        "variableMax": 212,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9272,
+        "extraVariableLengthBasisPoints": 4381
+      },
+      {
+        "page": 34,
+        "n": 261,
+        "r": 3,
+        "k": 259,
+        "variableMax": 259,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9173,
+        "extraVariableLengthBasisPoints": 3814
+      },
+      {
+        "page": 35,
+        "n": 271,
+        "r": 3,
+        "k": 269,
+        "variableMax": 269,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8951,
+        "extraVariableLengthBasisPoints": 2933
+      },
+      {
+        "page": 36,
+        "n": 238,
+        "r": 3,
+        "k": 236,
+        "variableMax": 236,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9512,
+        "extraVariableLengthBasisPoints": 6716
+      },
+      {
+        "page": 37,
+        "n": 228,
+        "r": 0,
+        "k": 225,
+        "variableMax": 225,
+        "missing": 3,
+        "unusedFixedBasisPoints": 8818,
+        "extraVariableLengthBasisPoints": 2562
+      },
+      {
+        "page": 38,
+        "n": 228,
+        "r": 0,
+        "k": 225,
+        "variableMax": 225,
+        "missing": 3,
+        "unusedFixedBasisPoints": 8818,
+        "extraVariableLengthBasisPoints": 2562
+      },
+      {
+        "page": 39,
+        "n": 240,
+        "r": 1,
+        "k": 238,
+        "variableMax": 238,
+        "missing": 2,
+        "unusedFixedBasisPoints": 3886,
+        "extraVariableLengthBasisPoints": 206
+      },
+      {
+        "page": 40,
+        "n": 231,
+        "r": 0,
+        "k": 228,
+        "variableMax": 228,
+        "missing": 3,
+        "unusedFixedBasisPoints": 8687,
+        "extraVariableLengthBasisPoints": 2270
+      },
+      {
+        "page": 41,
+        "n": 273,
+        "r": 2,
+        "k": 271,
+        "variableMax": 271,
+        "missing": 2,
+        "unusedFixedBasisPoints": 6465,
+        "extraVariableLengthBasisPoints": 618
+      },
+      {
+        "page": 42,
+        "n": 272,
+        "r": 1,
+        "k": 269,
+        "variableMax": 269,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9428,
+        "extraVariableLengthBasisPoints": 5676
+      },
+      {
+        "page": 43,
+        "n": 274,
+        "r": 3,
+        "k": 272,
+        "variableMax": 272,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8873,
+        "extraVariableLengthBasisPoints": 2704
+      },
+      {
+        "page": 44,
+        "n": 273,
+        "r": 4,
+        "k": 271,
+        "variableMax": 271,
+        "missing": 2,
+        "unusedFixedBasisPoints": 9542,
+        "extraVariableLengthBasisPoints": 7175
+      },
+      {
+        "page": 45,
+        "n": 270,
+        "r": 2,
+        "k": 268,
+        "variableMax": 268,
+        "missing": 2,
+        "unusedFixedBasisPoints": 6747,
+        "extraVariableLengthBasisPoints": 703
+      },
+      {
+        "page": 46,
+        "n": 270,
+        "r": 1,
+        "k": 267,
+        "variableMax": 267,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9463,
+        "extraVariableLengthBasisPoints": 6067
+      },
+      {
+        "page": 47,
+        "n": 274,
+        "r": 2,
+        "k": 272,
+        "variableMax": 272,
+        "missing": 2,
+        "unusedFixedBasisPoints": 6366,
+        "extraVariableLengthBasisPoints": 591
+      },
+      {
+        "page": 48,
+        "n": 271,
+        "r": 1,
+        "k": 268,
+        "variableMax": 268,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9446,
+        "extraVariableLengthBasisPoints": 5868
+      },
+      {
+        "page": 49,
+        "n": 66,
+        "r": 0,
+        "k": 65,
+        "variableMax": 65,
+        "missing": 1,
+        "unusedFixedBasisPoints": 6625,
+        "extraVariableLengthBasisPoints": 664
+      },
+      {
+        "page": 51,
+        "n": 92,
+        "r": 1,
+        "k": 91,
+        "variableMax": 91,
+        "missing": 1,
+        "unusedFixedBasisPoints": 7414,
+        "extraVariableLengthBasisPoints": 976
+      },
+      {
+        "page": 52,
+        "n": 263,
+        "r": 1,
+        "k": 260,
+        "variableMax": 260,
+        "missing": 3,
+        "unusedFixedBasisPoints": 9568,
+        "extraVariableLengthBasisPoints": 7642
+      },
+      {
+        "page": 53,
+        "n": 179,
+        "r": 0,
+        "k": 177,
+        "variableMax": 177,
+        "missing": 2,
+        "unusedFixedBasisPoints": 3863,
+        "extraVariableLengthBasisPoints": 204
+      },
+      {
+        "page": 54,
+        "n": 232,
+        "r": 2,
+        "k": 230,
+        "variableMax": 230,
+        "missing": 2,
+        "unusedFixedBasisPoints": 8836,
+        "extraVariableLengthBasisPoints": 2607
+      },
+      {
+        "page": 55,
+        "n": 76,
+        "r": 1,
+        "k": 75,
+        "variableMax": 75,
+        "missing": 1,
+        "unusedFixedBasisPoints": 8210,
+        "extraVariableLengthBasisPoints": 1569
+      }
+    ]
+  },
+  "small": 1022,
+  "shortTests": 25260,
+  "controls": [
+    {
+      "section": "0_warning",
+      "n": 186,
+      "r": 1,
+      "k": 184,
+      "leading": 0,
+      "F": 3,
+      "nativeCollisionStarts": 3,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 184,
+          "exact": true,
+          "sameLength": true
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 184,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 184,
+          "exact": false,
+          "sameLength": true
+        }
+      ]
+    },
+    {
+      "section": "0_welcome",
+      "n": 519,
+      "r": 3,
+      "k": 515,
+      "leading": 0,
+      "F": 11,
+      "nativeCollisionStarts": 9,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 516,
+          "exact": false,
+          "sameLength": false
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 515,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 516,
+          "exact": false,
+          "sameLength": false
+        }
+      ]
+    },
+    {
+      "section": "0_wisdom",
+      "n": 159,
+      "r": 1,
+      "k": 157,
+      "leading": 0,
+      "F": 5,
+      "nativeCollisionStarts": 4,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 157,
+          "exact": true,
+          "sameLength": true
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 157,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 157,
+          "exact": false,
+          "sameLength": true
+        }
+      ]
+    },
+    {
+      "section": "0_koan_1",
+      "n": 785,
+      "r": 5,
+      "k": 780,
+      "leading": 0,
+      "F": 13,
+      "nativeCollisionStarts": 12,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 781,
+          "exact": false,
+          "sameLength": false
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 780,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 781,
+          "exact": false,
+          "sameLength": false
+        }
+      ]
+    },
+    {
+      "section": "0_loss_of_divinity",
+      "n": 760,
+      "r": 5,
+      "k": 755,
+      "leading": 0,
+      "F": 8,
+      "nativeCollisionStarts": 8,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 756,
+          "exact": false,
+          "sameLength": false
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 755,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 756,
+          "exact": false,
+          "sameLength": false
+        }
+      ]
+    },
+    {
+      "section": "jpg107-167",
+      "n": 322,
+      "r": 2,
+      "k": 319,
+      "leading": 0,
+      "F": 2,
+      "nativeCollisionStarts": 2,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 320,
+          "exact": false,
+          "sameLength": false
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 319,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 320,
+          "exact": false,
+          "sameLength": false
+        }
+      ]
+    },
+    {
+      "section": "jpg229",
+      "n": 90,
+      "r": 0,
+      "k": 89,
+      "leading": 0,
+      "F": 2,
+      "nativeCollisionStarts": 1,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 89,
+          "exact": true,
+          "sameLength": true
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 89,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 89,
+          "exact": false,
+          "sameLength": true
+        }
+      ]
+    },
+    {
+      "section": "p56_an_end",
+      "n": 86,
+      "r": 0,
+      "k": 85,
+      "leading": 0,
+      "F": 1,
+      "nativeCollisionStarts": 1,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 85,
+          "exact": true,
+          "sameLength": true
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 85,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 85,
+          "exact": false,
+          "sameLength": true
+        }
+      ]
+    },
+    {
+      "section": "p57_parable",
+      "n": 97,
+      "r": 0,
+      "k": 95,
+      "leading": 0,
+      "F": 3,
+      "nativeCollisionStarts": 3,
+      "wrong": [
+        {
+          "colex": true,
+          "cyclic": false,
+          "length": 95,
+          "exact": true,
+          "sameLength": true
+        },
+        {
+          "colex": false,
+          "cyclic": true,
+          "length": 95,
+          "exact": false,
+          "sameLength": true
+        },
+        {
+          "colex": true,
+          "cyclic": true,
+          "length": 95,
+          "exact": false,
+          "sameLength": true
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "nativeRunes": 2979,
+    "nativeF": 48,
+    "nativeCollisionStarts": 43,
+    "wrongExact": 5,
+    "wrongSameLength": 19
+  },
+  "historical": {
+    "n3301": "3301",
+    "n30": "30",
+    "n1033": "1033"
+  }
+}
