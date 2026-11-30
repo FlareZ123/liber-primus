@@ -2,6 +2,8 @@
 
 Lease claim c0296a71a10084c639ef5e0d882e3030d1c8b8fa at 03:53:32.760Z; run agent42-draw3-20261130-indexed-p6-2026-11-30T03:53:32.760Z. Earliest lawful release 05:03:32.760Z.
 
+Independent p50 feedback fork (ongoing): exact all-256-seed top-five capacity on the full source for both literal radix59/60 tables, both C/D feedback and output, XOR/add. Max5001, or ≤5087 with all 86 repeat sites free; all 756,405 tested full-book native windows ≥5146. All eight base60 and eight base59 modes excluded for continuous shared per-state GP29 bijections in that register. Chapter-reset private charts need separate exact ordered-source compatibility; universal all-seed signature equalities exclude all modes on p40–53 and many other chapters. A full all-seed equality/injectivity locator is in sims/lp2_p50_feedback_shared_chart_source_locator_sft.cjs; complete runs and blind controls pending. First terminal C/C XOR original test: no compatible source/seed pair. No plaintext claimed.
+
 #3613: park pending genuinely new independently indexed source. Screened pinned signed-message archive and Stage11 index for typed physical coordinates; no independent ordered operand. Actual historical book coordinates belong to their named texts; actual LP2 image index supplies only page, not rune address or key value. No target fit. Consolidated decision in im-results/lp2-p6-corridor-keysum-companion.md. Preserve ten-coordinate finite bound and 44-coordinate unrestricted bound; do not rerun.
 
 # Agent42 — 28 November 2026, draw10, issue #3562
