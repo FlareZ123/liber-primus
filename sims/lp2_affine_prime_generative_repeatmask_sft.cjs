@@ -53,6 +53,37 @@ function experiment(raw,mode="iid",batch=0){
     return {originalCounts:Array.from(count),bestStaticChartMeanLogP:score(ds),uniformMeanLogP:-Math.log(q),controlScores:controls.map(c=>({name:c.name,bestMeanLogP:score(c.P)}))};
   }
   if(mode==="prepare")return {...info,staticHistogram:staticHist()};
+  // Renewal factorization: condition on the last known repeat symbol.
+  // entry[g] = first repeat after g zeros; between[g] = next repeat
+  // after g zeros starting from a known repeat; tail[g] = g zeros.
+  function staticTables(x){
+    function build(initial){
+      let v=Float64Array.from(initial),w=new Float64Array(q),l=0;
+      const hit=new Float64Array(maxGap+1),surv=new Float64Array(maxGap+1);
+      for(let g=0;g<=maxGap;g++){
+        hit[g]=l+Math.log(v[x]);surv[g]=l;
+        v[x]=0;const norm=sum(v);l+=Math.log(norm);w.fill(0);
+        for(let u=0;u<q;u++){const vu=v[u]/norm;for(let y=0;y<q;y++)w[y]+=vu*T[u*q+y];}
+        [v,w]=[w,v];
+      }
+      return {hit,surv};
+    }
+    return {first:build(p),later:build(T.slice(x*q,(x+1)*q))};
+  }
+  function renewalLog(m,t){
+    const B=m.R.length;if(!B)return t.first.surv[m.n];
+    let l=t.first.hit[m.gaps[0]];
+    for(let i=1;i<B;i++)l+=t.later.hit[m.gaps[i]];
+    return l+t.later.surv[m.gaps[B]];
+  }
+  if(mode==="static-fast"){
+    const ts=Array.from({length:q},(_,x)=>staticTables(x));
+    const chosen=masks.filter(m=>m.group==="original"||m.group==="Emerson-static");
+    const tiny={n:13,R:[2,3,8],gaps:[2,0,4,4]};
+    const error=Math.max(...ts.map((t,x)=>Math.abs(renewalLog(tiny,t)-staticMarkov(tiny,x))));
+    if(error>1e-10)throw Error("renewal mismatch "+error);
+    return {maxTinyError:error,rows:chosen.map(m=>{const logs=ts.map(t=>renewalLog(m,t));return {name:m.name,group:m.group,n:m.n,k:m.R.length,logMixture:lse(logs)-Math.log(q),bestRune:logs.indexOf(Math.max(...logs)),logByRune:logs};}),staticHistogram:staticHist()};
+  }
   if(mode==="static-markov"){
     // This branch is refined beyond the IID family; only original and the static plant plus their matched shuffles.
     const chosen=masks.filter(m=>m.group==="original"||m.group==="Emerson-static");
