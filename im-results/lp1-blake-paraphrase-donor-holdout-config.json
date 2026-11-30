@@ -1,0 +1,38 @@
+{
+  "issue": 3614,
+  "scope": "actual LP1 WELCOME encrypted 515-rune section, source-known DIVINITY F-hold key",
+  "key": [
+    23,
+    10,
+    1,
+    10,
+    9,
+    10,
+    16,
+    26
+  ],
+  "source": "signed 2012 Chorus final clause, FOR EVERY THING THAT LIVES IS HOLY",
+  "trainingPrefix": [
+    "FOR",
+    "EVERY",
+    "THING"
+  ],
+  "heldExactSuffix": [
+    "THAT",
+    "LIVES",
+    "IS",
+    "HOLY"
+  ],
+  "maximumPrefixWordEdits": 2,
+  "editOperations": [
+    "substitute any cipher-reachable word without lexical oracle",
+    "insert any cipher-reachable word without lexical oracle",
+    "delete one donor word"
+  ],
+  "clock": "continuous phase zero at section start; wildcard transition set exactly marginalized for all F-hold branches; feasible suffix to section end",
+  "nativeNormalization": "existing fixed-prime-cover adapt; GP greedy native with QU→CW,V→U,K/Q→C,Z→S,ING→NG,IO→IA",
+  "matchedControlQueries": "first 64 disjoint seven-word windows of each of Gibran, Shakespeare, Emerson pinned bodies; same prefix edit cap and locked four-word suffix",
+  "controls": "exact native WELCOME forward replay; verbatim source quote planted once in solved p57 word list; genuine location evaluated against authenticated source after scan",
+  "gate": "require unique genuine interval at min budget, zero or at most one unrelated qualifying query among 192, and incremental constraint beyond suffix-only location; without incremental discrimination or independently selected original cipher clock, park and do not run original LP2",
+  "note": "Algorithmic holdout; authentic adaptation and location are published, not a blind discovery. No original unknown plaintext scoring before gate."
+}
