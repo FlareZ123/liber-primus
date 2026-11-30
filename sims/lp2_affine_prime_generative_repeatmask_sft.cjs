@@ -82,6 +82,39 @@ function experiment(raw,mode="iid",batch=0){
     const lo=batch*4,hi=Math.min(q,lo+4),rows=[];for(let a=lo;a<hi;a++)for(let b=0;b<q;b++)rows.push({a,b,...markovBound(a,b)});
     return {batch,lo,hi,L:64,z,rows};
   }
+  // Exact numerical acceleration: cache each observed no-repeat gap matrix once.
+  // All unscaled row sums remain above exp(-maxGap * -log(1-max p)) > 1e-134 here.
+  const uniqueGaps=[...new Set(masks.flatMap(m=>m.gaps))].sort((a,b)=>a-b);
+  function fastGapMatrices(a,b){
+    const {M,to}=matrices(a,b),pow=[M];
+    if(maxGap*Math.log1p(-Math.max(...p)) < -650)throw Error("unscaled gap underflow risk");
+    for(let k=2;k<=maxGap;k*=2)pow.push(mul(pow.at(-1),pow.at(-1)));
+    let A=new Float64Array(q*q);for(let i=0;i<q;i++)A[i*q+i]=1;
+    const cache=new Map();let prev=0;
+    for(const g of uniqueGaps){let d=g-prev,j=0;while(d){if(d&1)A=mul(A,pow[j]);d>>>=1;j++;}prev=g;
+      const B=new Float64Array(q*q),surv=new Float64Array(q);
+      for(let i=0;i<q;i++)for(let u=0;u<q;u++){const v=A[i*q+u];surv[i]+=v;B[i*q+to[u]]+=v*p[u];}
+      cache.set(g,{B,surv});
+    }return cache;
+  }
+  function maskLogFast(m,cache){
+    let v=new Float64Array(q).fill(1/q),w=new Float64Array(q),l=0;
+    for(let j=0;j<m.gaps.length;j++){
+      const {B,surv}=cache.get(m.gaps[j]);
+      if(j===m.gaps.length-1){let norm=0;for(let i=0;i<q;i++)norm+=v[i]*surv[i];return l+Math.log(norm);}
+      w.fill(0);for(let i=0;i<q;i++){const x=v[i],off=i*q;if(x)for(let t=0;t<q;t++)w[t]+=x*B[off+t];}
+      let norm=0;for(let t=0;t<q;t++)norm+=w[t];if(!norm)return -Infinity;for(let t=0;t<q;t++)w[t]/=norm;[v,w]=[w,v];l+=Math.log(norm);
+    }throw Error("empty gaps");
+  }
+  if(mode==="fast-check"){
+    const a=3,b=11,{M,to}=matrices(a,b),P=powers(M,maxGap),cache=fastGapMatrices(a,b);
+    const diff=masks.map(m=>Math.abs(maskLog(m,P,to)-maskLogFast(m,cache)));if(Math.max(...diff)>1e-8)throw Error("gap-cache disagreement");
+    return {a,b,masks:masks.length,maxAbsLogDifference:Math.max(...diff),uniqueGaps:uniqueGaps.length};
+  }
+  if(mode==="iid-fast"){
+    const lo=batch,hi=Math.min(q,lo+1),rows=[];for(let a=lo;a<hi;a++)for(let b=0;b<q;b++){const cache=a===0?null:fastGapMatrices(a,b);rows.push({a,b,logMask:masks.map(m=>a===0?deterministicLog(m,b):maskLogFast(m,cache)),logCountBound:iidChernoff(a,b)});}
+    return {batch,lo,hi,z,maskNames:masks.map(m=>m.name),rows};
+  }
   if(mode==="iid"){
     const lo=batch*4,hi=Math.min(q,lo+4),rows=[];for(let a=lo;a<hi;a++)for(let b=0;b<q;b++){const {M,to}=matrices(a,b),P=a===0?null:powers(M,maxGap);rows.push({a,b,logMask:masks.map(m=>a===0?deterministicLog(m,b):maskLog(m,P,to)),logCountBound:iidChernoff(a,b)});}
     return {batch,lo,hi,z,maskNames:masks.map(m=>m.name),rows};
