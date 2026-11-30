@@ -1,0 +1,441 @@
+{
+  "sources": [
+    {
+      "path": "resources/liber-primus/lp2-corpus.json",
+      "sha": "054f2a0f780b7d46901acbe3d9bf4f0ac1801165"
+    },
+    {
+      "path": "resources/external/relikd-solved-gp29-native-v1.json",
+      "sha": "1b064ef6d85819b7d96adaff31a82d1ec551598f"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-input.json",
+      "sha": "3d24ac12e22680677781e92f273eccb8f63378a8"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-0.json",
+      "sha": "4e40bfe4cfd5f3c5d2edb89fc8092ee9d1690d90"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-1.json",
+      "sha": "ba2ad0eecaecbdb2130b1bdf76d4abbeb20c59d5"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-2.json",
+      "sha": "87e06102785911f6424c833f8936f5e80bfbb33a"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-3.json",
+      "sha": "964b030479558eebc07a5350c90473a1b93c36ab"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-4.json",
+      "sha": "121aa169e3085e84c5fedd8a889c866d1c1626cc"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-5.json",
+      "sha": "f7e8eccca1929dd6a0b4f72a1378b2e9d75a3fb0"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-6.json",
+      "sha": "cffce5bf0017a9e4c81213f87b3d54ac3f06d8bd"
+    },
+    {
+      "path": "im-results/lp2-affine-prime-generative-repeatmask-markov-bound-7.json",
+      "sha": "61a41f1d5b3182a5347469e935a5b833b9135a3a"
+    }
+  ],
+  "model": {
+    "training": [
+      [
+        "0_warning",
+        184
+      ],
+      [
+        "0_welcome",
+        515
+      ],
+      [
+        "0_wisdom",
+        157
+      ],
+      [
+        "0_koan_1",
+        780
+      ],
+      [
+        "jpg229",
+        89
+      ]
+    ],
+    "held": [
+      [
+        "0_loss_of_divinity",
+        755
+      ],
+      [
+        "jpg107-167",
+        319
+      ],
+      [
+        "p56_an_end",
+        85
+      ],
+      [
+        "p57_parable",
+        95
+      ]
+    ],
+    "heldLogLoss": [
+      {
+        "name": "0_loss_of_divinity",
+        "iid": 2.9981678546614887,
+        "markov": 2.7755657244827088
+      },
+      {
+        "name": "jpg107-167",
+        "iid": 2.9292244701979766,
+        "markov": 2.683579814379815
+      },
+      {
+        "name": "p56_an_end",
+        "iid": 2.9751453209357575,
+        "markov": 2.6836367714621847
+      },
+      {
+        "name": "p57_parable",
+        "iid": 2.9371786861297924,
+        "markov": 2.673544231585984
+      }
+    ]
+  },
+  "original": {
+    "N": 12955,
+    "repeatCount": 86,
+    "deltaHistogram": [
+      86,
+      459,
+      504,
+      440,
+      438,
+      446,
+      430,
+      470,
+      426,
+      510,
+      497,
+      455,
+      449,
+      504,
+      474,
+      470,
+      449,
+      404,
+      434,
+      474,
+      467,
+      463,
+      421,
+      486,
+      468,
+      467,
+      457,
+      476,
+      431
+    ],
+    "maximumDeltaCount": 510,
+    "mostCommonTrainingRune": {
+      "index": 18,
+      "symbol": "E",
+      "p": 0.11411325093417649
+    }
+  },
+  "nonstatic": {
+    "classes": 840,
+    "conservativeWorst": {
+      "a": 0,
+      "b": 5,
+      "norm": 0.1883650449174834,
+      "logBound": -193.07530901592284
+    }
+  },
+  "static": {
+    "class": [
+      0,
+      0
+    ],
+    "repeatCountAloneBound": 0,
+    "occupancyTilt": 0.5,
+    "blockLength": 64,
+    "occupancyBound": {
+      "norm": 0.02237491958274997,
+      "logBound": -414.05748882088113
+    },
+    "geometry": [
+      {
+        "name": "original",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.1826027232673
+      },
+      {
+        "name": "original-shuffle-1",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.3634670981039
+      },
+      {
+        "name": "original-shuffle-2",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.184528584763
+      },
+      {
+        "name": "original-shuffle-3",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -521.7412345928734
+      },
+      {
+        "name": "original-shuffle-4",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.5629669088111
+      },
+      {
+        "name": "original-shuffle-5",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.5740139178923
+      },
+      {
+        "name": "original-shuffle-6",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.1810716761107
+      },
+      {
+        "name": "original-shuffle-7",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -521.1580562245897
+      },
+      {
+        "name": "original-shuffle-8",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.9628366239144
+      },
+      {
+        "name": "original-shuffle-9",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.5465357862325
+      },
+      {
+        "name": "original-shuffle-10",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.7524262298673
+      },
+      {
+        "name": "original-shuffle-11",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.3972544516487
+      },
+      {
+        "name": "original-shuffle-12",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -521.2596123713669
+      },
+      {
+        "name": "original-shuffle-13",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.537069095423
+      },
+      {
+        "name": "original-shuffle-14",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.7286524524932
+      },
+      {
+        "name": "original-shuffle-15",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -522.3618241686028
+      },
+      {
+        "name": "original-shuffle-16",
+        "group": "original",
+        "n": 12955,
+        "k": 86,
+        "bestRune": 28,
+        "logMixture": -520.9174722768487
+      },
+      {
+        "name": "Emerson-static",
+        "group": "Emerson-static",
+        "n": 12955,
+        "k": 24,
+        "bestRune": 11,
+        "logMixture": -178.93369603055692
+      },
+      {
+        "name": "Emerson-static-shuffle-1",
+        "group": "Emerson-static",
+        "n": 12955,
+        "k": 24,
+        "bestRune": 11,
+        "logMixture": -178.9334099907355
+      },
+      {
+        "name": "Emerson-static-shuffle-2",
+        "group": "Emerson-static",
+        "n": 12955,
+        "k": 24,
+        "bestRune": 11,
+        "logMixture": -178.93339915710837
+      },
+      {
+        "name": "Emerson-static-shuffle-3",
+        "group": "Emerson-static",
+        "n": 12955,
+        "k": 24,
+        "bestRune": 11,
+        "logMixture": -178.93562579197055
+      }
+    ],
+    "geometrySummary": [
+      {
+        "name": "original",
+        "actual": -520.1826027232673,
+        "bestRune": 28,
+        "shuffles": 16,
+        "shufflesMin": -522.3618241686028,
+        "shufflesMax": -520.1810716761107,
+        "rankAmongShuffles": 2
+      },
+      {
+        "name": "Emerson-static",
+        "actual": -178.93369603055692,
+        "bestRune": 11,
+        "shuffles": 3,
+        "shufflesMin": -178.93562579197055,
+        "shufflesMax": -178.93339915710837,
+        "rankAmongShuffles": 3
+      }
+    ],
+    "directRenewalMaxError": 5.329070518200751e-15
+  },
+  "calibration": {
+    "heldCounts": [
+      {
+        "name": "0_loss_of_divinity",
+        "n": 755,
+        "count": 103,
+        "fraction": 0.13642384105960265
+      },
+      {
+        "name": "jpg107-167",
+        "n": 319,
+        "count": 48,
+        "fraction": 0.15047021943573669
+      },
+      {
+        "name": "p56_an_end",
+        "n": 85,
+        "count": 16,
+        "fraction": 0.18823529411764706
+      },
+      {
+        "name": "p57_parable",
+        "n": 95,
+        "count": 15,
+        "fraction": 0.15789473684210525
+      }
+    ],
+    "plantStats": [
+      {
+        "a": 22,
+        "b": 17,
+        "n": 128,
+        "repeatMin": 393,
+        "repeatMax": 511,
+        "repeatAtMost86": 0,
+        "commonRuneCountMin": 1361,
+        "commonRuneCountMax": 1540,
+        "commonRuneAtMost510": 0
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "n": 128,
+        "repeatMin": 393,
+        "repeatMax": 499,
+        "repeatAtMost86": 0,
+        "commonRuneCountMin": 1364,
+        "commonRuneCountMax": 1547,
+        "commonRuneAtMost510": 0
+      },
+      {
+        "a": 19,
+        "b": 4,
+        "n": 128,
+        "repeatMin": 377,
+        "repeatMax": 499,
+        "repeatAtMost86": 0,
+        "commonRuneCountMin": 1377,
+        "commonRuneCountMax": 1563,
+        "commonRuneAtMost510": 0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "n": 128,
+        "repeatMin": 0,
+        "repeatMax": 1477,
+        "repeatAtMost86": 29,
+        "commonRuneCountMin": 1376,
+        "commonRuneCountMax": 1571,
+        "commonRuneAtMost510": 0
+      }
+    ]
+  },
+  "scope": "frozen first-order native GP model, continuous state, arbitrary fixed rank bijection; exact count necessary conditions, not universal proof"
+}
