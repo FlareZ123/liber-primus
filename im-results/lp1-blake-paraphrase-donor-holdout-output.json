@@ -1,0 +1,115 @@
+{
+  "key": [
+    23,
+    10,
+    1,
+    10,
+    9,
+    10,
+    16,
+    26
+  ],
+  "sourceQuote": [
+    "FOR",
+    "EUERY",
+    "THNG",
+    "THAT",
+    "LIUES",
+    "IS",
+    "HOLY"
+  ],
+  "actualNativeReplay": 515,
+  "targetWords": 124,
+  "truth": {
+    "start": 112,
+    "end": 118,
+    "words": [
+      "FOR",
+      "ALL",
+      "THAT",
+      "LIUES",
+      "IS",
+      "HOLY"
+    ]
+  },
+  "exactBudgetZero": [],
+  "actual": {
+    "prefixIntervals": 6,
+    "prefixStarts": 2,
+    "suffixStarts": [
+      114
+    ],
+    "candidates": [
+      {
+        "start": 112,
+        "prefixEnd": 114,
+        "end": 118,
+        "cost": 2,
+        "phases": [
+          5
+        ]
+      }
+    ],
+    "minimum": 2,
+    "best": [
+      {
+        "start": 112,
+        "prefixEnd": 114,
+        "end": 118,
+        "cost": 2,
+        "phases": [
+          5
+        ],
+        "decodedPrefixes": [
+          "FOR ALL"
+        ],
+        "groundTruth": true
+      }
+    ]
+  },
+  "plant": {
+    "start": 7,
+    "end": 14,
+    "candidates": [
+      {
+        "start": 7,
+        "prefixEnd": 10,
+        "end": 14,
+        "cost": 0,
+        "phases": [
+          7
+        ]
+      }
+    ]
+  },
+  "wildcardExhaustiveChecks": 6728,
+  "controls": [
+    {
+      "name": "Gibran",
+      "queries": 64,
+      "prefixHit": 45,
+      "suffixHit": 0,
+      "fullHit": 0,
+      "nFull": 0,
+      "minFull": null
+    },
+    {
+      "name": "Shakespeare",
+      "queries": 64,
+      "prefixHit": 36,
+      "suffixHit": 0,
+      "fullHit": 0,
+      "nFull": 0,
+      "minFull": null
+    },
+    {
+      "name": "Emerson",
+      "queries": 64,
+      "prefixHit": 47,
+      "suffixHit": 0,
+      "fullHit": 0,
+      "nFull": 0,
+      "minFull": null
+    }
+  ]
+}
